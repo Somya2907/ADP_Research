@@ -6,6 +6,8 @@ Run from repository root: .venv/bin/python scripts/build_philipp_review_data.py
 from __future__ import annotations
 
 import csv
+import argparse
+import importlib.metadata
 from dataclasses import asdict
 import hashlib
 import json
@@ -84,9 +86,19 @@ def correlation(x, y):
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument(
+        "--bundle-only",
+        action="store_true",
+        help="Rebuild from the public graphs and saved checklist text, without local raw outputs.",
+    )
+    args = ap.parse_args()
     os.chdir(ROOT)
     OUT.mkdir(parents=True, exist_ok=True)
     REPORT.mkdir(parents=True, exist_ok=True)
+    previous_manifest = (
+        json.loads((OUT / "manifest.json").read_text()) if (OUT / "manifest.json").exists() else {}
+    )
     cases = load_all_cases()
     assert len(cases) == 30
     for c in cases:
@@ -97,6 +109,8 @@ def main():
     for p in (RUN / "rounds.csv", RUN / "summary.csv", RUN / "LOOP_RESULTS.md"):
         SOURCES[str(p.relative_to(ROOT))] = hashlib.sha256(p.read_bytes()).hexdigest()
     store = read(RUN / "store_round_1.json")
+    saved_provenance = read(OUT / "provenance.json") if (OUT / "provenance.json").exists() else {}
+    read(ROOT / "data/statutes/index/statute_index.json")
     clusters = []
     for r in store:
         items = [Item(**(i | {"sections": frozenset(i["sections"])})) for i in r["items"]]
@@ -124,7 +138,9 @@ def main():
         # The historical retrieval/scoring embedding path above stays unchanged.
         chunks, spans = [], []
         for text in texts:
-            ids = model.tokenizer.encode(text, add_special_tokens=False, truncation=False)
+            ids = model.tokenizer.encode(
+                text, add_special_tokens=False, truncation=False, verbose=False
+            )
             start = len(chunks)
             for offset in range(0, max(1, len(ids)), 320):
                 chunks.append(
@@ -150,6 +166,8 @@ def main():
                 else ROOT
                 / f"data/outputs/loop/checklist_t4/round_{0 if stage == 'baseline' else 1}/{cid}_agent_llama3_2b.json"
             )
+            if args.bundle_only or not p.exists():
+                p = OUT / f"graphs/{cid}_{stage}.json"
             g = read(p)
             LegalReasoningGraph.model_validate(g)
             graphs[cid][stage] = g
@@ -174,8 +192,11 @@ def main():
                 "teacher_to_student": maps,
             }
         npth = ROOT / f"data/outputs/loop/checklist_t4/round_1/{cid}_notes.txt"
-        notes = npth.read_text()
-        SOURCES[str(npth.relative_to(ROOT))] = hashlib.sha256(npth.read_bytes()).hexdigest()
+        if args.bundle_only or not npth.exists():
+            notes = saved_provenance[cid]["notes"]
+        else:
+            notes = npth.read_text()
+            SOURCES[str(npth.relative_to(ROOT))] = hashlib.sha256(npth.read_bytes()).hexdigest()
         chosen = rank(clusters, c, "combined", embed=embed, support_weight=0.5)[:10]
         if not all(it.representative().label in notes for it in chosen):
             raise RuntimeError(f"{cid}: reconstructed selection differs from saved checklist")
@@ -394,7 +415,21 @@ def main():
             "cases": 30,
             "alignment": "embedding + combined; threshold 0.55",
             "public_read_only": True,
+            "rebuild_inputs": "public bundle"
+            if args.bundle_only
+            else "original sources with public-bundle fallback",
+            "embedding_revision": getattr(
+                model._first_module().auto_model.config, "_commit_hash", None
+            ),
+            "audit_method": similarity["method"],
+            "library_versions": {
+                name: importlib.metadata.version(name)
+                for name in ("sentence-transformers", "transformers", "numpy", "scipy")
+            },
             "source_sha256": SOURCES,
+            "original_source_sha256": previous_manifest.get(
+                "original_source_sha256", previous_manifest.get("source_sha256", SOURCES)
+            ),
             "artifacts": {
                 str(p.relative_to(OUT)): hashlib.sha256(p.read_bytes()).hexdigest()
                 for p in sorted(OUT.rglob("*"))

@@ -1,0 +1,6 @@
+{
+  "app_url": "https://firaco-research.streamlit.app",
+  "repository": "Somya2907/ADP_Research",
+  "branch": "presentation/philipp-review",
+  "entrypoint": "demo/streamlit_app.py"
+}
