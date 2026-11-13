@@ -165,8 +165,8 @@
     "data/outputs/loop/checklist_t4/round_1/M10_notes.txt": "f416fc176fe78ded37744e58cf891339508e8bd9259df9b74e6a85ce63d99ac8"
   },
   "artifacts": {
-    "case_pairs.csv": "fb4022ee2b1c0ab8b5610dde2cbf5cfffad52160bc4a82e51971a0a42e56e9ac",
-    "case_similarity.csv": "e3a55b28fe2112dccdc4209d57f5a497e4533017b62ead0078773850a890fda2",
+    "case_pairs.csv": "b2acac700823be53bb1eb107d853a6435963b42263b0e118a2237d4307a6987c",
+    "case_similarity.csv": "e8485ea03fcac4d5dfc93c722c3cc5ea1cf3f72c466af46852dce08f7f5a2c20",
     "cases.json": "6f79f703b8e722ea61c9ffcd75fcb23d9103fa2afa4ba8da583a9ace473a69be",
     "comparisons.json": "06d16147c8b3b5aa4cad1207067d964829ac555a725e221091f2d291cc302baa",
     "graphs/E10_baseline.json": "a8ca3245cdfe112ae0cd65222ca137078e572e2fc09569b8d0570ea074693c8d",
@@ -261,7 +261,7 @@
     "graphs/M9_teacher.json": "95727b50fe8f3ab0d849d03b73cd5178565c538b876e59c0522c9f0307b07978",
     "provenance.json": "e21d71f2e5d4e043de02af40c81ef1cc8467cfd663129f13701db6a9c5e16a80",
     "results.json": "0651f358cf8c37bd9b1df73bb4f40169ba5d6bd529265041c4194e2a980cabfb",
-    "similarity.json": "aa61b4fddc7004314d70cbdd9d4155a5e2d45b64bc4d4f9107875a83ab027a42",
+    "similarity.json": "68e39fcf0e78518451436d4311b3a5745ad63fcee0fbc8699fb8b2d792ce4a61",
     "store.json": "d1f5822c069427a91185d6eaa61b5cd17ef1fb0941061d27741e2008174971b5"
   }
 }

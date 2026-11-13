@@ -144,7 +144,7 @@ The worksheet records case ID, node ID, dimension, verdict, severity, and commen
 '''
     (OUT/'QUESTIONS_FOR_PROF_PHILIPP.md').write_text(questions)
     with (OUT/'EXPERT_REVIEW_WORKSHEET.csv').open('w') as f:
-        w=csv.writer(f);w.writerow(['case_id','node_id','dimension','verdict','severity','comment'])
+        w=csv.writer(f,lineterminator="\n");w.writerow(['case_id','node_id','dimension','verdict','severity','comment'])
         for cid in ('E2','E8','M2','M9','H2','H7'):
             g=read(f'graphs/{cid}_teacher.json')
             for field,key in [('facts','fid'),('issues','iid'),('rules','rid'),('applications','aid'),('conclusions','cid'),('obligations','oid'),('edges','eid')]:

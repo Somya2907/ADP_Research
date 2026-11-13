@@ -154,6 +154,7 @@ def main():
     masked_f = document_embed([mask_names(c.facts, c.parties) for c in cases])
     qs = document_embed([clean_question(c.question) for c in cases])
     mats = {'facts': masked_f@masked_f.T, 'facts_raw': raw_f@raw_f.T, 'questions': qs@qs.T}
+    mats = {k: np.clip(v, -1, 1) for k,v in mats.items()}
     regime = lambda c: frozenset('nyc' if x.upper() == 'NYC' else 'colorado' if x.upper() == 'CO' else 'texas' for x in c.jurisdiction_tags)
     sections, targets, unresolved = {}, {}, {}
     for c in cases:
@@ -225,7 +226,7 @@ def main():
         'section_similarity':r['nearest']['sections'][0]['similarity'],'duty_coverage':r['duty_coverage'],
         'lged_improvement':r['improvement'],'used_in_development':r['used_in_development']} for r in per_case])]:
         with (OUT/name).open('w') as f:
-            w=csv.DictWriter(f,fieldnames=list(data[0])); w.writeheader(); w.writerows(data)
+            w=csv.DictWriter(f,fieldnames=list(data[0]),lineterminator="\n"); w.writeheader(); w.writerows(data)
     base = [comparisons[r['case']]['baseline']['l_ged'] for r in test]
     patch = [comparisons[r['case']]['checklist']['l_ged'] for r in test]
     changes = [b-p for b,p in zip(base,patch)]
