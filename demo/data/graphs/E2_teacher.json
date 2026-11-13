@@ -1,0 +1,762 @@
+{
+  "case_id": "E2",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Metropolitan operates 14 hospitals/clinics across all five NYC boroughs with 22,000 employees",
+      "polarity": "present",
+      "support_quote": "Metropolitan Health System operates 14 hospitals and clinics across all five boroughs of New York City"
+    },
+    {
+      "fid": "F2",
+      "label": "PromoteAI is an internal algorithmic tool that ranks candidates for nursing supervisor promotions using a 0-100 composite score",
+      "polarity": "present",
+      "support_quote": "generates a composite promotion-readiness score for each candidate on a scale of 0-100"
+    },
+    {
+      "fid": "F3",
+      "label": "PromoteAI ingests performance reviews, years of experience, patient satisfaction, and continuing education records",
+      "polarity": "present",
+      "support_quote": "ingests employee performance review scores, years of experience, patient satisfaction ratings, and continuing education records"
+    },
+    {
+      "fid": "F4",
+      "label": "Bias audit completed March 2025 by Compliance Analytics Group, an independent firm with no financial ties to Metropolitan",
+      "polarity": "present",
+      "support_quote": "an independent consulting firm that does no other work for Metropolitan Health System and has no financial relationship"
+    },
+    {
+      "fid": "F5",
+      "label": "Bias audit summary posted on public careers page under clearly labeled Bias Audit Results section in April 2025",
+      "polarity": "present",
+      "support_quote": "posted on Metropolitan's public careers page under a clearly labeled 'Bias Audit Results' section"
+    },
+    {
+      "fid": "F6",
+      "label": "Candidate notice says only that 'promotion decisions may be informed by data analytics tools' without naming PromoteAI or specifying evaluated characteristics",
+      "polarity": "present",
+      "support_quote": "references only that 'promotion decisions may be informed by data analytics tools'"
+    },
+    {
+      "fid": "F7",
+      "label": "Notice sent only three business days before promotion evaluation cycle begins",
+      "polarity": "present",
+      "support_quote": "sent via internal email three business days before the promotion evaluation cycle begins"
+    },
+    {
+      "fid": "F8",
+      "label": "No alternative evaluation process is offered to candidates",
+      "polarity": "present",
+      "support_quote": "No alternative evaluation process is offered to candidates who wish to opt out of automated assessment"
+    },
+    {
+      "fid": "F9",
+      "label": "Bias audit not updated since March 2025; next promotion cycle scheduled May 2026 (over 1 year gap)",
+      "polarity": "present",
+      "support_quote": "Metropolitan has not updated the bias audit since March 2025, and the next promotion cycle using PromoteAI is scheduled for May 2026"
+    },
+    {
+      "fid": "F10",
+      "label": "PromoteAI was custom-built by Metropolitan's IT department in 2022, making Metropolitan both developer and deployer",
+      "polarity": "present",
+      "support_quote": "an internal algorithmic tool custom-built by its IT department in 2022"
+    },
+    {
+      "fid": "F11",
+      "label": "Metropolitan operates in NYC; no facts establish operations in Texas or Colorado",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Promotion candidates are employees residing in NYC",
+      "polarity": "present",
+      "support_quote": "operates 14 hospitals and clinics across all five boroughs of New York City"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does PromoteAI qualify as an AEDT under NYC LL 144 Section 20-870?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is the March 2025 bias audit timely for the May 2026 promotion cycle under Section 20-871(a)(1)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Does the bias auditor satisfy the independence requirement under Section 20-870?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I4",
+      "label": "Does the candidate notice satisfy the content requirements of Section 20-872(a)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does the candidate notice satisfy the 10-business-day timing requirement of DCWP Rules Section 5-304(c)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does failure to offer an alternative selection process independently violate LL 144?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Does the public disclosure satisfy Section 20-873 and DCWP Rules Section 5-303?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I8",
+      "label": "Does Texas TRAIGA apply to Metropolitan and is there any violation?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I9",
+      "label": "What is Metropolitan's compliance readiness under Colorado AIA for June 30, 2026?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-870; DCWP Rules Section 5-300",
+      "label": "AEDT definition: computational process using ML/AI that issues simplified output to substantially assist or replace discretionary employment decision-making",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-871(a)(1); DCWP Rules Section 5-301(a)",
+      "label": "Bias audit must be conducted no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-870 (Independent Auditor definition)",
+      "label": "Auditor must not be employed by, have financial interest in, or have been involved in developing the AEDT within past three years",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-872(a)(1)-(3); DCWP Rules Section 5-304(a)",
+      "label": "Notice must identify AEDT use, job qualifications assessed, consideration of other info, and right to request alternative process",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "DCWP Rules Section 5-304(c)",
+      "label": "Notice to promotion candidates must be provided at least 10 business days before AEDT use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-873; DCWP Rules Section 5-303",
+      "label": "Public disclosure of bias audit summary with all required data elements on employment section of website",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Civil penalties of $500-$1,500 per violation; each candidate screening may be a separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "DCWP Rules Section 5-304(a)",
+      "label": "Notice must include instructions for requesting alternative process but employer not required to provide one",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R9",
+      "citation": "Texas TRAIGA Section 551.051",
+      "label": "Prohibits AI deployment with intent to unlawfully discriminate; requires intentional discrimination not mere disparate impact",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R10",
+      "citation": "Texas TRAIGA Section 551.101",
+      "label": "AI disclosure obligations apply only to government agencies, not private employers",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R11",
+      "citation": "Colorado AIA Section 6-1-1703(2)(b)",
+      "label": "Deployers must complete impact assessments before deployment and annually thereafter",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "Colorado AIA Section 6-1-1703(2)(a)(III)",
+      "label": "Risk management program must be consistent with NIST AI RMF or substantially equivalent framework",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "Colorado AIA Section 6-1-1703(2)(e)-(g)",
+      "label": "Deployers must provide consumer notice before consequential decisions and offer appeal rights",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "NYC LL 144 Section 20-871(b); DCWP Rules Section 5-301(c)",
+      "label": "Scoring AEDT bias audit must calculate median score, scoring rates, and impact ratios across sex, race/ethnicity, and intersectional categories",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "PromoteAI is a computational process that generates a simplified output (0-100 composite score) used to rank promotion candidates. It uses machine-based techniques to generate predictions about candidate fitness. The score is used to substantially assist discretionary decision-making for promotions (an employment decision) within NYC. All elements of the AEDT definition are met."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The most recent bias audit was completed March 2025. The May 2026 promotion cycle is more than 14 months later, exceeding the one-year maximum under Section 20-871(a)(1) and DCWP Rules Section 5-301(a). Metropolitan may not use PromoteAI for the May 2026 cycle without a new audit."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F10"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Compliance Analytics Group has no employment relationship with Metropolitan, no financial interest in Metropolitan, and was not involved in developing PromoteAI (which was built internally by Metropolitan IT). All three independence prongs are satisfied."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The notice fails all four content requirements: (1) does not inform candidates an AEDT will be used - vague reference to 'data analytics tools' is insufficient; (2) does not identify job qualifications/characteristics evaluated (performance scores, experience, patient satisfaction, education); (3) does not state whether other information will be considered; (4) does not inform of right to request alternative process or accommodation."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Notice is sent 3 business days before the promotion cycle. DCWP Rules Section 5-304(c) requires at least 10 business days. The notice is 7 business days short of the minimum requirement."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8",
+        "F6"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "DCWP Rules Section 5-304(a) explicitly states nothing requires an employer to provide an alternative selection process. Not offering one is not independently a violation. However, the failure to include instructions about requesting one in the notice is a notice content violation captured in A4."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I7",
+      "result": "partial",
+      "reasoning": "The bias audit summary is posted on the careers page in a clearly labeled section, satisfying the location and conspicuousness requirements. However, the facts do not confirm whether all required data elements are included: distribution date, data source explanation, unknown category counts, applicant numbers, scoring rates, and impact ratios. Compliance is partial pending verification of content completeness."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "No facts establish Metropolitan operates in Texas. Even if TRAIGA applied, it only prohibits intentional discrimination and imposes no audit, notice, or assessment requirements on private employers. No facts suggest intentional discriminatory intent. No violation."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "TRAIGA Section 551.101 disclosure obligations apply only to government agencies. Metropolitan is a private health system. No disclosure obligation exists under TRAIGA."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F11",
+        "F9"
+      ],
+      "issue_ref": "I9",
+      "result": "requires-fact",
+      "reasoning": "Colorado AIA is not in force until June 30, 2026. No current binding obligation exists. Whether Metropolitan must comply depends on whether it does business in Colorado, which is not established in the facts. If applicable, it would need impact assessments within 90 days of the effective date for already-deployed systems."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F1",
+        "F9",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Each use of a non-compliant AEDT to screen a single candidate is a separate violation. With 22,000 employees and multiple nursing promotion candidates, Metropolitan faces per-candidate penalties of $500-$1,500 for each of the stale audit, deficient notice content, and deficient notice timing violations."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F2",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "requires-fact",
+      "reasoning": "PromoteAI is a scoring AEDT, so the bias audit must follow DCWP Rules Section 5-301(c) requirements for scoring AEDTs: median score calculation, scoring rates, and impact ratios across sex, race/ethnicity, and intersectional categories. The facts state the audit evaluated impact on these categories but do not confirm all scoring-specific calculations were performed."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A4",
+        "A5",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A7",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Commission and complete a new bias audit of PromoteAI before the May 2026 promotion cycle, conducted by an independent auditor per DCWP Rules Section 5-301(c) for scoring AEDTs",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before May 2026 promotion cycle"
+    },
+    {
+      "oid": "O2",
+      "label": "Revise candidate notice to explicitly state AEDT use, name PromoteAI, identify evaluated characteristics (performance scores, experience, patient satisfaction, continuing education), state whether other info is considered, and include instructions for requesting alternative process",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before next use of PromoteAI"
+    },
+    {
+      "oid": "O3",
+      "label": "Send revised notice at least 10 business days before the promotion evaluation cycle begins, not 3 business days",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "At least 10 business days before May 2026 cycle"
+    },
+    {
+      "oid": "O4",
+      "label": "Update public disclosure on careers page with new bias audit summary including all required elements: audit date, distribution date, data source explanation, unknown category counts, applicant numbers, scoring rates, and impact ratios",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before use of PromoteAI in May 2026 cycle"
+    },
+    {
+      "oid": "O5",
+      "label": "Publish AEDT data retention policy, type and source of data collected, and instructions for written requests on employment section of website per DCWP Rules Section 5-304(d)",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before next use of PromoteAI"
+    },
+    {
+      "oid": "O6",
+      "label": "If Metropolitan operates in Colorado, prepare impact assessment for PromoteAI per Colorado AIA Section 6-1-1703(2)(b) before June 30, 2026 or within 90 days thereafter",
+      "required_by": "R11",
+      "status": "recommended",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O7",
+      "label": "If Metropolitan operates in Colorado, implement NIST AI RMF-aligned risk management program per Colorado AIA Section 6-1-1703(2)(a)(III)",
+      "required_by": "R12",
+      "status": "recommended",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "If Metropolitan operates in Colorado, develop consumer notice and appeal mechanisms per Colorado AIA Section 6-1-1703(2)(e)-(g)",
+      "required_by": "R13",
+      "status": "recommended",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "PromoteAI's characteristics raise the question of AEDT classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Simplified output (0-100 score) is central to AEDT definition"
+    },
+    {
+      "eid": "E3",
+      "src": "F9",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "14-month gap between audit and planned use raises timeliness issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Vague notice language raises content compliance issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F7",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "3-day notice period raises timing compliance issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F4",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Auditor relationship facts raise independence question"
+    },
+    {
+      "eid": "E7",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to PromoteAI characteristics"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "One-year audit timeliness rule applied to March 2025 audit and May 2026 use"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Independence requirements applied to Compliance Analytics Group"
+    },
+    {
+      "eid": "E10",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Notice content requirements applied to Metropolitan's vague notice"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "10-business-day timing rule applied to 3-day notice"
+    },
+    {
+      "eid": "E12",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Alternative process rule applied to Metropolitan's lack of alternative"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Public disclosure requirements applied to careers page posting"
+    },
+    {
+      "eid": "E14",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "TRAIGA prohibition applied to Metropolitan's operations"
+    },
+    {
+      "eid": "E15",
+      "src": "R7",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Penalty provisions applied to multiple violations across candidates"
+    },
+    {
+      "eid": "E16",
+      "src": "A1",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "AEDT classification is threshold finding enabling all LL 144 obligations"
+    },
+    {
+      "eid": "E17",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Stale bias audit is a direct violation of Section 20-871(a)(1)"
+    },
+    {
+      "eid": "E18",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Deficient notice content violates Section 20-872(a) on all four elements"
+    },
+    {
+      "eid": "E19",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "3-day notice violates 10-business-day requirement"
+    },
+    {
+      "eid": "E20",
+      "src": "A3",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Auditor independence requirement is satisfied"
+    },
+    {
+      "eid": "E21",
+      "src": "A7",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "Public posting location is compliant but content completeness is unconfirmed"
+    },
+    {
+      "eid": "E22",
+      "src": "A8",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "TRAIGA inapplicable or no violation indicated"
+    },
+    {
+      "eid": "E23",
+      "src": "A9",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "TRAIGA disclosure applies only to government agencies"
+    },
+    {
+      "eid": "E24",
+      "src": "A10",
+      "dst": "C5",
+      "type": "supports",
+      "justification": "Colorado AIA not yet in force; compliance conditional on CO operations"
+    },
+    {
+      "eid": "E25",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Stale audit requires new audit before next AEDT use"
+    },
+    {
+      "eid": "E26",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Notice content deficiencies require comprehensive revision"
+    },
+    {
+      "eid": "E27",
+      "src": "R5",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Timing violation requires adjustment to 10-business-day minimum"
+    },
+    {
+      "eid": "E28",
+      "src": "R6",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "New audit requires updated public disclosure"
+    },
+    {
+      "eid": "E29",
+      "src": "R4",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "DCWP Rules Section 5-304(d) data retention policy disclosure required"
+    },
+    {
+      "eid": "E30",
+      "src": "R11",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Colorado AIA impact assessment obligation if CO operations exist"
+    },
+    {
+      "eid": "E31",
+      "src": "R12",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Colorado AIA risk management program obligation if CO operations exist"
+    },
+    {
+      "eid": "E32",
+      "src": "R13",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Colorado AIA notice and appeal obligations if CO operations exist"
+    },
+    {
+      "eid": "E33",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Per-candidate penalty exposure compounds across multiple violation types"
+    },
+    {
+      "eid": "E34",
+      "src": "F12",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC-resident employees establish geographic applicability of LL 144"
+    },
+    {
+      "eid": "E35",
+      "src": "F11",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Absence of Texas operations raises TRAIGA applicability question"
+    },
+    {
+      "eid": "E36",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "No alternative process offered raises question of independent violation"
+    },
+    {
+      "eid": "E37",
+      "src": "A6",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "No independent violation for not offering alternative process"
+    },
+    {
+      "eid": "E38",
+      "src": "R14",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Scoring AEDT audit methodology requirements applied to PromoteAI audit"
+    },
+    {
+      "eid": "E39",
+      "src": "A12",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "Scoring-specific audit methodology compliance is unconfirmed from facts"
+    }
+  ]
+}

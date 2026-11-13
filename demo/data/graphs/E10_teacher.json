@@ -1,0 +1,629 @@
+{
+  "case_id": "E10",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Lone Star is a private health care service provider operating 22 clinics in San Antonio and Austin, Texas",
+      "polarity": "present",
+      "support_quote": "Lone Star Family Clinics operates 22 primary-care clinics in San Antonio and Austin, Texas"
+    },
+    {
+      "fid": "F2",
+      "label": "Since February 2026, all clinics use TriageAssist, an AI system built by MedVector",
+      "polarity": "present",
+      "support_quote": "Since February 2026, every clinic has used 'TriageAssist,' an artificial intelligence system built by MedVector"
+    },
+    {
+      "fid": "F3",
+      "label": "TriageAssist analyzes patient symptoms and generates recommended visit priority and suggested diagnostic tests",
+      "polarity": "present",
+      "support_quote": "TriageAssist analyzes them and gives the treating physician a recommended visit priority and a list of suggested diagnostic tests"
+    },
+    {
+      "fid": "F4",
+      "label": "Physicians adopt TriageAssist suggested tests in most visits",
+      "polarity": "present",
+      "support_quote": "Clinic records show that physicians adopt the suggested tests in most visits"
+    },
+    {
+      "fid": "F5",
+      "label": "Patients are not told that TriageAssist is used; no AI disclosure in check-in screen, consent forms, or visit summary",
+      "polarity": "present",
+      "support_quote": "Patients are not told that TriageAssist is used. The check-in screen, the consent forms, and the visit summary say nothing about artificial intelligence"
+    },
+    {
+      "fid": "F6",
+      "label": "CMO justifies non-disclosure: disclosure would confuse patients and physician sign-off means AI is not used in relation to treatment",
+      "polarity": "present",
+      "support_quote": "a disclosure 'would only confuse patients,' and that because a physician signs off on every order, the AI system is not really 'used in relation to' a patient's treatment"
+    },
+    {
+      "fid": "F7",
+      "label": "Patient advocacy group filed complaint with Texas AG in March 2026",
+      "polarity": "present",
+      "support_quote": "In March 2026 a patient advocacy group filed a complaint about TriageAssist with the Texas Attorney General"
+    },
+    {
+      "fid": "F8",
+      "label": "As of mid-April 2026, Texas AG has not sent Lone Star any notice",
+      "polarity": "present",
+      "support_quote": "As of mid-April 2026 the Attorney General has not sent Lone Star any notice"
+    },
+    {
+      "fid": "F9",
+      "label": "No evidence of intent to discriminate or cause harm",
+      "polarity": "present",
+      "support_quote": "There is no evidence that TriageAssist was developed or deployed with an intent to discriminate against any group or to cause harm"
+    },
+    {
+      "fid": "F10",
+      "label": "Lone Star has no AI governance program and has not adopted NIST AI RMF",
+      "polarity": "present",
+      "support_quote": "Lone Star has no AI governance program and has not adopted the NIST AI Risk Management Framework"
+    },
+    {
+      "fid": "F11",
+      "label": "Lone Star operates exclusively in Texas with no NYC or Colorado nexus",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "TriageAssist is used in healthcare context, not employment context",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Lone Star's failure to disclose TriageAssist use to patients violate TRAIGA Section 551.102 healthcare provider disclosure obligation?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does physician sign-off negate the 'used in relation to' requirement under Section 551.102?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Does Lone Star violate TRAIGA Section 551.051(a) prohibition on intentional discrimination?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I4",
+      "label": "Does lack of AI governance program or NIST AI RMF adoption create legal exposure under TRAIGA?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I5",
+      "label": "Is Lone Star subject to NYC Local Law 144?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Is Lone Star subject to Colorado AI Act?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "What enforcement mechanisms, cure periods, and safe harbors are available under TRAIGA?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "TX TRAIGA Section 551.102",
+      "label": "Healthcare provider must disclose to patient on date of service that AI system is used in relation to patient's service or treatment",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R2",
+      "citation": "TX TRAIGA Section 551.001(1)",
+      "label": "Definition of artificial intelligence system: machine-based system that infers from inputs how to generate outputs including predictions or recommendations",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R3",
+      "citation": "TX TRAIGA Section 551.051(a)",
+      "label": "Prohibition on developing or deploying AI with intent to unlawfully discriminate against protected class",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R4",
+      "citation": "TX TRAIGA Section 551.301(a)",
+      "label": "Only Texas AG may enforce TRAIGA; no private right of action",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R5",
+      "citation": "TX TRAIGA Section 551.301(b)",
+      "label": "Civil penalties from $10,000 to $200,000 per violation, may accrue daily",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R6",
+      "citation": "TX TRAIGA Section 551.301(c)",
+      "label": "Safe harbor for internal discovery, reasonable cure steps, and AG notification",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R7",
+      "citation": "TX TRAIGA Section 551.301(d)",
+      "label": "Safe harbor for substantial compliance with NIST AI RMF or equivalent recognized AI governance standards",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R8",
+      "citation": "TX TRAIGA Section 551.301(e)",
+      "label": "AG must provide written notice and allow 60 days to cure before enforcement",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 Section 20-871",
+      "label": "Bias audit and notice requirements for AEDTs used in employment decisions in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA Section 6-1-1703",
+      "label": "Deployer obligations for high-risk AI systems making consequential decisions in Colorado",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "TX TRAIGA Section 551.201",
+      "label": "TRAIGA preempts local Texas ordinances regulating AI systems",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Lone Star is a healthcare provider (F1) using an AI system (F2, F3) in relation to patient treatment (F3, F4). Section 551.102 requires disclosure on the date of service. No disclosure is made (F5). The CMO's justifications (F6) are legally insufficient: the statute uses broad 'in relation to' language with no physician-override exception, and patient confusion is not a statutory defense. Violation is clear and ongoing since February 2026."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TriageAssist is a machine-based system that processes symptom inputs and generates recommendations (visit priority, diagnostic tests) that influence the clinical environment. It squarely meets the Section 551.001(1) definition of an AI system."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The CMO argues physician sign-off means AI is not 'used in relation to' treatment. This fails because: (1) 'in relation to' is broader than 'to determine' or 'to make'; (2) physicians adopt suggestions in most visits (F4), showing material influence; (3) the statute contains no physician-override exception. Human review does not negate the AI system's role."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Section 551.051(a) requires intent to unlawfully discriminate. No evidence of discriminatory intent exists (F9). TRAIGA does not impose disparate impact liability. No violation."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The NIST AI RMF safe harbor under Section 551.301(d) requires substantial compliance with NIST AI 100-1 or equivalent. Lone Star has no AI governance program and has not adopted NIST AI RMF (F10). The safe harbor is unavailable, leaving Lone Star without this defense against the Section 551.102 violation."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "The internal discovery safe harbor requires: (1) discovery through internal testing, (2) reasonable cure steps, and (3) AG notification. The violation was identified externally by a patient advocacy group (F7), not through internal testing. Lone Star has not cured or notified the AG. This safe harbor is unavailable."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "Section 551.301(e) requires the AG to provide written notice and allow 60 days to cure before enforcement. The AG has not yet sent notice (F8). Therefore, the 60-day cure period has not been triggered, and enforcement proceedings cannot yet commence. This provides Lone Star a window to remediate proactively."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "NYC LL 144 applies to AEDTs used for employment decisions for NYC positions. Lone Star operates only in Texas (F11) and uses TriageAssist in healthcare, not employment (F12). LL 144 is inapplicable on two independent grounds: no NYC nexus and no employment context."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "Colorado AIA applies to deployers doing business in Colorado. Lone Star operates only in Texas (F11). Additionally, the Colorado AIA does not take effect until June 30, 2026, and is not yet in force as of April 2026. Inapplicable on two independent grounds."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement patient-facing AI disclosure on date of service across all 22 clinics, informing patients that TriageAssist AI is used in relation to their treatment",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "Immediate; must be in place before next patient encounter to stop accruing violations"
+    },
+    {
+      "oid": "O2",
+      "label": "Cure violation within 60 days of receiving written AG notice under Section 551.301(e)",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "60 days after AG written notice is received"
+    },
+    {
+      "oid": "O3",
+      "label": "Adopt and substantially comply with NIST AI RMF (NIST AI 100-1) or equivalent recognized AI governance standard to obtain safe harbor protection",
+      "required_by": "R7",
+      "status": "safe-harbor",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Establish comprehensive AI governance program covering disclosure, risk assessment, monitoring, and incident response for all clinical AI systems",
+      "required_by": "R7",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Proactively notify Texas AG of the Section 551.102 violation and remediation steps to strengthen safe harbor position under Section 551.301(c)",
+      "required_by": "R6",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Update check-in screens, consent forms, and visit summaries to include clear AI disclosure language",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "Immediate"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Healthcare provider status triggers Section 551.102 analysis"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Non-disclosure is the core factual predicate for the disclosure violation"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "CMO's physician sign-off argument raises the 'used in relation to' interpretation issue"
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Section 551.102 is the primary rule applied to the disclosure facts"
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "AI system definition applied to determine TriageAssist qualifies"
+    },
+    {
+      "eid": "E6",
+      "src": "R1",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Section 551.102 'in relation to' language applied to physician sign-off argument"
+    },
+    {
+      "eid": "E7",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to disclose establishes non-compliance with Section 551.102"
+    },
+    {
+      "eid": "E8",
+      "src": "A2",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "TriageAssist meeting AI definition supports finding of violation"
+    },
+    {
+      "eid": "E9",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Physician sign-off does not negate 'used in relation to' requirement"
+    },
+    {
+      "eid": "E10",
+      "src": "R3",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Intentional discrimination prohibition applied to facts"
+    },
+    {
+      "eid": "E11",
+      "src": "A4",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "No evidence of discriminatory intent means no Section 551.051(a) violation"
+    },
+    {
+      "eid": "E12",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "NIST safe harbor rule applied to Lone Star's lack of governance program"
+    },
+    {
+      "eid": "E13",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No NIST compliance means safe harbor unavailable"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Internal discovery safe harbor applied to external complaint facts"
+    },
+    {
+      "eid": "E15",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "External discovery and no cure steps means safe harbor unavailable"
+    },
+    {
+      "eid": "E16",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "60-day cure period rule applied to AG notice status"
+    },
+    {
+      "eid": "E17",
+      "src": "A7",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "AG notice will trigger mandatory 60-day cure obligation"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "NYC LL 144 jurisdictional analysis"
+    },
+    {
+      "eid": "E19",
+      "src": "A8",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "No NYC nexus and no employment context means LL 144 inapplicable"
+    },
+    {
+      "eid": "E20",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Colorado AIA jurisdictional and temporal analysis"
+    },
+    {
+      "eid": "E21",
+      "src": "A9",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "No Colorado nexus and statute not yet effective means CO AIA inapplicable"
+    },
+    {
+      "eid": "E22",
+      "src": "C1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Non-compliance finding triggers mandatory disclosure obligation"
+    },
+    {
+      "eid": "E23",
+      "src": "C1",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Non-compliance triggers obligation to update patient-facing materials"
+    },
+    {
+      "eid": "E24",
+      "src": "C3",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Unavailability of safe harbors triggers recommendation to adopt NIST AI RMF"
+    },
+    {
+      "eid": "E25",
+      "src": "C3",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Unavailability of safe harbors triggers recommendation for AI governance program"
+    },
+    {
+      "eid": "E26",
+      "src": "R5",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Penalty range of $10,000-$200,000 per violation with daily accrual underscores severity of non-compliance"
+    },
+    {
+      "eid": "E27",
+      "src": "F9",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of discriminatory intent raises question of Section 551.051(a) compliance"
+    },
+    {
+      "eid": "E28",
+      "src": "F10",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Lack of governance program raises question of safe harbor availability"
+    },
+    {
+      "eid": "E29",
+      "src": "F11",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Texas-only operations raise jurisdictional question for NYC LL 144"
+    },
+    {
+      "eid": "E30",
+      "src": "F11",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Texas-only operations raise jurisdictional question for Colorado AIA"
+    },
+    {
+      "eid": "E31",
+      "src": "R4",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "AG-only enforcement means proactive AG notification is strategically important"
+    },
+    {
+      "eid": "E32",
+      "src": "F7",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Filed complaint raises enforcement mechanism and cure period questions"
+    }
+  ]
+}

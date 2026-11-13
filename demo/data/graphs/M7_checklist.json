@@ -1,0 +1,295 @@
+{
+  "case_id": "M7",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "St. Brendan Regional Health is a hospital system in Denver, Colorado.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "St. Brendan has used NurseMatch since early 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "NurseMatch scores every applicant and produces a shortlist containing the top 20%.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Recruiters interview only applicants on the shortlist, and a hiring manager chooses among those interviewed.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "In the fourth quarter of 2025, 91% of nurses hired came from the top tenth of NurseMatch scores.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "No applicant outside the shortlist was hired.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "St. Brendan considers NurseMatch outside the law: It performs a preparatory task. People conduct the interviews and people decide.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "St. Brendan Regional Health has a risk management program modeled on the NIST AI Risk Management Framework 1.0.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "An impact assessment of NurseMatch was completed in February 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "Altura retrained NurseMatch on new data and changed several scoring features in November 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "No review of the deployment for discriminatory outcomes has been done since February 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "A statement about NurseMatch and how its risks are managed is posted on the careers section of the website.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F13",
+      "label": "Applicants first learn that an AI system was used from the rejection email, sent after the decision.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F14",
+      "label": "An applicant may email HR to correct résumé information. There is no way to appeal a rejection.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is NurseMatch a high-risk artificial intelligence system?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1701(8)",
+      "label": "Elements of a Colorado AIA-compliant impact assessment",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Conduct annual deployment review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2027-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "NurseMatch is an AI system used in the hiring process."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct annual deployment review for algorithmic discrimination",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Provide pre-decision consumer notice with five required elements",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Establish process to notify AG and consumers within 90 days if algorithmic discrimination is discovered",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Consider proactive discovery and cure of violations with AG notification within 60 days for rebuttable presumption of reasonable care",
+      "required_by": "R7",
+      "status": "safe-harbor",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Reassess human review protocols for $15K+ loans to ensure meaningful independent review",
+      "required_by": "R3",
+      "status": "recommended",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Complete Colorado AIA-compliant impact assessment with all elements",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-28"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NurseMatch is an AI system used in the hiring process."
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "NurseMatch is an AI system used in the hiring process."
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "NurseMatch is an AI system used in the hiring process."
+    },
+    {
+      "eid": "E4",
+      "src": "R4",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Conduct annual deployment review for algorithmic discrimination."
+    },
+    {
+      "eid": "E5",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Provide pre-decision consumer notice with five required elements."
+    },
+    {
+      "eid": "E6",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Establish process to notify AG and consumers within 90 days if algorithmic discrimination is discovered."
+    },
+    {
+      "eid": "E7",
+      "src": "R7",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Consider proactive discovery and cure of violations with AG notification within 60 days for rebuttable presumption of reasonable care."
+    },
+    {
+      "eid": "E8",
+      "src": "R3",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Reassess human review protocols for $15K+ loans to ensure meaningful independent review."
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Complete Colorado AIA-compliant impact assessment with all elements."
+    }
+  ]
+}

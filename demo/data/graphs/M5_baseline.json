@@ -1,0 +1,160 @@
+{
+  "case_id": "M5",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Cimarron Peak Insurance is a homeowners insurer in Colorado Springs, Colorado, with 420 full-time employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Cimarron Peak uses three AI tools supplied by Graywolf Analytics: DocParse, PatternWatch, and ClaimGuard.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "DocParse reads submitted claim forms and copies names, dates, and amounts into the claims system.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "PatternWatch runs once a quarter on claims that are already closed.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "ClaimGuard assigns a fraud score from 0 to 100 to every open claim.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "81% of claims in special handling were denied, and 37% of those policyholders were later non-renewed.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "An impact assessment was completed for DocParse only.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "The website states: We use technology to process claims efficiently.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Denial and non-renewal letters do not mention any AI system.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "A policyholder may use the general claims-appeal process, in which a second adjuster reviews the file.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "There is no process for correcting data that ClaimGuard used.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Cimarron Peak's general counsel has concluded that none of the three tools is high-risk.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is DocParse a high-risk artificial intelligence system?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144: High-Risk AI Systems",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "DocParse is a clerical tool, but its lack of transparency and oversight raises concerns about its high-risk potential."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "NYC Local Law 144: High-Risk AI Systems",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

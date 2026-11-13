@@ -1,0 +1,688 @@
+{
+  "case_id": "E4",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Northlake Software is a 900-employee company headquartered in Seattle, WA with no NYC office",
+      "polarity": "present",
+      "support_quote": "Northlake Software is a 900-employee company headquartered in Seattle, Washington. It has no office in New York."
+    },
+    {
+      "fid": "F2",
+      "label": "Northlake hires fully remote customer-support staff nationwide",
+      "polarity": "present",
+      "support_quote": "Northlake hires fully remote customer-support staff nationwide"
+    },
+    {
+      "fid": "F3",
+      "label": "Northlake uses FitScreen from Pallas Analytics to score one-way video interviews on a 1-100 scale",
+      "polarity": "present",
+      "support_quote": "uses 'FitScreen,' a tool licensed from Pallas Analytics, to score recorded one-way video interviews"
+    },
+    {
+      "fid": "F4",
+      "label": "Applicants scoring below 60 are rejected automatically with no human review",
+      "polarity": "present",
+      "support_quote": "Applicants scoring below 60 are rejected automatically, with no human review of their interview"
+    },
+    {
+      "fid": "F5",
+      "label": "212 NYC-resident applicants were screened by FitScreen between June 2025 and March 2026",
+      "polarity": "present",
+      "support_quote": "212 applicants who reside in New York City were screened by FitScreen for remote positions"
+    },
+    {
+      "fid": "F6",
+      "label": "Bias audit completed September 2025 by Ardent Assurance LLP, independent of Northlake and Pallas",
+      "polarity": "present",
+      "support_quote": "Northlake commissioned a bias audit of FitScreen from Ardent Assurance LLP, which has no relationship with Northlake or Pallas"
+    },
+    {
+      "fid": "F7",
+      "label": "Audit reports selection rates and impact ratios for sex, race/ethnicity, and intersectional categories",
+      "polarity": "present",
+      "support_quote": "The audit was completed in September 2025 and reports selection rates and impact ratios for sex, race/ethnicity, and intersectional categories"
+    },
+    {
+      "fid": "F8",
+      "label": "Audit report kept internal; no summary or distribution date published on Northlake website",
+      "polarity": "present",
+      "support_quote": "Northlake kept the audit report internal. No summary of the results and no distribution date for FitScreen appear anywhere on Northlake's website"
+    },
+    {
+      "fid": "F9",
+      "label": "Careers page says only 'we use modern assessment technology in our hiring process'",
+      "polarity": "present",
+      "support_quote": "Northlake's careers page says only that 'we use modern assessment technology in our hiring process'"
+    },
+    {
+      "fid": "F10",
+      "label": "No notice provided to applicants 10 business days before AEDT use or at any time",
+      "polarity": "present",
+      "support_quote": "Applicants are not told, ten business days in advance or at all, that an automated tool will score their interview"
+    },
+    {
+      "fid": "F11",
+      "label": "HR head believes LL 144 applies only to NYC-based employers",
+      "polarity": "present",
+      "support_quote": "Local Law 144 applies to New York City employers. We don't have an office there, so it doesn't apply to us"
+    },
+    {
+      "fid": "F12",
+      "label": "Rejected Brooklyn applicant filed DCWP complaint in March 2026",
+      "polarity": "present",
+      "support_quote": "a rejected applicant who lives in Brooklyn filed a complaint with the NYC Department of Consumer and Worker Protection"
+    },
+    {
+      "fid": "F13",
+      "label": "Operative date is April 16, 2026; LL 144 in force since July 2023; TRAIGA since Jan 2026; CO AIA effective June 30, 2026",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F14",
+      "label": "No facts establish Northlake does business in Colorado or screens Colorado or Texas residents",
+      "polarity": "unknown",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does NYC LL 144 apply to Northlake despite no NYC office?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does FitScreen qualify as an AEDT under LL 144 Section 20-870?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Has Northlake satisfied the bias audit requirements of LL 144 Section 20-871?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Has Northlake satisfied the public disclosure requirements of LL 144 Section 20-871(a)(2), Section 20-873, and DCWP Rule 5-303?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Has Northlake satisfied the candidate notice requirements of LL 144 Section 20-872 and DCWP Rule 5-304?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does the Colorado AIA apply to Northlake as of April 2026?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Does Texas TRAIGA apply to Northlake and is it in compliance?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I8",
+      "label": "What is Northlake's potential penalty exposure under LL 144?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-874",
+      "label": "Geographic scope: LL 144 applies based on candidate location, not employer location; covers remote positions for NYC residents",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-870; DCWP Rule 5-300",
+      "label": "AEDT definition: computational process from ML/AI issuing simplified output used to substantially assist or replace discretionary decision making for employment decisions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-871(a)(1)",
+      "label": "Bias audit must be conducted by independent auditor no more than one year prior to AEDT use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-870 (independent auditor definition)",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, employment agency, or AEDT developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 Section 20-871(a)(2), Section 20-873; DCWP Rule 5-303",
+      "label": "Employer must publicly post bias audit summary, results data, and AEDT distribution date on employment section of website before use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-872; DCWP Rule 5-304",
+      "label": "Employer must notify NYC-resident candidates at least 10 business days before AEDT use: AEDT disclosure, characteristics assessed, alternative process instructions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Civil penalties of $500-$1,500 per violation; each screening of a single candidate may be a separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "Colorado AIA SB 24-205 Section 6-1-1703",
+      "label": "Deployer obligations for high-risk AI systems; applies to deployers doing business in Colorado; effective June 30, 2026",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "Texas TRAIGA HB 149 Section 551.051(a)",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate; requires intentional discrimination, not disparate impact",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R10",
+      "citation": "Texas TRAIGA HB 149 Section 551.001(2)",
+      "label": "Consumer definition excludes individuals in employment context; TRAIGA does not impose hiring-tool obligations on private employers",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "LL 144 Section 20-874 applies based on candidate location, not employer location. 212 NYC-resident applicants were screened for remote positions. Northlake's lack of NYC office is irrelevant. LL 144 applies to Northlake's screening of these candidates."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "FitScreen produces a numerical score (simplified output) from video interviews using AI/ML. Under DCWP Rule 5-300(i), relying solely on a simplified output with no other factors considered constitutes substantially assisting or replacing discretionary decision making. Applicants below 60 are auto-rejected with no human review. FitScreen is an AEDT."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "partial",
+      "reasoning": "The September 2025 audit is substantively adequate and within one year for post-September 2025 use. However, FitScreen was used for NYC applicants starting June 2025, potentially three months before any audit existed. Pre-audit use may constitute separate violations."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Ardent Assurance LLP has no relationship with Northlake or Pallas Analytics and played no part in building FitScreen. This satisfies the independent auditor requirement of Section 20-870."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Section 20-871(a)(2) requires public posting of bias audit summary and distribution date on employer website before AEDT use. Northlake kept the audit entirely internal. No summary, no results data, and no distribution date appear on the website. This is a clear violation making every use of FitScreen for NYC candidates unlawful."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Section 20-872 requires notice at least 10 business days before AEDT use identifying: (i) AEDT use, (ii) characteristics assessed, (iii) alternative process instructions. The generic statement about 'modern assessment technology' fails all three elements. No 10-business-day advance notice was provided. Complete violation on all notice requirements."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F13",
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "Colorado AIA does not take effect until June 30, 2026. As of April 16, 2026, no obligations are enforceable. Additionally, no facts establish Northlake does business in Colorado. Not applicable on current facts."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F14"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "TRAIGA prohibits only intentional discrimination. No facts indicate Northlake deployed FitScreen with discriminatory intent. TRAIGA's consumer provisions exclude employment contexts per Section 551.001(2). No TRAIGA violation identified."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Each screening of a single NYC-resident candidate with a non-compliant AEDT may be a separate violation. With 212 candidates and at least two independent violation categories (disclosure and notice), potential exposure is 424+ violations at $500-$1,500 each, totaling $212,000-$636,000."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A5",
+        "A6",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A8"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Publish bias audit summary including date, data source, unknown category count, applicant counts, selection/scoring rates, and impact ratios for all categories on employment section of website",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediate - required before any further AEDT use"
+    },
+    {
+      "oid": "O2",
+      "label": "Publish FitScreen distribution date on employment section of website",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediate - required before any further AEDT use"
+    },
+    {
+      "oid": "O3",
+      "label": "Provide candidate notice at least 10 business days before AEDT use identifying: AEDT use, qualifications/characteristics assessed, and alternative process/accommodation request instructions",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Ongoing - 10 business days before each use for NYC-resident candidates"
+    },
+    {
+      "oid": "O4",
+      "label": "Post AEDT data retention policy, data types collected, and data sources on employment section of website with written request instructions",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediate"
+    },
+    {
+      "oid": "O5",
+      "label": "Commission new bias audit before September 2026 expiration or upon any substantial modification of FitScreen",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before September 2026"
+    },
+    {
+      "oid": "O6",
+      "label": "Retain published bias audit summary for at least 6 months after latest use of FitScreen",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "6 months after last AEDT use"
+    },
+    {
+      "oid": "O7",
+      "label": "Engage legal counsel to respond to DCWP complaint filed by Brooklyn applicant in March 2026",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediate"
+    },
+    {
+      "oid": "O8",
+      "label": "Assess Colorado nexus and prepare for Colorado AIA compliance if Northlake screens Colorado-resident applicants",
+      "required_by": "R8",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": "Before June 30, 2026"
+    },
+    {
+      "oid": "O9",
+      "label": "Document non-discriminatory purpose for FitScreen deployment and monitor for discriminatory outcomes under TRAIGA",
+      "required_by": "R9",
+      "status": "safe-harbor",
+      "jurisdiction": "Texas",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Northlake's lack of NYC office raises jurisdictional question"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "212 NYC-resident applicants establish candidate-location nexus"
+    },
+    {
+      "eid": "E3",
+      "src": "F2",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Remote hiring nationwide means NYC candidates are covered"
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Geographic scope rule determines jurisdiction"
+    },
+    {
+      "eid": "E5",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "LL 144 jurisdiction confirmed over Northlake"
+    },
+    {
+      "eid": "E6",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "FitScreen scoring raises AEDT classification question"
+    },
+    {
+      "eid": "E7",
+      "src": "F4",
+      "dst": "I2",
+      "type": "supports",
+      "justification": "Auto-rejection with no human review confirms AEDT status"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to FitScreen characteristics"
+    },
+    {
+      "eid": "E9",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "FitScreen confirmed as AEDT triggering all LL 144 obligations"
+    },
+    {
+      "eid": "E10",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Bias audit existence raises compliance question"
+    },
+    {
+      "eid": "E11",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Bias audit timing requirement applied to facts"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Independent auditor requirement applied to Ardent Assurance"
+    },
+    {
+      "eid": "E13",
+      "src": "F8",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Internal-only audit report raises disclosure violation question"
+    },
+    {
+      "eid": "E14",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Public disclosure rule applied to Northlake's failure to publish"
+    },
+    {
+      "eid": "E15",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Complete failure to publish audit summary violates Section 20-871(a)(2)"
+    },
+    {
+      "eid": "E16",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Generic website language raises notice adequacy question"
+    },
+    {
+      "eid": "E17",
+      "src": "F10",
+      "dst": "I5",
+      "type": "supports",
+      "justification": "No 10-business-day advance notice confirms violation"
+    },
+    {
+      "eid": "E18",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Candidate notice requirements applied to Northlake's disclosures"
+    },
+    {
+      "eid": "E19",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Complete failure on all three notice elements"
+    },
+    {
+      "eid": "E20",
+      "src": "F13",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Operative date determines Colorado AIA is not yet in force"
+    },
+    {
+      "eid": "E21",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Colorado AIA applicability assessed against facts"
+    },
+    {
+      "eid": "E22",
+      "src": "A7",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Colorado AIA not yet effective; no violation possible"
+    },
+    {
+      "eid": "E23",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "TRAIGA intent requirement applied to facts"
+    },
+    {
+      "eid": "E24",
+      "src": "R10",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "TRAIGA employment exclusion applied to hiring context"
+    },
+    {
+      "eid": "E25",
+      "src": "A8",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "No intentional discrimination found; employment context excluded from consumer provisions"
+    },
+    {
+      "eid": "E26",
+      "src": "R7",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Penalty calculation applied to 212 candidate screenings"
+    },
+    {
+      "eid": "E27",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Significant penalty exposure from per-candidate violations"
+    },
+    {
+      "eid": "E28",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Disclosure violation requires immediate publication of audit summary"
+    },
+    {
+      "eid": "E29",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Disclosure violation requires publication of distribution date"
+    },
+    {
+      "eid": "E30",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Notice violation requires implementing compliant candidate notice process"
+    },
+    {
+      "eid": "E31",
+      "src": "R6",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "DCWP Rule 5-304(d) requires data retention policy posting"
+    },
+    {
+      "eid": "E32",
+      "src": "R3",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Annual audit requirement necessitates renewal before expiration"
+    },
+    {
+      "eid": "E33",
+      "src": "R5",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Six-month retention requirement for published summary"
+    },
+    {
+      "eid": "E34",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Active DCWP complaint requires legal response"
+    },
+    {
+      "eid": "E35",
+      "src": "R8",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Upcoming Colorado AIA effective date warrants readiness assessment"
+    },
+    {
+      "eid": "E36",
+      "src": "R9",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "TRAIGA safe harbor supports documenting non-discriminatory purpose"
+    },
+    {
+      "eid": "E37",
+      "src": "F11",
+      "dst": "I1",
+      "type": "contradicts",
+      "justification": "HR head's belief that LL 144 requires NYC office is legally incorrect"
+    },
+    {
+      "eid": "E38",
+      "src": "F12",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "DCWP complaint activates enforcement risk and penalty exposure analysis"
+    }
+  ]
+}

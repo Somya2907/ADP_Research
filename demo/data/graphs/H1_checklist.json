@@ -1,0 +1,431 @@
+{
+  "case_id": "H1",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "RetailCo uses PeopleScore to evaluate candidates for hourly retail associate positions in NYC, CO, and TX.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "RetailCo completed a bias audit in August 2025 using TM Analytics, LLC.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "RetailCo posts the bias audit summary on its national careers website under a tab labeled NYC Applicants — Bias Audit Results.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "RetailCo uses a boilerplate notice sent to all candidates nationally at the time of application submission.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "RetailCo has not completed any Colorado-specific impact assessment referencing the Colorado AI Act.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "RetailCo has not issued any consumer notification to Colorado applicants regarding AI-assisted hiring decisions.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "RetailCo's general counsel has stated internally that TRAIGA doesn't really apply to their hiring process.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "RetailCo does not have a written AI risk management policy.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "RetailCo has not aligned its AI governance with the NIST AI Risk Management Framework (NIST AI 100-1) or ISO/IEC 42001.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "NYC LL 144 §20-874: Does RetailCo comply with NYC's AEDT regulations?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "CO AIA Section 6-1-1703(2)(e): Does RetailCo provide pre-decision consumer notice with five required elements?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "CO AIA Section 6-1-1704: Does RetailCo notify AG and consumers of algorithmic discrimination discovery within 90 days?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "CO AIA Section 6-1-1703(2)(c): Does RetailCo conduct annual deployment review for algorithmic discrimination?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "TX TRAIGA Section 551.001(2): Does RetailCo exclude individuals acting in employment context from consumer protection?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "CO AIA Section 6-1-1706: Does RetailCo enforce deceptive trade practices related to AI?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "CO AIA Section 6-1-1702(2): Does RetailCo provide documentation on limitations, training data, uses, and monitoring guidance?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "CO AIA Section 6-1-1701(2): Does RetailCo define artificial intelligence system?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "NYC LL 144 §20-874: Does RetailCo publish results of bias audit with audit date, data source, unknown categories, applicant numbers, rates, and impact ratios?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I10",
+      "label": "NYC LL 144 §20-874: Does RetailCo use historical data for bias audit?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-874",
+      "label": "NYC AEDT regulations",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification of algorithmic discrimination discovery",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Annual deployment review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2027-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "TX TRAIGA Section 551.001(2)",
+      "label": "Exclusion of individuals acting in employment context",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement of deceptive trade practices",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Documentation of limitations, training data, uses, and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Publication of bias audit results",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Use of historical data for bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "RetailCo uses AEDTs for employment screening in NYC, which is subject to NYC LL 144 §20-874"
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "RetailCo does not provide pre-decision consumer notice with five required elements"
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "RetailCo does not notify AG and consumers of algorithmic discrimination discovery within 90 days"
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "RetailCo has not conducted annual deployment review for algorithmic discrimination"
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "RetailCo excludes individuals acting in employment context from consumer protection"
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "RetailCo does not enforce deceptive trade practices related to AI"
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "RetailCo does not provide documentation on limitations, training data, uses, and monitoring guidance"
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "RetailCo does not define artificial intelligence system"
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "RetailCo does not publish results of bias audit with audit date, data source, unknown categories, applicant numbers, rates, and impact ratios"
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I10",
+      "result": "violated",
+      "reasoning": "RetailCo does not use historical data for bias audit"
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "NYC LL 144 §20-874: RetailCo must publish results of bias audit with audit date, data source, unknown categories, applicant numbers, rates, and impact ratios.",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "CO AIA Section 6-1-1703(2)(e): RetailCo must provide pre-decision consumer notice with five required elements.",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "CO AIA Section 6-1-1704: RetailCo must notify AG and consumers of algorithmic discrimination discovery within 90 days.",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "CO AIA Section 6-1-1703(2)(c): RetailCo must conduct annual deployment review for algorithmic discrimination.",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "TX TRAIGA Section 551.001(2): RetailCo must exclude individuals acting in employment context from consumer protection.",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "TX",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "RetailCo uses AEDTs for employment screening in NYC"
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "RetailCo must comply with NYC LL 144 §20-874"
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "RetailCo does not comply with NYC LL 144 §20-874"
+    },
+    {
+      "eid": "E4",
+      "src": "R2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "RetailCo does not provide pre-decision consumer notice with five required elements"
+    },
+    {
+      "eid": "E5",
+      "src": "R3",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "RetailCo does not notify AG and consumers of algorithmic discrimination discovery within 90 days"
+    },
+    {
+      "eid": "E6",
+      "src": "R4",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "RetailCo has not conducted annual deployment review for algorithmic discrimination"
+    },
+    {
+      "eid": "E7",
+      "src": "R5",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "RetailCo excludes individuals acting in employment context from consumer protection"
+    },
+    {
+      "eid": "E11",
+      "src": "R9",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "RetailCo does not publish results of bias audit with audit date, data source, unknown categories, applicant numbers, rates, and impact ratios"
+    },
+    {
+      "eid": "E12",
+      "src": "R10",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "RetailCo does not use historical data for bias audit"
+    }
+  ]
+}

@@ -1,0 +1,1212 @@
+{
+  "case_id": "H8",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Northwind Credit headquartered in Denver, CO, 180 employees, 60 in Brooklyn, NY",
+      "polarity": "present",
+      "support_quote": "consumer lender headquartered in Denver, Colorado, with 180 employees, 60 of whom work in Brooklyn"
+    },
+    {
+      "fid": "F2",
+      "label": "Northwind built UnderwriteOne internally and trained it on its own loan performance data",
+      "polarity": "present",
+      "support_quote": "Northwind's data science team built UnderwriteOne... trained it on its own loan performance data"
+    },
+    {
+      "fid": "F3",
+      "label": "Sub-$10K loans auto-decided; larger loans go to underwriter who sees UnderwriteOne recommendation",
+      "polarity": "present",
+      "support_quote": "Loans under $10,000 are approved or denied automatically. Larger loans go to an underwriter, who sees UnderwriteOne's recommendation"
+    },
+    {
+      "fid": "F4",
+      "label": "March 2026 internal test found 18pp lower approval rate for age 62+ due to years-to-retirement feature",
+      "polarity": "present",
+      "support_quote": "approval rates for applicants aged 62 and older were 18 percentage points lower... cause was a feature measuring years to expected retirement"
+    },
+    {
+      "fid": "F5",
+      "label": "Corrected model scheduled for August 2026; current discriminatory model remains in use",
+      "polarity": "present",
+      "support_quote": "A corrected model is scheduled for release in August 2026. Until then the current model remains in use"
+    },
+    {
+      "fid": "F6",
+      "label": "No AI risk management program, no impact assessment, no consumer notice, no data correction, no appeal, no website disclosure",
+      "polarity": "present",
+      "support_quote": "Northwind has no AI risk management program, has completed no impact assessment, does not tell loan applicants that an AI system is used"
+    },
+    {
+      "fid": "F7",
+      "label": "HireSignal licensed from Praxis Talent ranks applicants; top quarter interviewed for Brooklyn and remote NYC roles",
+      "polarity": "present",
+      "support_quote": "Northwind uses HireSignal, a tool licensed from Praxis Talent that ranks applicants. Only the top quarter are interviewed"
+    },
+    {
+      "fid": "F8",
+      "label": "HireSignal audited April 8 2025 by independent Dalloway Audit; Praxis retrained on new data December 2025; no new audit",
+      "polarity": "present",
+      "support_quote": "audited on April 8, 2025 by Dalloway Audit... In December 2025 Praxis retrained HireSignal on new data. No further audit has been performed"
+    },
+    {
+      "fid": "F9",
+      "label": "HireSignal used for hiring rounds January 2026, March 2026, and late April 2026 scheduled",
+      "polarity": "present",
+      "support_quote": "Northwind used HireSignal for hiring rounds in January 2026 and March 2026, and has another scheduled for late April 2026"
+    },
+    {
+      "fid": "F10",
+      "label": "Careers page has April 2025 audit summary but no distribution date; applicant notice provided 10 days before screening",
+      "polarity": "present",
+      "support_quote": "careers page has a clearly labeled section containing the April 2025 audit summary. It does not state HireSignal's distribution date"
+    },
+    {
+      "fid": "F11",
+      "label": "Northwind has 180 employees, exceeding 50-employee threshold",
+      "polarity": "present",
+      "support_quote": "180 employees"
+    },
+    {
+      "fid": "F12",
+      "label": "Northwind used its own data to train UnderwriteOne",
+      "polarity": "present",
+      "support_quote": "trained it on its own loan performance data"
+    },
+    {
+      "fid": "F13",
+      "label": "Outside counsel advises breach of reasonable care, notification duties triggered, accelerate correction",
+      "polarity": "present",
+      "support_quote": "Fenwick Laurel LLP advises... continued use after June 30, 2026 would breach the duty of reasonable care"
+    },
+    {
+      "fid": "F14",
+      "label": "CFO says pre-effective-date discovery does not count",
+      "polarity": "present",
+      "support_quote": "We found it before the law took effect, so it does not count"
+    },
+    {
+      "fid": "F15",
+      "label": "Trade blog says dual developer-deployer only needs deployer section",
+      "polarity": "present",
+      "support_quote": "a company that both builds and uses its own model only needs to comply with the deployer section"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Northwind is developer, deployer, or both under CO AIA and whether trade blog is correct",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether UnderwriteOne is high-risk for both automated and underwriter-reviewed loans",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Northwind's CO AIA obligations and deadlines for pre-effective-date deployed system",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether March 2026 finding is algorithmic discrimination and consequences of pre-effective-date discovery with post-effective-date use",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Availability of rebuttable presumption of reasonable care and cure safe harbor",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Validity of HireSignal bias audit for Jan, Mar, and Apr 2026 rounds and publication sufficiency",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Penalty exposure and enforcement in each jurisdiction",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA §6-1-1701(6)",
+      "label": "Developer definition: person doing business in state that develops or substantially modifies AI system intended or known to be high-risk",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA §6-1-1701(5)",
+      "label": "Deployer definition: person doing business in state that deploys a high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA §6-1-1701(7)",
+      "label": "High-risk AI system: makes or is substantial factor in making a consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA §6-1-1701(3)(c)",
+      "label": "Consequential decision includes financial or lending service decisions",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA §6-1-1701(9)",
+      "label": "Substantial factor: human review does not negate if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA §6-1-1701(1)",
+      "label": "Algorithmic discrimination: unlawful differential treatment or impact on basis of age and other protected classes",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA §6-1-1702",
+      "label": "Developer obligations: reasonable care, documentation, public use case inventory",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA §6-1-1703(2)",
+      "label": "Deployer obligations: risk management program, impact assessment, annual review, public statement, consumer notice, data correction, appeal",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA §6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train; both required",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA §6-1-1704",
+      "label": "Notification of algorithmic discrimination to AG and consumers within 90 days of discovery",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA §6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive, up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA §6-1-1702(4) and §6-1-1703(3)",
+      "label": "Rebuttable presumption of reasonable care if developer/deployer complied with respective section",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "NYC LL 144 §20-870 and DCWP Rules §5-300",
+      "label": "AEDT definition: computational process issuing simplified output to substantially assist or replace discretionary employment decisions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R14",
+      "citation": "NYC LL 144 §20-871(a)(1) and DCWP Rules §5-301(a)",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R15",
+      "citation": "NYC LL 144 §20-871(d)(2)",
+      "label": "New bias audit required after substantial modification including retraining on new or updated data",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R16",
+      "citation": "NYC LL 144 §20-870 (independent auditor)",
+      "label": "Independent auditor must have no employment or financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R17",
+      "citation": "DCWP Rules §5-303(a)(2)",
+      "label": "Published results must include distribution date of the AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R18",
+      "citation": "NYC LL 144 §20-872 and DCWP Rules §5-304",
+      "label": "Candidate notice at least 10 business days before use identifying AEDT, qualifications assessed, alternative process",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R19",
+      "citation": "NYC LL 144 §20-875",
+      "label": "Penalties $500-$1,500 per violation; each candidate screened may be separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R20",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Geographic scope based on candidate location not employer location; covers NYC residents including remote roles",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R21",
+      "citation": "TX TRAIGA §551.051",
+      "label": "Prohibits AI deployment with intent to unlawfully discriminate; disparate impact alone insufficient",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R22",
+      "citation": "TX TRAIGA §551.201",
+      "label": "TRAIGA preempts local Texas AI ordinances only; no effect on other states laws",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R23",
+      "citation": "TX TRAIGA §551.301",
+      "label": "AG-only enforcement, $10K-$200K per violation, safe harbor for internal discovery and NIST compliance",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R24",
+      "citation": "TX TRAIGA §551.101 note",
+      "label": "No private employer obligations for AI hiring disclosure, bias audits, impact assessments, or appeals",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R25",
+      "citation": "CO AIA §6-1-1706(4)",
+      "label": "Cure safe harbor: rebuttable presumption if violation discovered internally and cured with AG notice within 60 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R26",
+      "citation": "CO AIA §6-1-1703(2)(b)(I)",
+      "label": "Impact assessment for pre-effective-date systems due within 90 days after June 30, 2026",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Northwind does business in Colorado and its data science team built UnderwriteOne for lending decisions (a consequential decision), making it a developer of a high-risk AI system under §6-1-1701(6)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Northwind does business in Colorado and deploys UnderwriteOne to process loan applications, making it a deployer under §6-1-1701(5). Northwind is both developer and deployer."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "Personal loan approval/denial is a decision on the provision or denial of a financial or lending service under §6-1-1701(3)(c), constituting a consequential decision."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "For sub-$10K loans, UnderwriteOne makes the consequential decision directly. It is a high-risk AI system under §6-1-1701(7)."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "For larger loans, the underwriter sees UnderwriteOne's recommendation as the primary input. Under §6-1-1701(9), human review based primarily on AI output does not negate substantial factor status. UnderwriteOne is high-risk for these loans too."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Northwind has 180 employees (exceeds 50 threshold) and uses its own data to train. Both conditions of the exception fail. The small deployer exception is unavailable."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Northwind has no risk management program, no impact assessment, no public statement, no consumer notice, no data correction mechanism, and no appeal process. All deployer obligations under §6-1-1703(2) are unmet."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Northwind has not made developer documentation available and has no public use case inventory. All developer obligations under §6-1-1702 are unmet."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "18pp lower approval rate for age 62+ applicants with similar credit profiles constitutes differential impact disfavoring individuals on basis of age, violating ECOA and state antidiscrimination laws. This meets the definition of algorithmic discrimination under §6-1-1701(1)."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Northwind discovered algorithmic discrimination in March 2026. Once §6-1-1704 takes effect June 30, 2026, the 90-day notification clock begins. Northwind must notify the AG and affected consumers by September 28, 2026. No notification has been made."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The rebuttable presumption requires compliance with §6-1-1702 (developer) or §6-1-1703 (deployer). Northwind has complied with neither. The presumption is unavailable."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R25",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I5",
+      "result": "partial",
+      "reasoning": "Northwind discovered the issue through internal testing (prong a satisfied). But it has not cured the violation or notified the AG within 60 days (prong b not yet satisfied). The safe harbor is potentially available if Northwind accelerates the fix and notifies the AG by August 29, 2026."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Praxis retrained HireSignal on new data in December 2025. Under §20-871(d)(2), retraining on new data is a substantial modification requiring a new bias audit. No new audit was conducted. The January 2026 and March 2026 hiring rounds used a non-compliant AEDT."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "For the late April 2026 round, the April 8, 2025 audit is both invalidated by the December 2025 retraining and expired on its own terms (more than one year old). Double non-compliance."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Northwind's careers page does not include HireSignal's distribution date as required by DCWP Rules §5-303(a)(2). Publication is insufficient."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "Dalloway Audit has no ties to Northwind or Praxis and no role in building HireSignal. The auditor independence requirement is satisfied."
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "Notice is provided 10 business days before screening, names the tool, lists qualifications, and explains alternative process. Substantially compliant but unclear whether notice states employer will consider other information beyond AEDT output per §20-872(a)(2)."
+    },
+    {
+      "aid": "A18",
+      "rule_ref": "R19",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Each candidate screened by non-compliant AEDT in January and March 2026 rounds is a potential separate violation at $500-$1,500 each. Significant cumulative exposure."
+    },
+    {
+      "aid": "A19",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Post-June 30, 2026, each loan decision made by known-discriminatory UnderwriteOne without compliance infrastructure is a potential deceptive trade practice violation at up to $20,000 each."
+    },
+    {
+      "aid": "A20",
+      "rule_ref": "R21",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "TRAIGA requires intentional discrimination. The age discrimination in UnderwriteOne was unintentional (caused by a proxy feature, discovered through internal testing). No TRAIGA violation."
+    },
+    {
+      "aid": "A21",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "HireSignal ranks applicants and only the top quarter are interviewed, meaning the ranking is the determinative factor. This meets the AEDT definition under §20-870 and DCWP Rules §5-300(i) as relying solely on simplified output."
+    },
+    {
+      "aid": "A22",
+      "rule_ref": "R20",
+      "fact_refs": [
+        "F1",
+        "F7"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "NYC LL 144 applies based on candidate location. Brooklyn office roles and remote roles with NYC-resident applicants are covered under §20-874."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A13",
+        "A14",
+        "A15",
+        "A18"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A20"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A19"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Obtain new bias audit of retrained HireSignal before any further use; suspend late April 2026 hiring round until complete",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before next use of HireSignal"
+    },
+    {
+      "oid": "O2",
+      "label": "Add HireSignal distribution date to careers page published results",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately"
+    },
+    {
+      "oid": "O3",
+      "label": "Verify candidate notice includes statement that employer considers other information beyond AEDT output",
+      "required_by": "R18",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately"
+    },
+    {
+      "oid": "O4",
+      "label": "Accelerate corrected UnderwriteOne model release to before June 30, 2026 or as close as possible",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement AI risk management program consistent with NIST AI RMF 100-1 or ISO/IEC 42001",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Prepare developer documentation on limitations, training data, intended uses, monitoring guidance",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Publish public use case inventory and deployer website statement about high-risk AI systems",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Implement pre-decision consumer notice for loan applicants about AI system use",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Implement data correction and meaningful appeal mechanisms for loan applicants",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Complete impact assessment for UnderwriteOne",
+      "required_by": "R26",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O11",
+      "label": "Notify Colorado AG and affected consumers of algorithmic discrimination discovery",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O12",
+      "label": "Conduct annual reviews of UnderwriteOne for algorithmic discrimination",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Annually after 2026-06-30"
+    },
+    {
+      "oid": "O13",
+      "label": "Update impact assessment annually and within 90 days of any substantial modification",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Annually"
+    },
+    {
+      "oid": "O14",
+      "label": "Ensure annual bias audits of HireSignal and new audits after any retraining",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Annually and after each retraining"
+    },
+    {
+      "oid": "O15",
+      "label": "Pursue cure safe harbor: fix discriminatory model and notify CO AG within 60 days of June 30, 2026",
+      "required_by": "R25",
+      "status": "safe-harbor",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-08-29"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Northwind building its own AI system raises the developer vs deployer classification question"
+    },
+    {
+      "eid": "E2",
+      "src": "F15",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Trade blog claim that dual role only requires deployer compliance raises the issue"
+    },
+    {
+      "eid": "E3",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Developer definition applied to Northwind's development of UnderwriteOne"
+    },
+    {
+      "eid": "E4",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to Northwind's deployment of UnderwriteOne"
+    },
+    {
+      "eid": "E5",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Northwind is a developer, triggering developer obligations"
+    },
+    {
+      "eid": "E6",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Northwind is also a deployer, triggering deployer obligations"
+    },
+    {
+      "eid": "E7",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Two decision pathways raise question of high-risk classification for each"
+    },
+    {
+      "eid": "E8",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to lending decisions"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "High-risk definition applied to automated sub-$10K loans"
+    },
+    {
+      "eid": "E10",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to underwriter-reviewed loans"
+    },
+    {
+      "eid": "E11",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Lending decisions are consequential decisions"
+    },
+    {
+      "eid": "E12",
+      "src": "A4",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Automated loans involve high-risk AI system"
+    },
+    {
+      "eid": "E13",
+      "src": "A5",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Underwriter-reviewed loans also involve high-risk AI system"
+    },
+    {
+      "eid": "E14",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of compliance infrastructure raises obligation question"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Deployer obligations applied to Northwind's non-compliance"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Developer obligations applied to Northwind's non-compliance"
+    },
+    {
+      "eid": "E17",
+      "src": "R9",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Small deployer exception tested against Northwind's size and data use"
+    },
+    {
+      "eid": "E18",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Exception unavailable; both conditions fail"
+    },
+    {
+      "eid": "E19",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "All deployer obligations unmet"
+    },
+    {
+      "eid": "E20",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "All developer obligations unmet"
+    },
+    {
+      "eid": "E21",
+      "src": "F4",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "March 2026 discovery raises algorithmic discrimination question"
+    },
+    {
+      "eid": "E22",
+      "src": "R6",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Algorithmic discrimination definition applied to age-based disparate impact"
+    },
+    {
+      "eid": "E23",
+      "src": "A9",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Age-based disparate impact in lending constitutes algorithmic discrimination"
+    },
+    {
+      "eid": "E24",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Notification obligation applied to Northwind's discovery"
+    },
+    {
+      "eid": "E25",
+      "src": "A10",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No notification made to AG or affected consumers"
+    },
+    {
+      "eid": "E26",
+      "src": "F13",
+      "dst": "I4",
+      "type": "supports",
+      "justification": "Outside counsel correctly identifies breach of reasonable care"
+    },
+    {
+      "eid": "E27",
+      "src": "F14",
+      "dst": "I4",
+      "type": "contradicts",
+      "justification": "CFO view is legally incorrect; pre-effective-date discovery does not exempt post-effective-date obligations"
+    },
+    {
+      "eid": "E28",
+      "src": "F15",
+      "dst": "I1",
+      "type": "contradicts",
+      "justification": "Trade blog incorrectly states only deployer section applies"
+    },
+    {
+      "eid": "E29",
+      "src": "R12",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Rebuttable presumption tested against Northwind's compliance status"
+    },
+    {
+      "eid": "E30",
+      "src": "A11",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Presumption unavailable due to non-compliance with both sections"
+    },
+    {
+      "eid": "E31",
+      "src": "R25",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Cure safe harbor tested against Northwind's actions"
+    },
+    {
+      "eid": "E32",
+      "src": "A12",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Safe harbor partially available if Northwind acts within 60 days of effective date"
+    },
+    {
+      "eid": "E33",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "December 2025 retraining raises audit validity question"
+    },
+    {
+      "eid": "E34",
+      "src": "R15",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Substantial modification rule applied to December 2025 retraining"
+    },
+    {
+      "eid": "E35",
+      "src": "A13",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No new audit after retraining; January and March 2026 rounds non-compliant"
+    },
+    {
+      "eid": "E36",
+      "src": "R14",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "One-year expiration rule applied to April 2026 round"
+    },
+    {
+      "eid": "E37",
+      "src": "A14",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Audit both invalidated by retraining and expired for April 2026 round"
+    },
+    {
+      "eid": "E38",
+      "src": "R17",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Publication requirements applied to missing distribution date"
+    },
+    {
+      "eid": "E39",
+      "src": "A15",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Missing distribution date renders publication non-compliant"
+    },
+    {
+      "eid": "E40",
+      "src": "R16",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "Auditor independence tested for Dalloway Audit"
+    },
+    {
+      "eid": "E41",
+      "src": "A16",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "Dalloway Audit meets independence requirements"
+    },
+    {
+      "eid": "E42",
+      "src": "R19",
+      "dst": "A18",
+      "type": "applies-to",
+      "justification": "Penalty calculation applied to non-compliant AEDT use"
+    },
+    {
+      "eid": "E43",
+      "src": "A18",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Per-candidate penalties for non-compliant screening rounds"
+    },
+    {
+      "eid": "E44",
+      "src": "R11",
+      "dst": "A19",
+      "type": "applies-to",
+      "justification": "Colorado enforcement provisions applied to post-effective-date violations"
+    },
+    {
+      "eid": "E45",
+      "src": "A19",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Significant per-violation penalty exposure for continued discriminatory use"
+    },
+    {
+      "eid": "E46",
+      "src": "R21",
+      "dst": "A20",
+      "type": "applies-to",
+      "justification": "TRAIGA intent requirement applied to unintentional age discrimination"
+    },
+    {
+      "eid": "E47",
+      "src": "A20",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "No intentional discrimination; TRAIGA not violated"
+    },
+    {
+      "eid": "E48",
+      "src": "R13",
+      "dst": "A21",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to HireSignal ranking system"
+    },
+    {
+      "eid": "E49",
+      "src": "A21",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "HireSignal meets AEDT definition"
+    },
+    {
+      "eid": "E50",
+      "src": "R20",
+      "dst": "A22",
+      "type": "applies-to",
+      "justification": "Geographic scope applied to Brooklyn and remote NYC-resident applicants"
+    },
+    {
+      "eid": "E51",
+      "src": "A22",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "NYC LL 144 applies to Northwind's hiring of NYC residents"
+    },
+    {
+      "eid": "E52",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Deployer obligation triggers risk management program requirement"
+    },
+    {
+      "eid": "E53",
+      "src": "R7",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Developer obligation triggers documentation requirement"
+    },
+    {
+      "eid": "E54",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Developer and deployer obligations trigger public disclosure requirement"
+    },
+    {
+      "eid": "E55",
+      "src": "R8",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Deployer obligation triggers consumer notice requirement"
+    },
+    {
+      "eid": "E56",
+      "src": "R8",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Deployer obligation triggers data correction and appeal requirement"
+    },
+    {
+      "eid": "E57",
+      "src": "R26",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Pre-effective-date deployment triggers 90-day impact assessment deadline"
+    },
+    {
+      "eid": "E58",
+      "src": "R10",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Discovery of algorithmic discrimination triggers AG and consumer notification"
+    },
+    {
+      "eid": "E59",
+      "src": "R15",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Retraining triggers new bias audit requirement before further use"
+    },
+    {
+      "eid": "E60",
+      "src": "R17",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Publication requirement triggers distribution date addition"
+    },
+    {
+      "eid": "E61",
+      "src": "R18",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Notice requirement triggers verification of completeness"
+    },
+    {
+      "eid": "E62",
+      "src": "R25",
+      "dst": "O15",
+      "type": "triggers",
+      "justification": "Cure safe harbor triggers accelerated fix and AG notification"
+    },
+    {
+      "eid": "E63",
+      "src": "R8",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Deployer obligation triggers annual discrimination review"
+    },
+    {
+      "eid": "E64",
+      "src": "R8",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Deployer obligation triggers annual and post-modification impact assessment updates"
+    },
+    {
+      "eid": "E65",
+      "src": "R14",
+      "dst": "O14",
+      "type": "triggers",
+      "justification": "Annual audit requirement triggers ongoing HireSignal audit obligation"
+    }
+  ]
+}

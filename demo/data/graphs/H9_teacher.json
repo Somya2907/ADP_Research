@@ -1,0 +1,882 @@
+{
+  "case_id": "H9",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Juniper County is a Colorado county; CivicSort is in Durango, CO; all activity in Colorado",
+      "polarity": "present",
+      "support_quote": "CivicSort Analytics, a company in Durango, Colorado"
+    },
+    {
+      "fid": "F2",
+      "label": "EligiCheck recommends approval/denial of emergency rental and utility assistance",
+      "polarity": "present",
+      "support_quote": "recommends whether each application for assistance should be approved or denied"
+    },
+    {
+      "fid": "F3",
+      "label": "CivicSort built EligiCheck by extensively retraining open-source model on County historical case files",
+      "polarity": "present",
+      "support_quote": "taking an open-source model and extensively retraining it on eight years of the County's historical case files"
+    },
+    {
+      "fid": "F4",
+      "label": "Caseworkers followed EligiCheck recommendation 97% of the time, spending avg 2 minutes per case",
+      "polarity": "present",
+      "support_quote": "caseworkers entered the recommended outcome in 97% of applications, spending an average of two minutes"
+    },
+    {
+      "fid": "F5",
+      "label": "CivicSort has 38 full-time employees; training data supplied by County under contract",
+      "polarity": "present",
+      "support_quote": "38 full-time employees...the County supplied under the contract"
+    },
+    {
+      "fid": "F6",
+      "label": "No impact assessment exists; only a one-page description provided",
+      "polarity": "present",
+      "support_quote": "No impact assessment exists. CivicSort gave the County a one-page description"
+    },
+    {
+      "fid": "F7",
+      "label": "CivicSort provided no documentation of training data, limitations, intended/inappropriate uses",
+      "polarity": "present",
+      "support_quote": "no documentation of training data, limitations, or intended and inappropriate uses"
+    },
+    {
+      "fid": "F8",
+      "label": "Applicants not told AI is involved; denial letters give generic reason",
+      "polarity": "present",
+      "support_quote": "Applicants are not told that an AI system is involved. Denial letters give a generic reason"
+    },
+    {
+      "fid": "F9",
+      "label": "No process for applicants to correct data processed by EligiCheck",
+      "polarity": "present",
+      "support_quote": "There is no process for correcting data"
+    },
+    {
+      "fid": "F10",
+      "label": "Hearing officer has no access to EligiCheck recommendation or factors behind it",
+      "polarity": "present",
+      "support_quote": "hearing officer reviews the application file but has no access to EligiCheck's recommendation or the factors behind it"
+    },
+    {
+      "fid": "F11",
+      "label": "Jan 2026 audit: Spanish-language apps denied at 1.6x rate of English with similar finances; no notification or changes made",
+      "polarity": "present",
+      "support_quote": "applications submitted in Spanish were denied at 1.6 times the rate of applications submitted in English"
+    },
+    {
+      "fid": "F12",
+      "label": "County Attorney says Act does not apply to governments; CivicSort claims contractor status and small-deployer exception",
+      "polarity": "disputed",
+      "support_quote": "The County Attorney's memo concludes that the Act 'regulates businesses, not governments'"
+    },
+    {
+      "fid": "F13",
+      "label": "Colorado AIA effective June 30, 2026; analysis date April 16, 2026",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Which categories of consequential decision does EligiCheck involve",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is EligiCheck a high-risk AI system and substantial factor despite caseworker review",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Is CivicSort the developer under the statutory definition",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Who is the deployer - County, CivicSort, or both; does Act apply to government entities",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Can CivicSort rely on the small-deployer exception under 6-1-1703(6)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Weight of County Attorney memo, Council guidance, and AG FAQ",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Specific obligations and deadlines for each party",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Does Jan 2026 audit finding constitute algorithmic discrimination triggering notification",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Does existing administrative hearing satisfy the appeal requirement",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA 6-1-1701(3)(d),(f)",
+      "label": "Consequential decision includes essential government service and housing",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA 6-1-1701(7)",
+      "label": "High-risk AI system: AI that makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA 6-1-1701(9)",
+      "label": "Substantial factor: human review based primarily on AI output does not negate finding",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA 6-1-1701(6)",
+      "label": "Developer: person doing business in state that develops or substantially modifies AI for high-risk use",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA 6-1-1701(4),(5)",
+      "label": "Deployer: person doing business in state that integrates or uses high-risk AI in product or service",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA 6-1-1702(1)-(3)",
+      "label": "Developer obligations: reasonable care, documentation to deployer, public statement",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA 6-1-1703(2)(a)-(g)",
+      "label": "Deployer obligations: risk mgmt, impact assessment, review, notice, data correction, appeal",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA 6-1-1703(6)(a)-(b)",
+      "label": "Small-deployer exception: fewer than 50 employees AND does not use own data to train",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA 6-1-1704",
+      "label": "Notification of algorithmic discrimination: 90 days to notify AG and affected consumers",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA 6-1-1701(1)",
+      "label": "Algorithmic discrimination: unlawful differential treatment on basis of protected class including limited English proficiency",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA 6-1-1706",
+      "label": "Enforcement: AG exclusive authority, no private right of action, up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA 6-1-1703(3)",
+      "label": "Rebuttable presumption of reasonable care for compliant deployers",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA 6-1-1706(4)",
+      "label": "Safe harbor: self-discovery and cure within 60 days with AG notification",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA 6-1-1703(2)(a)(III)",
+      "label": "Risk management must be consistent with NIST AI RMF 100-1 or equivalent like ISO/IEC 42001",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Emergency rental and utility assistance is an essential government service under 6-1-1701(3)(d). Rental assistance also implicates housing under 6-1-1701(3)(f). The decision to approve or deny has material legal or similarly significant effect on provision of these services."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "EligiCheck is an AI system that produces recommendations for consequential decisions. It is not excluded by any of the four exceptions in 6-1-1701(7)(a)-(d): it does not perform a narrow procedural task, does not improve previously completed human activity, does not merely detect patterns without influencing assessment, and is not a preparatory task."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "97% concordance rate with 2-minute review establishes caseworker review is based primarily on AI output. Under 6-1-1701(9), human review based primarily on AI output does not negate substantial factor finding. EligiCheck materially contributes to the consequential decision."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F1",
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "CivicSort is doing business in Colorado and substantially modified an open-source model by extensively retraining it. CivicSort knew the system would be used for benefit eligibility decisions (consequential decisions). CivicSort satisfies all elements of the developer definition."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F12"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "The County integrates EligiCheck into its assistance program and uses it in service delivery. This satisfies 'deploy' meaning 'integrate or use an AI system in a product or service.' The Act does not contain a government exemption. The AG FAQ confirms applicability regardless of sector. The County is the deployer, though textual ambiguity exists regarding 'doing business in the state' for government entities."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F5",
+        "F3"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "CivicSort meets condition (a) with 38 employees. However, condition (b) likely fails: CivicSort had custody and control of the training data and used it to retrain the model, making it functionally its own data. Moreover, CivicSort is primarily a developer, not a deployer, so the deployer exception is inapplicable. Even if both conditions were met, the exception only relieves obligations under (2)(a), (2)(b), and (2)(d), not (2)(c), (2)(e), (2)(f), or (2)(g)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "CivicSort has failed all developer documentation obligations under 6-1-1702(2)(a)-(e): no documentation of limitations, training data, intended/inappropriate uses, monitoring guidance, or impact assessment support materials. CivicSort has also failed the public statement obligation under 6-1-1702(3)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F6",
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "The County has failed all deployer obligations: no risk management program (2)(a), no impact assessment (2)(b), no annual review (2)(c), no public statement (2)(d), no consumer notice (2)(e), no data correction process (2)(f), and inadequate appeal process (2)(g)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "Spanish-language applications denied at 1.6x rate implicates limited English proficiency and national origin, both protected under 6-1-1701(1). With similar household finances, the disparity is not explained by legitimate factors. This likely violates Title VI and Colorado antidiscrimination law, satisfying the 'in violation of state or federal antidiscrimination laws' element."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F11",
+        "F13"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Both parties have knowledge of ongoing algorithmic discrimination. The 90-day notification clock begins June 30, 2026 (effective date) since discrimination is ongoing and known. Neither party has notified the AG or affected consumers. Deadline: September 28, 2026."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(g) requires a 'meaningful opportunity to appeal.' The hearing officer cannot access EligiCheck's recommendation or factors, making it impossible to meaningfully review the AI-assisted decision. The appeal is blind to the AI component that substantially drove the outcome."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3",
+        "F12"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "Whether CivicSort is also a deployer (in addition to developer) is uncertain. CivicSort operates EligiCheck on its own servers, which could constitute 'using' the system. However, CivicSort does not directly deliver the service to consumers. The statutory text does not clearly resolve whether a hosted-service vendor 'deploys' the system."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A12"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Remediate Spanish-language denial rate disparity immediately",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "CivicSort: prepare and deliver all developer documentation per 6-1-1702(2)(a)-(e)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "CivicSort: publish public use case inventory per 6-1-1702(3)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "County: implement NIST AI RMF-consistent risk management program per 6-1-1703(2)(a)",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "County: implement consumer notice process for applicants per 6-1-1703(2)(e)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "County: create data correction process for applicants per 6-1-1703(2)(f)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "County: reform appeal process so hearing officer can access EligiCheck output and factors per 6-1-1703(2)(g)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "County: publish website statement on high-risk AI use and discrimination risk management per 6-1-1703(2)(d)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "County: complete impact assessment within 90 days of effective date per 6-1-1703(2)(b)(I)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O10",
+      "label": "Both: notify AG and affected consumers of algorithmic discrimination per 6-1-1704",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O11",
+      "label": "County: conduct annual review of EligiCheck deployment per 6-1-1703(2)(c)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O12",
+      "label": "County: update impact assessment annually per 6-1-1703(2)(b)(II)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O13",
+      "label": "CivicSort: exercise ongoing reasonable care per 6-1-1702(1)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O14",
+      "label": "Both: pursue self-cure safe harbor by curing violation and notifying AG within 60 days per 6-1-1706(4)",
+      "required_by": "R13",
+      "status": "safe-harbor",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Nature of decision raises consequential decision classification question"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "97% concordance rate raises substantial factor question"
+    },
+    {
+      "eid": "E3",
+      "src": "F3",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Extensive retraining raises developer classification question"
+    },
+    {
+      "eid": "E4",
+      "src": "F12",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Competing positions raise deployer identity question"
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "38 employees and data source raise small-deployer exception question"
+    },
+    {
+      "eid": "E6",
+      "src": "F12",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Multiple guidance sources raise authority weight question"
+    },
+    {
+      "eid": "E7",
+      "src": "F11",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Disparate denial rate raises algorithmic discrimination question"
+    },
+    {
+      "eid": "E8",
+      "src": "F10",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "Hearing officer lack of access raises appeal adequacy question"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to emergency assistance"
+    },
+    {
+      "eid": "E10",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "High-risk AI definition applied to EligiCheck"
+    },
+    {
+      "eid": "E11",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to 97% concordance"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Developer definition applied to CivicSort"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to County"
+    },
+    {
+      "eid": "E14",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Small-deployer exception applied to CivicSort"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Developer obligations applied to CivicSort documentation failures"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Deployer obligations applied to County compliance failures"
+    },
+    {
+      "eid": "E17",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Algorithmic discrimination definition applied to Spanish-language disparity"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Notification obligation applied to known ongoing discrimination"
+    },
+    {
+      "eid": "E19",
+      "src": "R7",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Appeal requirement applied to existing hearing process"
+    },
+    {
+      "eid": "E20",
+      "src": "R5",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to CivicSort hosted-service role"
+    },
+    {
+      "eid": "E21",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "EligiCheck involves consequential decisions"
+    },
+    {
+      "eid": "E22",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "EligiCheck is high-risk AI system"
+    },
+    {
+      "eid": "E23",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "EligiCheck is substantial factor despite human review"
+    },
+    {
+      "eid": "E24",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "CivicSort is developer and has failed all developer obligations"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "CivicSort has not provided required documentation"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "County is deployer and has failed all deployer obligations"
+    },
+    {
+      "eid": "E27",
+      "src": "A8",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "County has not implemented any required deployer measures"
+    },
+    {
+      "eid": "E28",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Small-deployer exception unavailable to CivicSort"
+    },
+    {
+      "eid": "E29",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Algorithmic discrimination exists and notification obligations unmet"
+    },
+    {
+      "eid": "E30",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Neither party has notified AG or consumers"
+    },
+    {
+      "eid": "E31",
+      "src": "A11",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Appeal process does not meet meaningful standard"
+    },
+    {
+      "eid": "E32",
+      "src": "A12",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "CivicSort co-deployer status uncertain but possible"
+    },
+    {
+      "eid": "E33",
+      "src": "R6",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Developer documentation obligations"
+    },
+    {
+      "eid": "E34",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Developer public statement obligation"
+    },
+    {
+      "eid": "E35",
+      "src": "R14",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "NIST AI RMF risk management requirement"
+    },
+    {
+      "eid": "E36",
+      "src": "R7",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Consumer notice obligation"
+    },
+    {
+      "eid": "E37",
+      "src": "R7",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Data correction obligation"
+    },
+    {
+      "eid": "E38",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Meaningful appeal obligation"
+    },
+    {
+      "eid": "E39",
+      "src": "R7",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Public website statement obligation"
+    },
+    {
+      "eid": "E40",
+      "src": "R7",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Impact assessment for pre-existing system"
+    },
+    {
+      "eid": "E41",
+      "src": "R9",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Algorithmic discrimination notification obligation"
+    },
+    {
+      "eid": "E42",
+      "src": "R9",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Remediation of known discrimination"
+    },
+    {
+      "eid": "E43",
+      "src": "R13",
+      "dst": "O14",
+      "type": "triggers",
+      "justification": "Self-cure safe harbor availability"
+    },
+    {
+      "eid": "E44",
+      "src": "R7",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Annual review obligation"
+    },
+    {
+      "eid": "E45",
+      "src": "R7",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Annual impact assessment update"
+    },
+    {
+      "eid": "E46",
+      "src": "R6",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Ongoing reasonable care obligation"
+    }
+  ]
+}

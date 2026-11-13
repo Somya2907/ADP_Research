@@ -1,0 +1,987 @@
+{
+  "case_id": "H2",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Helix Credit is a Colorado-based fintech lender headquartered in Denver with 310 employees, operating exclusively in Colorado",
+      "polarity": "present",
+      "support_quote": "Colorado-based fintech lender headquartered in Denver with 310 employees"
+    },
+    {
+      "fid": "F2",
+      "label": "Helix deployed AutoApprove, an AI-powered underwriting system developed by FinLogic AI",
+      "polarity": "present",
+      "support_quote": "Helix has deployed AutoApprove, an AI-powered underwriting system developed by FinLogic AI"
+    },
+    {
+      "fid": "F3",
+      "label": "Stage 1: 62% of applications are auto-approved or auto-denied with no human review",
+      "polarity": "present",
+      "support_quote": "62% of all applications are decided at Stage 1 (automated, no human involvement)"
+    },
+    {
+      "fid": "F4",
+      "label": "Stage 2: 38% of applications routed to human underwriter who receives AI score, AI risk narrative, and raw data",
+      "polarity": "present",
+      "support_quote": "38% of applications reach Stage 2 (human review)"
+    },
+    {
+      "fid": "F5",
+      "label": "Human underwriters agree with AutoApprove direction in 71% of Stage 2 cases",
+      "polarity": "present",
+      "support_quote": "human underwriters agree with the direction implied by AutoApprove score in 71% of cases"
+    },
+    {
+      "fid": "F6",
+      "label": "GC memo argues AutoApprove is not a substantial factor due to independent human analysis",
+      "polarity": "disputed",
+      "support_quote": "the 71% agreement rate simply reflects that the AI and our underwriters reach similar conclusions"
+    },
+    {
+      "fid": "F7",
+      "label": "Morrison & Partners memo concludes AutoApprove is a substantial factor requiring full deployer obligations",
+      "polarity": "present",
+      "support_quote": "AutoApprove should be considered a substantial factor in making consequential decisions under 6-1-1703"
+    },
+    {
+      "fid": "F8",
+      "label": "Helix has NIST AI 100-1 aligned risk management program documented January 2026",
+      "polarity": "present",
+      "support_quote": "AI risk management program aligned with the NIST AI Risk Management Framework (NIST AI 100-1)"
+    },
+    {
+      "fid": "F9",
+      "label": "Helix completed impact assessment of AutoApprove in February 2026",
+      "polarity": "present",
+      "support_quote": "Helix completed an impact assessment of AutoApprove in February 2026"
+    },
+    {
+      "fid": "F10",
+      "label": "FinLogic AI provided model card and training data summary",
+      "polarity": "present",
+      "support_quote": "FinLogic AI has provided Helix with a model card and training data summary"
+    },
+    {
+      "fid": "F11",
+      "label": "Helix has NOT issued consumer notices to loan applicants regarding AI involvement",
+      "polarity": "present",
+      "support_quote": "Helix has NOT issued consumer notices to any loan applicants regarding AI involvement"
+    },
+    {
+      "fid": "F12",
+      "label": "Helix has NOT established a data correction process for applicants",
+      "polarity": "present",
+      "support_quote": "Helix has NOT established a documented process for applicants to correct personal data"
+    },
+    {
+      "fid": "F13",
+      "label": "Helix has NOT established an appeal process for AI-involved adverse decisions",
+      "polarity": "present",
+      "support_quote": "Helix has NOT established an appeal process that accounts for AI involvement"
+    },
+    {
+      "fid": "F14",
+      "label": "AutoApprove is used for lending decisions - financial or lending services",
+      "polarity": "present",
+      "support_quote": "AI-powered underwriting system... $2.1 billion in annual loan originations"
+    },
+    {
+      "fid": "F15",
+      "label": "Helix has 310 employees, far exceeding the 50-employee small deployer threshold",
+      "polarity": "present",
+      "support_quote": "310 employees"
+    },
+    {
+      "fid": "F16",
+      "label": "FinLogic AI is San Francisco-based but sells AutoApprove for use in Colorado",
+      "polarity": "present",
+      "support_quote": "FinLogic AI, a San Francisco-based AI developer"
+    },
+    {
+      "fid": "F17",
+      "label": "Colorado AI Act effective date is June 30, 2026; analysis date is April 16, 2026",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F18",
+      "label": "Stage 1 auto-approves above 70th percentile and auto-denies below 40th percentile with no human review",
+      "polarity": "present",
+      "support_quote": "Applications scoring above the 70th percentile are auto-approved; below the 40th percentile are auto-denied. These automated decisions are final"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether AutoApprove Stage 1 (fully automated) constitutes a high-risk AI system under CO AIA 6-1-1701(7)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether AutoApprove Stage 2 (human-reviewed) constitutes a high-risk AI system and whether AI is a substantial factor under 6-1-1701(9)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "How to resolve the conflict between GC memo and Morrison memo - authority hierarchy relative to statutory text",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Helix is a deployer, developer, or both under CO AIA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Complete inventory of compliance gaps and required remedial actions by June 30, 2026",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether FinLogic AI has separate developer obligations and whether current documentation is sufficient",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Helix qualifies for the small deployer exception under 6-1-1703(6)",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA 6-1-1701(2)",
+      "label": "Definition of AI system: machine-based system processing inputs to produce outputs such as predictions, recommendations, decisions",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA 6-1-1701(3)(c)",
+      "label": "Consequential decision includes material legal or significant effect on provision or denial of financial or lending services",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA 6-1-1701(7)",
+      "label": "High-risk AI system: AI system that when deployed makes or is a substantial factor in making a consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA 6-1-1701(9)",
+      "label": "Substantial factor: materially contributed to consequential decision; human review does not negate if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA 6-1-1701(5)",
+      "label": "Deployer: person doing business in the state that deploys a high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA 6-1-1701(6)",
+      "label": "Developer: person doing business in the state that develops or substantially modifies an AI system intended or known to be used as high-risk",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA 6-1-1703(2)(a)",
+      "label": "Deployer must implement risk management policy consistent with NIST AI 100-1 or substantially equivalent framework",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA 6-1-1703(2)(b)",
+      "label": "Deployer must complete impact assessment prior to deployment or within 90 days for pre-existing systems, annually thereafter",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA 6-1-1703(2)(c)",
+      "label": "Deployer must review deployment at least annually to ensure no algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA 6-1-1703(2)(d)",
+      "label": "Deployer must publish website statement summarizing high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA 6-1-1703(2)(e)",
+      "label": "Deployer must provide pre-decision consumer notice of AI use, purpose, contact info, description, and website statement access",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA 6-1-1703(2)(f)",
+      "label": "Deployer must provide consumer opportunity to correct incorrect personal data processed by AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA 6-1-1703(2)(g)",
+      "label": "Deployer must provide consumer meaningful opportunity to appeal consequential decision where AI was substantial factor",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train; both conditions required",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA 6-1-1702(2)",
+      "label": "Developer must provide deployer documentation on limitations, training data, intended uses, monitoring guidance, and impact assessment support",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA 6-1-1702(3)",
+      "label": "Developer must publish public statement summarizing high-risk AI systems developed or substantially modified",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA 6-1-1704",
+      "label": "Deployer or developer must notify AG and affected consumers within 90 days of discovering algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "CO AIA 6-1-1706",
+      "label": "Violations are deceptive trade practices; AG exclusive enforcement; up to $20,000 per violation; rebuttable presumption for self-discovery and cure within 60 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R19",
+      "citation": "CO AIA 6-1-1703(3)",
+      "label": "Deployer rebuttable presumption of reasonable care if complied with 6-1-1703 and AG requirements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R20",
+      "citation": "CO AIA 6-1-1701(8)",
+      "label": "Impact assessment must include purpose, discrimination risk analysis, training data categories, output description, known limitations, and oversight processes",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "AutoApprove is a machine-based system that processes loan application inputs and produces credit-risk scores, risk narratives, and approval/denial decisions - outputs that influence real environments. Squarely meets the AI system definition."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F14",
+        "F18"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Loan approval/denial decisions have material legal or similarly significant effect on provision or denial of financial or lending services under 6-1-1701(3)(c). AutoApprove decisions directly determine whether consumers receive loans."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3",
+        "F18"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "In Stage 1, AutoApprove directly makes the consequential decision - auto-approving or auto-denying with no human review. The AI system makes the decision, not merely contributes to it. No exceptions under 6-1-1701(7)(a)-(d) apply: it is not a narrow procedural task, does not improve prior human activity, does not merely detect patterns, and is not preparatory."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "In Stage 2, AutoApprove is a substantial factor: the underwriter receives the AI risk score and AI-generated risk narrative as 2 of 3 inputs. The 71% agreement rate indicates material contribution. Under 6-1-1701(9), human review does not negate substantial factor status when review is based primarily on AI output. The AI narrative frames the analysis by identifying key factors, creating anchoring effects. The anti-rubber-stamping provision directly applies."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "Helix is doing business in Colorado (headquartered in Denver, operates exclusively in Colorado) and deploys AutoApprove, a high-risk AI system. Helix is unambiguously a deployer under 6-1-1701(5)."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "Helix did not develop or substantially modify AutoApprove - FinLogic AI developed it. No facts indicate Helix retrained or substantially modified the model. Helix is not a developer under 6-1-1701(6)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "The small deployer exception requires BOTH fewer than 50 employees AND not using own data to train. Helix has 310 employees, failing condition (a). The exception does not apply regardless of condition (b). All deployer obligations apply in full."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "Helix has implemented a risk management program aligned with NIST AI 100-1, documented in January 2026. This satisfies 6-1-1703(2)(a)(III) which requires consistency with NIST AI RMF or substantially equivalent framework."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "Helix completed an impact assessment in February 2026. For systems deployed before June 30, 2026, the assessment must be completed within 90 days after the effective date (by September 28, 2026). The February 2026 assessment satisfies this timeline, though content should be verified against 6-1-1701(8) requirements."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Helix has NOT issued consumer notices to loan applicants regarding AI involvement. Section 6-1-1703(2)(e) requires pre-decision notice of AI use, purpose, contact info, plain-language description, and website statement access instructions. This is a critical compliance gap."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Helix has NOT established a data correction process. Section 6-1-1703(2)(f) requires providing consumers opportunity to correct incorrect personal data processed by the AI system. This is a compliance gap."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Helix has NOT established an appeal process. Section 6-1-1703(2)(g) requires providing consumers a meaningful opportunity to appeal consequential decisions where AI was a substantial factor. Particularly critical for Stage 1 auto-denials. This is a compliance gap."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "No facts indicate Helix has published a website statement summarizing its high-risk AI systems and algorithmic discrimination risk management as required by 6-1-1703(2)(d). This is a compliance gap."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F10",
+        "F16"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "FinLogic provided a model card and training data summary, likely covering 6-1-1702(2)(b) training data description and possibly (c) intended uses. However, no indication FinLogic provided: (a) algorithmic discrimination limitation documentation, (d) human monitoring guidance for consequential decisions, or (e) additional impact assessment support materials. Documentation is necessary but insufficient."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F16"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "No facts indicate whether FinLogic has published a public use case inventory as required by 6-1-1702(3). FinLogic must do so if it is doing business in Colorado. The doing-business-in-state question for a San Francisco company selling to Colorado deployers requires further factual analysis."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "The statutory text of 6-1-1701(9) controls over both memos. The GC memo fails to engage with the anti-rubber-stamping provision and ignores that 62% of decisions are fully automated. The Morrison memo correctly applies the statute. Neither memo is binding authority - the statute is the supreme authority. The GC memo is legally deficient; the Morrison memo is persuasive because it correctly interprets binding statutory text."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A14",
+        "A15"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A16"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement pre-decision consumer notice system informing all loan applicants of AI use, purpose, contact info, plain-language description, and website statement access per 6-1-1703(2)(e)(I)-(V)",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Establish documented process for consumers to correct incorrect personal data processed by AutoApprove per 6-1-1703(2)(f)",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Establish meaningful appeal process for adverse consequential decisions where AutoApprove was a substantial factor per 6-1-1703(2)(g), including independent human review for Stage 1 auto-denials",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Publish clear and readily accessible website statement summarizing deployed high-risk AI systems and algorithmic discrimination risk management per 6-1-1703(2)(d)",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Verify February 2026 impact assessment meets all six content requirements of 6-1-1701(8)(a)-(f); supplement if gaps exist",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O6",
+      "label": "Establish annual review process for AutoApprove deployment to ensure no algorithmic discrimination per 6-1-1703(2)(c)",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Request from FinLogic AI additional developer documentation: algorithmic discrimination limitations (6-1-1702(2)(a)), human monitoring guidance (6-1-1702(2)(d)), and impact assessment support materials (6-1-1702(2)(e))",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Establish ongoing algorithmic discrimination monitoring with 90-day AG and consumer notification protocol per 6-1-1704",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Formally adopt Morrison & Partners analysis and reject GC memo conclusion; document decision in board or compliance committee minutes",
+      "required_by": "R4",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "FinLogic AI must publish public use case inventory summarizing high-risk AI systems developed per 6-1-1702(3)",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Deployment of AutoApprove raises question of high-risk AI system classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Stage 1 fully automated decisions raise high-risk classification question"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Stage 2 human-reviewed pathway raises substantial factor question"
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "71% agreement rate is relevant to substantial factor analysis"
+    },
+    {
+      "eid": "E5",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "GC memo creates conflict requiring authority hierarchy resolution"
+    },
+    {
+      "eid": "E6",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Morrison memo contradicts GC memo, requiring resolution"
+    },
+    {
+      "eid": "E7",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AI system definition applied to AutoApprove"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to lending decisions"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to Stage 1"
+    },
+    {
+      "eid": "E10",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Substantial factor definition and anti-rubber-stamping provision applied to Stage 2"
+    },
+    {
+      "eid": "E11",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "AutoApprove Stage 1 is high-risk; Helix lacks required consumer protections"
+    },
+    {
+      "eid": "E12",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "AutoApprove Stage 2 is high-risk as substantial factor; Helix lacks required consumer protections"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to Helix"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Developer definition applied to Helix - Helix is not a developer"
+    },
+    {
+      "eid": "E15",
+      "src": "R14",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Small deployer exception applied to Helix - 310 employees exceeds 50 threshold"
+    },
+    {
+      "eid": "E16",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Small deployer exception does not apply; all deployer obligations are mandatory"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Risk management program requirement applied to Helix existing program"
+    },
+    {
+      "eid": "E18",
+      "src": "A8",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "NIST AI 100-1 aligned program satisfies risk management requirement"
+    },
+    {
+      "eid": "E19",
+      "src": "R8",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Impact assessment requirement applied to Helix existing assessment"
+    },
+    {
+      "eid": "E20",
+      "src": "A9",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "February 2026 assessment satisfies timeline for pre-existing systems"
+    },
+    {
+      "eid": "E21",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Consumer notice requirement applied to Helix missing notices"
+    },
+    {
+      "eid": "E22",
+      "src": "A10",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No consumer notices issued - critical compliance gap"
+    },
+    {
+      "eid": "E23",
+      "src": "R12",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Data correction requirement applied to Helix missing process"
+    },
+    {
+      "eid": "E24",
+      "src": "A11",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No data correction process - compliance gap"
+    },
+    {
+      "eid": "E25",
+      "src": "R13",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Appeal process requirement applied to Helix missing process"
+    },
+    {
+      "eid": "E26",
+      "src": "A12",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No appeal process - compliance gap"
+    },
+    {
+      "eid": "E27",
+      "src": "R10",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Website statement requirement applied to Helix"
+    },
+    {
+      "eid": "E28",
+      "src": "A13",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No public website statement - compliance gap"
+    },
+    {
+      "eid": "E29",
+      "src": "R15",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Developer documentation obligations applied to FinLogic AI provision"
+    },
+    {
+      "eid": "E30",
+      "src": "A14",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "FinLogic documentation is partial - missing discrimination limitations, monitoring guidance, and IA support"
+    },
+    {
+      "eid": "E31",
+      "src": "R16",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Developer public inventory requirement applied to FinLogic AI"
+    },
+    {
+      "eid": "E32",
+      "src": "A15",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Unknown whether FinLogic has published public use case inventory"
+    },
+    {
+      "eid": "E33",
+      "src": "R4",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "Statutory text applied to resolve GC vs Morrison memo conflict"
+    },
+    {
+      "eid": "E34",
+      "src": "A16",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "GC memo is legally deficient; reliance on it creates non-compliance risk"
+    },
+    {
+      "eid": "E35",
+      "src": "F6",
+      "dst": "A16",
+      "type": "contradicts",
+      "justification": "GC memo contradicts statutory anti-rubber-stamping provision"
+    },
+    {
+      "eid": "E36",
+      "src": "F7",
+      "dst": "A16",
+      "type": "supports",
+      "justification": "Morrison memo correctly interprets statutory substantial factor definition"
+    },
+    {
+      "eid": "E37",
+      "src": "R11",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Consumer notice requirement triggers obligation to implement notice system"
+    },
+    {
+      "eid": "E38",
+      "src": "R12",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Data correction requirement triggers obligation to build correction process"
+    },
+    {
+      "eid": "E39",
+      "src": "R13",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Appeal requirement triggers obligation to establish appeal process"
+    },
+    {
+      "eid": "E40",
+      "src": "R10",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Website statement requirement triggers obligation to publish statement"
+    },
+    {
+      "eid": "E41",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Impact assessment content requirements trigger verification obligation"
+    },
+    {
+      "eid": "E42",
+      "src": "R9",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Annual review requirement triggers obligation to establish review process"
+    },
+    {
+      "eid": "E43",
+      "src": "R15",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Developer documentation requirements trigger obligation to request additional docs from FinLogic"
+    },
+    {
+      "eid": "E44",
+      "src": "R17",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Algorithmic discrimination notification requirement triggers monitoring obligation"
+    },
+    {
+      "eid": "E45",
+      "src": "R4",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Correct statutory interpretation requires formal adoption of Morrison analysis"
+    },
+    {
+      "eid": "E46",
+      "src": "R16",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Developer public inventory requirement triggers FinLogic obligation"
+    },
+    {
+      "eid": "E47",
+      "src": "F1",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Helix Colorado operations raise deployer/developer classification question"
+    },
+    {
+      "eid": "E48",
+      "src": "F15",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "310 employees raises question of small deployer exception applicability"
+    },
+    {
+      "eid": "E49",
+      "src": "F11",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Missing consumer notices trigger compliance gap analysis"
+    },
+    {
+      "eid": "E50",
+      "src": "F12",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Missing data correction process triggers compliance gap analysis"
+    },
+    {
+      "eid": "E51",
+      "src": "F13",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Missing appeal process triggers compliance gap analysis"
+    },
+    {
+      "eid": "E52",
+      "src": "F16",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "FinLogic as SF-based developer raises question of developer obligations under CO AIA"
+    }
+  ]
+}

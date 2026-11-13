@@ -1,0 +1,414 @@
+{
+  "case_id": "H7",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "CredenScore is an automated employment decision tool at Empire Mercy.",
+      "polarity": "present",
+      "support_quote": "Empire Mercy uses CredenScore both to hire nurses and to select current nurses for promotion to charge nurse."
+    },
+    {
+      "fid": "F2",
+      "label": "The February 2025 audit is current.",
+      "polarity": "present",
+      "support_quote": "CredenScore was audited in February 2025 by Tolland Review Partners, a firm with no financial or employment ties to ShiftBridge or the hospitals and no role in building the tool."
+    },
+    {
+      "fid": "F3",
+      "label": "Empire Mercy's publication and notice are sufficient for applicants.",
+      "polarity": "present",
+      "support_quote": "External applicants are told, at least ten business days before screening, that CredenScore will be used and which qualifications it assesses, and how to request an alternative process."
+    },
+    {
+      "fid": "F4",
+      "label": "Empire Mercy's publication and notice are sufficient for promotion candidates.",
+      "polarity": "disputed",
+      "support_quote": "Nurses considered for promotion receive no notice."
+    },
+    {
+      "fid": "F5",
+      "label": "The Colorado AI Act applies to Rocky Vista.",
+      "polarity": "present",
+      "support_quote": "Rocky Vista operates hospitals in Colorado."
+    },
+    {
+      "fid": "F6",
+      "label": "Rocky Vista's governance framework is sufficient.",
+      "polarity": "disputed",
+      "support_quote": "Rocky Vista describes its AI governance as \"our HIPAA security program plus ISO/IEC 27001 certification.\""
+    },
+    {
+      "fid": "F7",
+      "label": "ShiftBridge owes a developer obligation under Colorado law.",
+      "polarity": "present",
+      "support_quote": "ShiftBridge provides hospitals with documentation of CredenScore's known limitations and a summary of its training data."
+    },
+    {
+      "fid": "F8",
+      "label": "Bexar County Hospital District owes a disclosure obligation under Texas law.",
+      "polarity": "present",
+      "support_quote": "Bexar County Hospital District tells nurse applicants nothing about CredenScore."
+    },
+    {
+      "fid": "F9",
+      "label": "ShiftBridge's 'one compliance package' claim is legally correct.",
+      "polarity": "disputed",
+      "support_quote": "ShiftBridge tells customers: \"One compliance package satisfies all three states. Our audit and our impact assessment travel with the product.\""
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is CredenScore an automated employment decision tool at Empire Mercy?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is the February 2025 audit current?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Are Empire Mercy's publication and notice sufficient for applicants?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Are Empire Mercy's publication and notice sufficient for promotion candidates?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does the Colorado AI Act apply to Rocky Vista?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Is Rocky Vista's governance framework sufficient?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Does ShiftBridge owe a developer obligation under Colorado law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Does Bexar County Hospital District owe a disclosure obligation under Texas law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Is ShiftBridge's 'one compliance package' claim legally correct?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Applies to employers/employment agencies using AEDTs for employment screening in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "Texas TRAIGA Section 551.001(2)",
+      "label": "Consumer excludes individuals acting in employment context",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "DCWP Rules Section 5-303",
+      "label": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "DCWP Rules Section 5-301",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "CredenScore is an automated employment decision tool at Empire Mercy."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "The February 2025 audit is current."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Empire Mercy's publication and notice are sufficient for applicants."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "Empire Mercy's publication and notice are insufficient for promotion candidates."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "The Colorado AI Act applies to Rocky Vista."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "Rocky Vista's governance framework is insufficient."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "ShiftBridge owes a developer obligation under Colorado law."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "Bexar County Hospital District owes a disclosure obligation under Texas law."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I9",
+      "result": "requires-fact",
+      "reasoning": "ShiftBridge's 'one compliance package' claim is legally correct."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A4"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Publish bias audit results for applicants",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Provide documentation on limitations, training data, uses, and monitoring guidance",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Notify AG and consumers of algorithmic discrimination discovery",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Disclose consumer exclusion under Texas law",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "TX",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E10",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E11",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E12",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": null
+    }
+  ]
+}

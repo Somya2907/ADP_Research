@@ -1,0 +1,1158 @@
+{
+  "case_id": "H5",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Aspen Ridge operates 2,600 rental units in Grand Junction and Montrose, Colorado",
+      "polarity": "present",
+      "support_quote": "Aspen Ridge Living manages 2,600 rental units in Grand Junction and Montrose, Colorado"
+    },
+    {
+      "fid": "F2",
+      "label": "Aspen Ridge has 46 full-time employees and about 30 part-time/seasonal workers",
+      "polarity": "present",
+      "support_quote": "It has 46 full-time employees and about 30 part-time and seasonal workers"
+    },
+    {
+      "fid": "F3",
+      "label": "Aspen Ridge uses LeaseLogic AI system to approve/deny rental applications and set security deposits",
+      "polarity": "present",
+      "support_quote": "used LeaseLogic to approve or deny rental applications and to set security-deposit amounts"
+    },
+    {
+      "fid": "F4",
+      "label": "Leasing agents overrode the system in only 3% of applications in 2025",
+      "polarity": "present",
+      "support_quote": "Leasing agents may override the system. In 2025 they did so in 3% of applications"
+    },
+    {
+      "fid": "F5",
+      "label": "Aspen Ridge sent Corbel six years of its own data; its analyst selected data fields and set thresholds for LeaseLogic-AR",
+      "polarity": "present",
+      "support_quote": "Aspen Ridge sent Corbel six years of its own tenant payment and eviction records"
+    },
+    {
+      "fid": "F6",
+      "label": "LeaseLogic-AR has been deployed since December 2025",
+      "polarity": "present",
+      "support_quote": "Aspen Ridge has used LeaseLogic-AR since December 2025"
+    },
+    {
+      "fid": "F7",
+      "label": "February 2026 internal review found disability-income applicants denied at twice the rate of comparable applicants",
+      "polarity": "present",
+      "support_quote": "LeaseLogic-AR denied applicants whose income came mainly from disability benefits at twice the rate"
+    },
+    {
+      "fid": "F8",
+      "label": "March 2026 threshold change made without notifying AG or affected consumers",
+      "polarity": "present",
+      "support_quote": "Aspen Ridge changed the model thresholds and believes the gap has narrowed. It notified no one"
+    },
+    {
+      "fid": "F9",
+      "label": "Rental application states only 'Automated screening may be used'; denial letters do not mention AI",
+      "polarity": "present",
+      "support_quote": "The rental application states: 'Automated screening may be used'"
+    },
+    {
+      "fid": "F10",
+      "label": "No risk management policy, no impact assessment, no website statement exists",
+      "polarity": "present",
+      "support_quote": "There is no risk management policy, no impact assessment, and no statement on the website"
+    },
+    {
+      "fid": "F11",
+      "label": "Corbel provided full documentation for standard LeaseLogic but none for LeaseLogic-AR",
+      "polarity": "present",
+      "support_quote": "Corbel has provided no documentation for LeaseLogic-AR"
+    },
+    {
+      "fid": "F12",
+      "label": "Corbel website lists LeaseLogic but not customized versions like LeaseLogic-AR",
+      "polarity": "present",
+      "support_quote": "Corbel website lists LeaseLogic among its high-risk systems but does not mention customized versions"
+    },
+    {
+      "fid": "F13",
+      "label": "No data correction or appeal process exists for denied applicants",
+      "polarity": "present",
+      "support_quote": "There is no process to correct data or to appeal"
+    },
+    {
+      "fid": "F14",
+      "label": "Three conflicting advice sources: Corbel account manager, Aspen Ridge attorney, apartment association FAQ",
+      "polarity": "present",
+      "support_quote": "Three sources give Aspen Ridge conflicting advice"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether LeaseLogic-AR is a high-risk AI system and substantial factor given 3% override rate",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the small-deployer exception under 6-1-1703(6) applies given employee count and own-data training",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether Aspen Ridge is a developer of LeaseLogic-AR and respective developer obligations",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Weight and correctness of the three conflicting advice sources",
+      "status": "collateral"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether February 2026 finding constitutes algorithmic discrimination and notification requirements",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether the rebuttable presumption of reasonable care is available to either party",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Full list of obligations for each party with deadlines including impact assessment timing",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA 6-1-1701(7)",
+      "label": "Definition of high-risk AI system: makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA 6-1-1701(3)(f)",
+      "label": "Consequential decision includes housing provision, denial, cost, or terms",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA 6-1-1701(9)",
+      "label": "Substantial factor definition; human review based primarily on AI output does not negate substantial factor finding",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA 6-1-1701(6)",
+      "label": "Developer defined as person who develops or substantially modifies an AI system intended or known to be high-risk",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA 6-1-1703(6)",
+      "label": "Small-deployer exception requires BOTH fewer than 50 FTEs AND no use of own data for training",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA 6-1-1702(2)(a)-(e)",
+      "label": "Developer must provide documentation on limitations, training data, uses, monitoring, and impact assessment support",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA 6-1-1702(3)",
+      "label": "Developer must publish public statement summarizing high-risk AI systems developed",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA 6-1-1703(2)(a)",
+      "label": "Deployer must implement risk management policy consistent with NIST AI RMF 100-1 or equivalent",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA 6-1-1703(2)(b)",
+      "label": "Deployer must complete impact assessment before deployment or within 90 days of effective date for pre-existing systems",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA 6-1-1703(2)(c)",
+      "label": "Deployer must conduct annual review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA 6-1-1703(2)(e)",
+      "label": "Deployer must provide pre-decision consumer notice with five specified elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA 6-1-1703(2)(f)",
+      "label": "Deployer must provide opportunity to correct incorrect personal data",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA 6-1-1703(2)(g)",
+      "label": "Deployer must provide meaningful opportunity to appeal consequential decisions",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA 6-1-1703(2)(d)",
+      "label": "Deployer must publish website statement on high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA 6-1-1704",
+      "label": "90-day notification to AG and affected consumers upon discovery of algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA 6-1-1701(1)",
+      "label": "Algorithmic discrimination defined as unlawful differential treatment or impact based on protected class including disability",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA 6-1-1703(3)",
+      "label": "Deployer rebuttable presumption of reasonable care requires compliance with section 6-1-1703",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "CO AIA 6-1-1702(4)",
+      "label": "Developer rebuttable presumption of reasonable care requires compliance with section 6-1-1702",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R19",
+      "citation": "CO AIA 6-1-1706(4)",
+      "label": "Rebuttable presumption if violation discovered through own processes AND cured with AG notification within 60 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R20",
+      "citation": "CO AIA 6-1-1706(1)-(3)",
+      "label": "Violations are deceptive trade practices; AG exclusive enforcement; up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R21",
+      "citation": "CO AIA 6-1-1702(1)",
+      "label": "Developer duty of reasonable care to protect consumers from algorithmic discrimination risks",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R22",
+      "citation": "CO AIA 6-1-1703(1)",
+      "label": "Deployer duty of reasonable care to protect consumers from algorithmic discrimination risks",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Approving/denying rental applications and setting security deposits directly affects provision, denial, cost, or terms of housing under 6-1-1701(3)(f)"
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "3% override rate means 97% of decisions follow AI output. Even overridden decisions start from AI output. Under 6-1-1701(9), human review based primarily on AI output does not negate substantial factor finding"
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "LeaseLogic-AR is an AI system that makes or is a substantial factor in consequential housing decisions. No exceptions under 6-1-1701(7)(a)-(d) apply as the system makes substantive approval/denial decisions"
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F2",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Condition (a) met: 46 FTEs < 50. Condition (b) NOT met: Aspen Ridge used its own six years of tenant data to train LeaseLogic-AR. Both conditions required; exception does not apply"
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Aspen Ridge substantially modified LeaseLogic by providing proprietary training data, selecting data fields, and setting approval thresholds. It knew the system would be used for high-risk housing decisions. Aspen Ridge meets the developer definition"
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Corbel provided documentation for standard LeaseLogic but none for LeaseLogic-AR. The customized version has different training data, fields, and thresholds requiring separate documentation under 6-1-1702(2)(a)-(e)"
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Corbel website lists standard LeaseLogic but not LeaseLogic-AR. Customized versions that are distinct high-risk systems must be listed under 6-1-1702(3)"
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "Disability-income applicants denied at 2x rate of comparable applicants constitutes unlawful differential impact based on disability, a protected class explicitly listed in 6-1-1701(1)"
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Aspen Ridge discovered likely algorithmic discrimination in February 2026 and notified no one. Once Act is effective June 30, 2026, if discrimination persists, 90-day notification clock begins. Failure to notify AG and consumers violates 6-1-1704"
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "No risk management policy exists. Must implement one consistent with NIST AI RMF 100-1 or ISO/IEC 42001 by June 30, 2026"
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F6",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "No impact assessment exists. For system deployed before effective date, must complete within 90 days of June 30, 2026 (by September 28, 2026)"
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Current notice says only 'Automated screening may be used.' Missing required elements: purpose, nature of decision, contact info, plain-language description, instructions to access website statement"
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "No data correction process exists for applicants whose personal data was processed by LeaseLogic-AR"
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "No appeal process exists for denied applicants or unfavorable deposit determinations"
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "No website statement exists summarizing deployed high-risk AI systems and discrimination risk management"
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "No annual review for algorithmic discrimination was conducted before February 2026 internal review"
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F10",
+        "F9",
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Aspen Ridge has not complied with 6-1-1703 requirements. Deployer rebuttable presumption unavailable"
+    },
+    {
+      "aid": "A18",
+      "rule_ref": "R19",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Aspen Ridge discovered violation through internal review (element a met) but did not notify AG within 60 days (element b failed). 60-day window from February 2026 expired by April 2026"
+    },
+    {
+      "aid": "A19",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Corbel has not complied with 6-1-1702 for LeaseLogic-AR. Developer rebuttable presumption unavailable for Corbel"
+    },
+    {
+      "aid": "A20",
+      "rule_ref": "R22",
+      "fact_refs": [
+        "F7",
+        "F10",
+        "F13"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Aspen Ridge has not used reasonable care: no risk management, no impact assessment, no adequate notice, no correction/appeal, known discrimination not reported"
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A20"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7",
+        "A19"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A17",
+        "A18"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Validate whether disability-based algorithmic discrimination is fully cured via independent statistical analysis",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Implement risk management policy consistent with NIST AI RMF 100-1 or ISO/IEC 42001",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Redesign consumer notice to include all five elements of 6-1-1703(2)(e)(I)-(V)",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Establish data correction process for applicants under 6-1-1703(2)(f)",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Establish meaningful appeal process for consequential decisions under 6-1-1703(2)(g)",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Publish deployer website statement on high-risk AI systems and discrimination risk management",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Publish developer website statement summarizing high-risk AI systems developed or substantially modified by Aspen Ridge",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Corbel must provide LeaseLogic-AR-specific documentation covering limitations, training data, uses, monitoring, and impact assessment support",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Corbel must update public website to list LeaseLogic-AR in high-risk AI system inventory",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Complete initial impact assessment for LeaseLogic-AR (pre-existing system: 90 days after effective date)",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O11",
+      "label": "If algorithmic discrimination persists, notify AG and affected consumers within 90 days of effective date",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O12",
+      "label": "Conduct annual review of LeaseLogic-AR for algorithmic discrimination",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O13",
+      "label": "Update impact assessment annually and within 90 days of any substantial modification",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O14",
+      "label": "Maintain documentation and records to support rebuttable presumption of reasonable care going forward",
+      "required_by": "R17",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O15",
+      "label": "Contractually require Corbel to provide LeaseLogic-AR documentation and notify Aspen Ridge of discrimination risks",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "AI system used for housing decisions raises high-risk classification question"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "3% override rate raises substantial factor question"
+    },
+    {
+      "eid": "E3",
+      "src": "R2",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Housing consequential decision definition applied to rental screening"
+    },
+    {
+      "eid": "E4",
+      "src": "R3",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to 3% override rate"
+    },
+    {
+      "eid": "E5",
+      "src": "R1",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to LeaseLogic-AR"
+    },
+    {
+      "eid": "E6",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Housing decisions are consequential decisions"
+    },
+    {
+      "eid": "E7",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "97% follow-rate establishes substantial factor"
+    },
+    {
+      "eid": "E8",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "All elements of high-risk AI system definition met"
+    },
+    {
+      "eid": "E9",
+      "src": "F2",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "46 FTEs raises small-deployer exception question"
+    },
+    {
+      "eid": "E10",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Own data used for training raises condition (b) question"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Small-deployer exception applied to Aspen Ridge facts"
+    },
+    {
+      "eid": "E12",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Condition (b) not met: own data used for training"
+    },
+    {
+      "eid": "E13",
+      "src": "A4",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "Small-deployer exception inapplicable; apartment association FAQ is wrong"
+    },
+    {
+      "eid": "E14",
+      "src": "F5",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Directing customization raises developer status question"
+    },
+    {
+      "eid": "E15",
+      "src": "R4",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Developer definition applied to Aspen Ridge customization activities"
+    },
+    {
+      "eid": "E16",
+      "src": "A5",
+      "dst": "C8",
+      "type": "satisfies-element",
+      "justification": "Aspen Ridge substantially modified AI system with knowledge of high-risk use"
+    },
+    {
+      "eid": "E17",
+      "src": "F11",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Missing LeaseLogic-AR documentation raises Corbel developer obligation question"
+    },
+    {
+      "eid": "E18",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Developer documentation obligation applied to Corbel for LeaseLogic-AR"
+    },
+    {
+      "eid": "E19",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Corbel failed to provide LeaseLogic-AR-specific documentation"
+    },
+    {
+      "eid": "E20",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Developer public statement obligation applied to Corbel website"
+    },
+    {
+      "eid": "E21",
+      "src": "A7",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Corbel website omits LeaseLogic-AR from high-risk system listing"
+    },
+    {
+      "eid": "E22",
+      "src": "F14",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Conflicting advice raises question of which reading is correct"
+    },
+    {
+      "eid": "E23",
+      "src": "F7",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Disability-based disparate impact raises algorithmic discrimination question"
+    },
+    {
+      "eid": "E24",
+      "src": "R16",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Algorithmic discrimination definition applied to disability-based denial disparity"
+    },
+    {
+      "eid": "E25",
+      "src": "A8",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "2:1 denial rate for disability-income applicants meets algorithmic discrimination definition"
+    },
+    {
+      "eid": "E26",
+      "src": "R15",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "90-day notification obligation applied to February 2026 discovery"
+    },
+    {
+      "eid": "E27",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No notification given to AG or affected consumers"
+    },
+    {
+      "eid": "E28",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Failure to notify AG after cure raises rebuttable presumption question"
+    },
+    {
+      "eid": "E29",
+      "src": "R17",
+      "dst": "A17",
+      "type": "applies-to",
+      "justification": "Deployer presumption requires compliance with 6-1-1703"
+    },
+    {
+      "eid": "E30",
+      "src": "A17",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Aspen Ridge has not complied with any deployer obligations"
+    },
+    {
+      "eid": "E31",
+      "src": "R19",
+      "dst": "A18",
+      "type": "applies-to",
+      "justification": "Discovery-and-cure presumption requires AG notification within 60 days"
+    },
+    {
+      "eid": "E32",
+      "src": "A18",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "60-day window expired without AG notification"
+    },
+    {
+      "eid": "E33",
+      "src": "R18",
+      "dst": "A19",
+      "type": "applies-to",
+      "justification": "Developer presumption requires compliance with 6-1-1702"
+    },
+    {
+      "eid": "E34",
+      "src": "A19",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Corbel has not complied with developer obligations for LeaseLogic-AR"
+    },
+    {
+      "eid": "E35",
+      "src": "R8",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Risk management policy obligation applied to Aspen Ridge"
+    },
+    {
+      "eid": "E36",
+      "src": "A10",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No risk management policy exists"
+    },
+    {
+      "eid": "E37",
+      "src": "R9",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Impact assessment obligation applied to pre-existing deployment"
+    },
+    {
+      "eid": "E38",
+      "src": "A11",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No impact assessment exists"
+    },
+    {
+      "eid": "E39",
+      "src": "R11",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Consumer notice obligation applied to current inadequate notice"
+    },
+    {
+      "eid": "E40",
+      "src": "A12",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Current notice missing four of five required elements"
+    },
+    {
+      "eid": "E41",
+      "src": "R12",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Data correction obligation applied to absence of correction process"
+    },
+    {
+      "eid": "E42",
+      "src": "A13",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No data correction process exists"
+    },
+    {
+      "eid": "E43",
+      "src": "R13",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Appeal obligation applied to absence of appeal process"
+    },
+    {
+      "eid": "E44",
+      "src": "A14",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No appeal process exists"
+    },
+    {
+      "eid": "E45",
+      "src": "R14",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Website statement obligation applied to absence of statement"
+    },
+    {
+      "eid": "E46",
+      "src": "A15",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No website statement exists"
+    },
+    {
+      "eid": "E47",
+      "src": "R10",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "Annual review obligation applied to absence of systematic review"
+    },
+    {
+      "eid": "E48",
+      "src": "A16",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No annual review conducted before ad hoc February 2026 finding"
+    },
+    {
+      "eid": "E49",
+      "src": "R8",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Non-compliance triggers obligation to implement risk management policy"
+    },
+    {
+      "eid": "E50",
+      "src": "R11",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Non-compliance triggers obligation to redesign consumer notice"
+    },
+    {
+      "eid": "E51",
+      "src": "R12",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Non-compliance triggers obligation to establish data correction process"
+    },
+    {
+      "eid": "E52",
+      "src": "R13",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Non-compliance triggers obligation to establish appeal process"
+    },
+    {
+      "eid": "E53",
+      "src": "R14",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Non-compliance triggers obligation to publish deployer website statement"
+    },
+    {
+      "eid": "E54",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Developer status triggers obligation to publish developer website statement"
+    },
+    {
+      "eid": "E55",
+      "src": "R6",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Non-compliance triggers Corbel obligation to provide LeaseLogic-AR documentation"
+    },
+    {
+      "eid": "E56",
+      "src": "R7",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Non-compliance triggers Corbel obligation to update public listing"
+    },
+    {
+      "eid": "E57",
+      "src": "R9",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Pre-existing deployment triggers 90-day impact assessment deadline"
+    },
+    {
+      "eid": "E58",
+      "src": "R15",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Discovered algorithmic discrimination triggers AG and consumer notification"
+    },
+    {
+      "eid": "E59",
+      "src": "R10",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Ongoing obligation for annual discrimination review"
+    },
+    {
+      "eid": "E60",
+      "src": "R9",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Ongoing obligation for annual impact assessment updates"
+    },
+    {
+      "eid": "E61",
+      "src": "R15",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Must validate cure status before effective date to determine notification obligations"
+    },
+    {
+      "eid": "E62",
+      "src": "R6",
+      "dst": "O15",
+      "type": "triggers",
+      "justification": "Aspen Ridge needs Corbel documentation to fulfill its own deployer obligations"
+    }
+  ]
+}

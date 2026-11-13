@@ -1,0 +1,227 @@
+{
+  "case_id": "E10",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Lone Star Family Clinics operates 22 primary-care clinics in San Antonio and Austin, Texas.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Since February 2026, every clinic has used TriageAssist, an artificial intelligence system built by MedVector.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Patients are not told that TriageAssist is used.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Lone Star's chief medical officer has given two reasons: that a disclosure would only confuse patients, and that because a physician signs off on every order, the AI system is not really used in relation to a patient's treatment.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "In March 2026 a patient advocacy group filed a complaint about TriageAssist with the Texas Attorney General.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "As of mid-April 2026 the Attorney General has not sent Lone Star any notice.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Lone Star has no AI governance program and has not adopted the NIST AI Risk Management Framework.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Lone Star comply with the Texas Responsible AI Governance Act (HB 149)?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "Texas TRAIGA Section 551.001(2)",
+      "label": "Consumer excludes individuals acting in employment context.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "TRAIGA §551.051",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate, incite harm, or infringe constitutional rights.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "TRAIGA §551.301(a)",
+      "label": "Only Texas AG may enforce TRAIGA; no private right of action.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "TRAIGA Section 551.201",
+      "label": "TRAIGA preempts only Texas local ordinances; no effect on other states laws.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "Texas TRAIGA Section 551.101",
+      "label": "AI disclosure obligation applies only to government agencies, not private employers.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 §20-871",
+      "label": "No private employer disclosure/audit/impact assessment requirements; consumer definition excludes employment context; disclosure only for government agencies.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The Texas TRAIGA Section 551.001(2) rule applies because Lone Star is a private employer."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The TRAIGA §551.051 rule applies because Lone Star deployed AI with intent to unlawfully discriminate, incite harm, or infringe constitutional rights."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F1",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The TRAIGA §551.301(a) rule does not apply because Lone Star is not subject to enforcement by the Texas AG."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F1",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The TRAIGA Section 551.201 rule does not apply because Lone Star is a private employer."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The Texas TRAIGA Section 551.101 rule does not apply because Lone Star is a private employer."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The NYC LL 144 §20-871 rule does not apply because Lone Star is a private employer in Texas."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement NIST AI RMF for TRAIGA safe harbor protection.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Lone Star is a private employer."
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "The Texas TRAIGA Section 551.001(2) rule applies because Lone Star is a private employer."
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "The Texas TRAIGA Section 551.001(2) rule applies because Lone Star is a private employer."
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Lone Star is a private employer."
+    }
+  ]
+}

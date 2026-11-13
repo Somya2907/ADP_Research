@@ -1,0 +1,147 @@
+{
+  "case_id": "E2",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Metropolitan Health System operates 14 hospitals and clinics across all five boroughs of New York City.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Metropolitan uses PromoteAI, an internal algorithmic tool, to rank candidates for nursing supervisor promotions.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "The audit summary was posted on Metropolitan's public careers page under a clearly labeled \"Bias Audit Results\" section in April 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "The notice sent to internal candidates eligible for promotion references only that \"promotion decisions may be informed by data analytics tools,\" without naming PromoteAI or specifying the job qualifications and characteristics that the tool evaluates.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "No alternative evaluation process is offered to candidates who wish to opt out of automated assessment.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "The next promotion cycle using PromoteAI is scheduled for May 2026.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Metropolitan Health System comply with NYC Local Law 144 regarding transparency in AI decision-making?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144: Transparency in AI Decision-Making",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NIST SP 800-219",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "advisory",
+      "jurisdiction": "US",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO SB 24-205 § 13-1-101",
+      "label": "Colorado AI Act: Bias Mitigation and Transparency",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2023-08-10"
+    },
+    {
+      "rid": "R4",
+      "citation": "TX HB 149 § 2.051",
+      "label": "Texas Responsible AI Governance Act: Transparency and Accountability",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2023-09-01"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The notice sent to internal candidates does not provide sufficient information about the AI decision-making process, violating NYC Local Law 144 §20-871."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Provide clear and concise information about the AI decision-making process to internal candidates.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

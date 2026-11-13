@@ -1,0 +1,285 @@
+{
+  "case_id": "M1",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "FinSpark is a Colorado-chartered online lender headquartered in Denver",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "FinSpark deploys an AI-based credit underwriting model called LoanScore",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "LoanScore operates in two modes depending on loan size: fully automated for loans under $15,000 and human review for loans of $15,000 or above",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "An internal six-month audit found that human loan officers approve the AI's recommendation without modification in 94% of cases for loans of $15,000 or above",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "DataCredit Solutions, a Delaware-based AI developer, licensed LoanScore to FinSpark",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "DataCredit has not provided FinSpark with model card, dataset documentation, training data summaries, or impact assessment documentation",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "FinSpark has never conducted its own impact assessment of LoanScore",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "FinSpark does not notify loan applicants that an AI system is used in the underwriting decision",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "There is no mechanism for applicants to correct personal data processed by the AI or to appeal an adverse lending decision through a process that accounts for AI involvement",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether LoanScore is a high-risk artificial intelligence system under the statute",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether FinSpark is a developer, deployer, or both",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "What specific obligations apply to FinSpark in each role",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the 94% human agreement rate affects the substantial factor analysis",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether the developer's failure to provide documentation affects FinSpark's obligations",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "What FinSpark must do to achieve compliance by June 30, 2026",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Obligation to conduct annual deployment review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "Obligation to notify AG and consumers within 90 days if algorithmic discrimination is discovered",
+      "authority": "binding",
+      "jurisdiction": "colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "colorado",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "LoanScore operates in two modes depending on loan size, with a human review component for high-risk loans"
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "FinSpark has never conducted its own impact assessment of LoanScore"
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "94% human agreement rate"
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "DataCredit has not provided FinSpark with model card, dataset documentation, training data summaries, or impact assessment documentation"
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F7"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "FinSpark must conduct annual deployment review for algorithmic discrimination by June 30, 2027"
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct annual deployment review for algorithmic discrimination by June 30, 2027",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Establish process to notify AG and consumers within 90 days if algorithmic discrimination is discovered by June 30, 2026",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Provide documentation on limitations, training data, uses, and monitoring guidance by June 30, 2026",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Reassess human review protocols for $15K+ loans to ensure meaningful independent review by June 30, 2026",
+      "required_by": "R2",
+      "status": "recommended",
+      "jurisdiction": "colorado",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R3",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R4",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "R2",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

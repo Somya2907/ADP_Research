@@ -1,0 +1,217 @@
+{
+  "case_id": "M7",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "St. Brendan Regional Health is a hospital system in Denver, Colorado, with 1,900 full-time employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "St. Brendan has used NurseMatch, a system licensed from Altura Workforce, when hiring nurses since early 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "NurseMatch scores every applicant and produces a shortlist containing the top 20%.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "In the fourth quarter of 2025, 91% of nurses hired came from the top tenth of NurseMatch scores.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "No applicant outside the shortlist was hired.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "St. Brendan considers NurseMatch outside the law: \"It performs a preparatory task. People conduct the interviews and people decide.\"",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "St. Brendan has a risk management program modeled on the NIST AI Risk Management Framework 1.0, adopted in February 2025, with a governance committee.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "An impact assessment of NurseMatch was completed in February 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Altura retrained NurseMatch on new data and changed several scoring features in November 2025, releasing it as version 3.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "St. Brendan did not perform a new impact assessment after the November 2025 changes.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "No review of the deployment for discriminatory outcomes has been done since February 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "A statement about NurseMatch and how its risks are managed is posted on the careers section of the website.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F13",
+      "label": "Applicants first learn that an AI system was used from the rejection email, sent after the decision.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F14",
+      "label": "An applicant may email HR to correct résumé information.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F15",
+      "label": "There is no way to appeal a rejection.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is NurseMatch a high-risk artificial intelligence system?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144 definition of high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 2-101",
+      "label": "Colorado AI Act definition of high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "NIST AI Risk Management Framework 1.0",
+      "label": "NIST AI Risk Management Framework definition of high-risk AI system",
+      "authority": "advisory",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "NurseMatch is a high-risk AI system because it has a significant impact on employment decisions and is not transparent about its decision-making process."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct a new impact assessment of NurseMatch",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

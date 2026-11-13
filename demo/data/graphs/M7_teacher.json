@@ -1,0 +1,840 @@
+{
+  "case_id": "M7",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "St. Brendan is a hospital system in Denver, CO with 1,900 FTEs, doing business in Colorado",
+      "polarity": "present",
+      "support_quote": "St. Brendan Regional Health is a hospital system in Denver, Colorado, with 1,900 full-time employees"
+    },
+    {
+      "fid": "F2",
+      "label": "St. Brendan uses NurseMatch, licensed from Altura Workforce, to hire nurses since early 2025",
+      "polarity": "present",
+      "support_quote": "Since early 2025 St. Brendan has used 'NurseMatch', a system licensed from Altura Workforce, when hiring nurses"
+    },
+    {
+      "fid": "F3",
+      "label": "NurseMatch scores every applicant and produces a shortlist of the top 20%; recruiters interview only shortlisted applicants",
+      "polarity": "present",
+      "support_quote": "NurseMatch scores every applicant and produces a shortlist containing the top 20%. Recruiters interview only applicants on the shortlist"
+    },
+    {
+      "fid": "F4",
+      "label": "In Q4 2025, 91% of hires came from top 10% of scores; no applicant outside shortlist was hired",
+      "polarity": "present",
+      "support_quote": "91% of nurses hired came from the top tenth of NurseMatch scores, and no applicant outside the shortlist was hired"
+    },
+    {
+      "fid": "F5",
+      "label": "St. Brendan claims NurseMatch performs a preparatory task with humans deciding",
+      "polarity": "present",
+      "support_quote": "It performs a preparatory task. People conduct the interviews and people decide."
+    },
+    {
+      "fid": "F6",
+      "label": "Risk management program modeled on NIST AI RMF 1.0 adopted February 2025 with governance committee",
+      "polarity": "present",
+      "support_quote": "A risk management program modeled on the NIST AI Risk Management Framework 1.0, adopted in February 2025, with a governance committee"
+    },
+    {
+      "fid": "F7",
+      "label": "Impact assessment completed February 2025, not updated since",
+      "polarity": "present",
+      "support_quote": "An impact assessment of NurseMatch completed in February 2025. It has not been updated since."
+    },
+    {
+      "fid": "F8",
+      "label": "Altura retrained NurseMatch on new data in November 2025, changed scoring features, released as version 3",
+      "polarity": "present",
+      "support_quote": "In November 2025, Altura retrained NurseMatch on new data and changed several scoring features, releasing it as version 3"
+    },
+    {
+      "fid": "F9",
+      "label": "No new impact assessment performed after version 3 release",
+      "polarity": "present",
+      "support_quote": "St. Brendan did not perform a new impact assessment"
+    },
+    {
+      "fid": "F10",
+      "label": "No deployment review for discriminatory outcomes since February 2025",
+      "polarity": "present",
+      "support_quote": "No review of the deployment for discriminatory outcomes has been done since February 2025"
+    },
+    {
+      "fid": "F11",
+      "label": "Website statement about NurseMatch and risk management posted on careers section",
+      "polarity": "present",
+      "support_quote": "A statement about NurseMatch and how its risks are managed is posted on the careers section of the website"
+    },
+    {
+      "fid": "F12",
+      "label": "Applicants first learn of AI use from rejection email sent after the decision",
+      "polarity": "present",
+      "support_quote": "Applicants first learn that an AI system was used from the rejection email, sent after the decision"
+    },
+    {
+      "fid": "F13",
+      "label": "Applicants may email HR to correct resume information",
+      "polarity": "present",
+      "support_quote": "An applicant may email HR to correct resume information"
+    },
+    {
+      "fid": "F14",
+      "label": "No mechanism exists for applicants to appeal a rejection",
+      "polarity": "present",
+      "support_quote": "There is no way to appeal a rejection"
+    },
+    {
+      "fid": "F15",
+      "label": "NurseMatch is used for employment hiring decisions (nurses)",
+      "polarity": "present",
+      "support_quote": "St. Brendan has used NurseMatch when hiring nurses"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether NurseMatch is a high-risk AI system under CO AIA section 6-1-1701(7)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the preparatory-task exclusion under section 6-1-1701(7)(d) applies to NurseMatch",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether NurseMatch is a substantial factor under section 6-1-1701(9) despite human interviews and decisions",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the February 2025 impact assessment is current given annual requirement and November 2025 retraining",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether post-decision applicant notice satisfies section 6-1-1703(2)(e) pre-decision requirement",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether absence of appeal mechanism violates section 6-1-1703(2)(g)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether annual deployment review requirement under section 6-1-1703(2)(c) is satisfied",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether small deployer exception under section 6-1-1703(6) applies to St. Brendan",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA section 6-1-1701(7)",
+      "label": "Definition of high-risk AI system: AI system that makes or is substantial factor in making a consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA section 6-1-1701(3)(b)",
+      "label": "Employment or employment opportunity is a consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA section 6-1-1701(9)",
+      "label": "Substantial factor definition: materially contributed; human review based primarily on AI output does not negate",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA section 6-1-1701(7)(d)",
+      "label": "Exclusion for systems performing a preparatory task to an assessment relevant to consequential decisions",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA section 6-1-1703(2)(b)(I)-(III)",
+      "label": "Impact assessment required: pre-deployment or 90 days post-effective date; annually; within 90 days of substantial modification",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA section 6-1-1703(2)(c)",
+      "label": "Annual deployment review to ensure system is not causing algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA section 6-1-1703(2)(e)(I)-(V)",
+      "label": "Pre-decision consumer notice with five required elements before consequential decision is made",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA section 6-1-1703(2)(f)",
+      "label": "Right to correct incorrect personal data processed by high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA section 6-1-1703(2)(g)",
+      "label": "Meaningful opportunity to appeal a consequential decision in which high-risk AI was substantial factor",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA section 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 FTEs AND does not use own data to train; both conditions required",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA section 6-1-1703(2)(a)(I)-(III)",
+      "label": "Risk management program consistent with NIST AI RMF 1.0 or substantially equivalent framework",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA section 6-1-1703(3)",
+      "label": "Rebuttable presumption of reasonable care if deployer complied with section 6-1-1703",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA section 6-1-1703(2)(d)",
+      "label": "Website statement summarizing high-risk AI systems deployed and risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA section 6-1-1703(1)",
+      "label": "Deployer duty of reasonable care to protect consumers from algorithmic discrimination risks",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA section 6-1-1704",
+      "label": "90-day notification to AG and affected consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F15"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "NurseMatch is a machine-based system processing applicant inputs and producing scores and shortlists (outputs) used in employment hiring (consequential decision under R2). It makes or is a substantial factor in making consequential decisions, meeting the high-risk AI system definition."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The preparatory-task exclusion does not apply. NurseMatch eliminates 80% of candidates from all further consideration. Zero applicants outside the shortlist were hired. The system does not merely prepare information for human assessment; it makes a dispositive gatekeeping determination that controls the entire candidate pool. This goes far beyond a preparatory task."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "NurseMatch materially contributes to hiring decisions: it defines the entire interview pool, no excluded applicant was hired, and 91% of hires came from the top decile. Human review operates only within NurseMatch-defined pool, meaning it is based primarily on AI output. Under section 6-1-1701(9), such human review does not negate substantial factor status."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Impact assessment from February 2025 is non-compliant on two grounds: (1) Annual update was due by February 2026 under subsection (II) but not performed; (2) November 2025 retraining with new data and changed scoring features is an intentional and substantial modification requiring new assessment within 90 days under subsection (III), which was not performed. The 90-day grace period for pre-existing deployments under subsection (I) does not cure these independent violations."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(e)(I) requires notice 'before the decision is made.' St. Brendan provides notice only in the rejection email, after the consequential decision. Post-decision notice directly violates the pre-decision timing requirement regardless of content."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(g) requires a meaningful opportunity to appeal a consequential decision. St. Brendan provides no appeal mechanism whatsoever. The data correction process under section 6-1-1703(2)(f) is a separate obligation and does not satisfy the appeal requirement."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(c) requires at least annual review of deployment to ensure no algorithmic discrimination. No review has been conducted since February 2025. As of June 30, 2026, this will be over 16 months without review, violating the annual requirement."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Small deployer exception requires fewer than 50 FTEs (condition a). St. Brendan has 1,900 FTEs, failing the first condition. Both conditions must be met; exception is inapplicable."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F8",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "partial",
+      "reasoning": "St. Brendan adopted a NIST AI RMF 1.0-based program with governance committee, facially satisfying section 6-1-1703(2)(a)(III). However, the program failed to trigger reassessment after the November 2025 substantial modification and has not conducted ongoing monitoring, suggesting operational deficiency in identifying and mitigating algorithmic discrimination risks per subsection (I)."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "St. Brendan posts a statement about NurseMatch and risk management on the careers section of its website, facially satisfying section 6-1-1703(2)(d)."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F7",
+        "F9",
+        "F10",
+        "F12",
+        "F14"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Rebuttable presumption of reasonable care under section 6-1-1703(3) requires compliance with section 6-1-1703. Multiple violations (impact assessment, notice, appeal, annual review) preclude the presumption."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A9"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A10"
+      ]
+    },
+    {
+      "cid": "C9",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Complete updated impact assessment for NurseMatch v3 addressing all elements of section 6-1-1701(8)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O2",
+      "label": "Redesign applicant notification to provide all five elements of section 6-1-1703(2)(e) before the consequential decision is made",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Establish meaningful appeal mechanism for applicants affected by NurseMatch decisions per section 6-1-1703(2)(g)",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Conduct annual deployment review of NurseMatch for algorithmic discrimination per section 6-1-1703(2)(c)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Operationalize risk management program to ensure reassessment triggers upon substantial modifications and ongoing monitoring",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Review and expand data correction process to cover all personal data processed by NurseMatch per section 6-1-1703(2)(f)",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Request from Altura Workforce all developer documentation required under section 6-1-1702(2) including limitations, training data, and monitoring guidance",
+      "required_by": "R11",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "If algorithmic discrimination is discovered, notify AG and affected consumers within 90 days per section 6-1-1704",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Use of NurseMatch raises question of high-risk classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Shortlisting function raises high-risk and substantial factor questions"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "St. Brendan claims preparatory task exclusion applies"
+    },
+    {
+      "eid": "E4",
+      "src": "F4",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Hiring outcomes data relevant to substantial factor analysis"
+    },
+    {
+      "eid": "E5",
+      "src": "F7",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Stale impact assessment raises currency question"
+    },
+    {
+      "eid": "E6",
+      "src": "F8",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "November 2025 retraining triggers substantial modification analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "F12",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Post-decision notice raises timing compliance question"
+    },
+    {
+      "eid": "E8",
+      "src": "F14",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Absence of appeal mechanism raises section 6-1-1703(2)(g) question"
+    },
+    {
+      "eid": "E9",
+      "src": "F10",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "No deployment review since February 2025 raises annual review question"
+    },
+    {
+      "eid": "E10",
+      "src": "F1",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "1,900 FTEs relevant to small deployer exception analysis"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to NurseMatch"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Employment as consequential decision applied to nurse hiring"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Preparatory task exclusion analyzed against NurseMatch function"
+    },
+    {
+      "eid": "E14",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to NurseMatch gatekeeping role"
+    },
+    {
+      "eid": "E15",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Impact assessment timing requirements applied to February 2025 assessment"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Annual review requirement applied to absence of review"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Pre-decision notice requirement applied to post-decision rejection email"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Appeal right requirement applied to absence of appeal mechanism"
+    },
+    {
+      "eid": "E19",
+      "src": "R10",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Small deployer exception applied to 1,900-FTE hospital system"
+    },
+    {
+      "eid": "E20",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Risk management program requirements applied to NIST-based program"
+    },
+    {
+      "eid": "E21",
+      "src": "R14",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Website disclosure requirement applied to careers page statement"
+    },
+    {
+      "eid": "E22",
+      "src": "R12",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Rebuttable presumption analyzed against multiple violations"
+    },
+    {
+      "eid": "E23",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "NurseMatch meets high-risk AI system definition"
+    },
+    {
+      "eid": "E24",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Preparatory task exclusion does not apply to NurseMatch"
+    },
+    {
+      "eid": "E25",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "NurseMatch is a substantial factor despite human involvement"
+    },
+    {
+      "eid": "E26",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Impact assessment is stale on two independent grounds"
+    },
+    {
+      "eid": "E27",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Post-decision notice violates pre-decision requirement"
+    },
+    {
+      "eid": "E28",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No appeal mechanism exists"
+    },
+    {
+      "eid": "E29",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No annual deployment review conducted"
+    },
+    {
+      "eid": "E30",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Small deployer exception inapplicable due to 1,900 FTEs"
+    },
+    {
+      "eid": "E31",
+      "src": "A9",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "Framework adopted but operational execution is deficient"
+    },
+    {
+      "eid": "E32",
+      "src": "A10",
+      "dst": "C8",
+      "type": "satisfies-element",
+      "justification": "Website disclosure facially compliant"
+    },
+    {
+      "eid": "E33",
+      "src": "A11",
+      "dst": "C9",
+      "type": "fails-element",
+      "justification": "Multiple violations preclude rebuttable presumption"
+    },
+    {
+      "eid": "E34",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Impact assessment must be updated for NurseMatch v3"
+    },
+    {
+      "eid": "E35",
+      "src": "R7",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Pre-decision notice process must be redesigned"
+    },
+    {
+      "eid": "E36",
+      "src": "R9",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Appeal mechanism must be established"
+    },
+    {
+      "eid": "E37",
+      "src": "R6",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Annual deployment review must be conducted"
+    },
+    {
+      "eid": "E38",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Risk management program must be operationalized"
+    },
+    {
+      "eid": "E39",
+      "src": "R8",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Data correction process must be reviewed and expanded"
+    },
+    {
+      "eid": "E40",
+      "src": "R11",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Developer documentation needed to support deployer compliance"
+    },
+    {
+      "eid": "E41",
+      "src": "R16",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "AG notification obligation if discrimination discovered"
+    },
+    {
+      "eid": "E42",
+      "src": "F15",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Nurse hiring is employment, a consequential decision category"
+    },
+    {
+      "eid": "E43",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Failure to update assessment after retraining raises compliance question"
+    }
+  ]
+}

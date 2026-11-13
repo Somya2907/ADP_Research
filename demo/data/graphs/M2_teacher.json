@@ -1,0 +1,929 @@
+{
+  "case_id": "M2",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "GreenRidge is a Boulder-based property management company doing business in Colorado",
+      "polarity": "present",
+      "support_quote": "GreenRidge Properties is a Boulder-based residential property management company"
+    },
+    {
+      "fid": "F2",
+      "label": "GreenRidge has 45 full-time employees (fewer than 50)",
+      "polarity": "present",
+      "support_quote": "with 45 full-time employees"
+    },
+    {
+      "fid": "F3",
+      "label": "TenantRank is an ML-based housing applicant screening tool generating risk scores 0-100",
+      "polarity": "present",
+      "support_quote": "TenantRank, a machine-learning-based housing applicant screening tool that scores prospective tenants"
+    },
+    {
+      "fid": "F4",
+      "label": "TenantRank was developed entirely in-house by GreenRidge's data science team",
+      "polarity": "present",
+      "support_quote": "developed entirely in-house by GreenRidge's two-person data science team"
+    },
+    {
+      "fid": "F5",
+      "label": "TenantRank was trained on five years of GreenRidge's own tenant data",
+      "polarity": "present",
+      "support_quote": "using five years of GreenRidge's own tenant payment history, lease violation records, and eviction data"
+    },
+    {
+      "fid": "F6",
+      "label": "TenantRank is used to screen prospective tenants for rental housing",
+      "polarity": "present",
+      "support_quote": "scores prospective tenants on predicted tenancy risk"
+    },
+    {
+      "fid": "F7",
+      "label": "VP email directs near-automatic denial for scores below 40",
+      "polarity": "present",
+      "support_quote": "If TenantRank scores an applicant below 40, we should almost never approve them"
+    },
+    {
+      "fid": "F8",
+      "label": "96% of applicants below 40 denied; 88% above 60 approved regardless of other factors",
+      "polarity": "present",
+      "support_quote": "96% of applicants with scores below 40 were denied, while 88% of applicants with scores above 60 were approved"
+    },
+    {
+      "fid": "F9",
+      "label": "Risk management program modeled on NIST AI RMF 1.0 implemented January 2026",
+      "polarity": "present",
+      "support_quote": "Implemented a risk management program in January 2026 modeled on the NIST AI Risk Management Framework 1.0"
+    },
+    {
+      "fid": "F10",
+      "label": "Initial impact assessment completed January 2026",
+      "polarity": "present",
+      "support_quote": "Completed an initial impact assessment in January 2026"
+    },
+    {
+      "fid": "F11",
+      "label": "Applicant disclosure says only 'data analytics tools' without mentioning AI",
+      "polarity": "present",
+      "support_quote": "GreenRidge Properties uses data analytics tools to assist in evaluating rental applications"
+    },
+    {
+      "fid": "F12",
+      "label": "Outside counsel advised small-deployer exception applies based on employee count alone",
+      "polarity": "present",
+      "support_quote": "the company qualifies for the small-deployer exception because it has fewer than 50 employees"
+    },
+    {
+      "fid": "F13",
+      "label": "TenantRank deployed in February 2026, before CO AIA effective date of June 30, 2026",
+      "polarity": "present",
+      "support_quote": "In February 2026, GreenRidge began using TenantRank"
+    },
+    {
+      "fid": "F14",
+      "label": "VP of Operations serves as AI risk officer",
+      "polarity": "present",
+      "support_quote": "an assigned AI risk officer (the VP of Operations)"
+    },
+    {
+      "fid": "F15",
+      "label": "No consumer data correction or appeal process mentioned",
+      "polarity": "absent",
+      "support_quote": null
+    },
+    {
+      "fid": "F16",
+      "label": "No public website statement about high-risk AI systems mentioned",
+      "polarity": "absent",
+      "support_quote": null
+    },
+    {
+      "fid": "F17",
+      "label": "No developer documentation on limitations, training data biases, or inappropriate uses mentioned",
+      "polarity": "absent",
+      "support_quote": null
+    },
+    {
+      "fid": "F18",
+      "label": "No bias testing or algorithmic discrimination analysis of TenantRank mentioned",
+      "polarity": "absent",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether TenantRank is a high-risk AI system under CO AIA Section 6-1-1701(7)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the small-deployer exception under Section 6-1-1703(6) applies to GreenRidge",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether GreenRidge is both developer and deployer under CO AIA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether current compliance measures satisfy CO AIA obligations",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "What additional obligations apply to GreenRidge by June 30, 2026",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1701(3)(f)",
+      "label": "Housing as a consequential decision domain",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1701(7)",
+      "label": "Definition of high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1701(9)",
+      "label": "Substantial factor definition - human review does not negate if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1701(6)",
+      "label": "Definition of developer",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1701(5)",
+      "label": "Definition of deployer",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA Section 6-1-1702",
+      "label": "Developer obligations including reasonable care, documentation, and public statement",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA Section 6-1-1703(2)",
+      "label": "Deployer obligations including risk management, impact assessment, notice, correction, and appeal",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA Section 6-1-1703(6)",
+      "label": "Small-deployer exception requires BOTH fewer than 50 employees AND not using own data to train",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA Section 6-1-1701(8)",
+      "label": "Impact assessment must include six enumerated elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Consumer notice must include five specific items before consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA Section 6-1-1703(2)(f)-(g)",
+      "label": "Consumer rights to data correction and meaningful appeal",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers upon discovery of algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement as deceptive trade practice, up to $20,000 per violation, AG exclusive authority",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA Section 6-1-1703(2)(b)(I)",
+      "label": "Pre-deployment systems have 90 days after effective date for impact assessment",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA Section 6-1-1703(2)(a)(III)",
+      "label": "Risk management program must be consistent with NIST AI RMF 1.0 or equivalent",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TenantRank is a machine-based system that processes inputs and produces outputs (risk scores 0-100) that are predictions influencing real environments. It satisfies the AI system definition."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TenantRank screens prospective tenants for rental housing. Housing is explicitly enumerated in Section 6-1-1701(3)(f) as a consequential decision domain."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "96% denial rate for sub-40 scores and 88% approval for above-60 scores, combined with VP directive to almost never approve low scorers, demonstrates TenantRank materially contributes to decisions. Human review is based primarily on AI output per Section 6-1-1701(9)."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TenantRank is an AI system that is a substantial factor in making consequential housing decisions. No exceptions in Section 6-1-1701(7)(a)-(d) apply - it does not perform narrow procedural tasks, improve prior human activity, merely detect patterns, or perform preparatory tasks. TenantRank is a high-risk AI system."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F2",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(6) requires BOTH (a) fewer than 50 employees AND (b) not using own data to train. GreenRidge satisfies (a) with 45 employees but fails (b) because it trained TenantRank on its own five years of tenant data. Both conditions must be met. The exception does not apply."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F4"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "GreenRidge does business in Colorado and developed TenantRank in-house for use as a high-risk AI system. It meets the developer definition under Section 6-1-1701(6)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "GreenRidge does business in Colorado and deploys TenantRank, a high-risk AI system, in its property management operations. It meets the deployer definition under Section 6-1-1701(5)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F9",
+        "F14",
+        "F7"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "GreenRidge aligned its risk management program with NIST AI RMF 1.0, satisfying the framework requirement of Section 6-1-1703(2)(a)(III). However, the VP of Operations who directed heavy reliance on TenantRank scores also serves as AI risk officer, creating a governance conflict. The program has not identified or addressed the de facto determinative weight given to scores, undermining substantive adequacy under Section 6-1-1703(2)(a)(I)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "An impact assessment was completed in January 2026 covering purpose, data inputs, discrimination risks, and mitigation. However, the facts do not confirm all six elements of Section 6-1-1701(8) are addressed, particularly known limitations analysis, output description, and oversight processes. Under Section 6-1-1703(2)(b)(I), pre-deployment systems have until September 28, 2026 to complete a compliant assessment."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The disclosure says only 'data analytics tools' without identifying it as a high-risk AI system, stating the purpose and nature of the consequential decision, providing contact information, giving a plain-language description, or directing consumers to a public statement. It fails all five required elements of Section 6-1-1703(2)(e)."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "No data correction process or meaningful appeal mechanism has been implemented for housing applicants. Section 6-1-1703(2)(f) and (g) require both. These are absent."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F17",
+        "F16",
+        "F18"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "As developer, GreenRidge has not created documentation on limitations, training data biases, intended/inappropriate uses, or monitoring guidance per Section 6-1-1702(2). No public statement summarizing high-risk AI systems developed has been published per Section 6-1-1702(3). No bias testing has been conducted per Section 6-1-1702(1) reasonable care obligation."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F16"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "GreenRidge has not published a website statement summarizing deployed high-risk AI systems and algorithmic discrimination risk management as required by Section 6-1-1703(2)(d)."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F8",
+        "F7"
+      ],
+      "issue_ref": "I5",
+      "result": "requires-fact",
+      "reasoning": "If TenantRank produces disparate outcomes on protected characteristics, each non-compliant application decision could constitute a separate violation at up to $20,000 per violation under Section 6-1-1706. With 1,200 rental units, exposure is significant. Actual discrimination outcomes require further factual investigation."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct bias testing of TenantRank across protected classes and implement reasonable care measures as developer",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Create developer documentation on limitations, training data biases, intended/inappropriate uses, and monitoring guidance",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Publish developer public statement on website summarizing TenantRank as high-risk AI system",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Enhance risk management program to address de facto determinative reliance on TenantRank scores and resolve governance conflict with VP of Operations dual role",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Complete or update impact assessment to include all six elements of Section 6-1-1701(8)",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement annual review process for TenantRank to assess algorithmic discrimination",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Publish deployer public website statement summarizing deployed high-risk AI systems and discrimination risk management",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Revise consumer notice to include all five elements: high-risk AI disclosure, purpose/nature of decision, contact info, plain-language description, and link to public statement",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Implement process for applicants to correct incorrect personal data processed by TenantRank",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Implement meaningful appeal process for consequential housing decisions involving TenantRank",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O11",
+      "label": "If algorithmic discrimination discovered, notify AG and affected consumers within 90 days",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O12",
+      "label": "Obtain corrected legal advice regarding inapplicability of small-deployer exception and full dual developer/deployer obligations",
+      "required_by": "R9",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "ML-based scoring tool raises question of high-risk AI classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Housing screening implicates consequential decision domain"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "VP directive shows TenantRank is substantial factor in decisions"
+    },
+    {
+      "eid": "E4",
+      "src": "F8",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Empirical data confirms near-determinative reliance on scores"
+    },
+    {
+      "eid": "E5",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AI system definition applied to TenantRank"
+    },
+    {
+      "eid": "E6",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Housing consequential decision rule applied to tenant screening"
+    },
+    {
+      "eid": "E7",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to TenantRank usage patterns"
+    },
+    {
+      "eid": "E8",
+      "src": "R3",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "High-risk AI definition applied to TenantRank"
+    },
+    {
+      "eid": "E9",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "TenantRank meets AI system definition"
+    },
+    {
+      "eid": "E10",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Housing screening is a consequential decision"
+    },
+    {
+      "eid": "E11",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "TenantRank is a substantial factor"
+    },
+    {
+      "eid": "E12",
+      "src": "A4",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "No exceptions apply; TenantRank is high-risk"
+    },
+    {
+      "eid": "E13",
+      "src": "F2",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Employee count raises small-deployer exception question"
+    },
+    {
+      "eid": "E14",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Use of own training data is critical to exception analysis"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Small-deployer exception applied to GreenRidge facts"
+    },
+    {
+      "eid": "E16",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Exception fails because GreenRidge uses own data to train TenantRank"
+    },
+    {
+      "eid": "E17",
+      "src": "F12",
+      "dst": "I2",
+      "type": "contradicts",
+      "justification": "Outside counsel advice incorrectly analyzed only employee count prong"
+    },
+    {
+      "eid": "E18",
+      "src": "F4",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "In-house development raises dual developer/deployer status question"
+    },
+    {
+      "eid": "E19",
+      "src": "R5",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Developer definition applied to GreenRidge"
+    },
+    {
+      "eid": "E20",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to GreenRidge"
+    },
+    {
+      "eid": "E21",
+      "src": "A6",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "GreenRidge meets developer definition"
+    },
+    {
+      "eid": "E22",
+      "src": "A7",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "GreenRidge meets deployer definition"
+    },
+    {
+      "eid": "E23",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Existing risk management program requires adequacy assessment"
+    },
+    {
+      "eid": "E24",
+      "src": "F11",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Vague disclosure requires compliance assessment"
+    },
+    {
+      "eid": "E25",
+      "src": "R16",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "NIST AI RMF alignment requirement applied to risk management program"
+    },
+    {
+      "eid": "E26",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Impact assessment requirements applied to existing assessment"
+    },
+    {
+      "eid": "E27",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Consumer notice requirements applied to current disclosure"
+    },
+    {
+      "eid": "E28",
+      "src": "R12",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Consumer rights requirements applied to absent processes"
+    },
+    {
+      "eid": "E29",
+      "src": "R7",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Developer obligations applied to GreenRidge as developer"
+    },
+    {
+      "eid": "E30",
+      "src": "R8",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Deployer public statement obligation applied"
+    },
+    {
+      "eid": "E31",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Risk management program substantively inadequate despite correct framework"
+    },
+    {
+      "eid": "E32",
+      "src": "A10",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Consumer notice fails all five required elements"
+    },
+    {
+      "eid": "E33",
+      "src": "A11",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No data correction or appeal processes exist"
+    },
+    {
+      "eid": "E34",
+      "src": "A12",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Developer obligations largely unaddressed"
+    },
+    {
+      "eid": "E35",
+      "src": "A13",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No deployer public website statement published"
+    },
+    {
+      "eid": "E36",
+      "src": "R14",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Enforcement provisions applied to assess exposure"
+    },
+    {
+      "eid": "E37",
+      "src": "A14",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Multiple compliance gaps create significant enforcement exposure"
+    },
+    {
+      "eid": "E38",
+      "src": "R7",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Developer reasonable care obligation requires bias testing"
+    },
+    {
+      "eid": "E39",
+      "src": "R7",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Developer documentation obligation"
+    },
+    {
+      "eid": "E40",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Developer public statement obligation"
+    },
+    {
+      "eid": "E41",
+      "src": "R16",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Risk management program enhancement needed"
+    },
+    {
+      "eid": "E42",
+      "src": "R15",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Impact assessment completion deadline for pre-deployment systems"
+    },
+    {
+      "eid": "E43",
+      "src": "R8",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Annual review obligation"
+    },
+    {
+      "eid": "E44",
+      "src": "R8",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Deployer public website statement obligation"
+    },
+    {
+      "eid": "E45",
+      "src": "R11",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Consumer notice must be revised to meet all five elements"
+    },
+    {
+      "eid": "E46",
+      "src": "R12",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Data correction right must be implemented"
+    },
+    {
+      "eid": "E47",
+      "src": "R12",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Appeal process must be implemented"
+    },
+    {
+      "eid": "E48",
+      "src": "R13",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Ongoing algorithmic discrimination notification obligation"
+    },
+    {
+      "eid": "E49",
+      "src": "R9",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Incorrect legal advice must be corrected"
+    },
+    {
+      "eid": "E50",
+      "src": "A9",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Impact assessment completeness uncertain against six statutory elements"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "case_id": "H5",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Aspen Ridge manages 2,600 rental units in Grand Junction and Montrose, Colorado.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Aspen Ridge uses LeaseLogic, a tenant-screening system sold by Corbel AI, to approve or deny rental applications.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "LeaseLogic-AR is a customized version of LeaseLogic, produced using Aspen Ridge's own tenant payment and eviction records.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Aspen Ridge's own analyst selected which data fields the customized model would use and set its approval thresholds.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Corbel gave Aspen Ridge full documentation for the standard LeaseLogic product.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Corbel has provided no documentation for LeaseLogic-AR.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Aspen Ridge's owner prefers the apartment association's reading that small landlords are exempt.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "An internal review found that LeaseLogic-AR denied applicants whose income came mainly from disability benefits at twice the rate of other applicants.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Aspen Ridge changed the model's thresholds and believes the gap has narrowed.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "Aspen Ridge notified no one of the change.",
+      "polarity": "disputed",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is LeaseLogic-AR a high-risk AI system and a substantial factor?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does the small-deployer exception apply?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Is Aspen Ridge a developer of LeaseLogic-AR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Is the February 2026 finding algorithmic discrimination?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Is the rebuttable presumption of reasonable care available?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 2-101",
+      "label": "Colorado AI Act",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "advisory",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "requires-fact",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "requires-fact",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "partial",
+      "reasoning": "..."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct an impact assessment for LeaseLogic-AR",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Document the development process for LeaseLogic-AR",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Train LeaseLogic-AR on a diverse dataset",
+      "required_by": "R2",
+      "status": "recommended",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Implement a process for monitoring and addressing algorithmic bias",
+      "required_by": "R2",
+      "status": "recommended",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "F3",
+      "dst": "I2",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "F4",
+      "dst": "I3",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "F10",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E10",
+      "src": "R2",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

@@ -1,0 +1,1280 @@
+{
+  "case_id": "H3",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Veridian (Denver, 140 employees) develops PathScore; First Meridian (Charlotte, 9000 employees) licenses it",
+      "polarity": "present",
+      "support_quote": "Veridian Talent Systems headquartered in Denver, 140 employees; First Meridian Bank headquartered in Charlotte, 9000 employees"
+    },
+    {
+      "fid": "F2",
+      "label": "PathScore is ML system scoring applicants 0-100; below 65 excluded with no human review",
+      "polarity": "present",
+      "support_quote": "applicants and employees scoring below 65 do not advance, and no person reviews those outcomes"
+    },
+    {
+      "fid": "F3",
+      "label": "First Meridian uses PathScore in NYC branches since 2024 for teller hiring and promotion to assistant branch manager",
+      "polarity": "present",
+      "support_quote": "In its New York City branches, since 2024, to screen external applicants for teller positions and current employees for promotion"
+    },
+    {
+      "fid": "F4",
+      "label": "First Meridian uses PathScore in Colorado branches (Denver, Boulder) since October 2025 for teller screening",
+      "polarity": "present",
+      "support_quote": "In its Colorado branches in Denver and Boulder, since October 2025, to screen external applicants for teller positions"
+    },
+    {
+      "fid": "F5",
+      "label": "July 2025 audit conducted by Veridian Assurance Group, sister company of Veridian under same parent",
+      "polarity": "present",
+      "support_quote": "audited in July 2025 by Veridian Assurance Group, a sister company of Veridian Talent Systems owned by the same parent"
+    },
+    {
+      "fid": "F6",
+      "label": "Audit used pooled historical data from nine customers; First Meridian provided none of its own data despite 1+ year of use",
+      "polarity": "present",
+      "support_quote": "audit used historical data pooled from nine Veridian customers. First Meridian did not provide any of its own data"
+    },
+    {
+      "fid": "F7",
+      "label": "PathScore 4.0 released Jan 2026, retrained on 2025 data with new features; no audit on v4.0; Bank uses v4.0 since Feb 2026",
+      "polarity": "present",
+      "support_quote": "January 2026 Veridian released PathScore 4.0, retrained on 2025 data with new scoring features. No audit has been performed on version 4.0"
+    },
+    {
+      "fid": "F8",
+      "label": "Audit summary on Veridian website; Bank careers page has link labeled 'Vendor information'; no distribution date on either page",
+      "polarity": "present",
+      "support_quote": "Neither page states the date First Meridian began using PathScore"
+    },
+    {
+      "fid": "F9",
+      "label": "NYC teller postings give 10 business days notice of PathScore use and qualifications assessed but no alternative selection process instructions",
+      "polarity": "present",
+      "support_quote": "They give no instructions for requesting an alternative selection process"
+    },
+    {
+      "fid": "F10",
+      "label": "NYC promotion candidates receive no notice of any kind about PathScore use",
+      "polarity": "present",
+      "support_quote": "Employees considered for promotion receive no notice of any kind"
+    },
+    {
+      "fid": "F11",
+      "label": "Bank uses enterprise model-risk policy based on federal banking guidance; no impact assessment completed; no public AI statement",
+      "polarity": "present",
+      "support_quote": "consistent with federal banking guidance on model risk management. It has completed no impact assessment"
+    },
+    {
+      "fid": "F12",
+      "label": "Colorado applicants not told AI screens them; no data correction or appeal process",
+      "polarity": "present",
+      "support_quote": "Colorado applicants are not told that an AI system screens them. There is no process to correct data or to appeal"
+    },
+    {
+      "fid": "F13",
+      "label": "Veridian provided only marketing brochure; refused training data summary and limitations as confidential; no public use case inventory",
+      "polarity": "present",
+      "support_quote": "declined to provide a summary of PathScore training data or its known limitations, calling them confidential"
+    },
+    {
+      "fid": "F14",
+      "label": "General counsel says vendor audit covers NYC and nothing to do for Colorado until June 30",
+      "polarity": "present",
+      "support_quote": "The vendor audit covers us in New York, and Colorado is not in force until June 30, so there is nothing to do now"
+    },
+    {
+      "fid": "F15",
+      "label": "Veridian says LL 144 is not its problem as vendor and Colorado duties fall on deployer",
+      "polarity": "present",
+      "support_quote": "We are a vendor, not an employer, so Local Law 144 is not our problem, and in Colorado the duties fall on whoever deploys"
+    },
+    {
+      "fid": "F16",
+      "label": "Analysis date is April 16, 2026; LL 144 in force since July 2023; CO AIA effective June 30, 2026; TRAIGA effective Jan 1, 2026",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is the July 2025 bias audit valid for First Meridian NYC use considering auditor independence, data, and retraining?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Are publication and notice practices sufficient under NYC LL 144 for applicants and promotion candidates?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "How are NYC LL 144 obligations allocated between First Meridian (employer) and Veridian (vendor)?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I4",
+      "label": "Does Colorado AIA apply to First Meridian Colorado use, on what timeline, and what must be in place?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "What does Veridian owe as a developer under Colorado AIA?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does banking model-risk policy satisfy Colorado NIST AI RMF requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Are the general counsel and vendor legal positions correct?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-870; DCWP Rules Section 5-300",
+      "label": "AEDT definition: ML process issuing simplified output used to substantially assist or replace discretionary employment decisions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-871(a),(d); DCWP Rules Section 5-301(a)",
+      "label": "Bias audit required within one year of use; new audit required after substantial modification including retraining",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-870 (independent auditor definition); DCWP Rules Section 5-300",
+      "label": "Independent auditor must have no financial interest in employer, employment agency, or AEDT developer/vendor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "DCWP Rules Section 5-302(a)",
+      "label": "Employer with historical data must provide it to auditor; may rely on others data only if own data provided or never used AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "DCWP Rules Section 5-301(c)",
+      "label": "Scoring AEDT audit must calculate median score, scoring rate per category, impact ratio per category for sex, race/ethnicity, intersectional",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "DCWP Rules Section 5-303(a),(b)",
+      "label": "Employer must publish audit date, results summary, and distribution date on employment section of website clearly and conspicuously",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 Section 20-871(b)(1); DCWP Rules Section 5-304(a),(b)",
+      "label": "Candidate notice 10 business days before use: AEDT use, qualifications assessed, alternative selection process instructions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "NYC LL 144 Section 20-871(b)(1); DCWP Rules Section 5-304(c)",
+      "label": "Promotion candidate notice required 10 business days before use via written policy, posting, or mail/email",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Penalties $500-$1500 per violation; each screening of single candidate may be separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "NYC LL 144 Section 20-874",
+      "label": "LL 144 applies based on candidate/employee location not employer HQ; covers hiring and promotion in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA SB 24-205 as amended by SB 25B-004",
+      "label": "Colorado AIA effective date June 30, 2026; not yet in force as of April 16, 2026",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA Section 6-1-1701(7),(3)(b),(5)",
+      "label": "High-risk AI system: makes or is substantial factor in consequential decision including employment; deployer defined as person doing business in state deploying such system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA Section 6-1-1701(9)",
+      "label": "Substantial factor: materially contributed to decision; human review insufficient if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA Section 6-1-1703(2)(a)(III)",
+      "label": "Risk management program must be consistent with NIST AI RMF (AI 100-1) or substantially equivalent framework like ISO/IEC 42001",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA Section 6-1-1703(2)(b)",
+      "label": "Impact assessment required before deployment or within 90 days of June 30 2026 for pre-existing systems; annually thereafter",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Deployer must notify consumer before consequential decision: AI use, purpose, contact info, plain-language description, public statement access",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA Section 6-1-1703(2)(f)-(g)",
+      "label": "Deployer must provide data correction opportunity and meaningful appeal opportunity for consequential decisions",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "CO AIA Section 6-1-1703(2)(d)",
+      "label": "Deployer must publish website statement summarizing deployed high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R19",
+      "citation": "CO AIA Section 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train; both conditions required",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R20",
+      "citation": "CO AIA Section 6-1-1702(2)(a)-(e)",
+      "label": "Developer must provide deployers documentation on limitations, training data, intended uses, monitoring guidance, and impact assessment support",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R21",
+      "citation": "CO AIA Section 6-1-1702(3)",
+      "label": "Developer must publish website statement summarizing high-risk AI systems developed and available in state",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R22",
+      "citation": "CO AIA Section 6-1-1702(1)",
+      "label": "Developer must use reasonable care to protect consumers from known or foreseeable algorithmic discrimination risks",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R23",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Violations are deceptive trade practices; AG exclusive enforcement; up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R24",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "Deployer or developer must notify AG and affected consumers within 90 days of discovering algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R25",
+      "citation": "TX TRAIGA Section 551.001(2)",
+      "label": "Consumer excludes individuals in employment context; TRAIGA consumer requirements do not apply to job applicants",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R26",
+      "citation": "TX TRAIGA Section 551.051(a)",
+      "label": "Prohibits AI deployment with intent to unlawfully discriminate; requires intentional discrimination not mere disparate impact",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R27",
+      "citation": "TX TRAIGA Section 551.201",
+      "label": "TRAIGA preempts local AI regulations within Texas only; no effect on other states laws",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "PathScore is ML-based, produces a score (simplified output), and is used as sole determinant with no human review. Under DCWP Rules 5-300(i), relying solely on simplified output with no other factors makes it an AEDT."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Veridian Assurance Group is a sister company under common parent with Veridian Talent Systems (the developer). Under Section 20-870 and DCWP Rules 5-300, an auditor with material indirect financial interest in the AEDT vendor is not independent. The audit is invalid on independence grounds."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "First Meridian used PathScore in NYC since 2024 (over a year before audit) but provided no historical data. Under DCWP Rules 5-302(a), an employer that has used the AEDT may rely on others data only if it provided its own data. First Meridian neither provided data nor qualifies as never having used the AEDT."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "PathScore 4.0 was retrained on 2025 data with new features in January 2026. Under Section 20-871(d)(2), retraining on new data is a substantial modification requiring a new bias audit. No audit exists for v4.0. First Meridian has used v4.0 since February 2026 without any valid audit."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The July 2025 audit fails on three independent grounds: non-independent auditor, missing employer historical data, and post-audit retraining. First Meridian has no valid bias audit for its current NYC use of PathScore 4.0."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Neither Veridian nor First Meridian website states the distribution date (when First Meridian began using PathScore). DCWP Rules 5-303(a)(2) requires publication of the distribution date. Additionally, a link labeled 'Vendor information' does not clearly identify itself as linking to bias audit results per 5-303(b)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "NYC teller postings identify PathScore and qualifications but omit instructions for requesting an alternative selection process. DCWP Rules 5-304(a) requires such instructions even if no alternative is available."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Promotion candidates receive no notice whatsoever. Section 20-871(b)(1) and DCWP Rules 5-304(c) require notice to employees considered for promotion at least 10 business days before AEDT use. Complete absence of notice is a clear violation."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F1",
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "LL 144 applies based on candidate/employee location. NYC-based applicants and employees are covered. First Meridian as employer bears primary compliance obligations. Veridian as vendor has no direct LL 144 obligations but its corporate structure caused the auditor independence failure."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F2",
+        "F4"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "PathScore makes employment decisions (consequential decisions per 6-1-1701(3)(b)) for Colorado applicants. Below-65 candidates are excluded with no human review, making PathScore the sole decision-maker. It is a high-risk AI system. First Meridian operates in Colorado and is a deployer."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R19",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "First Meridian has 9,000 employees, far exceeding the 50-employee threshold in 6-1-1703(6)(a). The small deployer exception is unavailable. All deployer obligations apply."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F4",
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "PathScore deployed in Colorado since October 2025 (before June 30, 2026). Impact assessment required within 90 days of June 30, 2026 (by Sept 28, 2026). None completed or in progress. While deadline has not passed, no preparation is underway."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Colorado applicants receive no notice of AI screening. Section 6-1-1703(2)(e) requires pre-decision notice with five specified elements. No notice procedures exist. Will be in violation on June 30, 2026."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "No data correction or appeal process exists for Colorado applicants. Sections 6-1-1703(2)(f) and (g) require both. Will be in violation on June 30, 2026."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "First Meridian has no public statement on its website about deployed high-risk AI systems or discrimination risk management. Section 6-1-1703(2)(d) requires this. Will be in violation on June 30, 2026."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R20",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Veridian refused to provide training data summary and known limitations, citing confidentiality. Section 6-1-1702(2) requires developers to make available documentation on limitations, training data, intended uses, monitoring guidance, and impact assessment support. Confidentiality is not a statutory defense. Will be in violation on June 30, 2026."
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R21",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Veridian website does not list high-risk AI systems it sells. Section 6-1-1702(3) requires a public statement summarizing high-risk AI systems developed and available in the state. Will be in violation on June 30, 2026."
+    },
+    {
+      "aid": "A18",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Federal banking model-risk guidance (e.g., SR 11-7) addresses statistical model validation, not AI-specific risks like algorithmic discrimination, fairness, and transparency. Section 6-1-1703(2)(a)(III) requires consistency with NIST AI 100-1 or substantially equivalent AI risk management framework like ISO/IEC 42001. Banking guidance is not an AI risk management framework and does not satisfy this requirement."
+    },
+    {
+      "aid": "A19",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F14",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "General counsel claim that vendor audit covers NYC is wrong: audit fails independence (sister company auditor), data (no employer data provided), and currency (post-retraining). Employer cannot delegate compliance to vendor."
+    },
+    {
+      "aid": "A20",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F14",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "General counsel claim nothing to do for Colorado is practically wrong. While CO AIA not yet in force, effective date is 75 days away. Building NIST-aligned risk management program, impact assessment, notice procedures, correction/appeal processes, and public statement requires significant lead time. Current inaction virtually guarantees non-compliance."
+    },
+    {
+      "aid": "A21",
+      "rule_ref": "R20",
+      "fact_refs": [
+        "F15",
+        "F13"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Veridian claim that Colorado duties fall only on deployer is legally incorrect. Section 6-1-1702 imposes independent developer obligations including documentation provision and public use case inventory. Veridian has separate statutory duties it cannot disclaim."
+    },
+    {
+      "aid": "A22",
+      "rule_ref": "R25",
+      "fact_refs": [
+        "F1",
+        "F16"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "TRAIGA consumer definition excludes employment contexts. TRAIGA imposes no bias audit, impact assessment, notice, or risk management requirements on private employers for hiring tools. Not applicable to these facts."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A18"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A16",
+        "A17"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A18"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A19",
+        "A20",
+        "A21"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A22"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Commission new independent bias audit of PathScore 4.0 by truly independent auditor with First Meridian historical data",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately; AEDT use without valid audit is ongoing violation"
+    },
+    {
+      "oid": "O2",
+      "label": "Suspend PathScore use in NYC or accept documented ongoing violation risk until valid audit completed",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately"
+    },
+    {
+      "oid": "O3",
+      "label": "Publish compliant bias audit results on employment section of First Meridian website with distribution date and clear audit link label",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before resuming AEDT use after new audit"
+    },
+    {
+      "oid": "O4",
+      "label": "Add alternative selection process request instructions to all NYC teller job postings",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement promotion candidate notice for NYC employees at least 10 business days before PathScore use",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately; no promotions screened via PathScore until notice given"
+    },
+    {
+      "oid": "O6",
+      "label": "Develop NIST AI 100-1 or ISO/IEC 42001 aligned risk management program replacing banking model-risk policy for AI compliance",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Complete impact assessment of PathScore for Colorado deployment including all elements of Section 6-1-1701(8)",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O8",
+      "label": "Formally demand all required developer documentation from Veridian under Section 6-1-1702(2)",
+      "required_by": "R20",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Immediately to enable compliance preparation"
+    },
+    {
+      "oid": "O9",
+      "label": "Implement pre-decision consumer notice procedures for all Colorado applicants with five required elements",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Create data correction mechanism for Colorado applicants whose data PathScore processes",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O11",
+      "label": "Create meaningful appeal process for Colorado applicants rejected based on PathScore scores",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O12",
+      "label": "Publish website statement summarizing PathScore deployment and algorithmic discrimination risk management",
+      "required_by": "R18",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O13",
+      "label": "Veridian must provide all required developer documentation to First Meridian and all deployers per Section 6-1-1702(2)",
+      "required_by": "R20",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O14",
+      "label": "Veridian must publish use case inventory on website summarizing PathScore and other high-risk AI systems",
+      "required_by": "R21",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O15",
+      "label": "Veridian must exercise reasonable care to evaluate PathScore 4.0 for algorithmic discrimination risks",
+      "required_by": "R22",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "PathScore as ML scoring tool triggers AEDT classification analysis"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Sister company auditor raises independence question"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Missing employer historical data raises data requirement question"
+    },
+    {
+      "eid": "E4",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Post-audit retraining raises audit currency question"
+    },
+    {
+      "eid": "E5",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to PathScore characteristics"
+    },
+    {
+      "eid": "E6",
+      "src": "R3",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Independence requirement applied to Veridian Assurance Group"
+    },
+    {
+      "eid": "E7",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Auditor independence failure invalidates audit"
+    },
+    {
+      "eid": "E8",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Historical data requirement applied to First Meridian failure to provide data"
+    },
+    {
+      "eid": "E9",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Data deficiency independently invalidates audit"
+    },
+    {
+      "eid": "E10",
+      "src": "R2",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Retraining audit requirement applied to PathScore 4.0"
+    },
+    {
+      "eid": "E11",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Post-retraining use without new audit independently invalidates compliance"
+    },
+    {
+      "eid": "E12",
+      "src": "F8",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Missing distribution date and unclear link trigger publication analysis"
+    },
+    {
+      "eid": "E13",
+      "src": "F9",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Missing alternative process instructions trigger notice analysis"
+    },
+    {
+      "eid": "E14",
+      "src": "F10",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Absent promotion notice triggers notice analysis"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Publication requirements applied to First Meridian website practices"
+    },
+    {
+      "eid": "E16",
+      "src": "A6",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Missing distribution date and unclear link label violate publication rules"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Candidate notice requirements applied to teller postings"
+    },
+    {
+      "eid": "E18",
+      "src": "A7",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Missing alternative process instructions violate notice rules"
+    },
+    {
+      "eid": "E19",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Promotion notice requirements applied to absent employee notice"
+    },
+    {
+      "eid": "E20",
+      "src": "A8",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Complete absence of promotion notice is clear violation"
+    },
+    {
+      "eid": "E21",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Geographic applicability rule confirms NYC jurisdiction over First Meridian"
+    },
+    {
+      "eid": "E22",
+      "src": "F4",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Colorado deployment triggers CO AIA applicability analysis"
+    },
+    {
+      "eid": "E23",
+      "src": "R12",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to PathScore Colorado use"
+    },
+    {
+      "eid": "E24",
+      "src": "R19",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Small deployer exception tested against First Meridian 9000 employees"
+    },
+    {
+      "eid": "E25",
+      "src": "A11",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "9000 employees exceeds 50-employee threshold; exception unavailable"
+    },
+    {
+      "eid": "E26",
+      "src": "R15",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Impact assessment requirement applied to pre-existing Colorado deployment"
+    },
+    {
+      "eid": "E27",
+      "src": "A12",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No impact assessment completed or in preparation"
+    },
+    {
+      "eid": "E28",
+      "src": "R16",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Consumer notice requirement applied to Colorado applicant screening"
+    },
+    {
+      "eid": "E29",
+      "src": "A13",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No notice procedures exist for Colorado applicants"
+    },
+    {
+      "eid": "E30",
+      "src": "R17",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Data correction and appeal requirements applied to Colorado deployment"
+    },
+    {
+      "eid": "E31",
+      "src": "A14",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No correction or appeal process exists"
+    },
+    {
+      "eid": "E32",
+      "src": "R18",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Public statement requirement applied to First Meridian website"
+    },
+    {
+      "eid": "E33",
+      "src": "A15",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No public AI statement on website"
+    },
+    {
+      "eid": "E34",
+      "src": "F13",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Veridian refusal to provide documentation triggers developer obligation analysis"
+    },
+    {
+      "eid": "E35",
+      "src": "R20",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "Developer documentation requirements applied to Veridian refusal"
+    },
+    {
+      "eid": "E36",
+      "src": "A16",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Veridian refusal to provide documentation violates developer duties"
+    },
+    {
+      "eid": "E37",
+      "src": "R21",
+      "dst": "A17",
+      "type": "applies-to",
+      "justification": "Developer public inventory requirement applied to Veridian website"
+    },
+    {
+      "eid": "E38",
+      "src": "A17",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No public use case inventory on Veridian website"
+    },
+    {
+      "eid": "E39",
+      "src": "R14",
+      "dst": "A18",
+      "type": "applies-to",
+      "justification": "NIST AI RMF requirement applied to banking model-risk policy"
+    },
+    {
+      "eid": "E40",
+      "src": "A18",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Banking model-risk guidance is not NIST AI 100-1 or equivalent AI framework"
+    },
+    {
+      "eid": "E41",
+      "src": "F14",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "General counsel position triggers legal correctness analysis"
+    },
+    {
+      "eid": "E42",
+      "src": "F15",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Veridian position triggers legal correctness analysis"
+    },
+    {
+      "eid": "E43",
+      "src": "A19",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "GC NYC position wrong on three independent grounds"
+    },
+    {
+      "eid": "E44",
+      "src": "A20",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "GC Colorado position practically wrong given 75-day preparation window"
+    },
+    {
+      "eid": "E45",
+      "src": "A21",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Veridian Colorado position legally wrong; developer has independent statutory duties"
+    },
+    {
+      "eid": "E46",
+      "src": "R25",
+      "dst": "A22",
+      "type": "applies-to",
+      "justification": "TRAIGA consumer definition excludes employment context"
+    },
+    {
+      "eid": "E47",
+      "src": "A22",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "TRAIGA not applicable to employment screening facts"
+    },
+    {
+      "eid": "E48",
+      "src": "R9",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Per-candidate violation penalties make immediate audit remediation urgent"
+    },
+    {
+      "eid": "E49",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Bias audit requirement mandates new audit for PathScore 4.0"
+    },
+    {
+      "eid": "E50",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Publication requirements mandate compliant website disclosure"
+    },
+    {
+      "eid": "E51",
+      "src": "R7",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Notice requirements mandate alternative process instructions"
+    },
+    {
+      "eid": "E52",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Promotion notice requirement mandates employee notification"
+    },
+    {
+      "eid": "E53",
+      "src": "R14",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "NIST AI RMF requirement mandates new risk management program"
+    },
+    {
+      "eid": "E54",
+      "src": "R15",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Impact assessment requirement mandates completion by Sept 28, 2026"
+    },
+    {
+      "eid": "E55",
+      "src": "R20",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Developer documentation requirement supports deployer demand for documentation"
+    },
+    {
+      "eid": "E56",
+      "src": "R16",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Consumer notice requirement mandates Colorado notice procedures"
+    },
+    {
+      "eid": "E57",
+      "src": "R17",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Data correction requirement mandates correction mechanism"
+    },
+    {
+      "eid": "E58",
+      "src": "R17",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Appeal requirement mandates appeal process"
+    },
+    {
+      "eid": "E59",
+      "src": "R18",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Public statement requirement mandates website disclosure"
+    },
+    {
+      "eid": "E60",
+      "src": "R20",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Developer documentation obligation on Veridian"
+    },
+    {
+      "eid": "E61",
+      "src": "R21",
+      "dst": "O14",
+      "type": "triggers",
+      "justification": "Developer public inventory obligation on Veridian"
+    },
+    {
+      "eid": "E62",
+      "src": "R22",
+      "dst": "O15",
+      "type": "triggers",
+      "justification": "Developer reasonable care obligation on Veridian"
+    },
+    {
+      "eid": "E63",
+      "src": "C1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Audit invalidity conclusion triggers new audit obligation"
+    },
+    {
+      "eid": "E64",
+      "src": "C1",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Audit invalidity conclusion triggers suspension consideration"
+    },
+    {
+      "eid": "E65",
+      "src": "C2",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Publication non-compliance triggers publication remediation"
+    },
+    {
+      "eid": "E66",
+      "src": "C2",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Notice non-compliance triggers notice remediation"
+    },
+    {
+      "eid": "E67",
+      "src": "C2",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Promotion notice non-compliance triggers promotion notice implementation"
+    },
+    {
+      "eid": "E68",
+      "src": "C3",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Colorado non-compliance triggers risk management program development"
+    },
+    {
+      "eid": "E69",
+      "src": "C4",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Veridian non-compliance triggers documentation provision obligation"
+    },
+    {
+      "eid": "E70",
+      "src": "C4",
+      "dst": "O14",
+      "type": "triggers",
+      "justification": "Veridian non-compliance triggers public inventory obligation"
+    }
+  ]
+}

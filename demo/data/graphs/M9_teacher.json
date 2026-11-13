@@ -1,0 +1,873 @@
+{
+  "case_id": "M9",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Bank employs 5,200 people in NYC; is an employer doing business in NYC",
+      "polarity": "present",
+      "support_quote": "Hudson Commonwealth Bank employs 5,200 people in New York City"
+    },
+    {
+      "fid": "F2",
+      "label": "Bank uses CareerGauge for screening analyst applicants and screening employees for promotion to branch manager",
+      "polarity": "present",
+      "support_quote": "uses CareerGauge for two purposes: screening external applicants for branch analyst positions, and screening current employees for promotion"
+    },
+    {
+      "fid": "F3",
+      "label": "CareerGauge produces a score; only top-scoring third advances",
+      "polarity": "present",
+      "support_quote": "CareerGauge produces a score and only the top-scoring third advance"
+    },
+    {
+      "fid": "F4",
+      "label": "Single bias audit covers both positions as one group",
+      "polarity": "present",
+      "support_quote": "A single bias audit covers both positions as one group"
+    },
+    {
+      "fid": "F5",
+      "label": "Bias audit completed May 12, 2025 by Baines Stratton LLP, independent of Bank and Trellis",
+      "polarity": "present",
+      "support_quote": "completed on May 12, 2025 by Baines Stratton LLP, an auditing firm with no financial or employment ties to the bank or to Trellis"
+    },
+    {
+      "fid": "F6",
+      "label": "Audit reports selection rates and impact ratios for sex, race/ethnicity, and intersectional categories",
+      "polarity": "present",
+      "support_quote": "The audit reports selection rates and impact ratios for sex, race/ethnicity, and intersectional categories"
+    },
+    {
+      "fid": "F7",
+      "label": "Trellis retrained CareerGauge in July 2025 on updated data with new scoring features; no new bias audit performed",
+      "polarity": "present",
+      "support_quote": "In July 2025, Trellis retrained CareerGauge on updated data and added new scoring features. No new bias audit was performed"
+    },
+    {
+      "fid": "F8",
+      "label": "Bank used CareerGauge for analyst hiring cycle in March 2026",
+      "polarity": "present",
+      "support_quote": "The bank used CareerGauge for an analyst hiring cycle in March 2026"
+    },
+    {
+      "fid": "F9",
+      "label": "Bank plans to use CareerGauge for promotion cycle in June 2026",
+      "polarity": "present",
+      "support_quote": "It plans to use it for a promotion cycle in June 2026"
+    },
+    {
+      "fid": "F10",
+      "label": "May 2025 audit summary and distribution date posted on Bank careers page",
+      "polarity": "present",
+      "support_quote": "A summary of the May 2025 audit and CareerGauge distribution date are posted in a clearly labeled section of the bank careers page"
+    },
+    {
+      "fid": "F11",
+      "label": "March 2026 candidate notice emailed March 2; screening began March 12; Bank claims 10 days notice",
+      "polarity": "present",
+      "support_quote": "emailed a notice to candidates on Monday, March 2, 2026, and screening began on Thursday, March 12, 2026"
+    },
+    {
+      "fid": "F12",
+      "label": "March 2026 notice names tool, lists qualifications assessed, explains alternative process request",
+      "polarity": "present",
+      "support_quote": "The notice names the tool, lists the qualifications it assesses, and explains how to request an alternative selection process"
+    },
+    {
+      "fid": "F13",
+      "label": "Promotion notice via written policy in January 2026; states CareerGauge will be used and how to request alternative; does NOT identify qualifications/characteristics assessed",
+      "polarity": "present",
+      "support_quote": "does not identify the job qualifications or characteristics the tool assesses"
+    },
+    {
+      "fid": "F14",
+      "label": "Bank operates in NYC; candidates and employees reside in NYC",
+      "polarity": "present",
+      "support_quote": "Hudson Commonwealth Bank employs 5,200 people in New York City"
+    },
+    {
+      "fid": "F15",
+      "label": "Colorado AIA effective June 30, 2026 - not yet in force as of April 2026",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F16",
+      "label": "No facts indicate Bank operates in Texas or screens Texas residents",
+      "polarity": "absent",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether one bias audit may cover both analyst hiring and branch manager promotion positions",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether July 2025 retraining invalidated the May 2025 bias audit",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether audit was current for March 2026 hiring and will be current for June 2026 promotion",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether timing of March 2026 candidate notice met 10-business-day requirement",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether content of March 2026 candidate notice was sufficient",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether content of employee promotion notice was sufficient given omission of qualifications assessed",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Bank penalty exposure under LL 144",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether Colorado AIA or Texas TRAIGA impose additional obligations",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-871(a)(1)",
+      "label": "AEDT may not be used unless bias audit conducted no more than one year prior to use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-871(c)",
+      "label": "Bias audit may be conducted for each individual position or for a group of positions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-871(d)(2)",
+      "label": "New bias audit required after substantial modification including retraining on new or updated data",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "DCWP Rules Section 5-301(a)",
+      "label": "Employer may not use AEDT if more than one year since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "DCWP Rules Section 5-301(c)",
+      "label": "Scoring AEDT audit must calculate median score, scoring rate, and impact ratio for sex, race/ethnicity, and intersectional categories",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "DCWP Rules Section 5-304(b)",
+      "label": "Candidate notice must be provided at least 10 business days before use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 Section 20-872(a)(1)(ii)",
+      "label": "Notice must identify job qualifications and characteristics the AEDT will assess",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "DCWP Rules Section 5-304(c)",
+      "label": "Employee promotion notice may be via written policy, job posting, or mail/email at least 10 business days before use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Penalties of $500-$1,500 per violation; each screening of a single candidate may be separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "DCWP Rules Section 5-303(a)",
+      "label": "Employer must publicly post bias audit date, summary of results with all required data elements, and distribution date before use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "DCWP Rules Section 5-304(a)",
+      "label": "Notice must include instructions for requesting alternative selection process or reasonable accommodation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R12",
+      "citation": "Colorado AIA Section 6-1-1703",
+      "label": "Deployer obligations: risk management program, impact assessments, consumer notices, appeal rights",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "Texas TRAIGA Section 551.051",
+      "label": "Prohibits intentional discrimination via AI; no audit or notice requirements for private employers",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R14",
+      "citation": "DCWP Rules Section 5-300 (AEDT definition)",
+      "label": "AEDT includes tool whose simplified output is relied on solely, weighted most heavily, or used to overrule other factors",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "CareerGauge produces a score (simplified output) and only the top-scoring third advances, meaning the score is relied on solely for selection. This meets DCWP Section 5-300(i) definition of AEDT. The tool is used for employment decisions (screening and promotion) in NYC."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Section 20-871(c) expressly permits a bias audit to be conducted for a group of positions. The Bank grouped analyst hiring and branch manager promotion in one audit. This is permissible under the statute."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F7",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Section 20-871(d)(2) requires a new bias audit after any substantial modification including retraining on new or updated data. Trellis retrained CareerGauge in July 2025 on updated data and added new scoring features. This is explicitly a substantial modification. No new audit was performed. The May 2025 audit was invalidated."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F5",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Although the May 2025 audit was less than one year old in March 2026 (satisfying the calendar test), the July 2025 retraining triggered a mandatory new audit under Section 20-871(d)(2). Without a post-retraining audit, the Bank used CareerGauge in March 2026 without a valid bias audit."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5",
+        "F7",
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "For the June 2026 promotion cycle, the May 2025 audit will also exceed the one-year recency limit (more than 12 months). Combined with the retraining invalidation, the audit fails on both grounds. The Bank cannot use CareerGauge for June 2026 promotions without a new audit."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Notice emailed Monday March 2; screening began Thursday March 12. Counting business days: March 3 (day 1), March 4 (day 2), March 5 (day 3), March 6 (day 4), March 9 (day 5), March 10 (day 6), March 11 (day 7). Only 7 business days elapsed before use on March 12. This falls short of the required 10 business days under DCWP Section 5-304(b)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "The March 2026 candidate notice names the tool, lists the qualifications it assesses, and explains how to request an alternative process. This satisfies Section 20-872(a)(1)(i)-(ii) and DCWP Section 5-304(a) content requirements."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Section 20-872(a)(1)(ii) requires the notice to identify the job qualifications and characteristics the AEDT will assess. The promotion policy does not identify these qualifications. This is a substantive content deficiency that renders the promotion notice non-compliant regardless of timing."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F13",
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "The written policy was distributed in January 2026, well more than 10 business days before the June 2026 promotion cycle. Timing is satisfied under DCWP Section 5-304(c)(1). However, the content deficiency identified in A8 independently renders the notice non-compliant."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F10",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The posted summary reflects the May 2025 audit of the pre-retraining model. After the July 2025 retraining, this summary no longer reflects the most recent required bias audit. Section 5-303(a) requires posting the results of the most recent bias audit before use. The published results are stale."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F8",
+        "F11"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Under Section 20-875, each use of a non-compliant AEDT to screen a single candidate is a separate violation at $500-$1,500. The March 2026 hiring cycle involved screening candidates without a valid bias audit (A4) and with insufficient notice timing (A6). Each candidate screened constitutes at least two separate violations. Exposure scales with candidate volume."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I8",
+      "result": "requires-fact",
+      "reasoning": "Colorado AIA does not take effect until June 30, 2026. No current legal obligation exists. Whether future obligations apply depends on whether the Bank does business in Colorado and deploys high-risk AI systems affecting Colorado consumers in consequential decisions. Facts are insufficient to determine Colorado nexus."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F16"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "No facts indicate the Bank operates in Texas or screens Texas residents. Even if it did, TRAIGA imposes no audit, notice, or impact assessment requirements on private employers. Only intentional discrimination is prohibited. No TRAIGA violation is indicated."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "partial",
+      "reasoning": "CareerGauge scores candidates, so DCWP Section 5-301(c) applies. The audit reports selection rates and impact ratios but the facts describe selection rates rather than scoring rates. Section 5-301(c) requires calculating median score, scoring rate, and impact ratio. The audit may not have used the correct methodology for a scoring AEDT. This is a potential additional deficiency."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4",
+        "A5",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A12"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A13"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Commission new bias audit of retrained CareerGauge model by independent auditor before any further use",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before any further use of CareerGauge"
+    },
+    {
+      "oid": "O2",
+      "label": "Cease all use of CareerGauge for screening and promotion until new bias audit is completed and published",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediate"
+    },
+    {
+      "oid": "O3",
+      "label": "Update careers page with new audit date, full summary of results, and distribution date of retrained AEDT",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before resuming use of CareerGauge"
+    },
+    {
+      "oid": "O4",
+      "label": "Ensure future candidate notices are provided at least 10 full business days before AEDT use; implement calendar controls",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Ongoing for all future hiring cycles"
+    },
+    {
+      "oid": "O5",
+      "label": "Revise employee promotion notice to identify specific job qualifications and characteristics CareerGauge assesses; redistribute at least 10 business days before June 2026 promotion cycle",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "At least 10 business days before June 2026 promotion cycle"
+    },
+    {
+      "oid": "O6",
+      "label": "Assess and prepare for penalty exposure of $500-$1,500 per candidate screened in March 2026 cycle, multiplied by number of violations per candidate",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "If Colorado nexus exists, begin Colorado AIA readiness: implement NIST AI RMF-aligned risk management program, prepare impact assessments, build consumer notice and appeal mechanisms",
+      "required_by": "R12",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Establish compliance tracking system to flag retraining events as audit triggers, track one-year audit expiration, calculate 10-business-day notice windows, and review notice content",
+      "required_by": "R1",
+      "status": "recommended",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Verify that new bias audit uses scoring-rate methodology per DCWP Section 5-301(c) since CareerGauge is a scoring AEDT",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before resuming use of CareerGauge"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Two-position use raises question of whether single audit is permissible"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Scoring mechanism establishes CareerGauge as AEDT subject to LL 144"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Retraining event raises question of audit invalidation"
+    },
+    {
+      "eid": "E4",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Retraining affects audit currency for both March and June cycles"
+    },
+    {
+      "eid": "E5",
+      "src": "F11",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Notice timing raises question of 10-business-day compliance"
+    },
+    {
+      "eid": "E6",
+      "src": "F13",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Omission of qualifications from promotion notice raises content sufficiency issue"
+    },
+    {
+      "eid": "E7",
+      "src": "R14",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to CareerGauge"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Multi-position audit rule applied to grouped audit"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Retraining trigger rule applied to July 2025 retraining"
+    },
+    {
+      "eid": "E10",
+      "src": "R1",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "One-year recency rule applied to March 2026 use"
+    },
+    {
+      "eid": "E11",
+      "src": "R4",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "One-year limit applied to June 2026 planned use"
+    },
+    {
+      "eid": "E12",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "10-business-day notice rule applied to March 2026 notice"
+    },
+    {
+      "eid": "E13",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Notice content rule applied to March 2026 candidate notice"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Notice content rule applied to promotion notice"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Employee notice timing rule applied to promotion policy"
+    },
+    {
+      "eid": "E16",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Published results rule applied to posted audit summary"
+    },
+    {
+      "eid": "E17",
+      "src": "R9",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Penalty provision applied to March 2026 violations"
+    },
+    {
+      "eid": "E18",
+      "src": "A2",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Grouped audit is expressly permitted by statute"
+    },
+    {
+      "eid": "E19",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Retraining invalidated audit; no new audit performed"
+    },
+    {
+      "eid": "E20",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "March 2026 use occurred without valid bias audit"
+    },
+    {
+      "eid": "E21",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "June 2026 use will also lack valid audit on both grounds"
+    },
+    {
+      "eid": "E22",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Only 7 business days provided instead of required 10"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "March 2026 candidate notice content meets statutory requirements"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Promotion notice omits required qualifications/characteristics"
+    },
+    {
+      "eid": "E25",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Published results are stale post-retraining"
+    },
+    {
+      "eid": "E26",
+      "src": "A11",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Per-candidate penalties accrue for each violation"
+    },
+    {
+      "eid": "E27",
+      "src": "A12",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "Colorado AIA not yet in force; conditional on nexus"
+    },
+    {
+      "eid": "E28",
+      "src": "A13",
+      "dst": "C8",
+      "type": "satisfies-element",
+      "justification": "No Texas nexus; TRAIGA imposes no relevant obligations"
+    },
+    {
+      "eid": "E29",
+      "src": "R3",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Retraining trigger requires new audit before further use"
+    },
+    {
+      "eid": "E30",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Cannot use AEDT without current audit"
+    },
+    {
+      "eid": "E31",
+      "src": "R10",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Must update published results with new audit data"
+    },
+    {
+      "eid": "E32",
+      "src": "R6",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Must ensure 10-business-day notice for future cycles"
+    },
+    {
+      "eid": "E33",
+      "src": "R7",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Must cure promotion notice content deficiency"
+    },
+    {
+      "eid": "E34",
+      "src": "R9",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Penalty exposure must be assessed and prepared for"
+    },
+    {
+      "eid": "E35",
+      "src": "R12",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Colorado AIA readiness if nexus exists"
+    },
+    {
+      "eid": "E36",
+      "src": "R1",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Ongoing compliance tracking prevents future violations"
+    },
+    {
+      "eid": "E37",
+      "src": "R5",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Scoring AEDT requires scoring-rate methodology in audit"
+    },
+    {
+      "eid": "E38",
+      "src": "F14",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC location establishes LL 144 jurisdiction"
+    },
+    {
+      "eid": "E39",
+      "src": "A14",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Audit may have used selection-rate rather than scoring-rate methodology"
+    },
+    {
+      "eid": "E40",
+      "src": "R5",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Scoring AEDT audit methodology rule applied to CareerGauge audit"
+    },
+    {
+      "eid": "E41",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "May 2025 audit date is baseline for retraining invalidation analysis"
+    },
+    {
+      "eid": "E42",
+      "src": "F12",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Notice content details raise sufficiency question"
+    },
+    {
+      "eid": "E43",
+      "src": "F8",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "March 2026 use with violations triggers penalty exposure analysis"
+    },
+    {
+      "eid": "E44",
+      "src": "F15",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Colorado AIA effective date raises readiness question"
+    },
+    {
+      "eid": "E45",
+      "src": "F16",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Absence of Texas nexus resolves TRAIGA applicability"
+    }
+  ]
+}

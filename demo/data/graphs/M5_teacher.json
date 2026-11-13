@@ -1,0 +1,897 @@
+{
+  "case_id": "M5",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Cimarron Peak Insurance is a homeowners insurer in Colorado Springs, CO, doing business in the state",
+      "polarity": "present",
+      "support_quote": "Cimarron Peak Insurance is a homeowners insurer in Colorado Springs, Colorado"
+    },
+    {
+      "fid": "F2",
+      "label": "Cimarron Peak has 420 full-time employees",
+      "polarity": "present",
+      "support_quote": "with 420 full-time employees"
+    },
+    {
+      "fid": "F3",
+      "label": "Three AI tools supplied by Graywolf Analytics: DocParse, PatternWatch, ClaimGuard",
+      "polarity": "present",
+      "support_quote": "It uses three AI tools supplied by Graywolf Analytics"
+    },
+    {
+      "fid": "F4",
+      "label": "DocParse reads claim forms and copies names, dates, amounts into claims system; makes no evaluation",
+      "polarity": "present",
+      "support_quote": "DocParse reads submitted claim forms and copies names, dates, and amounts into the claims system. It makes no evaluation of a claim."
+    },
+    {
+      "fid": "F5",
+      "label": "PatternWatch runs quarterly on closed claims, flags adjuster payout pattern deviations, no effect on individual claims",
+      "polarity": "present",
+      "support_quote": "PatternWatch runs once a quarter on claims that are already closed. It has no effect on any individual claim."
+    },
+    {
+      "fid": "F6",
+      "label": "ClaimGuard assigns fraud score 0-100; claims above 80 routed to special handling",
+      "polarity": "present",
+      "support_quote": "ClaimGuard assigns a fraud score from 0 to 100 to every open claim. Claims scoring above 80 are routed to special handling."
+    },
+    {
+      "fid": "F7",
+      "label": "81% of claims in special handling were denied in 2025",
+      "polarity": "present",
+      "support_quote": "81% of claims in special handling were denied"
+    },
+    {
+      "fid": "F8",
+      "label": "37% of denied policyholders were later non-renewed",
+      "polarity": "present",
+      "support_quote": "37% of those policyholders were later non-renewed"
+    },
+    {
+      "fid": "F9",
+      "label": "Adjusters override ClaimGuard routing in only 6% of cases",
+      "polarity": "present",
+      "support_quote": "Adjusters may override the routing, and did so in 6% of cases"
+    },
+    {
+      "fid": "F10",
+      "label": "Single AI governance policy covers all three tools, certified to ISO/IEC 27001",
+      "polarity": "present",
+      "support_quote": "One AI governance policy covers all three tools. It is certified to ISO/IEC 27001, an information-security standard."
+    },
+    {
+      "fid": "F11",
+      "label": "Impact assessment completed for DocParse only",
+      "polarity": "present",
+      "support_quote": "An impact assessment was completed for DocParse only"
+    },
+    {
+      "fid": "F12",
+      "label": "Website states only: We use technology to process claims efficiently",
+      "polarity": "present",
+      "support_quote": "The website states: We use technology to process claims efficiently."
+    },
+    {
+      "fid": "F13",
+      "label": "Denial and non-renewal letters do not mention any AI system",
+      "polarity": "present",
+      "support_quote": "Denial and non-renewal letters do not mention any AI system"
+    },
+    {
+      "fid": "F14",
+      "label": "General claims-appeal process exists; second adjuster reviews file without seeing ClaimGuard score",
+      "polarity": "present",
+      "support_quote": "A policyholder may use the general claims-appeal process, in which a second adjuster reviews the file. That adjuster is not shown the ClaimGuard score."
+    },
+    {
+      "fid": "F15",
+      "label": "No process for correcting data that ClaimGuard used",
+      "polarity": "present",
+      "support_quote": "There is no process for correcting data that ClaimGuard used"
+    },
+    {
+      "fid": "F16",
+      "label": "General counsel concluded none of the three tools is high-risk",
+      "polarity": "present",
+      "support_quote": "general counsel has concluded that none of the three tools is high-risk"
+    },
+    {
+      "fid": "F17",
+      "label": "Insurance is a consequential-decision domain under CO AIA",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is DocParse a high-risk AI system under CO AIA Section 6-1-1701(7)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is PatternWatch a high-risk AI system under CO AIA Section 6-1-1701(7)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Is ClaimGuard a high-risk AI system under CO AIA Section 6-1-1701(7)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Is ClaimGuard a substantial factor in consequential decisions despite 6% adjuster override rate?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does ISO/IEC 27001 certification satisfy the risk management program requirement under Section 6-1-1703(2)(a)(III)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Are impact assessment, consumer notice, data correction, and appeal measures sufficient under Section 6-1-1703(2)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "What obligations apply to Cimarron Peak and by what deadlines?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1701(3)(g)",
+      "label": "Insurance is a consequential-decision domain",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1701(7)",
+      "label": "Definition of high-risk AI system with exclusions (a)-(d)",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1701(9)",
+      "label": "Substantial factor definition; human review does not negate if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1703(2)(a)(III)",
+      "label": "Risk management program must be consistent with NIST AI 100-1 or equivalent AI framework like ISO/IEC 42001",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1703(2)(b)",
+      "label": "Impact assessment required for each high-risk AI system; 90-day grace for pre-existing deployments",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA Section 6-1-1703(2)(f)",
+      "label": "Consumer right to correct incorrect personal data used by high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA Section 6-1-1703(2)(g)",
+      "label": "Meaningful opportunity to appeal consequential decision involving high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA Section 6-1-1703(2)(d)",
+      "label": "Website disclosure summarizing high-risk AI systems and algorithmic discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA Section 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Annual review of high-risk AI system deployment for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA Section 6-1-1701(7)(a)",
+      "label": "Exclusion: system performs a narrow procedural task",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA Section 6-1-1701(7)(c)",
+      "label": "Exclusion: system detects decision-making patterns without replacing or influencing human assessment",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA Section 6-1-1701(7)(d)",
+      "label": "Exclusion: system performs a preparatory task to an assessment",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "Notification to AG and consumers within 90 days if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "CO AIA Section 6-1-1703(1)",
+      "label": "Deployer duty of reasonable care to protect consumers from algorithmic discrimination risks",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R19",
+      "citation": "CO AIA Section 6-1-1701(8)",
+      "label": "Impact assessment must include six specified elements (a)-(f)",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "DocParse copies data fields from claim forms without evaluating claims. It does not make or substantially factor into any consequential decision. It falls within the narrow procedural task exclusion at Section 6-1-1701(7)(a). DocParse is NOT a high-risk AI system."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "PatternWatch runs on closed claims, detects adjuster payout pattern deviations, and reports to managers. It has no effect on any individual claim. It falls within the exclusion at Section 6-1-1701(7)(c) for systems that detect decision-making patterns without replacing or influencing human assessment. PatternWatch is NOT a high-risk AI system."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F17"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "ClaimGuard assigns fraud scores to open insurance claims and routes high-scoring claims to special handling where 81% are denied and 37% are non-renewed. Insurance is a consequential-decision domain under Section 6-1-1701(3)(g). ClaimGuard makes or is a substantial factor in making consequential decisions. No exclusion applies: it is not a narrow procedural task (it performs evaluative scoring), does not merely detect patterns (it actively routes claims), and is not merely preparatory (its output effectively determines outcomes given the 81% denial rate and 6% override rate). ClaimGuard IS a high-risk AI system."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "ClaimGuard materially contributes to consequential decisions: 94% of its routing decisions stand (only 6% overridden), and 81% of routed claims are denied. Under Section 6-1-1701(9), human review does not negate the substantial-factor finding if based primarily on AI output. A 6% override rate demonstrates near-total reliance on ClaimGuard, meaning human review is based primarily on the AI output. ClaimGuard is a substantial factor."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "ISO/IEC 27001 is an information security standard, not an AI risk management framework. Section 6-1-1703(2)(a)(III) requires consistency with NIST AI 100-1 or a substantially equivalent AI framework such as ISO/IEC 42001. The statute and authoritative notes explicitly state ISO/IEC 27001 is NOT sufficient. The risk management program is non-compliant."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Impact assessment was completed only for DocParse (not high-risk). No impact assessment exists for ClaimGuard (which IS high-risk). Section 6-1-1703(2)(b) requires an impact assessment for each high-risk AI system. For pre-existing deployments, the assessment must be completed within 90 days of June 30, 2026 (by September 28, 2026). Currently non-compliant."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Denial and non-renewal letters do not mention any AI system. Section 6-1-1703(2)(e) requires pre-decision notice with five specific elements including that a high-risk AI system is being used, its purpose, contact info, plain-language description, and instructions for accessing the website statement. No such notice is provided. Non-compliant."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "There is no process for correcting data that ClaimGuard used. Section 6-1-1703(2)(f) requires the deployer to provide consumers an opportunity to correct incorrect personal data processed by the high-risk AI system. Non-compliant."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F14",
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "A general claims-appeal process exists where a second adjuster reviews without seeing the ClaimGuard score, which provides some independent review. However, consumers are not informed of AI involvement (notice failure), so they cannot meaningfully frame an appeal around the AI system. The appeal right is partially but not fully compliant with the meaningful opportunity to appeal requirement."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "The website states only that Cimarron Peak uses technology to process claims efficiently. This does not identify ClaimGuard as a high-risk AI system or describe how algorithmic discrimination risks are managed. Section 6-1-1703(2)(d) requires a clear, readily accessible statement summarizing deployed high-risk AI systems and discrimination risk management. Non-compliant."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Cimarron Peak has 420 employees, far exceeding the 50-employee threshold in Section 6-1-1703(6)(a). The small deployer exception requires BOTH fewer than 50 employees AND not using own data to train. The first condition alone disqualifies Cimarron Peak. No exception applies."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "General counsel argues ClaimGuard merely routes claims (preparatory task). However, the preparatory task exclusion at Section 6-1-1701(7)(d) does not apply when the system effectively determines outcomes. With 81% denial rate in special handling and only 6% override rate, ClaimGuard is not merely preparatory - it is the primary driver of the consequential decision."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "No evidence of annual review of ClaimGuard deployment for algorithmic discrimination. Section 6-1-1703(2)(c) requires at least annual review. Non-compliant."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A13"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement risk management program consistent with NIST AI 100-1 or ISO/IEC 42001 for ClaimGuard",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Complete impact assessment for ClaimGuard with all six elements of Section 6-1-1701(8)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O3",
+      "label": "Update website with clear statement identifying ClaimGuard as high-risk AI system and describing algorithmic discrimination risk management",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Implement pre-decision consumer notice with all five elements of Section 6-1-1703(2)(e)(I)-(V) for ClaimGuard-processed claims",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement data correction process allowing consumers to correct incorrect personal data used by ClaimGuard",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Enhance appeal process to inform consumers of ClaimGuard involvement and enable meaningful AI-specific appeal",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Conduct annual review of ClaimGuard deployment for algorithmic discrimination",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Request developer documentation from Graywolf Analytics per Section 6-1-1702(2)(a)-(e)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Establish process to notify AG and consumers within 90 days if algorithmic discrimination is discovered",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Consider proactive discovery and cure of violations with AG notification within 60 days for rebuttable presumption of reasonable care",
+      "required_by": "R13",
+      "status": "safe-harbor",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "DocParse functionality raises question of high-risk classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "PatternWatch functionality raises question of high-risk classification"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "ClaimGuard fraud scoring and routing raises question of high-risk classification"
+    },
+    {
+      "eid": "E4",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "6% override rate raises question of whether ClaimGuard is a substantial factor"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "ISO/IEC 27001 certification raises question of risk management compliance"
+    },
+    {
+      "eid": "E6",
+      "src": "R14",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Narrow procedural task exclusion applied to DocParse"
+    },
+    {
+      "eid": "E7",
+      "src": "R15",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Pattern detection exclusion applied to PatternWatch"
+    },
+    {
+      "eid": "E8",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to ClaimGuard"
+    },
+    {
+      "eid": "E9",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to ClaimGuard override rate"
+    },
+    {
+      "eid": "E10",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Risk management framework requirement applied to ISO 27001 certification"
+    },
+    {
+      "eid": "E11",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Impact assessment requirement applied to ClaimGuard"
+    },
+    {
+      "eid": "E12",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Consumer notice requirement applied to denial/non-renewal letters"
+    },
+    {
+      "eid": "E13",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Data correction requirement applied to absence of correction process"
+    },
+    {
+      "eid": "E14",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Appeal requirement applied to existing claims-appeal process"
+    },
+    {
+      "eid": "E15",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Website disclosure requirement applied to current website statement"
+    },
+    {
+      "eid": "E16",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Small deployer exception applied to 420-employee company"
+    },
+    {
+      "eid": "E17",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "DocParse excluded from high-risk classification; compliant"
+    },
+    {
+      "eid": "E18",
+      "src": "A2",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "PatternWatch excluded from high-risk classification; compliant"
+    },
+    {
+      "eid": "E19",
+      "src": "A3",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "ClaimGuard is high-risk; multiple deployer obligations not met"
+    },
+    {
+      "eid": "E20",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "ClaimGuard is substantial factor despite override; obligations triggered"
+    },
+    {
+      "eid": "E21",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "ISO 27001 does not satisfy AI risk management requirement"
+    },
+    {
+      "eid": "E22",
+      "src": "A6",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No impact assessment for ClaimGuard"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No consumer notice provided"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No data correction process"
+    },
+    {
+      "eid": "E25",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Appeal process only partially compliant"
+    },
+    {
+      "eid": "E26",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Website disclosure insufficient"
+    },
+    {
+      "eid": "E27",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Non-compliant risk management program triggers obligation to implement NIST AI 100-1 or equivalent"
+    },
+    {
+      "eid": "E28",
+      "src": "R6",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Missing impact assessment triggers obligation with 90-day grace period"
+    },
+    {
+      "eid": "E29",
+      "src": "R10",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Insufficient website disclosure triggers obligation to update"
+    },
+    {
+      "eid": "E30",
+      "src": "R7",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Missing consumer notice triggers obligation to implement pre-decision notice"
+    },
+    {
+      "eid": "E31",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Missing data correction process triggers obligation to implement"
+    },
+    {
+      "eid": "E32",
+      "src": "R9",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Partially compliant appeal process triggers obligation to enhance"
+    },
+    {
+      "eid": "E33",
+      "src": "R12",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Annual review requirement triggers ongoing obligation"
+    },
+    {
+      "eid": "E34",
+      "src": "F7",
+      "dst": "I3",
+      "type": "supports",
+      "justification": "81% denial rate in special handling supports finding that ClaimGuard drives consequential decisions"
+    },
+    {
+      "eid": "E35",
+      "src": "F8",
+      "dst": "I3",
+      "type": "supports",
+      "justification": "37% non-renewal rate supports finding of cascading consequential decisions"
+    },
+    {
+      "eid": "E36",
+      "src": "F17",
+      "dst": "I3",
+      "type": "supports",
+      "justification": "Insurance as consequential-decision domain supports high-risk classification"
+    },
+    {
+      "eid": "E37",
+      "src": "R16",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Preparatory task exclusion analyzed and rejected for ClaimGuard"
+    },
+    {
+      "eid": "E38",
+      "src": "A12",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Preparatory task exclusion does not apply to ClaimGuard"
+    },
+    {
+      "eid": "E39",
+      "src": "A11",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Small deployer exception inapplicable; all obligations apply"
+    },
+    {
+      "eid": "E40",
+      "src": "A13",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No annual review conducted for ClaimGuard"
+    },
+    {
+      "eid": "E41",
+      "src": "F1",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Colorado domicile establishes jurisdiction under CO AIA"
+    },
+    {
+      "eid": "E42",
+      "src": "F2",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "420 employees disqualifies small deployer exception"
+    },
+    {
+      "eid": "E43",
+      "src": "R13",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Enforcement provisions create safe-harbor opportunity through proactive cure"
+    },
+    {
+      "eid": "E44",
+      "src": "R17",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Algorithmic discrimination notification obligation triggered by deployment of high-risk system"
+    },
+    {
+      "eid": "E45",
+      "src": "F16",
+      "dst": "I3",
+      "type": "contradicts",
+      "justification": "General counsel conclusion that no tool is high-risk contradicts statutory analysis of ClaimGuard"
+    }
+  ]
+}

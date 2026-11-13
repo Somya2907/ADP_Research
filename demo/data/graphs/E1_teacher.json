@@ -1,0 +1,980 @@
+{
+  "case_id": "E1",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "HireFlow Inc. is an Austin, TX-based developer of ResumeRank, an ML-based resume screening tool",
+      "polarity": "present",
+      "support_quote": "HireFlow Inc., a Series B talent-acquisition software company based in Austin, Texas, sells 'ResumeRank'"
+    },
+    {
+      "fid": "F2",
+      "label": "ResumeRank uses NLP and gradient-boosted model to score candidates 1-100; above 70 forwarded, below 70 auto-rejected",
+      "polarity": "present",
+      "support_quote": "Candidates scoring above 70 are forwarded to hiring managers; those below 70 are automatically rejected"
+    },
+    {
+      "fid": "F3",
+      "label": "Greenleaf Foods is a national grocery chain HQ in Chicago with 12,000 employees, the deployer of ResumeRank",
+      "polarity": "present",
+      "support_quote": "Greenleaf Foods, a national grocery chain with its headquarters in Chicago and 12,000 employees nationwide"
+    },
+    {
+      "fid": "F4",
+      "label": "Greenleaf uses ResumeRank to screen applicants for six retail locations in Brooklyn and Manhattan, NYC",
+      "polarity": "present",
+      "support_quote": "using it to screen applicants for its six retail locations in Brooklyn and Manhattan"
+    },
+    {
+      "fid": "F5",
+      "label": "Greenleaf relies on ResumeRank as the sole initial screen for all hourly retail positions at NYC locations",
+      "polarity": "present",
+      "support_quote": "Greenleaf's HR department relies on ResumeRank as the sole initial screen for all hourly retail positions"
+    },
+    {
+      "fid": "F6",
+      "label": "Last bias audit was conducted in November 2023 by TalentMetrics LLC",
+      "polarity": "present",
+      "support_quote": "ResumeRank was last independently audited for bias by TalentMetrics LLC... in November 2023"
+    },
+    {
+      "fid": "F7",
+      "label": "TalentMetrics LLC is HireFlow's contracted vendor partner for ongoing model monitoring",
+      "polarity": "present",
+      "support_quote": "a consulting firm that is also HireFlow's contracted vendor partner for ongoing model monitoring"
+    },
+    {
+      "fid": "F8",
+      "label": "HireFlow substantially retrained ResumeRank in June 2024 with updated training data; no new bias audit commissioned",
+      "polarity": "present",
+      "support_quote": "HireFlow substantially retrained the ResumeRank model in June 2024 using updated training data, but did not commission a new bias audit"
+    },
+    {
+      "fid": "F9",
+      "label": "Greenleaf has not posted any bias audit summary on its website",
+      "polarity": "present",
+      "support_quote": "Greenleaf has not posted any bias audit summary on its website"
+    },
+    {
+      "fid": "F10",
+      "label": "No mention of AEDT use in NYC job postings; no notice provided to candidates before or during application",
+      "polarity": "present",
+      "support_quote": "Greenleaf's NYC job postings... include no mention of AEDT use. No notice of any kind regarding automated screening is provided"
+    },
+    {
+      "fid": "F11",
+      "label": "Brooklyn cashier applicant rejected in Jan 2026 without interview; filed DCWP complaint alleging undisclosed automated tool use",
+      "polarity": "present",
+      "support_quote": "A candidate who applied for a cashier position at the Brooklyn location in January 2026 was rejected without interview"
+    },
+    {
+      "fid": "F12",
+      "label": "Analysis date is April 16, 2026; LL 144 in force since July 5, 2023; TRAIGA since Jan 1, 2026; CO AIA effective June 30, 2026",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F13",
+      "label": "Greenleaf is a national grocery chain; Colorado operations plausible but not confirmed in facts",
+      "polarity": "unknown",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does ResumeRank qualify as an AEDT under NYC LL 144?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is the November 2023 bias audit valid as of January 2026 given the June 2024 retrain and passage of time?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did TalentMetrics LLC qualify as an independent auditor given its financial relationship with HireFlow?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Has Greenleaf violated LL 144 published results requirements?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Has Greenleaf violated LL 144 candidate notice requirements?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "What penalty exposure does Greenleaf face under LL 144?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Does HireFlow or Greenleaf have obligations or exposure under Texas TRAIGA?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I8",
+      "label": "What obligations will Greenleaf and HireFlow face under Colorado AIA effective June 30, 2026?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-870; DCWP Rules §5-300",
+      "label": "AEDT definition: computational process from ML/AI issuing simplified output used to substantially assist or replace discretionary employment decision-making",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 §20-871(a)(1); DCWP Rules §5-301(a)",
+      "label": "Bias audit required no more than one year prior to AEDT use; cannot use AEDT if more than one year since most recent audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 §20-871(d)(2)",
+      "label": "New bias audit required after substantial modification including retraining on new or updated data",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 §20-870; DCWP Rules §5-300 (Independent Auditor definition)",
+      "label": "Independent auditor must not have financial interest in employer, employment agency, or AEDT vendor/developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 §20-871(a)(2), §20-873; DCWP Rules §5-303",
+      "label": "Published results: bias audit date, summary of results with data source, unknown categories, applicant counts, rates, impact ratios, and distribution date must be on employer website before AEDT use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 §20-872; DCWP Rules §5-304(a)-(c)",
+      "label": "Candidate notice at least 10 business days before AEDT use: inform of AEDT use, qualifications assessed, alternative selection process instructions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "DCWP Rules §5-304(d)",
+      "label": "Data retention/disclosure: employer must post AEDT data retention policy, data types, sources, and request instructions on website",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "NYC LL 144 §20-875",
+      "label": "Penalties: $500-$1,500 per violation; each use of non-compliant AEDT to screen a single candidate may be a separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Geographic scope: applies based on candidate/employee location, not employer HQ; covers NYC positions and NYC-resident candidates",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "TX TRAIGA §551.051",
+      "label": "Prohibited conduct: no person may develop or deploy AI with intent to unlawfully discriminate; requires intentional discrimination, not disparate impact",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R11",
+      "citation": "TX TRAIGA §551.001(2), §551.101",
+      "label": "No private employer disclosure/audit/impact assessment requirements; consumer definition excludes employment context; disclosure only for government agencies",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R12",
+      "citation": "TX TRAIGA §551.301(d)",
+      "label": "Safe harbor for substantial compliance with NIST AI RMF or recognized AI governance standards",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R13",
+      "citation": "TX TRAIGA §551.201",
+      "label": "TRAIGA preempts local TX ordinances on AI but does not preempt other states laws",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA §6-1-1702",
+      "label": "Developer obligations: reasonable care, documentation to deployers on limitations/training data/uses/monitoring, public use case inventory",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA §6-1-1703(2)(a)-(g)",
+      "label": "Deployer obligations: NIST AI RMF-aligned risk management program, impact assessments, annual reviews, website statement, consumer notice, data correction, appeal rights",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA §6-1-1701(7), §6-1-1701(3)(b)",
+      "label": "High-risk AI system: AI that makes or is substantial factor in consequential decisions including employment",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA §6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train; both conditions required",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "CO AIA §6-1-1704",
+      "label": "Algorithmic discrimination notice: deployer/developer must notify AG and affected consumers within 90 days of discovery",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "ResumeRank is a computational process derived from ML (gradient-boosted model, NLP) issuing simplified output (score 1-100). Greenleaf relies solely on the score with no other factors considered (auto-reject below 70), satisfying DCWP Rules 5-300(i). Used for employment decisions at NYC locations. ResumeRank is an AEDT."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6",
+        "F12"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The November 2023 audit is over two years old as of January 2026. Section 20-871(a)(1) requires audit no more than one year prior to use. The audit expired by November 2024 at the latest. Greenleaf has used ResumeRank without a temporally valid audit since at least November 2024."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "HireFlow substantially retrained ResumeRank in June 2024 on updated training data. Section 20-871(d)(2) requires a new bias audit after substantial modification including retraining. No new audit was commissioned. The pre-retrain audit does not satisfy the requirement for the retrained model."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "TalentMetrics LLC is HireFlow's contracted vendor partner for ongoing model monitoring, constituting a direct financial relationship with the AEDT developer. Under 20-870 and DCWP Rules 5-300, an auditor with a financial interest in the vendor that developed the AEDT is not independent. The November 2023 audit was defective from inception."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Section 20-871(a)(2) and DCWP Rules 5-303 require publication of bias audit date, summary of results, and distribution date on employer website before AEDT use. Greenleaf has posted nothing. Complete violation."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Section 20-872 and DCWP Rules 5-304 require notice to NYC-resident candidates at least 10 business days before AEDT use. Greenleaf provides no notice of any kind in job postings, on its website, or via email/mail. The January 2026 Brooklyn applicant received no notice. Complete violation."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "DCWP Rules 5-304(d) requires posting of AEDT data retention policy, data types, sources, and request instructions on employer website. Greenleaf has posted no such information. Violated."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F11"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Each use of non-compliant AEDT to screen a single candidate is a separate violation at $500-$1,500. Greenleaf has screened candidates for six NYC locations since March 2025 (13+ months). Multiple independent violation types (no valid audit, no published results, no notice, no data disclosure) compound exposure. Aggregate penalties could be very substantial."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F4",
+        "F11"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "LL 144 applies based on candidate location. Candidates apply for positions at Brooklyn and Manhattan locations in NYC. Greenleaf's Chicago HQ and HireFlow's Austin location are irrelevant. LL 144 applies."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "TRAIGA prohibits only intentional discrimination. No facts suggest HireFlow or Greenleaf developed or deployed ResumeRank with intent to unlawfully discriminate. No TRAIGA violation identified."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F1",
+        "F3"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "TRAIGA imposes no affirmative audit, notice, impact assessment, or disclosure obligations on private employers or developers for employment AI tools. Consumer definition excludes employment context. No obligations triggered."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "TRAIGA preempts only local TX ordinances. It does not preempt NYC LL 144 or CO AIA. No preemptive effect on other jurisdictions."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F2",
+        "F5",
+        "F13"
+      ],
+      "issue_ref": "I8",
+      "result": "requires-fact",
+      "reasoning": "ResumeRank makes consequential employment decisions (auto-reject below 70), qualifying as high-risk AI under CO AIA 6-1-1701(7). However, applicability depends on whether Greenleaf operates in Colorado, which is plausible for a national chain but unconfirmed. If confirmed, both developer and deployer obligations apply."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Greenleaf has 12,000 employees, far exceeding the 50-employee threshold in 6-1-1703(6)(a). The small deployer exception does not apply. All deployer obligations under 6-1-1703(2) would be required if CO AIA applies."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F3",
+        "F9",
+        "F10",
+        "F13"
+      ],
+      "issue_ref": "I8",
+      "result": "requires-fact",
+      "reasoning": "If Greenleaf operates in CO, it currently lacks: NIST AI RMF-aligned risk management program, impact assessments, website statement, consumer notice mechanisms, data correction processes, and appeal mechanisms. All would be required by June 30, 2026 (or within 90 days for impact assessments of pre-existing deployments). Significant readiness gap exists."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A13",
+        "A14",
+        "A15"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Commission new valid bias audit by truly independent auditor for post-June 2024 retrained model before any further AEDT use in NYC",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before any further use of AEDT"
+    },
+    {
+      "oid": "O2",
+      "label": "Publish bias audit date, summary of results (data source, unknown categories, applicant counts, selection/scoring rates, impact ratios), and distribution date on employment section of website",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before any further use of AEDT"
+    },
+    {
+      "oid": "O3",
+      "label": "Provide candidate notice at least 10 business days before AEDT use: inform of AEDT use, qualifications assessed, alternative selection process instructions",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "At least 10 business days before future AEDT use"
+    },
+    {
+      "oid": "O4",
+      "label": "Post AEDT data retention policy, data types collected, data sources, and written request instructions on employment section of website",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before any further use of AEDT"
+    },
+    {
+      "oid": "O5",
+      "label": "Respond to pending DCWP complaint; engage LL 144 counsel; preserve all records of ResumeRank use",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure future bias auditors have no financial interest in HireFlow, Greenleaf, or ResumeRank vendor; TalentMetrics LLC is disqualified",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Maintain prohibition on intentional discrimination in AI development and deployment under TRAIGA",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "TX",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Consider implementing NIST AI RMF for TRAIGA safe harbor protection",
+      "required_by": "R12",
+      "status": "safe-harbor",
+      "jurisdiction": "TX",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "HireFlow: prepare developer documentation (limitations, training data, intended/inappropriate uses, monitoring guidance) for deployers under CO AIA",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "HireFlow: publish public use case inventory of high-risk AI systems available in Colorado",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O11",
+      "label": "Greenleaf: implement risk management program consistent with NIST AI 100-1 or ISO/IEC 42001 (not NIST 800-53 or ISO 27001)",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O12",
+      "label": "Greenleaf: complete impact assessment for ResumeRank within 90 days of CO AIA effective date for pre-existing deployments",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O13",
+      "label": "Greenleaf: implement consumer notice before consequential decisions, data correction opportunities, and meaningful appeal mechanisms under CO AIA",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O14",
+      "label": "Greenleaf: publish website statement summarizing deployed high-risk AI systems and algorithmic discrimination risk management under CO AIA",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "ML-based scoring tool raises question of AEDT classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Sole reliance on score satisfies DCWP substantially assist/replace threshold"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC location establishes geographic jurisdiction"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "November 2023 audit date raises temporal validity question"
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "June 2024 retrain raises substantial modification invalidity"
+    },
+    {
+      "eid": "E6",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Vendor partner relationship raises auditor independence question"
+    },
+    {
+      "eid": "E7",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "No published results on website triggers publication violation"
+    },
+    {
+      "eid": "E8",
+      "src": "F10",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "No candidate notice triggers notice violation"
+    },
+    {
+      "eid": "E9",
+      "src": "F11",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "DCWP complaint triggers penalty exposure analysis"
+    },
+    {
+      "eid": "E10",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to ResumeRank characteristics"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "One-year audit requirement applied to November 2023 audit date"
+    },
+    {
+      "eid": "E12",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Substantial modification rule applied to June 2024 retrain"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Independent auditor definition applied to TalentMetrics vendor relationship"
+    },
+    {
+      "eid": "E14",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Published results requirement applied to absent website disclosures"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Candidate notice requirement applied to absent notices"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Data retention disclosure requirement applied to absent website information"
+    },
+    {
+      "eid": "E17",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Per-candidate penalty provision applied to multi-location screening"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Geographic scope rule confirms NYC jurisdiction based on candidate location"
+    },
+    {
+      "eid": "E19",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "TRAIGA intentional discrimination prohibition applied to facts"
+    },
+    {
+      "eid": "E20",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "TRAIGA no-employer-obligation provision applied to HireFlow and Greenleaf"
+    },
+    {
+      "eid": "E21",
+      "src": "R13",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "TRAIGA preemption scope applied to multi-jurisdiction analysis"
+    },
+    {
+      "eid": "E22",
+      "src": "A1",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "AEDT classification confirmed, triggering all LL 144 obligations"
+    },
+    {
+      "eid": "E23",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Expired audit establishes non-compliance with bias audit requirement"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Post-retrain audit absence establishes independent non-compliance ground"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Non-independent auditor means no valid audit has ever existed for ResumeRank"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Complete absence of published results violates 20-871(a)(2)"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Complete absence of candidate notice violates 20-872"
+    },
+    {
+      "eid": "E28",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Absence of data retention disclosure violates DCWP Rules 5-304(d)"
+    },
+    {
+      "eid": "E29",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Per-candidate penalty exposure is substantial across six locations over 13+ months"
+    },
+    {
+      "eid": "E30",
+      "src": "A9",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Geographic jurisdiction confirmed for NYC candidate locations"
+    },
+    {
+      "eid": "E31",
+      "src": "A10",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "No intentional discrimination found; TRAIGA prohibition not violated"
+    },
+    {
+      "eid": "E32",
+      "src": "A11",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "No affirmative obligations triggered under TRAIGA for private employers"
+    },
+    {
+      "eid": "E33",
+      "src": "A12",
+      "dst": "C2",
+      "type": "supports",
+      "justification": "TRAIGA preemption does not affect other jurisdictions"
+    },
+    {
+      "eid": "E34",
+      "src": "A13",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "CO AIA applicability conditional on confirmed Colorado operations"
+    },
+    {
+      "eid": "E35",
+      "src": "A14",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Small deployer exception inapplicable; full obligations would apply"
+    },
+    {
+      "eid": "E36",
+      "src": "A15",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Significant readiness gaps identified across all CO AIA deployer obligations"
+    },
+    {
+      "eid": "E37",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Invalid audit requires new compliant audit before further AEDT use"
+    },
+    {
+      "eid": "E38",
+      "src": "R4",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Non-independent auditor requires engagement of qualified independent auditor"
+    },
+    {
+      "eid": "E39",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Absent published results require immediate website publication"
+    },
+    {
+      "eid": "E40",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Absent candidate notice requires implementation of notice procedures"
+    },
+    {
+      "eid": "E41",
+      "src": "R7",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Absent data disclosure requires website posting of retention policy and data info"
+    },
+    {
+      "eid": "E42",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "DCWP complaint requires legal response and record preservation"
+    },
+    {
+      "eid": "E43",
+      "src": "R10",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "TRAIGA prohibition requires ongoing compliance with non-discrimination mandate"
+    },
+    {
+      "eid": "E44",
+      "src": "R12",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "NIST AI RMF safe harbor available and advisable for TRAIGA protection"
+    },
+    {
+      "eid": "E45",
+      "src": "R14",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "CO AIA developer documentation obligations require preparation by June 30, 2026"
+    },
+    {
+      "eid": "E46",
+      "src": "R14",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "CO AIA public use case inventory obligation requires preparation by June 30, 2026"
+    },
+    {
+      "eid": "E47",
+      "src": "R15",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "CO AIA risk management program obligation requires NIST AI RMF alignment by June 30, 2026"
+    },
+    {
+      "eid": "E48",
+      "src": "R15",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "CO AIA impact assessment for pre-existing deployment due within 90 days of effective date"
+    },
+    {
+      "eid": "E49",
+      "src": "R15",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "CO AIA consumer notice, data correction, and appeal obligations effective June 30, 2026"
+    },
+    {
+      "eid": "E50",
+      "src": "R15",
+      "dst": "O14",
+      "type": "triggers",
+      "justification": "CO AIA website statement obligation effective June 30, 2026"
+    },
+    {
+      "eid": "E51",
+      "src": "C1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "NYC non-compliance determination drives mandatory remediation obligations"
+    },
+    {
+      "eid": "E52",
+      "src": "C1",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "NYC non-compliance determination drives mandatory publication obligation"
+    },
+    {
+      "eid": "E53",
+      "src": "C1",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "NYC non-compliance determination drives mandatory notice obligation"
+    },
+    {
+      "eid": "E54",
+      "src": "C3",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Conditional CO determination drives readiness obligations if CO operations confirmed"
+    },
+    {
+      "eid": "E55",
+      "src": "F13",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Unknown CO operations status raises CO AIA applicability question"
+    }
+  ]
+}

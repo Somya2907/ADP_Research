@@ -1,0 +1,368 @@
+{
+  "case_id": "H4",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Sagebrush Health Plan is a health insurer headquartered in Dallas, Texas, with 2,300 employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Sagebrush insures individuals in Texas and in Colorado.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Sagebrush has used AuthStream, a system licensed from Calyx Decision Systems, to process prior-authorization requests for medical services in both states since 2024.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "AuthStream approves 62% of requests automatically and marks the remaining 38% recommend deny and sends them to a nurse reviewer.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Internal data for 2025 show that nurse reviewers spend an average of 90 seconds on each flagged request and agree with the recommendation in 94% of cases.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Colorado has issued no final rule on the question of whether AuthStream is covered under the Colorado AI Act.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Sagebrush's Colorado measures include a risk management program aligned with the NIST AI Risk Management Framework, in place since 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Sagebrush has not notified the Colorado Attorney General or any member about the language disparity.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "The City of San Antonio has an ordinance requiring insurers operating in the city to file annual algorithmic transparency reports.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "Sagebrush has not filed one.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "Texas has an internal red-team testing finding that AuthStream's denial recommendations were 1.4 times more frequent for members whose preferred language is Spanish.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Sagebrush retrained the model in March 2026 and believes the gap is closed.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is AuthStream a high-risk AI system under Colorado law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does a 90-second nurse review prevent AuthStream from being a substantial factor?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "What are Sagebrush's Colorado obligations and timeline?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does the same disparity violate Texas law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Is the same disparity available for safe harbor under Texas law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Can the San Antonio ordinance be enforced?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Do any Texas disclosure duties apply to Sagebrush?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "Texas TRAIGA Section 551.001(2)",
+      "label": "Consumer excludes individuals acting in employment context",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "Texas TRAIGA Section 551.301(d)",
+      "label": "Safe-harbor protection for NIST AI RMF",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "Texas TRAIGA Section 551.301(a)",
+      "label": "Only Texas AG may enforce TRAIGA; no private right of action",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Disclosure duty for insurers operating in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "AuthStream is a high-risk AI system under Colorado law."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F1",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "A 90-second nurse review does not prevent AuthStream from being a substantial factor."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F1",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Sagebrush has obligations and a timeline under Colorado law."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F1",
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The same disparity violates Texas law."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The same disparity is not available for safe harbor under Texas law."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F11"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "The San Antonio ordinance can be enforced."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F1",
+        "F11"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "No Texas disclosure duties apply to Sagebrush."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct annual deployment review for algorithmic discrimination",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Provide documentation on limitations, training data, uses, and monitoring guidance",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Notify the Colorado AG and consumers if algorithmic discrimination discovered",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E10",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": null
+    }
+  ]
+}

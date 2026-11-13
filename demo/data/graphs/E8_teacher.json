@@ -1,0 +1,747 @@
+{
+  "case_id": "E8",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Castellan Capital is an asset manager with 650 employees in Midtown Manhattan, NYC",
+      "polarity": "present",
+      "support_quote": "Castellan Capital is an asset manager with 650 employees in Midtown Manhattan"
+    },
+    {
+      "fid": "F2",
+      "label": "Castellan uses AnalystRank, licensed from Orbis Talent Labs, to rank applicants by predicted job performance",
+      "polarity": "present",
+      "support_quote": "Castellan uses 'AnalystRank,' a tool licensed from Orbis Talent Labs that ranks applicants by predicted job performance"
+    },
+    {
+      "fid": "F3",
+      "label": "Only top 15% ranked candidates are interviewed; all others rejected without further review",
+      "polarity": "present",
+      "support_quote": "Castellan's recruiters interview only applicants ranked in the top 15%; everyone else is rejected without further review"
+    },
+    {
+      "fid": "F4",
+      "label": "Bias audit performed in December 2025 by Dr. Elena Voss of Voss Quantitative Consulting",
+      "polarity": "present",
+      "support_quote": "Castellan relies on a bias audit of AnalystRank performed in December 2025 by Dr. Elena Voss"
+    },
+    {
+      "fid": "F5",
+      "label": "In 2024, Orbis Talent Labs retained Dr. Voss to design the scoring features AnalystRank still uses",
+      "polarity": "present",
+      "support_quote": "In 2024, Orbis Talent Labs retained Dr. Voss to design the scoring features that AnalystRank still uses"
+    },
+    {
+      "fid": "F6",
+      "label": "Dr. Voss holds stock options in Orbis Talent Labs",
+      "polarity": "present",
+      "support_quote": "Dr. Voss continues to hold stock options in Orbis Talent Labs"
+    },
+    {
+      "fid": "F7",
+      "label": "Audit reports selection rates only for men and women; no race/ethnicity or intersectional categories",
+      "polarity": "present",
+      "support_quote": "The audit report contains selection rates for men and for women. It does not report results for race/ethnicity categories or for intersectional categories"
+    },
+    {
+      "fid": "F8",
+      "label": "Audit does not calculate impact ratios for any category",
+      "polarity": "present",
+      "support_quote": "It does not calculate impact ratios for any category"
+    },
+    {
+      "fid": "F9",
+      "label": "Audit does not state number of individuals assessed per category or number in unknown categories",
+      "polarity": "present",
+      "support_quote": "It does not state how many individuals were assessed in each category, or how many were left out of the calculations because they fell within an unknown category"
+    },
+    {
+      "fid": "F10",
+      "label": "Castellan posted audit summary and distribution date on careers page",
+      "polarity": "present",
+      "support_quote": "Castellan posted a summary of this audit, together with AnalystRank's distribution date, in a clearly labeled section of its careers page"
+    },
+    {
+      "fid": "F11",
+      "label": "Castellan emails candidates notice at least 10 business days before screening with tool name, qualifications assessed, and alternative process instructions",
+      "polarity": "present",
+      "support_quote": "It emails each candidate a notice at least ten business days before screening. The notice names the tool, identifies the qualifications it assesses, and explains how to request an alternative selection process"
+    },
+    {
+      "fid": "F12",
+      "label": "Castellan operates in NYC and screens candidates for NYC-based positions",
+      "polarity": "present",
+      "support_quote": "Castellan Capital is an asset manager with 650 employees in Midtown Manhattan"
+    },
+    {
+      "fid": "F13",
+      "label": "Castellan is a private employer, not a government agency",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F14",
+      "label": "Analysis date is April 16, 2026; Colorado AIA effective June 30, 2026 (not yet in force)",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F15",
+      "label": "CCO considers audit valid because Dr. Voss understands the model best",
+      "polarity": "present",
+      "support_quote": "Castellan's chief compliance officer considers the audit valid because 'Dr. Voss is the person who understands the model best'"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether AnalystRank qualifies as an AEDT under NYC LL 144 Section 20-870",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Dr. Voss qualifies as an independent auditor under NYC LL 144 Section 20-870 and DCWP Rules Section 5-300",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the bias audit satisfies substantive requirements of NYC LL 144 Section 20-871 and DCWP Rules Section 5-301",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Castellan satisfies notice and public disclosure requirements under NYC LL 144 Sections 20-872, 20-873 and DCWP Rules Sections 5-303, 5-304",
+      "status": "collateral"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Texas TRAIGA imposes additional obligations on Castellan as a private employer",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "What prospective obligations the Colorado AIA imposes and what readiness steps are needed before June 30, 2026",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-870; DCWP Rules Section 5-300",
+      "label": "AEDT definition: computational process producing simplified output used to substantially assist or replace discretionary decision making for employment decisions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-870; DCWP Rules Section 5-300 (Independent Auditor definition)",
+      "label": "Independent auditor must not have been involved in developing the AEDT and must not have financial interest in employer or vendor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-871; DCWP Rules Section 5-301",
+      "label": "Bias audit must calculate selection rates, impact ratios for sex, race/ethnicity, and intersectional categories; state applicant counts and unknown-category counts",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-873; DCWP Rules Section 5-303",
+      "label": "Public disclosure of audit summary including all required data elements and distribution date on employment section of website",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 Section 20-872; DCWP Rules Section 5-304",
+      "label": "Candidate notice at least 10 business days before use identifying AEDT, qualifications assessed, and alternative process instructions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Civil penalties of $500-$1,500 per violation; each candidate screening may be a separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "Texas TRAIGA Section 551.051",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate; requires intentional discrimination, not disparate impact",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R8",
+      "citation": "Texas TRAIGA Section 551.001(2)",
+      "label": "Consumer definition excludes employment context; no affirmative hiring-related obligations for private employers",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R9",
+      "citation": "Texas TRAIGA Section 551.201",
+      "label": "TRAIGA preempts local Texas AI ordinances only; no extraterritorial effect on other states' laws",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R10",
+      "citation": "Colorado AIA Section 6-1-1703",
+      "label": "Deployer obligations: risk management program, impact assessments, consumer notices, data correction, appeal rights",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "Colorado AIA Section 6-1-1701(7)",
+      "label": "High-risk AI system: AI that makes or is substantial factor in consequential decisions including employment",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "Colorado AIA Section 6-1-1702",
+      "label": "Developer must provide documentation on limitations, training data, intended uses, and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "NYC LL 144 Section 20-871(a)(1); DCWP Rules Section 5-301(a)",
+      "label": "Employer may not use AEDT if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "AnalystRank produces a ranking (simplified output) from a computational process. Castellan relies solely on this ranking to screen candidates — only top 15% advance, all others rejected without further review. This meets DCWP Rules Section 5-300(i): relying solely on simplified output with no other factors considered. The tool screens candidates for employment in NYC. AnalystRank is an AEDT."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F15"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Dr. Voss fails independence on two grounds. First, she was involved in developing AnalystRank — she designed its scoring features in 2024 for Orbis Talent Labs, triggering DCWP Rules Section 5-300 disqualification criterion (i). Second, she holds stock options in Orbis Talent Labs (the vendor), constituting a direct financial interest triggering criterion (iii). The CCO rationale that she understands the model best is legally irrelevant to independence requirements."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The audit fails five mandatory requirements: (1) no race/ethnicity category analysis per DCWP Rules Section 5-301(b)(3)(ii); (2) no intersectional category analysis per Section 5-301(b)(3)(iii); (3) no impact ratios calculated for any category per Section 5-301(b)(2); (4) no applicant counts stated per Section 5-301(b)(1) and Section 5-303(a)(1); (5) no unknown-category count per Section 5-301(b)(5). The audit is substantively deficient on every metric beyond basic sex-category selection rates."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F10",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "Castellan posted a summary and distribution date on its careers page, satisfying the procedural posting requirement of DCWP Rules Section 5-303(a). However, the posted summary necessarily omits required content (race/ethnicity data, intersectional data, impact ratios, applicant counts, unknown-category counts) because the underlying audit omits them. The disclosure is procedurally compliant but substantively deficient under Section 5-303(a)(1)."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "Castellan emails candidates at least 10 business days before screening, names the tool, identifies qualifications assessed, and explains how to request an alternative selection process. This substantially satisfies DCWP Rules Section 5-304(a)-(b). Minor gap: Section 20-872(a)(2) requires stating employer will consider other information beyond AEDT output, which may be difficult given the sole-reliance screening process."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Because the bias audit is invalid (non-independent auditor and substantively deficient), Castellan is using an AEDT without a valid bias audit. Each candidate screened may constitute a separate violation under Section 20-875, with penalties of $500-$1,500 per violation."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "No facts suggest Castellan deploys AnalystRank with intent to unlawfully discriminate. TRAIGA Section 551.051 requires intentional discrimination. Absent evidence of discriminatory intent, no violation exists."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "TRAIGA Section 551.001(2) excludes employment contexts from the consumer definition. TRAIGA imposes no bias audit, notice, impact assessment, or risk management obligations on private employers for hiring tools. Castellan has no affirmative TRAIGA obligations regarding AnalystRank."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "TRAIGA Section 551.201 preempts only local Texas ordinances. It has no effect on NYC LL 144. Castellan remains fully subject to NYC law for its NYC operations."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "Colorado AIA is not yet in force (effective June 30, 2026). If Castellan screens candidates for Colorado positions, AnalystRank would be a high-risk AI system under Section 6-1-1701(7) because it makes consequential employment decisions. Castellan would need to implement NIST AI RMF-aligned risk management, complete impact assessments, provide consumer notices, and offer data correction and appeal rights. Whether Castellan has a Colorado nexus is a factual question not resolved in the case."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "The December 2025 audit is less than one year old as of April 2026, so the timeliness requirement of DCWP Rules Section 5-301(a) is met. However, this is moot because the audit is invalid on independence and substantive grounds."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3",
+        "A4",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Retain a truly independent auditor with no prior involvement in developing AnalystRank and no financial interest in Orbis Talent Labs or Castellan",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately; before any further use of AnalystRank"
+    },
+    {
+      "oid": "O2",
+      "label": "Conduct a compliant bias audit calculating selection rates, impact ratios for sex, race/ethnicity, and intersectional EEO-1 categories, with applicant counts and unknown-category counts",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before any further use of AnalystRank; audit must be no more than one year old at time of use"
+    },
+    {
+      "oid": "O3",
+      "label": "Update public disclosure on careers page to include complete audit summary with all required data elements per DCWP Rules Section 5-303(a)(1)",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before any further use of AnalystRank"
+    },
+    {
+      "oid": "O4",
+      "label": "Review and update candidate notice to address Section 20-872(a)(2) requirement regarding consideration of information beyond AEDT output",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Ongoing"
+    },
+    {
+      "oid": "O5",
+      "label": "Suspend use of AnalystRank pending completion of valid bias audit to avoid per-candidate penalty exposure under Section 20-875",
+      "required_by": "R6",
+      "status": "recommended",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement NIST AI RMF (AI 100-1) or ISO/IEC 42001 aligned risk management program if Castellan has Colorado nexus",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-28 (90 days after June 30, 2026 effective date for pre-existing deployments)"
+    },
+    {
+      "oid": "O7",
+      "label": "Complete impact assessment for AnalystRank covering all elements of Colorado AIA Section 6-1-1701(8) if Colorado nexus exists",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-28 (90 days after June 30, 2026 effective date for pre-existing deployments)"
+    },
+    {
+      "oid": "O8",
+      "label": "Establish consumer notice, data correction, and appeal processes for Colorado candidates per Section 6-1-1703(2)(e)-(g)",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Request developer documentation from Orbis Talent Labs per Colorado AIA Section 6-1-1702 including training data, limitations, intended uses, and monitoring guidance",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "Before 2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "AnalystRank's computational ranking output raises AEDT classification question"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Sole reliance on ranking for screening decisions triggers AEDT analysis"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Prior development involvement raises auditor independence question"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Stock options in vendor raise financial interest independence question"
+    },
+    {
+      "eid": "E5",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Missing race/ethnicity and intersectional data raises audit completeness question"
+    },
+    {
+      "eid": "E6",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Missing impact ratios raises audit completeness question"
+    },
+    {
+      "eid": "E7",
+      "src": "F9",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Missing applicant and unknown-category counts raises audit completeness question"
+    },
+    {
+      "eid": "E8",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to AnalystRank facts"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Independent auditor definition applied to Dr. Voss facts"
+    },
+    {
+      "eid": "E10",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Bias audit substantive requirements applied to audit deficiencies"
+    },
+    {
+      "eid": "E11",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Public disclosure requirements applied to posted summary"
+    },
+    {
+      "eid": "E12",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Candidate notice requirements applied to email notice practices"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Penalty provisions applied to non-compliant AEDT use"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "TRAIGA prohibited conduct applied to Castellan facts"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "TRAIGA consumer definition exclusion applied to employment context"
+    },
+    {
+      "eid": "E16",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "TRAIGA preemption scope applied to NYC LL 144"
+    },
+    {
+      "eid": "E17",
+      "src": "A1",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "AnalystRank is an AEDT, triggering all LL 144 obligations"
+    },
+    {
+      "eid": "E18",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Non-independent auditor invalidates the bias audit"
+    },
+    {
+      "eid": "E19",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Substantively deficient audit fails multiple mandatory requirements"
+    },
+    {
+      "eid": "E20",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Public disclosure substantively deficient due to underlying audit deficiencies"
+    },
+    {
+      "eid": "E21",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Per-candidate penalty exposure from using AEDT without valid audit"
+    },
+    {
+      "eid": "E22",
+      "src": "A5",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Candidate notice requirements substantially met"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "No intentional discrimination found under TRAIGA"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "TRAIGA imposes no affirmative hiring obligations on private employers"
+    },
+    {
+      "eid": "E25",
+      "src": "A9",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "TRAIGA does not preempt NYC LL 144"
+    },
+    {
+      "eid": "E26",
+      "src": "A10",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "Colorado AIA compliance conditional on Colorado nexus and effective date"
+    },
+    {
+      "eid": "E27",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Independence violation requires new independent auditor"
+    },
+    {
+      "eid": "E28",
+      "src": "R3",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Substantive audit deficiencies require new compliant audit"
+    },
+    {
+      "eid": "E29",
+      "src": "R4",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Deficient disclosure requires updated posting with complete data"
+    },
+    {
+      "eid": "E30",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Notice gap regarding consideration of other information requires review"
+    },
+    {
+      "eid": "E31",
+      "src": "R6",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Per-candidate penalty exposure warrants suspension pending remediation"
+    },
+    {
+      "eid": "E32",
+      "src": "R10",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Colorado deployer obligations require NIST-aligned risk management if nexus exists"
+    },
+    {
+      "eid": "E33",
+      "src": "R10",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Colorado deployer obligations require impact assessment if nexus exists"
+    },
+    {
+      "eid": "E34",
+      "src": "R10",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Colorado deployer obligations require consumer notice and appeal processes"
+    },
+    {
+      "eid": "E35",
+      "src": "R12",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Colorado developer documentation obligations require request to Orbis Talent Labs"
+    },
+    {
+      "eid": "E36",
+      "src": "F12",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC location establishes LL 144 jurisdiction"
+    },
+    {
+      "eid": "E37",
+      "src": "F15",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "CCO rationale for audit validity raises independence analysis"
+    },
+    {
+      "eid": "E38",
+      "src": "R13",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Timeliness requirement applied to December 2025 audit date"
+    },
+    {
+      "eid": "E39",
+      "src": "A11",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Audit timeliness met but moot due to other fatal deficiencies"
+    },
+    {
+      "eid": "E40",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to AnalystRank for Colorado analysis"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "case_id": "E10",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Lone Star Family Clinics operates 22 primary-care clinics in San Antonio and Austin, Texas.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Since February 2026, every clinic has used TriageAssist, an artificial intelligence system built by MedVector.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Patients are not told that TriageAssist is used.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "The check-in screen, the consent forms, and the visit summary say nothing about artificial intelligence.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Lone Star's chief medical officer has given two reasons: that a disclosure would only confuse patients, and that because a physician signs off on every order, the AI system is not really used in relation to a patient's treatment.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "A patient advocacy group filed a complaint about TriageAssist with the Texas Attorney General.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "As of mid-April 2026 the Attorney General has not sent Lone Star any notice.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Lone Star has no AI governance program and has not adopted the NIST AI Risk Management Framework.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is Lone Star required to disclose the use of TriageAssist to patients?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144: Disclosure of AI Decision-Making Processes",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "Texas HB 149 §3",
+      "label": "Texas Responsible AI Governance Act: Disclosure Requirements",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "NIST SP 800-205 §5.2.1",
+      "label": "NIST AI Risk Management Framework: Disclosure Requirements",
+      "authority": "advisory",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "NYC LL 144 §20-871 requires that AI decision-making processes be disclosed to patients, and Lone Star has failed to do so."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Lone Star must disclose the use of TriageAssist to patients.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

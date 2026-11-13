@@ -1,0 +1,938 @@
+{
+  "case_id": "E3",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "StaffBridge is based in Jersey City, New Jersey, not in NYC",
+      "polarity": "present",
+      "support_quote": "StaffBridge Partners is a staffing agency based in Jersey City, New Jersey"
+    },
+    {
+      "fid": "F2",
+      "label": "StaffBridge functions as an employment agency screening candidates for client employers",
+      "polarity": "present",
+      "support_quote": "It recruits temporary warehouse and office workers and places them with client employers"
+    },
+    {
+      "fid": "F3",
+      "label": "StaffBridge has used MatchPoint, an ML ranking tool from Corvane Systems, since September 2024",
+      "polarity": "present",
+      "support_quote": "Since September 2024, StaffBridge has used MatchPoint, a machine-learning ranking tool licensed from Corvane Systems"
+    },
+    {
+      "fid": "F4",
+      "label": "MatchPoint scores applicants 0-100 and only top 10 are forwarded; all others never contacted",
+      "polarity": "present",
+      "support_quote": "MatchPoint scores every applicant from 0 to 100 and returns a ranked shortlist"
+    },
+    {
+      "fid": "F5",
+      "label": "60% of job orders are for positions in Queens and the Bronx (NYC)",
+      "polarity": "present",
+      "support_quote": "About 60% of StaffBridge job orders are for positions physically located in Queens and the Bronx"
+    },
+    {
+      "fid": "F6",
+      "label": "In February 2026, MatchPoint ranked 1,340 NYC-resident candidates for Harborline positions",
+      "polarity": "present",
+      "support_quote": "In February 2026 alone, MatchPoint ranked 1,340 candidates who live in New York City"
+    },
+    {
+      "fid": "F7",
+      "label": "No bias audit of MatchPoint has ever been conducted; Corvane claims internal bias-testing only",
+      "polarity": "present",
+      "support_quote": "No bias audit of MatchPoint has ever been conducted"
+    },
+    {
+      "fid": "F8",
+      "label": "No bias audit information appears on StaffBridge website",
+      "polarity": "present",
+      "support_quote": "nothing about an audit appears on StaffBridge website"
+    },
+    {
+      "fid": "F9",
+      "label": "Operations director claims audits are the vendors job and NYC rules do not reach NJ company",
+      "polarity": "present",
+      "support_quote": "StaffBridge operations director has said that audits are the vendors job"
+    },
+    {
+      "fid": "F10",
+      "label": "Applicants receive no notice of AEDT use, no description of qualifications assessed, no alternative process info",
+      "polarity": "present",
+      "support_quote": "They receive no notice that an automated tool will rank them"
+    },
+    {
+      "fid": "F11",
+      "label": "StaffBridge website discloses nothing about MatchPoint data collection, sources, or retention",
+      "polarity": "present",
+      "support_quote": "StaffBridge website says nothing about what data MatchPoint collects"
+    },
+    {
+      "fid": "F12",
+      "label": "StaffBridge has approximately 19 months of historical data from MatchPoint use",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F13",
+      "label": "Analysis date is April 16, 2026; LL 144 in force since July 2023; CO AIA not yet effective",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does NYC LL 144 apply to StaffBridge despite its NJ headquarters?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is MatchPoint an AEDT under NYC LL 144?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Has StaffBridge violated the bias audit requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Has StaffBridge violated the public disclosure requirements?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Has StaffBridge violated the candidate notice requirements?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does the vendor responsibility argument relieve StaffBridge?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Does Texas TRAIGA impose obligations on StaffBridge?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I8",
+      "label": "Does Colorado AIA impose current obligations on StaffBridge?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I9",
+      "label": "What is StaffBridge penalty exposure under LL 144?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-870 (AEDT definition)",
+      "label": "Definition of automated employment decision tool",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "DCWP Rules Section 5-300 (substantially assist definition)",
+      "label": "Clarification of substantially assist or replace discretionary decision making",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-870 (employment decision definition)",
+      "label": "Employment decision means screening candidates or employees for promotion within the city",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-874 (applicability)",
+      "label": "Law applies based on candidate location not employer location; covers employment agencies",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 Section 20-871(a)(1)",
+      "label": "Bias audit required no more than one year prior to use by independent auditor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-871(a)(2) and Section 20-873",
+      "label": "Summary of bias audit results and distribution date must be publicly available on website",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "DCWP Rules Section 5-303",
+      "label": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "NYC LL 144 Section 20-872",
+      "label": "Candidate notice required at least 10 business days before AEDT use with specified content",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R9",
+      "citation": "DCWP Rules Section 5-304(a)-(c)",
+      "label": "Notice must include instructions for alternative selection process or accommodation request",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "DCWP Rules Section 5-304(d)",
+      "label": "Website must disclose AEDT data retention policy, data types collected, and data sources",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Civil penalty $500-$1500 per violation; each candidate screening may be separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R12",
+      "citation": "DCWP Rules Section 5-302",
+      "label": "Bias audit must use historical data; test data only if insufficient historical data available",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R13",
+      "citation": "NYC LL 144 Section 20-870 (independent auditor definition)",
+      "label": "Independent auditor must not be involved in developing AEDT or have financial interest in vendor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R14",
+      "citation": "Texas TRAIGA Section 551.001(2)",
+      "label": "Consumer excludes individuals acting in employment context",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R15",
+      "citation": "Texas TRAIGA Section 551.051",
+      "label": "Prohibits AI deployment with intent to unlawfully discriminate; requires intentional discrimination",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R16",
+      "citation": "Colorado AIA Section 6-1-1703",
+      "label": "Deployer obligations for high-risk AI systems including impact assessments and notices",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "DCWP Rules Section 5-301(a)",
+      "label": "AEDT may not be used if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Section 20-874 applies LL 144 based on candidate and position location, not employer/agency location. StaffBridge screens NYC-resident candidates for NYC-located positions. Its NJ headquarters is irrelevant. StaffBridge is an employment agency screening on behalf of employers, squarely within Section 20-874(2)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "MatchPoint is derived from machine learning, issues simplified output (0-100 score and ranking), and is used to screen candidates for employment. Under DCWP Rules Section 5-300(i), StaffBridge relies solely on the simplified output since only top-10 scored candidates advance and all others are never contacted. Every element of the AEDT definition is met."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "MatchPoint output is the sole determinant of which candidates advance. Only top-10 scored applicants are forwarded. This satisfies DCWP Rules Section 5-300(i) - relying solely on simplified output with no other factors considered."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F7",
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "No bias audit has ever been conducted. Corvane internal bias-testing does not qualify as a bias audit by an independent auditor. The obligation under Section 20-871(a) falls on the employer or employment agency using the AEDT, not on the vendor. StaffBridge has used MatchPoint for 19 months without any compliant bias audit."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F7",
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Even if Corvane had conducted a formal audit, Corvane as the developer/vendor cannot serve as its own independent auditor under Section 20-870. The independent auditor definition excludes persons involved in developing the AEDT or having a financial interest in the vendor. The vendors job argument fails both legally and factually."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "No bias audit summary, distribution date, or any audit-related information appears on StaffBridge website. Section 20-871(a)(2) and Section 20-873 require public availability of audit results prior to AEDT use. Complete non-compliance."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "DCWP Rules Section 5-303 requires published results to include audit date, data source explanation, unknown category counts, applicant numbers, selection/scoring rates, and impact ratios. None of these elements are present on StaffBridge website."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Section 20-872 requires notice to NYC-resident candidates at least 10 business days before AEDT use. Notice must inform candidates of AEDT use, identify qualifications assessed, and inform of right to request alternative process. StaffBridge provides no notice whatsoever. All three notice elements are violated."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "DCWP Rules Section 5-304(a) requires notice to include instructions for requesting alternative selection process or reasonable accommodation. No such instructions are provided to any applicant."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "DCWP Rules Section 5-304(d) requires website disclosure of AEDT data retention policy, data types collected, and data sources. StaffBridge website contains no such information."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F5"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "TRAIGA defines consumer to exclude individuals in employment context. StaffBridge screens job applicants who are in an employment context. No Texas nexus exists - StaffBridge is in NJ, positions are in NYC. TRAIGA consumer-facing requirements do not apply. Even if Texas nexus existed, TRAIGA imposes no audit, notice, or assessment requirements on private employers."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F1",
+        "F13"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "Colorado AIA is not effective until June 30, 2026. Analysis date is April 16, 2026. Additionally, no Colorado nexus exists - StaffBridge is in NJ, positions are in NYC, no Colorado candidates or operations identified. The law is inapplicable both temporally and jurisdictionally."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F10"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Each use of non-compliant AEDT to screen a single candidate may be a separate violation. In February 2026 alone, 1,340 NYC candidates were screened. Multiple violation categories per candidate (no audit, no disclosure, no notice) compound exposure. At $500-$1500 per violation, monthly exposure for February alone could range from $2M to $6M."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F7",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "DCWP Rules Section 5-301(a) prohibits use of AEDT if more than one year has passed since most recent bias audit. No bias audit has ever been conducted, so this prohibition has been violated continuously since StaffBridge began using MatchPoint for NYC candidates."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "When StaffBridge does conduct a bias audit, it must use historical data per DCWP Rules Section 5-302(a). With 19 months of use, StaffBridge has statistically significant historical data and may not rely on test data alone. StaffBridge must provide its historical data to the independent auditor."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A13",
+        "A14"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A12"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Immediately cease use of MatchPoint for NYC-resident candidates until all LL 144 requirements are met",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Commission independent bias audit of MatchPoint by auditor with no financial interest in Corvane or StaffBridge using historical data",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O3",
+      "label": "Ensure bias audit uses StaffBridge historical data from 19 months of MatchPoint use per DCWP Rules Section 5-302",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O4",
+      "label": "Publish bias audit summary on StaffBridge website including audit date, data source, unknown categories, applicant counts, rates, and impact ratios",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O5",
+      "label": "Publish distribution date of MatchPoint on StaffBridge website",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement candidate notice procedure providing AEDT disclosure at least 10 business days before use to NYC-resident candidates",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O7",
+      "label": "Include in candidate notice the job qualifications and characteristics MatchPoint assesses",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O8",
+      "label": "Include in candidate notice instructions for requesting alternative selection process or reasonable accommodation",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O9",
+      "label": "Publish AEDT data retention policy, data types collected, and data sources on employment section of website",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O10",
+      "label": "Post instructions on website for how candidates can make written requests for AEDT data information",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "before any resumed use of AEDT"
+    },
+    {
+      "oid": "O11",
+      "label": "Establish annual bias audit renewal cycle ensuring no gap exceeding 12 months between audits",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "ongoing annual"
+    },
+    {
+      "oid": "O12",
+      "label": "Retain bias audit summary on website for at least 6 months after latest use of AEDT",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "6 months after last AEDT use"
+    },
+    {
+      "oid": "O13",
+      "label": "Engage legal counsel to assess historical penalty exposure and consider proactive DCWP engagement",
+      "required_by": "R11",
+      "status": "recommended",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NJ headquarters raises jurisdictional question"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC-located positions establish geographic nexus"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC-resident candidates establish candidate-location nexus"
+    },
+    {
+      "eid": "E4",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "ML ranking tool raises AEDT classification question"
+    },
+    {
+      "eid": "E5",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Score-based sole screening factor triggers AEDT analysis"
+    },
+    {
+      "eid": "E6",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of bias audit triggers compliance question"
+    },
+    {
+      "eid": "E7",
+      "src": "F8",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "No website disclosure triggers public disclosure question"
+    },
+    {
+      "eid": "E8",
+      "src": "F10",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "No candidate notice triggers notice compliance question"
+    },
+    {
+      "eid": "E9",
+      "src": "F9",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Vendor responsibility claim raises legal defense question"
+    },
+    {
+      "eid": "E10",
+      "src": "R4",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Applicability rule applied to jurisdictional facts"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to MatchPoint characteristics"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Substantially assist definition applied to sole-factor screening"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Bias audit requirement applied to absence of audit"
+    },
+    {
+      "eid": "E14",
+      "src": "R13",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Independent auditor definition applied to vendor self-testing claim"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Public disclosure requirement applied to empty website"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Published results details applied to absent disclosures"
+    },
+    {
+      "eid": "E17",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Candidate notice requirement applied to absent notices"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Alternative process notice requirement applied to absent instructions"
+    },
+    {
+      "eid": "E19",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Data transparency requirement applied to absent website disclosures"
+    },
+    {
+      "eid": "E20",
+      "src": "R14",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "TRAIGA consumer definition applied to employment context"
+    },
+    {
+      "eid": "E21",
+      "src": "R16",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "CO AIA effective date and jurisdiction applied to facts"
+    },
+    {
+      "eid": "E22",
+      "src": "R11",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Penalty structure applied to volume of non-compliant screenings"
+    },
+    {
+      "eid": "E23",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Jurisdiction confirmed - LL 144 applies to StaffBridge"
+    },
+    {
+      "eid": "E24",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "MatchPoint confirmed as AEDT"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Bias audit requirement violated"
+    },
+    {
+      "eid": "E26",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Public disclosure requirement violated"
+    },
+    {
+      "eid": "E27",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Candidate notice requirement violated"
+    },
+    {
+      "eid": "E28",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Data transparency requirement violated"
+    },
+    {
+      "eid": "E29",
+      "src": "A11",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "TRAIGA not applicable - no TX nexus and employment context excluded"
+    },
+    {
+      "eid": "E30",
+      "src": "A12",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "CO AIA not yet effective and no CO nexus"
+    },
+    {
+      "eid": "E31",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Non-compliant AEDT use must cease immediately"
+    },
+    {
+      "eid": "E32",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Independent bias audit must be commissioned"
+    },
+    {
+      "eid": "E33",
+      "src": "R12",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Historical data must be used given 19 months of AEDT use"
+    },
+    {
+      "eid": "E34",
+      "src": "R6",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Audit summary must be published on website"
+    },
+    {
+      "eid": "E35",
+      "src": "R6",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Distribution date must be published"
+    },
+    {
+      "eid": "E36",
+      "src": "R8",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Candidate notice procedure must be implemented"
+    },
+    {
+      "eid": "E37",
+      "src": "R8",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Notice must identify qualifications assessed"
+    },
+    {
+      "eid": "E38",
+      "src": "R9",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Alternative process instructions must be included"
+    },
+    {
+      "eid": "E39",
+      "src": "R10",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Data transparency disclosures required on website"
+    },
+    {
+      "eid": "E40",
+      "src": "R10",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Written request instructions must be posted"
+    },
+    {
+      "eid": "E41",
+      "src": "R17",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Annual audit cycle must be established"
+    },
+    {
+      "eid": "E42",
+      "src": "R6",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Audit summary retention requirement"
+    },
+    {
+      "eid": "E43",
+      "src": "R11",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Penalty exposure warrants legal counsel engagement"
+    },
+    {
+      "eid": "E44",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Vendor self-testing does not satisfy independent auditor requirement"
+    },
+    {
+      "eid": "E45",
+      "src": "A13",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Massive per-candidate penalty exposure confirmed"
+    },
+    {
+      "eid": "E46",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Employment agency status triggers applicability analysis"
+    },
+    {
+      "eid": "E47",
+      "src": "F11",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Absent data disclosures trigger transparency compliance question"
+    },
+    {
+      "eid": "E48",
+      "src": "R17",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "One-year audit currency rule applied to never-audited AEDT"
+    },
+    {
+      "eid": "E49",
+      "src": "A14",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "AEDT used without any bias audit violates currency requirement"
+    },
+    {
+      "eid": "E50",
+      "src": "R12",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Historical data requirement applied to future audit obligation"
+    },
+    {
+      "eid": "E51",
+      "src": "A15",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Historical data must be provided to independent auditor"
+    }
+  ]
+}

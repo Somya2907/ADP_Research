@@ -1,0 +1,279 @@
+{
+  "case_id": "E5",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Front Range Mutual is an auto insurer headquartered in Denver, Colorado, with 310 full-time employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Front Range Mutual sells policies only to Colorado residents since August 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Front Range Mutual uses RateSense, a machine-learning system licensed from Kestrel Data, for two purposes: setting the premium each policyholder pays, and deciding whether a policy is renewed or non-renewed at the end of its term.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "RateSense makes both decisions automatically, without employee review.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "RateSense was trained by Kestrel Data on a national dataset; Front Range Mutual has not supplied its own data for training.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Front Range Mutual has no written policy or program for managing the risks of its AI systems.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Front Range Mutual has never completed an impact assessment of RateSense.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Front Range Mutual's website does not mention RateSense or any use of artificial intelligence.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Policyholders are not told, before or after a decision, that an AI system set their premium or decided their renewal.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "There is no process for a policyholder to correct personal data that RateSense used.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "A policyholder who disagrees with a decision can call the general customer-service line, but service agents have no authority to change a RateSense decision.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Front Range Mutual plans no changes before June 30, 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F13",
+      "label": "Front Range Mutual's compliance officer stated: Insurance pricing is already regulated by the Division of Insurance, so the AI Act adds nothing for us.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Front Range Mutual comply with the Colorado AI Act (SB 24-205)?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Conduct annual deployment review for algorithmic discrimination.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2027-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "Establish process to notify AG and consumers within 90 days if algorithmic discrimination is discovered.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Consider proactive discovery and cure of violations with AG notification within 60 days for rebuttable presumption of reasonable care.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA Section 6-1-1701(9)",
+      "label": "Reassess human review protocols for $15K+ loans to ensure meaningful independent review.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA Section 6-1-1701(8)",
+      "label": "Complete Colorado AIA-compliant impact assessment with all Section 6-1-1701(8) elements.",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-09-28"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Front Range Mutual failed to provide pre-decision consumer notice with five required elements, as required by CO AIA Section 6-1-1703(2)(e)."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct annual deployment review for algorithmic discrimination.",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Establish process to notify AG and consumers within 90 days if algorithmic discrimination is discovered.",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Complete Colorado AIA-compliant impact assessment with all Section 6-1-1701(8) elements.",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R7",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R10",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

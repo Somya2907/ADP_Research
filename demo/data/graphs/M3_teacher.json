@@ -1,0 +1,855 @@
+{
+  "case_id": "M3",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Arkansas Valley operates five clinics in Pueblo, Colorado, doing business in the state",
+      "polarity": "present",
+      "support_quote": "Arkansas Valley Physical Therapy operates five outpatient clinics around Pueblo, Colorado"
+    },
+    {
+      "fid": "F2",
+      "label": "Arkansas Valley has 34 full-time employees, fewer than 50",
+      "polarity": "present",
+      "support_quote": "has 34 full-time employees"
+    },
+    {
+      "fid": "F3",
+      "label": "CareQueue is an AI system that recommends patient acceptance and session authorization",
+      "polarity": "present",
+      "support_quote": "CareQueue recommends whether the clinic should accept the patient and how many therapy sessions to authorize"
+    },
+    {
+      "fid": "F4",
+      "label": "CareQueue decisions concern provision of health-care services",
+      "polarity": "present",
+      "support_quote": "recommends whether the clinic should accept the patient and how many therapy sessions to authorize under the clinic's self-pay plans"
+    },
+    {
+      "fid": "F5",
+      "label": "Front-desk staff follow CareQueue recommendations 90% of the time; no declined referral was ever reconsidered",
+      "polarity": "present",
+      "support_quote": "they followed it in 90% of cases, and no declined referral was ever reconsidered"
+    },
+    {
+      "fid": "F6",
+      "label": "Arkansas Valley has not supplied its own data to train or tune CareQueue to date",
+      "polarity": "present",
+      "support_quote": "Arkansas Valley has not supplied any of its own data to train or tune the system"
+    },
+    {
+      "fid": "F7",
+      "label": "September 2026 data partnership clause will have Arkansas Valley send patient outcome records to Solace for model customization",
+      "polarity": "present",
+      "support_quote": "Arkansas Valley will send its patient outcome records to Solace so that the model can be customized"
+    },
+    {
+      "fid": "F8",
+      "label": "Solace provided documentation on intended uses, known limitations, and training data",
+      "polarity": "present",
+      "support_quote": "Solace has given Arkansas Valley a documentation packet describing CareQueue's intended uses, known limitations, and training data"
+    },
+    {
+      "fid": "F9",
+      "label": "No AI risk management policy or program exists",
+      "polarity": "present",
+      "support_quote": "no AI risk management policy or program"
+    },
+    {
+      "fid": "F10",
+      "label": "No impact assessment has been completed",
+      "polarity": "present",
+      "support_quote": "no impact assessment"
+    },
+    {
+      "fid": "F11",
+      "label": "No public website statement about CareQueue or algorithmic discrimination management",
+      "polarity": "present",
+      "support_quote": "no statement on their website about CareQueue"
+    },
+    {
+      "fid": "F12",
+      "label": "Patient brochure says only 'we use scheduling software to manage appointments' - no AI disclosure",
+      "polarity": "present",
+      "support_quote": "a patient brochure that says only 'we use scheduling software to manage appointments'"
+    },
+    {
+      "fid": "F13",
+      "label": "No process for patients to correct personal data processed by CareQueue",
+      "polarity": "present",
+      "support_quote": "no process for a patient to correct personal data"
+    },
+    {
+      "fid": "F14",
+      "label": "No process for patients to appeal a declined referral",
+      "polarity": "present",
+      "support_quote": "no process for a patient to...appeal a declined referral"
+    },
+    {
+      "fid": "F15",
+      "label": "Never reviewed whether CareQueue disadvantages any patient group",
+      "polarity": "present",
+      "support_quote": "never reviewed whether CareQueue's recommendations disadvantage any group of patients"
+    },
+    {
+      "fid": "F16",
+      "label": "Owner believes business is entirely exempt due to small-business exception",
+      "polarity": "present",
+      "support_quote": "We have fewer than fifty employees. The small-business exception takes us out of the law"
+    },
+    {
+      "fid": "F17",
+      "label": "CareQueue deployed since October 2025, before CO AIA effective date",
+      "polarity": "present",
+      "support_quote": "Since October 2025 the clinics have used CareQueue"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether CareQueue is a high-risk AI system under CO AIA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether 90% follow rate and staff review negates substantial factor finding",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the small-deployer exception in 6-1-1703(6) applies and which obligations it removes",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Effect of September 2026 data partnership on the small-deployer exception",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether the owner's position that the business is entirely exempt is legally correct",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "What specific obligations apply and by what deadlines",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA 6-1-1701(3)(e)",
+      "label": "Consequential decision includes provision or denial of health-care services",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA 6-1-1701(7)",
+      "label": "High-risk AI system is one that makes or is a substantial factor in making a consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA 6-1-1701(9)",
+      "label": "Substantial factor definition - human review does not negate if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA 6-1-1703(1)",
+      "label": "Deployer duty of reasonable care to protect consumers from algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA 6-1-1703(2)(a)",
+      "label": "Deployer must implement risk management policy consistent with NIST AI 100-1 or equivalent",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA 6-1-1703(2)(b)",
+      "label": "Deployer must complete impact assessment - within 90 days for pre-existing deployments",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA 6-1-1703(2)(c)",
+      "label": "Deployer must conduct annual review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA 6-1-1703(2)(d)",
+      "label": "Deployer must publish website statement on high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA 6-1-1703(2)(e)",
+      "label": "Deployer must notify consumer before consequential decision - purpose, description, contact info",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA 6-1-1703(2)(f)",
+      "label": "Deployer must provide consumer opportunity to correct incorrect personal data",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA 6-1-1703(2)(g)",
+      "label": "Deployer must provide meaningful opportunity to appeal consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA 6-1-1703(6)",
+      "label": "Small-deployer exception removes only 2(a), 2(b), 2(d) if <50 employees AND no own data used for training",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA 6-1-1706",
+      "label": "Violations are deceptive trade practices; AG exclusive enforcement; up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA 6-1-1701(5)",
+      "label": "Deployer is a person doing business in the state that deploys a high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA 6-1-1701(2)",
+      "label": "AI system is any machine-based system that processes inputs and produces outputs like recommendations",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA 6-1-1704",
+      "label": "If algorithmic discrimination discovered, must notify AG and affected consumers within 90 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA 6-1-1703(2)(b)(III)",
+      "label": "New impact assessment required within 90 days of intentional and substantial modification",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "CareQueue is a machine-based system that processes patient referral inputs and produces recommendations (accept/deny patient, number of sessions). This satisfies the AI system definition in 6-1-1701(2)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "CareQueue's recommendations determine whether patients receive physical therapy and how many sessions are authorized. This has a material effect on the provision or denial of health-care services under 6-1-1701(3)(e), making these consequential decisions."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "Staff follow CareQueue 90% of the time and never reconsider declined referrals. Under 6-1-1701(9), human review does not negate substantial factor status when based primarily on AI output. The 90% follow rate demonstrates staff rely primarily on CareQueue's output. CareQueue is a substantial factor."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "CareQueue is an AI system (A1) that is a substantial factor (A3) in making consequential decisions about health-care services (A2). No exceptions in 6-1-1701(7)(a)-(d) apply: CareQueue does not perform a narrow procedural task, does not improve prior human activity, does not merely detect patterns, and is not preparatory. CareQueue is a high-risk AI system."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F2",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "partial",
+      "reasoning": "Element (a): 34 employees < 50 - satisfied. Element (b): No own data used for training as of June 30, 2026 - satisfied. The exception applies as of the effective date BUT only removes obligations under 2(a), 2(b), and 2(d). Obligations under 2(c), 2(e), 2(f), and 2(g) and the general duty of care under 1703(1) remain fully applicable."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F2",
+        "F7"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "When the data partnership takes effect September 1, 2026, Arkansas Valley will supply its own patient outcome records to train CareQueue. Element (b) of 6-1-1703(6) will no longer be satisfied. The small-deployer exception will cease to apply, and all deployer obligations including risk management program, impact assessment, and public statement will become mandatory."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F9",
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Arkansas Valley has no risk management measures, has never reviewed CareQueue for discriminatory outcomes, and has taken no steps to identify or mitigate algorithmic discrimination risks. This fails the duty of reasonable care under 6-1-1703(1), which is NOT subject to the small-deployer exception."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Arkansas Valley has never reviewed whether CareQueue causes algorithmic discrimination. The annual review requirement under 6-1-1703(2)(c) is NOT subject to the small-deployer exception and applies from June 30, 2026."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "The patient brochure says only 'we use scheduling software to manage appointments.' This fails every element of 6-1-1703(2)(e): it does not disclose AI use, does not state the purpose or nature of the consequential decision, provides no contact information, gives no plain-language description of CareQueue, and provides no instructions for accessing a public statement. The notice requirement is NOT subject to the small-deployer exception."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "No process exists for patients to correct incorrect personal data processed by CareQueue. This violates 6-1-1703(2)(f), which is NOT subject to the small-deployer exception."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "No process exists for patients to appeal a declined referral or session limitation. Declined referrals are never reconsidered. This violates 6-1-1703(2)(g), which is NOT subject to the small-deployer exception."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F1",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Arkansas Valley does business in Colorado and deploys CareQueue (a high-risk AI system). It meets the definition of deployer under 6-1-1701(5)."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F2",
+        "F6",
+        "F7",
+        "F16"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The owner's position that the business is entirely exempt is legally incorrect. First, even when the exception applies, it removes only three of eight obligations - five remain. Second, the exception will cease to apply on September 1, 2026 when own data is used for training. The owner fundamentally misunderstands the scope of the exception."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A13"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "conditional",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement reasonable care measures to protect patients from algorithmic discrimination risks in CareQueue",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Conduct initial annual review of CareQueue deployment for algorithmic discrimination",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Implement compliant consumer notice before CareQueue makes consequential decisions - disclose AI use, purpose, system description, contact info, and public statement access",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Establish process for patients to correct incorrect personal data processed by CareQueue",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Establish meaningful appeal process for patients subject to consequential decisions involving CareQueue",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement risk management policy and program consistent with NIST AI 100-1 or ISO/IEC 42001 before data partnership begins",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-01"
+    },
+    {
+      "oid": "O7",
+      "label": "Complete impact assessment per 6-1-1701(8) within 90 days of data partnership activation",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-11-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Publish website statement summarizing CareQueue deployment and algorithmic discrimination risk management",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-01"
+    },
+    {
+      "oid": "O9",
+      "label": "Conduct annual impact assessment updates after initial assessment",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Conduct annual review of CareQueue for algorithmic discrimination on ongoing basis",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O11",
+      "label": "If algorithmic discrimination discovered, notify AG and affected consumers within 90 days",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O12",
+      "label": "Complete new impact assessment within 90 days of model customization under data partnership as intentional and substantial modification",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-11-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Use of CareQueue raises question of high-risk AI classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Health-care service decisions implicate consequential decision definition"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "90% follow rate raises question of whether human review negates substantial factor"
+    },
+    {
+      "eid": "E4",
+      "src": "F2",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Employee count below 50 raises small-deployer exception question"
+    },
+    {
+      "eid": "E5",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "No own training data is second element of small-deployer exception"
+    },
+    {
+      "eid": "E6",
+      "src": "F7",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Future data partnership will change training data element of exception"
+    },
+    {
+      "eid": "E7",
+      "src": "F16",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Owner's legal position must be evaluated for correctness"
+    },
+    {
+      "eid": "E8",
+      "src": "R15",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AI system definition applied to CareQueue"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to health-care decisions"
+    },
+    {
+      "eid": "E10",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to 90% follow rate"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to CareQueue"
+    },
+    {
+      "eid": "E12",
+      "src": "R12",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Small-deployer exception elements analyzed"
+    },
+    {
+      "eid": "E13",
+      "src": "R12",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Small-deployer exception analyzed under data partnership scenario"
+    },
+    {
+      "eid": "E14",
+      "src": "R4",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Reasonable care duty applied to absence of any protective measures"
+    },
+    {
+      "eid": "E15",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Annual review requirement applied to absence of any review"
+    },
+    {
+      "eid": "E16",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Consumer notice requirement applied to inadequate brochure"
+    },
+    {
+      "eid": "E17",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Data correction requirement applied to absence of process"
+    },
+    {
+      "eid": "E18",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Appeal right requirement applied to absence of process"
+    },
+    {
+      "eid": "E19",
+      "src": "A4",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "CareQueue is high-risk, triggering deployer obligations"
+    },
+    {
+      "eid": "E20",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No reasonable care measures taken"
+    },
+    {
+      "eid": "E21",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No annual review conducted"
+    },
+    {
+      "eid": "E22",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consumer notice requirements not met"
+    },
+    {
+      "eid": "E23",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No data correction process"
+    },
+    {
+      "eid": "E24",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No appeal process"
+    },
+    {
+      "eid": "E25",
+      "src": "A13",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Owner's legal position is incorrect - exception does not provide complete exemption"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "Exception currently applies but is partial and temporary"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "Exception will cease to apply when data partnership activates"
+    },
+    {
+      "eid": "E28",
+      "src": "R4",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Reasonable care duty requires affirmative protective measures"
+    },
+    {
+      "eid": "E29",
+      "src": "R7",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Annual review requirement triggers initial review obligation"
+    },
+    {
+      "eid": "E30",
+      "src": "R9",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Consumer notice requirement triggers disclosure obligation"
+    },
+    {
+      "eid": "E31",
+      "src": "R10",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Data correction requirement triggers process establishment"
+    },
+    {
+      "eid": "E32",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Appeal right requirement triggers process establishment"
+    },
+    {
+      "eid": "E33",
+      "src": "R5",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Risk management program required once exception lapses"
+    },
+    {
+      "eid": "E34",
+      "src": "R6",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Impact assessment required once exception lapses"
+    },
+    {
+      "eid": "E35",
+      "src": "R8",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Public statement required once exception lapses"
+    },
+    {
+      "eid": "E36",
+      "src": "R6",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Annual update cycle for impact assessments"
+    },
+    {
+      "eid": "E37",
+      "src": "R7",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Ongoing annual review obligation"
+    },
+    {
+      "eid": "E38",
+      "src": "R16",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Notification obligation if discrimination discovered"
+    },
+    {
+      "eid": "E39",
+      "src": "R17",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Model customization is substantial modification requiring new impact assessment"
+    },
+    {
+      "eid": "E40",
+      "src": "R14",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to Arkansas Valley"
+    },
+    {
+      "eid": "E41",
+      "src": "A12",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Arkansas Valley is a deployer subject to CO AIA obligations"
+    },
+    {
+      "eid": "E42",
+      "src": "R12",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Small-deployer exception scope analyzed against owner's claim of total exemption"
+    },
+    {
+      "eid": "E43",
+      "src": "R13",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Non-compliance exposes Arkansas Valley to enforcement and penalties up to $20,000 per violation"
+    }
+  ]
+}

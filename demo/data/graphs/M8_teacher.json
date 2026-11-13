@@ -1,0 +1,917 @@
+{
+  "case_id": "M8",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Clearwater Auto Insurance is based in Lakewood, Colorado",
+      "polarity": "present",
+      "support_quote": "Clearwater Auto Insurance is based in Lakewood, Colorado"
+    },
+    {
+      "fid": "F2",
+      "label": "Clearwater has 240 full-time employees",
+      "polarity": "present",
+      "support_quote": "has 240 full-time employees"
+    },
+    {
+      "fid": "F3",
+      "label": "Clearwater built PremiumPath, a model that sets auto insurance premiums for Colorado policyholders",
+      "polarity": "present",
+      "support_quote": "Its data science team built 'PremiumPath,' a model that sets auto insurance premiums"
+    },
+    {
+      "fid": "F4",
+      "label": "PremiumPath was trained on Clearwater's own policy and claims data",
+      "polarity": "present",
+      "support_quote": "Clearwater trained PremiumPath on its own policy and claims data"
+    },
+    {
+      "fid": "F5",
+      "label": "Premiums are set automatically with no human review of individual quotes",
+      "polarity": "present",
+      "support_quote": "Premiums are set automatically, with no human review of individual quotes"
+    },
+    {
+      "fid": "F6",
+      "label": "March 2, 2026 internal review found materially higher premiums for Spanish-language policyholders after controlling for driving record and vehicle",
+      "polarity": "present",
+      "support_quote": "PremiumPath charged materially higher premiums to policyholders who had chosen Spanish as their preferred language"
+    },
+    {
+      "fid": "F7",
+      "label": "Cause was a preferred language field the model learned to use",
+      "polarity": "present",
+      "support_quote": "The cause was a 'preferred language' field that the model had learned to use"
+    },
+    {
+      "fid": "F8",
+      "label": "Engineers removed the field and released corrected model on April 6, 2026",
+      "polarity": "present",
+      "support_quote": "Engineers removed the field and released a corrected model on April 6, 2026"
+    },
+    {
+      "fid": "F9",
+      "label": "3,100 policyholders still paying premiums set by the earlier discriminatory model with terms running past June 30, 2026",
+      "polarity": "present",
+      "support_quote": "About 3,100 policyholders are still paying premiums that were set by the earlier model"
+    },
+    {
+      "fid": "F10",
+      "label": "Clearwater does not plan to re-rate affected policyholders before renewal",
+      "polarity": "present",
+      "support_quote": "Clearwater does not plan to re-rate them before renewal"
+    },
+    {
+      "fid": "F11",
+      "label": "Clearwater has not notified the Attorney General or any policyholder about the finding",
+      "polarity": "present",
+      "support_quote": "Clearwater has not told the Attorney General or any policyholder about the finding"
+    },
+    {
+      "fid": "F12",
+      "label": "General counsel argues problem was found and fixed before law takes effect",
+      "polarity": "present",
+      "support_quote": "the problem 'was found and fixed before the law takes effect'"
+    },
+    {
+      "fid": "F13",
+      "label": "General counsel argues language preference is not a protected characteristic",
+      "polarity": "present",
+      "support_quote": "language preference 'is not a protected characteristic'"
+    },
+    {
+      "fid": "F14",
+      "label": "General counsel argues self-cure creates presumption of reasonable care",
+      "polarity": "present",
+      "support_quote": "having cured the problem itself, Clearwater 'will have a presumption of reasonable care'"
+    },
+    {
+      "fid": "F15",
+      "label": "Clearwater has risk management program aligned with NIST AI RMF",
+      "polarity": "present",
+      "support_quote": "Clearwater has a risk management program aligned with the NIST AI Risk Management Framework"
+    },
+    {
+      "fid": "F16",
+      "label": "Impact assessment of PremiumPath completed in January 2026",
+      "polarity": "present",
+      "support_quote": "it completed an impact assessment of PremiumPath in January 2026"
+    },
+    {
+      "fid": "F17",
+      "label": "No notice to policyholders that AI sets premiums",
+      "polarity": "present",
+      "support_quote": "It gives policyholders no notice that an AI system sets premiums"
+    },
+    {
+      "fid": "F18",
+      "label": "No mechanism for policyholders to correct data or appeal a premium",
+      "polarity": "present",
+      "support_quote": "offers no way to correct data or to appeal a premium"
+    },
+    {
+      "fid": "F19",
+      "label": "Insurance is a consequential decision category under the Act",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether PremiumPath qualifies as a high-risk AI system under CO AIA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the March 2026 finding constitutes algorithmic discrimination under section 6-1-1701(1)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "What notice duties arise from the discovery and to whom and by when given 3,100 policyholders still affected after effective date",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Clearwater qualifies for the rebuttable presumption of reasonable care",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether the small deployer exception under section 6-1-1703(6) applies",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Clearwater's roles under the Act and corresponding obligations",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Who can enforce the Act and what is the enforcement exposure",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA section 6-1-1701(1)",
+      "label": "Definition of algorithmic discrimination including limited English proficiency, national origin, ethnicity as protected bases",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA section 6-1-1701(3)(g)",
+      "label": "Insurance is a consequential decision category",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA section 6-1-1701(7)",
+      "label": "High-risk AI system definition: AI system that makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA section 6-1-1701(9)",
+      "label": "Substantial factor definition: human review insufficient if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA section 6-1-1702",
+      "label": "Developer obligations: reasonable care, documentation, public use case inventory",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA section 6-1-1703(2)(a)-(g)",
+      "label": "Deployer obligations: risk management, impact assessment, annual review, public statement, consumer notice, data correction, appeal",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA section 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA section 6-1-1704",
+      "label": "Notice of algorithmic discrimination: notify AG and affected consumers within 90 days of discovery",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA section 6-1-1706(1)-(3)",
+      "label": "Enforcement: AG exclusive authority, deceptive trade practice, up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA section 6-1-1703(3)",
+      "label": "Deployer rebuttable presumption of reasonable care requires compliance with section 6-1-1703",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA section 6-1-1706(4)",
+      "label": "Enforcement safe harbor: discovery through own testing AND cure plus AG notification within 60 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA section 6-1-1701(6)",
+      "label": "Developer definition: person doing business in state that develops or substantially modifies high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA section 6-1-1701(5)",
+      "label": "Deployer definition: person doing business in state that deploys high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA section 6-1-1703(2)(b)(III)",
+      "label": "New impact assessment required within 90 days of intentional and substantial modification",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA section 6-1-1703(1)",
+      "label": "Deployer duty to use reasonable care to protect consumers from known or foreseeable risks of algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F19"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "PremiumPath is an AI system that makes consequential decisions (insurance premiums) automatically with no human review. Insurance is explicitly listed in section 6-1-1701(3)(g). No exceptions in section 6-1-1701(7)(a)-(d) apply. PremiumPath is a high-risk AI system."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "PremiumPath charged materially higher premiums based on Spanish language preference, which directly implicates 'limited English proficiency' explicitly listed in section 6-1-1701(1). Language preference also serves as a proxy for national origin and ethnicity. The differential treatment after controlling for legitimate factors constitutes unlawful discrimination under Colorado insurance law. General counsel's argument that language preference is not protected is incorrect."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F6",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Clearwater discovered algorithmic discrimination on March 2, 2026. 3,100 policyholders remain on discriminatory premiums past June 30, 2026. The discrimination is ongoing as of the effective date. Clearwater has not notified the AG or affected consumers. At minimum, the 90-day clock runs from June 30, 2026 (effective date) requiring notification by September 28, 2026. Clearwater's failure to plan any notification violates section 6-1-1704."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F17",
+        "F18",
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The section 6-1-1703(3) presumption requires compliance with all of section 6-1-1703. Clearwater fails to provide consumer notice (2)(e), data correction (2)(f), and appeal rights (2)(g). The presumption does not attach."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F8",
+        "F9",
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The section 6-1-1706(4) safe harbor requires both: (a) discovery through own testing (satisfied) AND (b) cure plus AG notification within 60 days. Clearwater has not notified the AG at all. The violation is also not fully cured because 3,100 policyholders remain on discriminatory premiums. Both elements (b) fail."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F2",
+        "F4"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The small deployer exception requires BOTH fewer than 50 employees AND not using own data to train. Clearwater has 240 employees (fails condition a) and uses its own data (fails condition b). The exception is doubly inapplicable."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "Clearwater's data science team built PremiumPath. Clearwater does business in Colorado. It developed an AI system it knew would be used as a high-risk AI system for insurance pricing. Clearwater is a developer under section 6-1-1701(6)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F5"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "Clearwater deploys PremiumPath to set insurance premiums in Colorado. It does business in the state. Clearwater is a deployer under section 6-1-1701(5)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F15",
+        "F16",
+        "F17",
+        "F18"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "Clearwater satisfies section 6-1-1703(2)(a) (NIST-aligned risk management program) and partially satisfies (2)(b) (impact assessment completed but needs update after April 6 modification). It fails (2)(e) (no consumer notice), (2)(f) (no data correction mechanism), and (2)(g) (no appeal process). Status of (2)(d) public website statement is unknown."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F8",
+        "F16"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "The corrected model released April 6, 2026 constitutes an intentional and substantial modification. Under section 6-1-1703(2)(b)(III), a new impact assessment is required within 90 days (by July 5, 2026). The January 2026 assessment predates both the discovery and the modification and is insufficient."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F1",
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "The AG has exclusive enforcement authority. No private right of action. Penalties up to $20,000 per violation. With 3,100 affected policyholders and multiple violation categories, theoretical exposure is in the tens of millions of dollars."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F9",
+        "F10",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "On and after June 30, 2026, Clearwater must use reasonable care to protect consumers from known risks of algorithmic discrimination. Knowingly allowing 3,100 policyholders to continue paying discriminatory premiums without remediation violates the reasonable care standard."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Notify the Colorado Attorney General of the discovery that PremiumPath caused algorithmic discrimination",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O2",
+      "label": "Notify approximately 3,100 affected policyholders of the algorithmic discrimination",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O3",
+      "label": "Re-rate or remediate premiums for 3,100 affected policyholders to cure ongoing discriminatory pricing",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Implement consumer notice before PremiumPath makes consequential decisions including purpose, AI description, contact info, and link to public statement",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement mechanism for consumers to correct incorrect personal data processed by PremiumPath",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement meaningful appeal process for consequential decisions made by PremiumPath",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Complete new impact assessment of corrected PremiumPath model released April 6, 2026 as an intentional and substantial modification",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-07-05"
+    },
+    {
+      "oid": "O8",
+      "label": "Publish public website statement summarizing deployed high-risk AI systems and algorithmic discrimination risk management",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Publish public use case inventory of high-risk AI systems developed (developer obligation)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Prepare developer documentation on limitations, training data, intended uses, and monitoring guidance",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O11",
+      "label": "To preserve section 6-1-1706(4) safe harbor, notify AG of discovery and cure within 60 days of discovery (deadline was May 1, 2026 from March 2 discovery)",
+      "required_by": "R11",
+      "status": "safe-harbor",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-05-01"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "PremiumPath is an AI system used for insurance pricing raising high-risk classification question"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "No human review means AI makes the decision, not merely assists"
+    },
+    {
+      "eid": "E3",
+      "src": "F19",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Insurance is explicitly listed as a consequential decision category"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Discovery of differential treatment based on language preference raises algorithmic discrimination question"
+    },
+    {
+      "eid": "E5",
+      "src": "F7",
+      "dst": "I2",
+      "type": "supports",
+      "justification": "Language field as causal factor links to limited English proficiency protected basis"
+    },
+    {
+      "eid": "E6",
+      "src": "F9",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "3,100 policyholders on discriminatory premiums past effective date triggers notice duty analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "F11",
+      "dst": "I3",
+      "type": "supports",
+      "justification": "Failure to notify anyone raises the notice obligation question"
+    },
+    {
+      "eid": "E8",
+      "src": "F11",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "No AG notification undermines safe harbor claim"
+    },
+    {
+      "eid": "E9",
+      "src": "F14",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "General counsel's safe harbor argument must be evaluated"
+    },
+    {
+      "eid": "E10",
+      "src": "F2",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Employee count relevant to small deployer exception"
+    },
+    {
+      "eid": "E11",
+      "src": "F4",
+      "dst": "I5",
+      "type": "supports",
+      "justification": "Use of own training data relevant to small deployer exception"
+    },
+    {
+      "eid": "E12",
+      "src": "R3",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to PremiumPath"
+    },
+    {
+      "eid": "E13",
+      "src": "R2",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Insurance as consequential decision category applied"
+    },
+    {
+      "eid": "E14",
+      "src": "R1",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Algorithmic discrimination definition applied to language-based differential treatment"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Notice of algorithmic discrimination obligation applied"
+    },
+    {
+      "eid": "E16",
+      "src": "R10",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Deployer presumption requirements applied"
+    },
+    {
+      "eid": "E17",
+      "src": "R11",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Enforcement safe harbor requirements applied"
+    },
+    {
+      "eid": "E18",
+      "src": "R7",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Small deployer exception applied"
+    },
+    {
+      "eid": "E19",
+      "src": "R12",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Developer definition applied to Clearwater"
+    },
+    {
+      "eid": "E20",
+      "src": "R13",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to Clearwater"
+    },
+    {
+      "eid": "E21",
+      "src": "R6",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Deployer obligations applied to Clearwater compliance status"
+    },
+    {
+      "eid": "E22",
+      "src": "R14",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Impact assessment update requirement applied to April 6 model correction"
+    },
+    {
+      "eid": "E23",
+      "src": "R9",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Enforcement provisions applied to exposure analysis"
+    },
+    {
+      "eid": "E24",
+      "src": "R15",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Reasonable care duty applied to ongoing discriminatory premiums"
+    },
+    {
+      "eid": "E25",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "PremiumPath confirmed as high-risk AI system"
+    },
+    {
+      "eid": "E26",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Finding constitutes algorithmic discrimination; general counsel argument fails"
+    },
+    {
+      "eid": "E27",
+      "src": "A3",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Notice obligations not met"
+    },
+    {
+      "eid": "E28",
+      "src": "A12",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Reasonable care duty violated by ongoing discriminatory premiums"
+    },
+    {
+      "eid": "E29",
+      "src": "A4",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Deployer presumption unavailable due to noncompliance with section 6-1-1703"
+    },
+    {
+      "eid": "E30",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Enforcement safe harbor unavailable due to no AG notification and incomplete cure"
+    },
+    {
+      "eid": "E31",
+      "src": "A6",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Small deployer exception inapplicable on both conditions"
+    },
+    {
+      "eid": "E32",
+      "src": "A9",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Multiple deployer obligations unmet"
+    },
+    {
+      "eid": "E33",
+      "src": "A10",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Impact assessment update required but not completed"
+    },
+    {
+      "eid": "E34",
+      "src": "A11",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "AG enforcement authority confirmed with significant exposure"
+    },
+    {
+      "eid": "E35",
+      "src": "R8",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Discovery of algorithmic discrimination triggers AG notification duty"
+    },
+    {
+      "eid": "E36",
+      "src": "R8",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Discovery of algorithmic discrimination triggers consumer notification duty"
+    },
+    {
+      "eid": "E37",
+      "src": "R15",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Reasonable care duty requires remediation of ongoing discriminatory premiums"
+    },
+    {
+      "eid": "E38",
+      "src": "R6",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Deployer obligation to provide consumer notice before consequential decisions"
+    },
+    {
+      "eid": "E39",
+      "src": "R6",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Deployer obligation to provide data correction mechanism"
+    },
+    {
+      "eid": "E40",
+      "src": "R6",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Deployer obligation to provide appeal process"
+    },
+    {
+      "eid": "E41",
+      "src": "R14",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Substantial modification triggers new impact assessment within 90 days"
+    },
+    {
+      "eid": "E42",
+      "src": "R6",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Deployer obligation to publish public website statement"
+    },
+    {
+      "eid": "E43",
+      "src": "R5",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Developer obligation to publish public use case inventory"
+    },
+    {
+      "eid": "E44",
+      "src": "R5",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Developer obligation to prepare documentation"
+    },
+    {
+      "eid": "E45",
+      "src": "R11",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Safe harbor requires AG notification within 60 days of discovery"
+    },
+    {
+      "eid": "E46",
+      "src": "F13",
+      "dst": "A2",
+      "type": "contradicts",
+      "justification": "General counsel's claim that language preference is not protected contradicts statutory text listing limited English proficiency"
+    },
+    {
+      "eid": "E47",
+      "src": "F12",
+      "dst": "A3",
+      "type": "contradicts",
+      "justification": "Argument that fix before effective date eliminates obligations contradicted by ongoing discriminatory premiums post-effective date"
+    },
+    {
+      "eid": "E48",
+      "src": "F14",
+      "dst": "A5",
+      "type": "contradicts",
+      "justification": "Self-cure argument fails because AG was never notified and cure is incomplete"
+    }
+  ]
+}

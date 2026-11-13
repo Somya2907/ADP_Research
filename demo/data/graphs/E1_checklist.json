@@ -1,0 +1,185 @@
+{
+  "case_id": "E1",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Greenleaf Foods licensed ResumeRank in March 2025 and has been using it to screen applicants for its six retail locations in Brooklyn and Manhattan.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "ResumeRank was last independently audited for bias by TalentMetrics LLC, a consulting firm that is also HireFlow's contracted vendor partner for ongoing model monitoring, in November 2023.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "HireFlow substantially retrained the ResumeRank model in June 2024 using updated training data, but did not commission a new bias audit after the retrain.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Greenleaf has not posted any bias audit summary on its website.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Greenleaf's NYC job postings on its careers page and on Indeed.com include no mention of AEDT use.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "A candidate who applied for a cashier position at the Brooklyn location in January 2026 was rejected without interview.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "The candidate recently filed a complaint with the NYC Department of Consumer and Worker Protection (DCWP), alleging that an automated tool was used without required disclosure.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did Greenleaf comply with NYC LL 144 §20-871 regarding bias audits?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-871(a)(1); DCWP Section 5-301(a)",
+      "label": "Bias audit required no more than one year prior to use by independent auditor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "DCWP Rules Section 5-304(d)",
+      "label": "Website must disclose AEDT data retention policy, data types collected, and data sources",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-870 and DCWP Rule Section 5-300 (independent auditor)",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 Section 20-872; DCWP Section 5-304",
+      "label": "Candidate notice at least 10 business days before AEDT use identifying AEDT use, qualifications assessed, and right to request alternative process",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-874",
+      "label": "AEDT may not be used if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "DCWP Rules Section 5-302",
+      "label": "Bias audit must use historical data; test data only if insufficient historical data available",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "DCWP Rules Section 5-303",
+      "label": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The ResumeRank model was last audited in November 2023, which is more than one year prior to its retraining in June 2024."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Post instructions on website for how candidates can make written requests for AEDT data information",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

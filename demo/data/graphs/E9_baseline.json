@@ -1,0 +1,136 @@
+{
+  "case_id": "E9",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Pinecrest Online University is a private university based in Aurora, Colorado, with 620 full-time employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Pinecrest uses AdmitIQ, a system licensed from Lumina Learning Analytics, to decide undergraduate admission and to award merit scholarships.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Applications that score below a fixed cutoff are denied automatically, and scholarship amounts are set directly from the score.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "No admissions officer reviews a denial.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Pinecrest has taken two compliance steps: adopting a written AI risk management program aligned with ISO/IEC 42001 and completing an impact assessment of AdmitIQ.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Pinecrest comply with the Colorado AI Act (SB 24-205)?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO SB 24-205 § 20-205.5",
+      "label": "Transparency in AI decision-making",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 20-205.6",
+      "label": "Discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO SB 24-205 § 20-205.7",
+      "label": "Applicant notification and correction",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Pinecrest's website does not disclose the use of AI in admission decisions, and applicants are not informed that an AI system will make the decision."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Pinecrest must post a statement on its website about the use of AI in admission decisions and provide information on how discrimination risks are managed.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Pinecrest's website does not disclose the use of AI in admission decisions."
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "R1 applies to Pinecrest's website and admission decisions."
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Pinecrest's website does not disclose the use of AI in admission decisions."
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "R1 triggers the obligation to post a statement on the website."
+    }
+  ]
+}

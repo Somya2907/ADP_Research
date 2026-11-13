@@ -1,0 +1,175 @@
+{
+  "case_id": "M2",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "GreenRidge Properties is a Boulder-based residential property management company with 45 full-time employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "In February 2026, GreenRidge began using TenantRank, a machine-learning-based housing applicant screening tool.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "TenantRank generates a risk score from 0 to 100 for each applicant.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "GreenRidge has taken the following compliance steps: implemented a risk management program, completed an initial impact assessment, and provides a written disclosure to housing applicants.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "GreenRidge's outside counsel has advised that the company qualifies for the small-deployer exception under the Colorado AI Act.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is TenantRank a high-risk artificial intelligence system?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Obligation to conduct annual deployment review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2027-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1703(2)(b)",
+      "label": "Obligation to complete Colorado AIA-compliant impact assessment",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-09-28"
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 §20-871",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "requires-fact",
+      "reasoning": "TenantRank is an artificial intelligence system as defined by the Colorado AI Act."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Establish process to notify AG and consumers within 90 days if algorithmic discrimination is discovered",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R3",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

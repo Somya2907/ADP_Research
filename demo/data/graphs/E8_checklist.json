@@ -1,0 +1,228 @@
+{
+  "case_id": "E8",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Castellan Capital is an asset manager with 650 employees in Midtown Manhattan.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Castellan uses AnalystRank, a tool licensed from Orbis Talent Labs that ranks applicants by predicted job performance.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "The audit report contains selection rates for men and for women.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "The audit report does not report results for race/ethnicity categories or for intersectional categories.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The audit report does not calculate impact ratios for any category.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Castellan posted a summary of this audit, together with AnalystRank's distribution date, in a clearly labeled section of its careers page.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Castellan emails each candidate a notice at least ten business days before screening.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Dr. Elena Voss of Voss Quantitative Consulting performed the bias audit.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Dr. Voss continues to hold stock options in Orbis Talent Labs.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "The audit was performed in December 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "Castellan's chief compliance officer considers the audit valid.",
+      "polarity": "disputed",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is the bias audit valid?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Bias audit required no more than one year prior to use by independent auditor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 §20-870",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Applies to employers/employment agencies using AEDTs for employment screening in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "DCWP Rules Section 5-301(a)",
+      "label": "AEDT may not be used if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 §20-871(a)(1)",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 §20-872",
+      "label": "Candidate notice at least 10 business days before AEDT use identifying AEDT use, qualifications assessed, and right to request alternative process",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 §20-870",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "NYC LL 144 §20-871(a)(1)",
+      "label": "Bias audit required no more than one year prior to use by independent auditor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Applies to employers/employment agencies using AEDTs for employment screening in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The audit report does not report results for race/ethnicity categories or for intersectional categories, and does not calculate impact ratios for any category."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Publish compliant bias audit results on employment section of First Meridian website with distribution date and clear audit link label",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R10",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

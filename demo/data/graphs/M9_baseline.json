@@ -1,0 +1,164 @@
+{
+  "case_id": "M9",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "One bias audit may cover two positions.",
+      "polarity": "disputed",
+      "support_quote": "NYC LL 144 §20-871(2)"
+    },
+    {
+      "fid": "F2",
+      "label": "The July 2025 retraining of CareerGauge affects the audit.",
+      "polarity": "present",
+      "support_quote": "NYC LL 144 §20-871(3)"
+    },
+    {
+      "fid": "F3",
+      "label": "The audit was current for the March 2026 hiring cycle.",
+      "polarity": "present",
+      "support_quote": "NYC LL 144 §20-871(4)"
+    },
+    {
+      "fid": "F4",
+      "label": "The notice to candidates was sufficient.",
+      "polarity": "present",
+      "support_quote": "NYC LL 144 §20-871(5)"
+    },
+    {
+      "fid": "F5",
+      "label": "The written policy for promotions was insufficient.",
+      "polarity": "disputed",
+      "support_quote": "NYC LL 144 §20-871(6)"
+    },
+    {
+      "fid": "F6",
+      "label": "The bank employs 5,200 people in New York City.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Hudson Commonwealth Bank uses CareerGauge for two purposes.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Trellis retrained CareerGauge on updated data in July 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "The bank used CareerGauge for the March 2026 hiring cycle.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "The bank plans to use CareerGauge for the June 2026 promotion cycle.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is one bias audit sufficient for two positions?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144 on AI",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "persuasive",
+      "jurisdiction": "US",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "Texas Responsible AI Governance Act §3.01",
+      "label": "Texas Responsible AI Governance Act",
+      "authority": "advisory",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "NYC LL 144 §20-871(2) states that a single bias audit may not cover two positions."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct a new bias audit for two positions.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

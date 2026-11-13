@@ -1,0 +1,878 @@
+{
+  "case_id": "E7",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Parkline operates 9 hotels in Manhattan and Brooklyn, employing ~2,400 in NYC",
+      "polarity": "present",
+      "support_quote": "Parkline Hotels Group operates nine hotels in Manhattan and Brooklyn and employs about 2,400 people in New York City"
+    },
+    {
+      "fid": "F2",
+      "label": "ShiftFit scores applicants; those below 55 are automatically rejected",
+      "polarity": "present",
+      "support_quote": "Applicants who score below 55 are rejected automatically"
+    },
+    {
+      "fid": "F3",
+      "label": "Bias audit completed Oct 2025 by Whitcombe & Lyle, independent firm with no ties to Parkline or Tellurian HR",
+      "polarity": "present",
+      "support_quote": "A bias audit of ShiftFit was completed in October 2025 by Whitcombe & Lyle, an auditing firm that has no financial or employment ties"
+    },
+    {
+      "fid": "F4",
+      "label": "Posted summary omitted ShiftFit distribution date and unknown category count",
+      "polarity": "present",
+      "support_quote": "The posted summary did not state ShiftFit's distribution date and did not state how many assessed individuals fell within an unknown category"
+    },
+    {
+      "fid": "F5",
+      "label": "Summary accessible only via unlabeled footer link titled Legal",
+      "polarity": "present",
+      "support_quote": "The summary could be reached only through an unlabeled link in the page footer titled Legal"
+    },
+    {
+      "fid": "F6",
+      "label": "Parkline removed bias audit summary in Jan 2026 and continued using ShiftFit weekly",
+      "polarity": "present",
+      "support_quote": "In January 2026 Parkline redesigned its careers page and removed the summary entirely. Parkline has continued to use ShiftFit every week since then"
+    },
+    {
+      "fid": "F7",
+      "label": "Job postings in English and Spanish; ShiftFit notice only in English",
+      "polarity": "present",
+      "support_quote": "Parkline publishes its job postings in English and in Spanish. Its notice about ShiftFit is written only in English"
+    },
+    {
+      "fid": "F8",
+      "label": "Notice emailed 4 business days before screening, not 10",
+      "polarity": "present",
+      "support_quote": "it is emailed to each candidate four business days before the candidate is screened"
+    },
+    {
+      "fid": "F9",
+      "label": "Notice lacks instructions for requesting alternative selection process or accommodation",
+      "polarity": "present",
+      "support_quote": "The notice gives no instructions for requesting an alternative selection process or accommodation"
+    },
+    {
+      "fid": "F10",
+      "label": "Website has no information about ShiftFit data collection, source, or retention policy",
+      "polarity": "present",
+      "support_quote": "Parkline's website provides no information about the data ShiftFit collects, the source of that data, or Parkline's retention policy for it"
+    },
+    {
+      "fid": "F11",
+      "label": "Parkline is a private NYC employer with no operations in Texas or Colorado",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Analysis date is April 16, 2026; CO AIA not yet effective; TRAIGA and LL 144 in force",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether ShiftFit qualifies as an AEDT under NYC LL 144 s20-870",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Whitcombe & Lyle qualifies as an independent auditor under LL 144",
+      "status": "collateral"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the bias audit is substantively compliant with s20-871 and 6 RCNY s5-301",
+      "status": "collateral"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the published summary complied with s20-871(a)(2), s20-873, and 6 RCNY s5-303",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether removal of the summary while continuing AEDT use violates publication requirements",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether candidate notice complies with timing, language, content, and alternative-process requirements",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Parkline complies with data transparency requirements under 6 RCNY s5-304(d)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether Texas TRAIGA applies to Parkline",
+      "status": "collateral"
+    },
+    {
+      "iid": "I9",
+      "label": "Whether Colorado AIA applies to Parkline or creates readiness obligations",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 s20-870 (AEDT definition) and 6 RCNY s5-300",
+      "label": "AEDT means computational process issuing simplified output used to substantially assist or replace discretionary decision making for employment decisions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 s20-870 (independent auditor definition)",
+      "label": "Independent auditor must have no employment or financial ties to employer or AEDT developer and no involvement in development within 3 years",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 s20-871(a)(1) and 6 RCNY s5-301(a)",
+      "label": "AEDT must have bias audit conducted no more than one year prior to use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 s20-871(a)(2), s20-873, and 6 RCNY s5-303(a)",
+      "label": "Summary of bias audit results and AEDT distribution date must be publicly available on employment section of website in clear and conspicuous manner",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "6 RCNY s5-303(a)(1)",
+      "label": "Published summary must include number of individuals in unknown category",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "6 RCNY s5-303(a)(2)",
+      "label": "Published summary must include distribution date of the AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "6 RCNY s5-303(c)",
+      "label": "Summary must remain posted for at least 6 months after latest use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "6 RCNY s5-304(b)",
+      "label": "Notice to candidates must be provided at least 10 business days before use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 s20-872(b)",
+      "label": "Notice must be provided in the language used in the job posting",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "6 RCNY s5-304(a)",
+      "label": "Notice must include instructions for requesting alternative selection process or reasonable accommodation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "6 RCNY s5-304(d)",
+      "label": "Employer must post AEDT data retention policy, type and source of data collected, and instructions for written requests on employment section of website",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R12",
+      "citation": "NYC LL 144 s20-875(b)",
+      "label": "Each use of non-compliant AEDT to screen a single candidate may constitute a separate violation with $500-$1,500 penalty",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R13",
+      "citation": "TX TRAIGA s551.001(2) and s551.051(a)",
+      "label": "TRAIGA consumer definition excludes employment context; prohibits only intentional discrimination",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA s6-1-1703",
+      "label": "Deployer obligations for high-risk AI systems including impact assessments and risk management",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "ShiftFit is a computational process that issues a score (simplified output) and applicants below 55 are automatically rejected. This is relying solely on simplified output with no other factors, satisfying 6 RCNY s5-300(i). Used to screen candidates for employment in NYC. ShiftFit is an AEDT."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "Whitcombe & Lyle has no financial or employment ties to Parkline or Tellurian HR and had no role in building ShiftFit. All three prongs of the independent auditor definition are met."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Audit completed October 2025; as of April 2026, less than one year has elapsed. Audit covers required categories (sex, race/ethnicity, intersectional) with selection rates and impact ratios. Substantively compliant."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "6 RCNY s5-303(a)(2) requires the distribution date of the AEDT. Parkline's summary omitted ShiftFit's distribution date. Violation."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "6 RCNY s5-303(a)(1) requires the summary to include the number of individuals in unknown categories. Parkline's summary omitted this. Violation."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Summary was accessible only via footer link labeled Legal, not on the employment section in a clear and conspicuous manner. 6 RCNY s5-303(b) permits a hyperlink only if clearly identified as linking to bias audit results. A link labeled Legal does not meet this standard. Violation."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Parkline removed the summary in January 2026 but continues weekly use of ShiftFit. s20-871(a)(2) requires summary to be publicly available prior to use. 6 RCNY s5-303(c) requires posting for 6 months after latest use. Every use since January 2026 occurs without the required public summary. Most serious ongoing violation."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "6 RCNY s5-303(c) requires summary to remain posted for at least 6 months after latest use. Parkline removed it in January 2026 while still using ShiftFit weekly. Violation of retention requirement."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Notice provided 4 business days before screening. 6 RCNY s5-304(b) requires at least 10 business days. Six business days short. Violation."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Job postings published in English and Spanish but notice only in English. s20-872(b) requires notice in the language used in the job posting. Spanish-language applicants do not receive compliant notice. Violation."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Notice contains no instructions for requesting alternative selection process or accommodation. 6 RCNY s5-304(a) requires such instructions. Violation."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Parkline's website has no information about ShiftFit data retention policy, type of data collected, source of data, or instructions for written requests. All elements of 6 RCNY s5-304(d)(1) and (2) are unmet. Violation."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "Parkline has no Texas operations or nexus. TRAIGA applies to persons deploying AI for use in Texas. Even if applicable, consumer definition excludes employment context and TRAIGA requires intentional discrimination which is not alleged. Not applicable; no violation."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I9",
+      "result": "satisfied",
+      "reasoning": "Parkline has no Colorado operations or nexus. Colorado AIA applies to deployers doing business in Colorado. Additionally, the statute does not take effect until June 30, 2026. Not applicable; no current obligation."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A13"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A14"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Immediately republish bias audit summary on employment section of website in clear and conspicuous manner",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Add ShiftFit distribution date to published bias audit summary",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O3",
+      "label": "Add number of individuals in unknown category to published summary",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O4",
+      "label": "Extend candidate notice timing to at least 10 business days before AEDT use",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O5",
+      "label": "Provide ShiftFit notice in Spanish for Spanish-language job postings",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O6",
+      "label": "Add instructions for requesting alternative selection process or accommodation to notice",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O7",
+      "label": "Post AEDT data retention policy, type and source of data collected, and written request instructions on employment section of website",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O8",
+      "label": "Maintain bias audit summary on website for at least 6 months after latest use of ShiftFit",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Obtain new bias audit before October 2026 to maintain compliance with one-year recency requirement",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "2026-10-31"
+    },
+    {
+      "oid": "O10",
+      "label": "Assess penalty exposure for per-candidate violations since January 2026 summary removal ($500-$1,500 per candidate screened)",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC location establishes LL 144 jurisdiction"
+    },
+    {
+      "eid": "E2",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "ShiftFit scoring and auto-rejection triggers AEDT classification question"
+    },
+    {
+      "eid": "E3",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to ShiftFit facts"
+    },
+    {
+      "eid": "E4",
+      "src": "A1",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "ShiftFit is confirmed as AEDT, triggering all LL 144 obligations"
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Independent auditor definition applied to Whitcombe & Lyle"
+    },
+    {
+      "eid": "E6",
+      "src": "A2",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Auditor independence requirement met"
+    },
+    {
+      "eid": "E7",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "One-year recency requirement applied to October 2025 audit"
+    },
+    {
+      "eid": "E8",
+      "src": "A3",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Audit is within one-year window"
+    },
+    {
+      "eid": "E9",
+      "src": "F4",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Missing distribution date and unknown category count trigger publication compliance issue"
+    },
+    {
+      "eid": "E10",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Distribution date requirement applied to summary"
+    },
+    {
+      "eid": "E11",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Missing distribution date violates 6 RCNY s5-303(a)(2)"
+    },
+    {
+      "eid": "E12",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Unknown category count requirement applied to summary"
+    },
+    {
+      "eid": "E13",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Missing unknown category count violates 6 RCNY s5-303(a)(1)"
+    },
+    {
+      "eid": "E14",
+      "src": "F5",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Footer link placement triggers clear-and-conspicuous compliance issue"
+    },
+    {
+      "eid": "E15",
+      "src": "R4",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Clear and conspicuous posting requirement applied to footer link"
+    },
+    {
+      "eid": "E16",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Footer link labeled Legal is not clear and conspicuous on employment section"
+    },
+    {
+      "eid": "E17",
+      "src": "F6",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Summary removal while continuing AEDT use triggers ongoing violation issue"
+    },
+    {
+      "eid": "E18",
+      "src": "R4",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Public availability requirement applied to removed summary"
+    },
+    {
+      "eid": "E19",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Using AEDT without publicly available summary is ongoing violation"
+    },
+    {
+      "eid": "E20",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "6-month retention requirement applied to removed summary"
+    },
+    {
+      "eid": "E21",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Removing summary while still using AEDT violates retention requirement"
+    },
+    {
+      "eid": "E22",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "4-day notice triggers timing compliance issue"
+    },
+    {
+      "eid": "E23",
+      "src": "R8",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "10-business-day requirement applied to 4-day notice"
+    },
+    {
+      "eid": "E24",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "4 business days is insufficient; 10 required"
+    },
+    {
+      "eid": "E25",
+      "src": "F7",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "English-only notice for bilingual postings triggers language compliance issue"
+    },
+    {
+      "eid": "E26",
+      "src": "R9",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Language matching requirement applied to English-only notice"
+    },
+    {
+      "eid": "E27",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Spanish-language postings require Spanish-language notice"
+    },
+    {
+      "eid": "E28",
+      "src": "F9",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Missing alternative process instructions triggers content compliance issue"
+    },
+    {
+      "eid": "E29",
+      "src": "R10",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Alternative process instruction requirement applied to notice"
+    },
+    {
+      "eid": "E30",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No instructions for alternative process or accommodation in notice"
+    },
+    {
+      "eid": "E31",
+      "src": "F10",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Missing data transparency info triggers s5-304(d) compliance issue"
+    },
+    {
+      "eid": "E32",
+      "src": "R11",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Data transparency requirements applied to absent website disclosures"
+    },
+    {
+      "eid": "E33",
+      "src": "A12",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No data retention policy, data type, source, or request instructions posted"
+    },
+    {
+      "eid": "E34",
+      "src": "F11",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "NYC-only operations raise question of TRAIGA applicability"
+    },
+    {
+      "eid": "E35",
+      "src": "R13",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "TRAIGA jurisdictional and definitional scope applied to Parkline"
+    },
+    {
+      "eid": "E36",
+      "src": "A13",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "No Texas nexus; TRAIGA not applicable"
+    },
+    {
+      "eid": "E37",
+      "src": "F11",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "NYC-only operations raise question of CO AIA applicability"
+    },
+    {
+      "eid": "E38",
+      "src": "R14",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "CO AIA jurisdictional scope and effective date applied to Parkline"
+    },
+    {
+      "eid": "E39",
+      "src": "A14",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "No Colorado nexus and statute not yet effective"
+    },
+    {
+      "eid": "E40",
+      "src": "R4",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Publication violation requires immediate republication"
+    },
+    {
+      "eid": "E41",
+      "src": "R6",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Missing distribution date must be added"
+    },
+    {
+      "eid": "E42",
+      "src": "R5",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Missing unknown category count must be added"
+    },
+    {
+      "eid": "E43",
+      "src": "R8",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Notice timing must be extended to 10 business days"
+    },
+    {
+      "eid": "E44",
+      "src": "R9",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Spanish notice required for Spanish postings"
+    },
+    {
+      "eid": "E45",
+      "src": "R10",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Alternative process instructions must be added to notice"
+    },
+    {
+      "eid": "E46",
+      "src": "R11",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Data transparency information must be posted"
+    },
+    {
+      "eid": "E47",
+      "src": "R7",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Summary must be maintained for 6 months after last use"
+    },
+    {
+      "eid": "E48",
+      "src": "R3",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "New audit needed before October 2026 one-year expiry"
+    },
+    {
+      "eid": "E49",
+      "src": "R12",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Per-candidate penalty exposure must be assessed"
+    },
+    {
+      "eid": "E50",
+      "src": "C1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Non-compliance determination drives remediation obligations"
+    },
+    {
+      "eid": "E51",
+      "src": "F12",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Operative date confirms TRAIGA in force but CO AIA not yet effective"
+    },
+    {
+      "eid": "E52",
+      "src": "F12",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "Operative date confirms CO AIA not yet in force"
+    }
+  ]
+}

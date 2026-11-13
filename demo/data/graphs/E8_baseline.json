@@ -1,0 +1,159 @@
+{
+  "case_id": "E8",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Castellan Capital uses AnalystRank to rank applicants by predicted job performance.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "The audit report contains selection rates for men and women, but not for race/ethnicity categories or intersectional categories.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "The audit report does not calculate impact ratios for any category.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Castellan posted a summary of the audit on its careers page.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Castellan emails each candidate a notice at least ten business days before screening.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Dr. Elena Voss of Voss Quantitative Consulting performed the bias audit.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Dr. Voss continues to hold stock options in Orbis Talent Labs.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Castellan comply with NYC Local Law 144 regarding AI decision-making transparency?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144: AI Decision-Making Transparency",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NIST SP 800-219",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "binding",
+      "jurisdiction": "US",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO SB 24-205 § 53-43-101",
+      "label": "Colorado AI Act: AI Fairness and Transparency",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2023-08-10"
+    },
+    {
+      "rid": "R4",
+      "citation": "TX HB 149 § 2.054",
+      "label": "Texas Responsible AI Governance Act",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Castellan does not provide sufficient information about the AI decision-making process, and the audit report lacks transparency regarding the selection rates for different categories."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Castellan must provide a detailed explanation of the AI decision-making process and the selection rates for different categories.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

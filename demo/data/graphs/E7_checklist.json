@@ -1,0 +1,292 @@
+{
+  "case_id": "E7",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Parkline Hotels Group operates nine hotels in Manhattan and Brooklyn and employs about 2,400 people in New York City.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Parkline uses \"ShiftFit,\" a tool licensed from Tellurian HR, to score applicants for front-desk and housekeeping positions.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Applicants who score below 55 are rejected automatically.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "A bias audit of ShiftFit was completed in October 2025 by Whitcombe & Lyle, an auditing firm that has no financial or employment ties to Parkline or Tellurian HR.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The audit covers sex, race/ethnicity, and intersectional categories and reports selection rates and impact ratios.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Parkline posted a summary of the audit on its careers page in November 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "The posted summary did not state ShiftFit's distribution date and did not state how many assessed individuals fell within an unknown category.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Parkline redesigned its careers page and removed the summary entirely in January 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Parkline publishes its job postings in English and in Spanish.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "The notice about ShiftFit is written only in English.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "The notice gives no instructions for requesting an alternative selection process or accommodation.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Parkline's website provides no information about the data ShiftFit collects, the source of that data, or Parkline's retention policy for it.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F13",
+      "label": "A bias audit must use historical data; test data only if insufficient historical data available.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F14",
+      "label": "Bias audit must use historical data; test data only if insufficient historical data available.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F15",
+      "label": "Parkline posted a summary of the audit on its careers page in November 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F16",
+      "label": "Parkline redesigned its careers page and removed the summary entirely in January 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F17",
+      "label": "Parkline has continued to use ShiftFit every week since then.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F18",
+      "label": "Parkline publishes its job postings in English and in Spanish.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F19",
+      "label": "The notice about ShiftFit is written only in English.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F20",
+      "label": "The notice gives no instructions for requesting an alternative selection process or accommodation.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F21",
+      "label": "Parkline's website provides no information about the data ShiftFit collects, the source of that data, or Parkline's retention policy for it.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Parkline comply with NYC LL 144 §20-871 regarding bias audit?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does Parkline comply with NYC LL 144 Section 20-871(a)(1); DCWP Section 5-301(a) regarding bias audit?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Does Parkline comply with DCWP Rules Section 5-303 regarding published results?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does Parkline comply with NYC LL 144 Section 20-870 and DCWP Rule Section 5-300 regarding independent auditor?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does Parkline comply with DCWP Rules Section 5-301(a) regarding AEDT use?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does Parkline comply with DCWP Rules Section 5-302 regarding bias audit?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Does Parkline comply with DCWP Rules Section 5-304(d) regarding website instructions?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-871(a)(1); DCWP Section 5-301(a)",
+      "label": "Bias audit required no more than one year prior to use by independent auditor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "DCWP Rules Section 5-303",
+      "label": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-870 and DCWP Rule Section 5-300",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "DCWP Rules Section 5-301(a)",
+      "label": "AEDT may not be used if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "DCWP Rules Section 5-302",
+      "label": "Bias audit must use historical data; test data only if insufficient historical data available",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "DCWP Rules Section 5-304(d)",
+      "label": "Website must disclose AEDT data retention policy, data types collected, and data sources",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Parkline has continued to use ShiftFit every week since January 2026, more than one year after the audit was completed."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Post instructions on website for how candidates can make written requests for AEDT data information.",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R7",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

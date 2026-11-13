@@ -1,0 +1,181 @@
+{
+  "case_id": "M1",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "LoanScore is a high-risk AI system",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "FinSpark is a deployer of LoanScore",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "FinSpark is a developer of LoanScore",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "DataCredit Solutions is the developer of LoanScore",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "FinSpark has not conducted an impact assessment of LoanScore",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "FinSpark does not have a written risk management policy or program governing AI deployment",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "FinSpark does not notify loan applicants that an AI system is used in the underwriting decision",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "The 94% human agreement rate affects the substantial factor analysis",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "DataCredit Solutions has not provided model card, dataset documentation, training data summaries, or impact assessment documentation",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is LoanScore a high-risk AI system under the Colorado AI Act?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO SB 24-205 § 2-101(1)",
+      "label": "Definition of high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 2-101(2)",
+      "label": "Definition of deployer",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO SB 24-205 § 2-101(3)",
+      "label": "Definition of developer",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO SB 24-205 § 3-201",
+      "label": "Substantial factor analysis",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO SB 24-205 § 4-301",
+      "label": "Risk management policy or program",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO SB 24-205 § 4-302",
+      "label": "Notification to loan applicants",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "LoanScore is a high-risk AI system because it has the potential to cause significant harm to consumers."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Develop a risk management policy or program",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

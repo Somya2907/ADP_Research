@@ -1,0 +1,337 @@
+{
+  "case_id": "H7",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "ShiftBridge licenses CredenScore to hospital systems, including Empire Mercy, Rocky Vista Health, and Bexar County Hospital District.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Empire Mercy uses CredenScore both to hire nurses and to select current nurses for promotion to charge nurse.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Rocky Vista Health has used CredenScore since 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Bexar County Hospital District uses CredenScore to shortlist nurse applicants.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The February 2025 audit of CredenScore was conducted by Tolland Review Partners.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Empire Mercy posts the audit summary and distribution date in a clearly labeled section of its careers page.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Rocky Vista Health describes its AI governance as HIPAA security program plus ISO/IEC 27001 certification.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "ShiftBridge provides hospitals with documentation of CredenScore's known limitations and a summary of its training data.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Bexar County Hospital District tells nurse applicants nothing about CredenScore.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "ShiftBridge claims its compliance package satisfies all three states.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is CredenScore an automated employment decision tool at Empire Mercy?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Are Empire Mercy's publication and notice sufficient for both applicants and promotion candidates?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Does the Colorado AI Act apply to Rocky Vista Health?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "What does ShiftBridge owe as a developer under Colorado law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does Texas law require anything of Bexar County Hospital District in its hiring use of CredenScore?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Do the AskBexar chatbot and discharge-planning tool create Texas disclosure obligations?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144: Disclosure of AI Decision Tools",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 50-101",
+      "label": "Colorado AI Act: AI Governance",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "TX HB 149 § 2.051",
+      "label": "Texas Responsible AI Governance Act: AI Disclosure",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "NIST AI Risk Management Framework: AI Governance",
+      "authority": "advisory",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "CredenScore is an automated employment decision tool at Empire Mercy."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Empire Mercy's publication and notice are insufficient for promotion candidates."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "The Colorado AI Act applies to Rocky Vista Health."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "ShiftBridge owes as a developer under Colorado law."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "Texas law requires Bexar County Hospital District to disclose its use of CredenScore."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "The AskBexar chatbot and discharge-planning tool create Texas disclosure obligations."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Empire Mercy must post audit summary and distribution date in a clearly labeled section of its careers page.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Rocky Vista Health must disclose its AI governance framework.",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "ShiftBridge must provide hospitals with documentation of CredenScore's known limitations and a summary of its training data.",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Bexar County Hospital District must disclose its use of CredenScore.",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "TX",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "F2",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "F3",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "F4",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "F6",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": null
+    },
+    {
+      "eid": "E10",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E11",
+      "src": "A5",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": null
+    },
+    {
+      "eid": "E12",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    }
+  ]
+}

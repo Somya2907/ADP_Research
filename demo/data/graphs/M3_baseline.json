@@ -1,0 +1,223 @@
+{
+  "case_id": "M3",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Arkansas Valley Physical Therapy operates five outpatient clinics around Pueblo, Colorado, and has 34 full-time employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Since October 2025 the clinics have used CareQueue, an off-the-shelf system sold by Solace Health Tech.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "CareQueue was trained by Solace on a national dataset.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Arkansas Valley has not supplied any of its own data to train or tune the system.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The renewal contract that takes effect on September 1, 2026 contains a data partnership clause: Arkansas Valley will send its patient outcome records to Solace.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Arkansas Valley has given Solace a documentation packet describing CareQueue's intended uses, known limitations, and training data.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Arkansas Valley's owner believes the business is exempt from the Colorado AI Act: We have fewer than fifty employees.",
+      "polarity": "disputed",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is CareQueue a high-risk artificial intelligence system?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144 definition of high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 2-101",
+      "label": "Colorado AI Act definition of high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO SB 24-205 § 2-102",
+      "label": "Colorado AI Act definition of small-deployer exception",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO SB 24-205 § 2-103",
+      "label": "Colorado AI Act small-deployer exception requirements",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "CareQueue is a high-risk AI system because it is trained on a national dataset and has not been reviewed or validated by Arkansas Valley."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Develop an AI risk management policy and program",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Conduct an impact assessment",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Post a statement on the website about CareQueue",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Include a statement in the patient brochure about CareQueue",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Establish a process for patients to correct personal data or appeal a declined referral",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Review whether CareQueue's recommendations disadvantage any group of patients",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Develop a data partnership agreement with Solace",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-01"
+    },
+    {
+      "oid": "O8",
+      "label": "Conduct regular audits and reviews of CareQueue",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-01"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R2",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

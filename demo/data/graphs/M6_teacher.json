@@ -1,0 +1,720 @@
+{
+  "case_id": "M6",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Brightwater Media is a Manhattan publisher with 1,100 employees hiring editorial assistants for its NYC office",
+      "polarity": "present",
+      "support_quote": "Brightwater Media is a publisher in Manhattan with 1,100 employees"
+    },
+    {
+      "fid": "F2",
+      "label": "ScriptEase converts audio interviews to written transcripts with no score, ranking, or recommendation",
+      "polarity": "present",
+      "support_quote": "ScriptEase converts the audio of recorded interviews into written transcripts. It produces no score, ranking, or recommendation"
+    },
+    {
+      "fid": "F3",
+      "label": "VoiceMetric scores candidates 1-10 on communication and role alignment",
+      "polarity": "present",
+      "support_quote": "VoiceMetric analyzes the same recordings and gives each candidate a score from 1 to 10 for communication and role alignment"
+    },
+    {
+      "fid": "F4",
+      "label": "VoiceMetric is weighted at 40% in hiring rubric, the highest single weight among four criteria",
+      "polarity": "present",
+      "support_quote": "the VoiceMetric score (40%), a writing test (30%), resume review (20%), and reference checks (10%)"
+    },
+    {
+      "fid": "F5",
+      "label": "A human hiring manager makes the final decision",
+      "polarity": "present",
+      "support_quote": "A hiring manager makes the final decision"
+    },
+    {
+      "fid": "F6",
+      "label": "Brightwater contends VoiceMetric is not an AEDT because a human decides and the score is only one of four factors",
+      "polarity": "present",
+      "support_quote": "A human makes every hiring decision, and the score is only one of four factors"
+    },
+    {
+      "fid": "F7",
+      "label": "Bias audit conducted by Meridian Audit Group, independent of Sonara Labs and Brightwater",
+      "polarity": "present",
+      "support_quote": "a firm with no financial or employment ties to Sonara or Brightwater and no role in building the tool"
+    },
+    {
+      "fid": "F8",
+      "label": "Bias audit completed August 2025 using historical data from twelve other employers only",
+      "polarity": "present",
+      "support_quote": "completed in August 2025 and used historical data pooled from twelve other employers that use VoiceMetric"
+    },
+    {
+      "fid": "F9",
+      "label": "Brightwater did not contribute its own data to the audit despite having used VoiceMetric since June 2025",
+      "polarity": "present",
+      "support_quote": "Brightwater did not give the auditor any data from its own use of the tool"
+    },
+    {
+      "fid": "F10",
+      "label": "By April 2026 Brightwater has ten months of its own VoiceMetric historical data",
+      "polarity": "present",
+      "support_quote": "by April 2026 it has ten months of such data"
+    },
+    {
+      "fid": "F11",
+      "label": "Brightwater posted audit summary and distribution date on careers page",
+      "polarity": "present",
+      "support_quote": "Brightwater posted a summary of that audit and VoiceMetric distribution date in a clearly labeled section of its careers page"
+    },
+    {
+      "fid": "F12",
+      "label": "Job postings provide 10 business days notice of VoiceMetric use, qualifications assessed, and alternative process instructions",
+      "polarity": "present",
+      "support_quote": "Each job posting states, at least ten business days before screening, that VoiceMetric will be used and which qualifications it assesses"
+    },
+    {
+      "fid": "F13",
+      "label": "Brightwater has been using VoiceMetric since June 2025",
+      "polarity": "present",
+      "support_quote": "Since June 2025 it has used two tools when hiring editorial assistants"
+    },
+    {
+      "fid": "F14",
+      "label": "No indication Brightwater operates in Texas or Colorado",
+      "polarity": "absent",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is VoiceMetric an AEDT under NYC LL 144, applying the three-prong substantially assist test?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is ScriptEase covered as an AEDT under NYC LL 144?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "May Brightwater rely on a bias audit built from other employers historical data without contributing its own?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Is the August 2025 bias audit still current as of April 2026 and when is a new one needed?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I5",
+      "label": "Are Brightwater publication and notice practices sufficient under LL 144?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Does Texas TRAIGA or Colorado AIA impose additional obligations?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-870 (AEDT definition)",
+      "label": "AEDT means computational process from ML/AI issuing simplified output used to substantially assist or replace discretionary decision making for employment decisions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "DCWP Rule Section 5-300 (substantially assist definition)",
+      "label": "Substantially assist means: (i) rely solely on simplified output; (ii) simplified output weighted more than any other criterion; or (iii) simplified output overrules other factors",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "DCWP Rule Section 5-300 (simplified output definition)",
+      "label": "Simplified output includes score, tag, classification, ranking, recommendation; excludes tools that translate or transcribe existing text",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-871(a)(1) and DCWP Rule Section 5-301(a)",
+      "label": "Employer may not use AEDT if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "DCWP Rule Section 5-302(a)",
+      "label": "Employer may rely on audit using other employers data only if employer provided its own historical data or has never used the AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-870 and DCWP Rule Section 5-300 (independent auditor)",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "DCWP Rule Section 5-303",
+      "label": "Employer must publish bias audit date, summary with data source, unknown category count, applicant numbers, scoring/selection rates, and impact ratios before AEDT use",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "DCWP Rule Section 5-304 and NYC LL 144 Section 20-872",
+      "label": "Notice to candidates at least 10 business days before use including AEDT disclosure, qualifications assessed, and alternative process/accommodation instructions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Civil penalties of $500-$1,500 per violation; each candidate screened with non-compliant AEDT may be separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "DCWP Rule Section 5-304(d)",
+      "label": "Employer must post AEDT data retention policy, type of data collected, source of data on employment website section with written request instructions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "Texas TRAIGA Section 551.051",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate; requires intentional discrimination not disparate impact",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R12",
+      "citation": "Texas TRAIGA Key Compliance Notes",
+      "label": "TRAIGA does not require private employers to conduct bias audits, impact assessments, or provide candidate notices for AI hiring tools",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R13",
+      "citation": "Colorado AIA Section 6-1-1701(7) and (9)",
+      "label": "High-risk AI system makes or is substantial factor in consequential decisions; human review does not negate substantial factor if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "Colorado AIA Section 6-1-1703",
+      "label": "Deployer obligations include risk management programs, impact assessments, consumer notices, correction rights, and appeal rights",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "DCWP Rule Section 5-302(b)",
+      "label": "Employer may rely on bias audit using test data only if insufficient historical data is available for statistically significant audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "VoiceMetric is a computational process derived from AI that issues simplified output (scores 1-10) for employment screening decisions. All definitional elements of AEDT are met."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "VoiceMetric score is weighted at 40%, exceeding every other criterion (writing test 30%, resume 20%, references 10%). This triggers prong (ii): simplified output weighted more than any other criterion in the set. Brightwater argument that human makes final decision is irrelevant because prong (ii) is met by the weighting structure alone."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "ScriptEase produces transcripts only. The DCWP rule explicitly excludes from simplified output the output from tools that transcribe a video or audio interview. ScriptEase falls squarely within this exclusion and is not an AEDT."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F13"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "DCWP Rule 5-302(a) permits reliance on other employers data only if the employer provided its own historical data or has never used the AEDT. Brightwater had been using VoiceMetric since June 2025 (two months before the August 2025 audit) and did not contribute its own data. Neither exception is satisfied. The audit is invalid for Brightwater."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "The August 2025 audit is facially within the one-year window (would expire August 2026). However, this temporal compliance is moot because the audit is substantively invalid under the data requirements of Rule 5-302(a). Brightwater effectively has no valid audit."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Meridian Audit Group has no financial or employment ties to Sonara Labs or Brightwater and had no role in building VoiceMetric. The auditor independence requirement is satisfied."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "partial",
+      "reasoning": "Brightwater posted audit summary and distribution date on careers page, satisfying placement requirements. However, the underlying audit is invalid per A4, so publishing invalid audit results does not achieve compliance. Additionally, the facts do not confirm whether the summary includes all required granular data (scoring rates, impact ratios, unknown category counts, data source explanation)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "partial",
+      "reasoning": "Brightwater provides 10 business days notice in job postings identifying AEDT use and qualifications assessed, and includes alternative selection process instructions. This is largely compliant. However, Section 5-304(a) also requires instructions for requesting reasonable accommodation under other laws if available, which is not confirmed in the facts."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "requires-fact",
+      "reasoning": "The facts do not indicate whether Brightwater has posted its AEDT data retention policy, type of data collected, source of data, and written request instructions on its employment website section as required by DCWP Rule 5-304(d). This obligation may be unmet."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "No indication Brightwater operates in Texas. Even if it did, TRAIGA only prohibits intentional discrimination and imposes no audit, notice, or assessment requirements on private employers. No facts suggest intentional discrimination."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F14",
+        "F4"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "Colorado AIA is not yet in force (effective June 30, 2026) and no facts indicate Brightwater operates in Colorado. If it did screen Colorado candidates after June 30, 2026, VoiceMetric would likely be a high-risk AI system given the 40% weighting and the substantial factor definition in Section 6-1-1701(9)."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F13",
+        "F10"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Each use of VoiceMetric to screen a candidate without a valid bias audit constitutes a separate violation under Section 20-875. Brightwater has been using VoiceMetric for ten months with an invalid audit, potentially exposing it to $500-$1,500 per candidate screened."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A7",
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Obtain a new bias audit of VoiceMetric using Brightwater own historical data or contributing its data to a pooled audit",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately; each candidate screened without valid audit is a separate violation"
+    },
+    {
+      "oid": "O2",
+      "label": "Suspend use of VoiceMetric for screening candidates until a compliant bias audit is completed",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediately"
+    },
+    {
+      "oid": "O3",
+      "label": "Publish updated compliant bias audit summary with all required data points on careers page before resuming VoiceMetric use",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before resuming use of VoiceMetric"
+    },
+    {
+      "oid": "O4",
+      "label": "Confirm candidate notice includes reasonable accommodation request instructions per DCWP Rule 5-304(a)",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Post AEDT data retention policy, data type, data source, and written request instructions on employment website section",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Schedule next bias audit no more than one year after new compliant audit is completed",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "One year from date of new compliant audit"
+    },
+    {
+      "oid": "O7",
+      "label": "If screening Colorado candidates after June 30 2026, prepare CO AIA compliance including impact assessments, risk management program aligned with NIST AI RMF, consumer notices, and appeal rights",
+      "required_by": "R14",
+      "status": "recommended",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "VoiceMetric scoring function raises question of AEDT classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "40% weighting is central to substantially assist analysis"
+    },
+    {
+      "eid": "E3",
+      "src": "F2",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "ScriptEase transcription function raises question of AEDT coverage"
+    },
+    {
+      "eid": "E4",
+      "src": "F9",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Failure to contribute own data raises audit data validity question"
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "August 2025 audit date raises currency question"
+    },
+    {
+      "eid": "E6",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to VoiceMetric"
+    },
+    {
+      "eid": "E7",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Three-prong substantially assist test applied to VoiceMetric weighting"
+    },
+    {
+      "eid": "E8",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Simplified output exclusion applied to ScriptEase transcription"
+    },
+    {
+      "eid": "E9",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Data contribution requirement applied to Brightwater audit reliance"
+    },
+    {
+      "eid": "E10",
+      "src": "R4",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "One-year audit currency rule applied to August 2025 audit"
+    },
+    {
+      "eid": "E11",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Auditor independence requirement applied to Meridian Audit Group"
+    },
+    {
+      "eid": "E12",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "VoiceMetric meets prong (ii) of substantially assist test confirming AEDT status"
+    },
+    {
+      "eid": "E13",
+      "src": "A3",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "ScriptEase falls within transcription exclusion and is not an AEDT"
+    },
+    {
+      "eid": "E14",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Brightwater cannot rely on audit without contributing own data"
+    },
+    {
+      "eid": "E15",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Audit temporal validity is moot due to substantive data deficiency"
+    },
+    {
+      "eid": "E16",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Published results based on invalid audit do not achieve compliance"
+    },
+    {
+      "eid": "E17",
+      "src": "A8",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "Candidate notice is largely but not fully compliant"
+    },
+    {
+      "eid": "E18",
+      "src": "A10",
+      "dst": "C6",
+      "type": "satisfies-element",
+      "justification": "No Texas nexus and TRAIGA imposes no relevant employer obligations"
+    },
+    {
+      "eid": "E19",
+      "src": "A11",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "Colorado AIA not yet in force and no Colorado nexus established"
+    },
+    {
+      "eid": "E20",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Data deficiency requires new compliant audit"
+    },
+    {
+      "eid": "E21",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "No valid audit requires suspension of AEDT use"
+    },
+    {
+      "eid": "E22",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "New audit requires updated publication of results"
+    },
+    {
+      "eid": "E23",
+      "src": "R8",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Notice must include reasonable accommodation instructions"
+    },
+    {
+      "eid": "E24",
+      "src": "R10",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Data retention policy disclosure required"
+    },
+    {
+      "eid": "E25",
+      "src": "R4",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Annual audit cycle must be maintained"
+    },
+    {
+      "eid": "E26",
+      "src": "R14",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Colorado AIA readiness if Colorado nexus exists"
+    },
+    {
+      "eid": "E27",
+      "src": "A12",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Per-candidate penalty exposure from continued use without valid audit"
+    },
+    {
+      "eid": "E28",
+      "src": "F6",
+      "dst": "A2",
+      "type": "contradicts",
+      "justification": "Brightwater argument that human decides is contradicted by prong (ii) analysis showing 40% weight exceeds all other criteria"
+    },
+    {
+      "eid": "E29",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Per-violation penalties create urgency to suspend non-compliant AEDT use"
+    },
+    {
+      "eid": "E30",
+      "src": "A6",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "Auditor independence is satisfied but does not cure the data contribution deficiency"
+    },
+    {
+      "eid": "E31",
+      "src": "F13",
+      "dst": "A4",
+      "type": "supports",
+      "justification": "Brightwater had been using VoiceMetric for two months before audit, negating never-used exception"
+    },
+    {
+      "eid": "E32",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Data retention policy disclosure status unknown, potential additional gap"
+    }
+  ]
+}

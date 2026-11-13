@@ -1,0 +1,241 @@
+{
+  "case_id": "E4",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Northlake Software is a 900-employee company headquartered in Seattle, Washington.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Northlake hires fully remote customer-support staff nationwide and uses FitScreen, a tool licensed from Pallas Analytics, to score recorded one-way video interviews.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "Between June 2025 and March 2026, 212 applicants who reside in New York City were screened by FitScreen for remote positions.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Northlake commissioned a bias audit of FitScreen from Ardent Assurance LLP, which has no relationship with Northlake or Pallas and played no part in building the tool.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The audit was completed in September 2025 and reports selection rates and impact ratios for sex, race/ethnicity, and intersectional categories.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Northlake kept the audit report internal.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "No summary of the results and no distribution date for FitScreen appear anywhere on Northlake's website.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Northlake's careers page says only that \"we use modern assessment technology in our hiring process\".",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Applicants are not told, ten business days in advance or at all, that an automated tool will score their interview, which qualifications and characteristics it assesses, or how to request an alternative selection process or accommodation.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "Northlake's head of HR has stated: \"Local Law 144 applies to New York City employers. We don't have an office there, so it doesn't apply to us.\"",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "A rejected applicant who lives in Brooklyn filed a complaint with the NYC Department of Consumer and Worker Protection (DCWP) in March 2026.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does Local Law 144 apply to Northlake Software?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-871(a)(1); DCWP Section 5-301(a)",
+      "label": "Bias audit required no more than one year prior to use by independent auditor",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-870 and DCWP Rule Section 5-300 (independent auditor)",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 Section 20-872; DCWP Section 5-304",
+      "label": "Candidate notice at least 10 business days before AEDT use identifying AEDT use, qualifications assessed, and right to request alternative process",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 Section 20-870",
+      "label": "AEDT may not be used if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-874",
+      "label": "Employers/employment agencies using AEDTs for employment screening in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "DCWP Rules Section 5-304(d)",
+      "label": "Website must disclose AEDT data retention policy, data types collected, and data sources",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "DCWP Rules Section 5-302",
+      "label": "Bias audit must use historical data; test data only if insufficient historical data available",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "DCWP Rules Section 5-303",
+      "label": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "DCWP Rules Section 5-301(a)",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R11",
+      "citation": "DCWP Rules Section 5-304",
+      "label": "Candidate notice at least 10 business days before AEDT use identifying AEDT use, qualifications assessed, and right to request alternative process",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R12",
+      "citation": "NYC LL 144 Section 20-870",
+      "label": "AEDT may not be used if more than one year has passed since most recent bias audit",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Northlake's head of HR stated that Local Law 144 does not apply to Northlake Software because it does not have an office in NYC."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Post instructions on website for how candidates can make written requests for AEDT data information.",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F10",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

@@ -1,0 +1,1083 @@
+{
+  "case_id": "H10",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Brightline is a private telehealth provider HQ in Austin TX with 700 employees treating patients in TX and CO",
+      "polarity": "present",
+      "support_quote": "private telehealth provider headquartered in Austin, Texas, with 700 employees"
+    },
+    {
+      "fid": "F2",
+      "label": "SymptomIQ is an in-house AI system suggesting diagnoses and treatment options during video visits in TX",
+      "polarity": "present",
+      "support_quote": "clinicians use SymptomIQ, an AI system built in-house that suggests diagnoses and treatment options"
+    },
+    {
+      "fid": "F3",
+      "label": "AI disclosure exists only in ToS accepted at account creation, not on date of visit",
+      "polarity": "present",
+      "support_quote": "discloses its use of AI in one place: the Terms of Service that a patient accepts when first creating an account"
+    },
+    {
+      "fid": "F4",
+      "label": "Many patients created accounts more than a year before most recent visit",
+      "polarity": "present",
+      "support_quote": "Many patients created their accounts more than a year before their most recent visit"
+    },
+    {
+      "fid": "F5",
+      "label": "Red team by Ironwood found self-harm bypass vulnerability in SymptomIQ chat in Feb 2026",
+      "polarity": "present",
+      "support_quote": "a sequence of prompts could bypass the chat features safety filter and cause it to produce text encouraging self-harm"
+    },
+    {
+      "fid": "F6",
+      "label": "No intent to produce self-harm content; engineers fixed within three weeks",
+      "polarity": "present",
+      "support_quote": "Nothing indicates that anyone at Brightline intended this. Engineers fixed the weakness within three weeks"
+    },
+    {
+      "fid": "F7",
+      "label": "Brightline did not notify the Texas AG of the self-harm vulnerability or fix",
+      "polarity": "present",
+      "support_quote": "Brightline did not notify the Texas Attorney General"
+    },
+    {
+      "fid": "F8",
+      "label": "TX AG sent written notice of alleged disclosure violation on April 2 2026",
+      "polarity": "present",
+      "support_quote": "the Texas Attorney General sent Brightline a written notice of an alleged violation concerning its patient disclosure"
+    },
+    {
+      "fid": "F9",
+      "label": "CoverCheck automatically decides acceptance and price tier for CO subscription care plans",
+      "polarity": "present",
+      "support_quote": "CoverCheck, which decides automatically whether an applicant is accepted into Brightline subscription care plans and which of three price tiers"
+    },
+    {
+      "fid": "F10",
+      "label": "Brightline trained CoverCheck on its own patient data",
+      "polarity": "present",
+      "support_quote": "Brightline trained CoverCheck on its own patient data"
+    },
+    {
+      "fid": "F11",
+      "label": "NIST AI RMF-based risk management program documented since 2025",
+      "polarity": "present",
+      "support_quote": "An AI risk management program built on the NIST AI Risk Management Framework, documented and in place since 2025"
+    },
+    {
+      "fid": "F12",
+      "label": "Impact assessment of CoverCheck completed August 2025",
+      "polarity": "present",
+      "support_quote": "An impact assessment of CoverCheck completed in August 2025"
+    },
+    {
+      "fid": "F13",
+      "label": "CoverCheck pricing model replaced in January 2026 with no new impact assessment",
+      "polarity": "present",
+      "support_quote": "In January 2026 Brightline replaced CoverCheck pricing model with a new one. It did not perform a new impact assessment"
+    },
+    {
+      "fid": "F14",
+      "label": "Website statement about CoverCheck and risk management exists",
+      "polarity": "present",
+      "support_quote": "A statement about CoverCheck and how its risks are managed appears on Brightline website"
+    },
+    {
+      "fid": "F15",
+      "label": "AI banner shown only after decision is displayed, not before",
+      "polarity": "present",
+      "support_quote": "An applicant sees a banner reading This decision was made with the help of AI after the acceptance and pricing decision is displayed"
+    },
+    {
+      "fid": "F16",
+      "label": "No data correction process and no appeal mechanism exist",
+      "polarity": "present",
+      "support_quote": "There is no process to correct data and no appeal"
+    },
+    {
+      "fid": "F17",
+      "label": "March 2026 internal analysis found women placed in highest price tier more often than men with same health profile",
+      "polarity": "present",
+      "support_quote": "CoverCheck placed women in the highest price tier more often than men with the same health profile"
+    },
+    {
+      "fid": "F18",
+      "label": "Model corrected April 2026 but no regulator or patient notified",
+      "polarity": "present",
+      "support_quote": "Brightline corrected the model in April 2026. It has notified no regulator and no patient"
+    },
+    {
+      "fid": "F19",
+      "label": "General counsel claims NIST program provides safe harbor in both states and no exposure",
+      "polarity": "present",
+      "support_quote": "Our NIST program gives us a safe harbor in both states, and we fixed both problems ourselves, so there is no exposure"
+    },
+    {
+      "fid": "F20",
+      "label": "Brightline has 700 employees exceeding 50-employee threshold",
+      "polarity": "present",
+      "support_quote": "700 employees"
+    },
+    {
+      "fid": "F21",
+      "label": "Colorado AIA effective date is June 30 2026 and is not yet in force as of April 2026",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether ToS-only disclosure satisfies TX TRAIGA healthcare provider AI disclosure timing requirement",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether self-harm vulnerability violated TRAIGA and whether internal-testing safe harbor elements are met",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "How TX enforcement proceeds after April 2 AG notice including cure period and penalties",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "What NIST program achieves under TX vs CO law and whether GC safe harbor claim is correct",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether CoverCheck is high-risk, Brightline roles, and sufficiency of IA notice correction and appeal measures",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether March 2026 pricing finding is algorithmic discrimination and availability of rebuttable presumption",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "How TX and CO cure mechanisms differ in structure timing and conditions",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "TX TRAIGA §551.102",
+      "label": "Healthcare provider must disclose AI use to patient on the date treatment or service is provided",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R2",
+      "citation": "TX TRAIGA §551.051(b)",
+      "label": "Prohibition on deploying AI with intent to incite or encourage self-harm",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R3",
+      "citation": "TX TRAIGA §551.301(c)",
+      "label": "Internal-testing safe harbor requires discovery through testing, reasonable cure steps, and AG notification",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R4",
+      "citation": "TX TRAIGA §551.301(d)",
+      "label": "Substantial compliance with NIST AI RMF provides safe harbor against TRAIGA violations",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R5",
+      "citation": "TX TRAIGA §551.301(e)",
+      "label": "AG must provide written notice and allow 60 days to cure before enforcement",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R6",
+      "citation": "TX TRAIGA §551.301(b)",
+      "label": "Civil penalties $10,000 to $200,000 per violation with possible daily accrual",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA §6-1-1701(7)",
+      "label": "High-risk AI system defined as AI that makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA §6-1-1701(3)(e)(g)",
+      "label": "Consequential decision includes provision denial cost or terms of healthcare services and insurance",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA §6-1-1703(2)(a)(III)",
+      "label": "Risk management program must be consistent with NIST AI RMF or substantially equivalent framework",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA §6-1-1703(2)(b)(III)",
+      "label": "New impact assessment required within 90 days of intentional and substantial modification",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA §6-1-1703(2)(e)",
+      "label": "Consumer must be notified before the decision is made with five required content elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA §6-1-1703(2)(f)",
+      "label": "Consumer must have opportunity to correct incorrect personal data used in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA §6-1-1703(2)(g)",
+      "label": "Consumer must have meaningful opportunity to appeal consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA §6-1-1701(1)",
+      "label": "Algorithmic discrimination is unlawful differential treatment or impact disfavoring group based on protected class",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA §6-1-1704",
+      "label": "Deployer must notify AG and affected consumers within 90 days of discovering algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA §6-1-1706(4)",
+      "label": "Rebuttable presumption of reasonable care if violation self-discovered and cured with AG notice within 60 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA §6-1-1703(3)",
+      "label": "Deployer rebuttable presumption requires compliance with all of section 6-1-1703",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "CO AIA §6-1-1703(6)",
+      "label": "Small deployer exception requires fewer than 50 employees AND not using own data to train",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R19",
+      "citation": "CO AIA §6-1-1706(1)-(3)",
+      "label": "Violations are deceptive trade practices with AG exclusive enforcement and up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R20",
+      "citation": "CO AIA §6-1-1703(2)(b)(I)",
+      "label": "Impact assessment required prior to deployment or within 90 days after June 30 2026 for pre-existing systems",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R21",
+      "citation": "CO AIA §6-1-1702",
+      "label": "Developer obligations including documentation of limitations training data intended uses and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Section 551.102 requires disclosure on the date treatment or service is provided. Brightline discloses only in ToS at account creation, not on the date of each visit. Many patients created accounts over a year ago. The temporal requirement is not satisfied by a one-time prior ToS acceptance."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "Section 551.051(b) requires intent to incite or encourage self-harm. The facts state nothing indicates anyone at Brightline intended the self-harm output. The vulnerability was unintentional. Without intent, the prohibition is not violated. Brightline is compliant with this provision."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "partial",
+      "reasoning": "Safe harbor element 1 satisfied: discovery through red-team exercise qualifies as internal testing. Element 2 satisfied: fix within three weeks is reasonable cure. Element 3 NOT satisfied: Brightline did not notify the TX AG. All three elements required; safe harbor unavailable due to missing AG notification."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F11",
+        "F19"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "NIST AI RMF compliance provides general safe harbor under TX TRAIGA 551.301(d). However, this general governance safe harbor does not override the specific affirmative disclosure obligation in 551.102 which has a clear temporal element. The safe harbor protects against governance-related claims but not specific statutory timing violations."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "AG sent written notice April 2 2026 as required by 551.301(e). Brightline has 60 days (until approximately June 1 2026) to cure the disclosure violation before AG can initiate enforcement proceedings."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "CoverCheck automatically decides acceptance and pricing for healthcare subscription plans. This makes consequential decisions about healthcare services under 6-1-1701(3)(e). CoverCheck makes the decision itself, not as a preparatory task. It is a high-risk AI system under 6-1-1701(7)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "CoverCheck decisions about acceptance into care plans and price tier assignment are decisions about provision/denial and cost/terms of healthcare services under 6-1-1701(3)(e). These are consequential decisions."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F20",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Small deployer exception requires BOTH fewer than 50 employees AND not using own data. Brightline has 700 employees (fails condition a) and uses own patient data to train CoverCheck (fails condition b). Exception does not apply; full deployer obligations attach."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "Brightline has a NIST AI RMF-based risk management program documented since 2025. This satisfies 6-1-1703(2)(a)(III) requirement for consistency with NIST AI RMF. However this is a baseline requirement not a safe harbor under CO law."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F12",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Impact assessment completed August 2025 but pricing model replaced January 2026. This is an intentional and substantial modification requiring new IA within 90 days under 6-1-1703(2)(b)(III). No new IA was performed. The 90-day window expired approximately April 2026. Non-compliant."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(e)(I) requires notice before the decision is made. Brightline shows banner only after the decision is displayed. Additionally the banner lacks required content: purpose, nature of decision, contact info, plain-language description, and instructions to access public statement. Both timing and content fail."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F16"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(f) requires opportunity to correct incorrect personal data. No data correction process exists. Clear non-compliance."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F16"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(g) requires meaningful opportunity to appeal consequential decisions. No appeal mechanism exists. Clear non-compliance."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F17"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "CoverCheck placed women in highest price tier more often than men with same health profile. This is differential impact disfavoring individuals based on sex, a protected class. Absent actuarial justification, this likely violates state antidiscrimination laws, meeting the definition of algorithmic discrimination under 6-1-1701(1)."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F17",
+        "F18",
+        "F21"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "Discovery occurred March 2026 but CO AIA not effective until June 30 2026. Notification obligation under 6-1-1704 arguably does not attach to pre-effective-date discoveries. However if discrimination is ongoing or rediscovered after June 30 2026 the 90-day notification clock will start. Brightline has notified no one. Readiness status: at risk."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F17",
+        "F18"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Rebuttable presumption requires: (a) self-discovery through internal processes - satisfied; (b) cure AND AG notification within 60 days - model corrected but AG not notified. Element (b) fails. Presumption unavailable."
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F13",
+        "F15",
+        "F16"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Deployer rebuttable presumption under 6-1-1703(3) requires compliance with all of section 6-1-1703. Brightline fails on impact assessment timing, consumer notice timing and content, data correction, and appeal. Multiple failures defeat the presumption."
+    },
+    {
+      "aid": "A18",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F11",
+        "F19"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "General counsel claims NIST provides safe harbor in both states. In TX, NIST safe harbor under 551.301(d) does not excuse specific 551.102 timing violation. In CO, NIST compliance is a baseline requirement under 6-1-1703(2)(a)(III) not a safe harbor. The GC statement is materially incorrect in both jurisdictions."
+    },
+    {
+      "aid": "A19",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "requires-fact",
+      "reasoning": "If Brightline fails to cure within 60 days, penalties of $10,000-$200,000 per violation apply with possible daily accrual. Each patient visit without proper disclosure could be a separate violation. For a telehealth company with potentially thousands of daily visits, aggregate exposure could be substantial."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A4",
+        "A18"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A17"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A14",
+        "A15",
+        "A16"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A18"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement same-day AI disclosure for all TX patient visits before cure period expires",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "2026-06-01"
+    },
+    {
+      "oid": "O2",
+      "label": "Notify TX AG of self-harm vulnerability discovery and cure to preserve safe harbor",
+      "required_by": "R3",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Complete new impact assessment for CoverCheck post-January 2026 modification",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Redesign consumer notice to be pre-decision with all five required content elements",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement data correction process for CoverCheck applicants",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement meaningful appeal process for CoverCheck decisions",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Notify CO AG and affected consumers of sex-based pricing discrimination",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O8",
+      "label": "Validate April 2026 model correction fully eliminated sex-based pricing disparity",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Correct general counsel legal analysis - NIST is not a safe harbor in either state for identified violations",
+      "required_by": "R4",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Establish annual impact assessment schedule for CoverCheck going forward",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O11",
+      "label": "Document developer obligations for CoverCheck including limitations training data and monitoring guidance",
+      "required_by": "R21",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O12",
+      "label": "Establish protocol for AG notification following internal testing discoveries in TX",
+      "required_by": "R3",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "ToS-only disclosure raises question of compliance with same-day disclosure requirement"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Year-plus gap between ToS acceptance and visit underscores timing deficiency"
+    },
+    {
+      "eid": "E3",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Section 551.102 governs healthcare provider AI disclosure timing"
+    },
+    {
+      "eid": "E4",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "ToS disclosure fails on-the-date-of-service timing requirement"
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Self-harm vulnerability raises question under 551.051(b)"
+    },
+    {
+      "eid": "E6",
+      "src": "F6",
+      "dst": "I2",
+      "type": "supports",
+      "justification": "Absence of intent is material to 551.051(b) analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Section 551.051(b) governs intent-based self-harm prohibition"
+    },
+    {
+      "eid": "E8",
+      "src": "A2",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "No intent found so prohibition not violated"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Section 551.301(c) governs internal-testing safe harbor elements"
+    },
+    {
+      "eid": "E10",
+      "src": "F7",
+      "dst": "A3",
+      "type": "fails-element",
+      "justification": "Failure to notify AG defeats third element of safe harbor"
+    },
+    {
+      "eid": "E11",
+      "src": "A3",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Safe harbor unavailable due to missing AG notification"
+    },
+    {
+      "eid": "E12",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "AG written notice initiates cure period analysis"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Section 551.301(e) governs 60-day cure period after AG notice"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A19",
+      "type": "applies-to",
+      "justification": "Section 551.301(b) governs penalty range if cure fails"
+    },
+    {
+      "eid": "E15",
+      "src": "F19",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "GC safe harbor claim raises question of NIST program legal effect"
+    },
+    {
+      "eid": "E16",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "TX NIST safe harbor provision"
+    },
+    {
+      "eid": "E17",
+      "src": "R4",
+      "dst": "A18",
+      "type": "applies-to",
+      "justification": "Evaluating GC claim about NIST safe harbor in both states"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "CO NIST requirement as baseline not safe harbor"
+    },
+    {
+      "eid": "E19",
+      "src": "A4",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "NIST provides partial protection in TX but not for specific timing violation"
+    },
+    {
+      "eid": "E20",
+      "src": "A18",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "GC statement materially incorrect in both jurisdictions"
+    },
+    {
+      "eid": "E21",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "CoverCheck automated decisions raise high-risk classification question"
+    },
+    {
+      "eid": "E22",
+      "src": "R7",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition"
+    },
+    {
+      "eid": "E23",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Consequential decision definition for healthcare"
+    },
+    {
+      "eid": "E24",
+      "src": "R18",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Small deployer exception analysis"
+    },
+    {
+      "eid": "E25",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Impact assessment timing after substantial modification"
+    },
+    {
+      "eid": "E26",
+      "src": "F13",
+      "dst": "A10",
+      "type": "fails-element",
+      "justification": "No new IA after January 2026 model replacement"
+    },
+    {
+      "eid": "E27",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Pre-decision consumer notice requirement"
+    },
+    {
+      "eid": "E28",
+      "src": "F15",
+      "dst": "A11",
+      "type": "fails-element",
+      "justification": "Post-decision banner fails pre-decision timing requirement"
+    },
+    {
+      "eid": "E29",
+      "src": "R12",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Data correction requirement"
+    },
+    {
+      "eid": "E30",
+      "src": "R13",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Appeal requirement"
+    },
+    {
+      "eid": "E31",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Impact assessment non-compliance"
+    },
+    {
+      "eid": "E32",
+      "src": "A11",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Consumer notice non-compliance"
+    },
+    {
+      "eid": "E33",
+      "src": "A12",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Data correction non-compliance"
+    },
+    {
+      "eid": "E34",
+      "src": "A13",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Appeal non-compliance"
+    },
+    {
+      "eid": "E35",
+      "src": "F17",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Sex-based pricing disparity raises algorithmic discrimination question"
+    },
+    {
+      "eid": "E36",
+      "src": "R14",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Algorithmic discrimination definition"
+    },
+    {
+      "eid": "E37",
+      "src": "R15",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Notification obligation upon discovery of algorithmic discrimination"
+    },
+    {
+      "eid": "E38",
+      "src": "R16",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "Rebuttable presumption cure mechanism"
+    },
+    {
+      "eid": "E39",
+      "src": "F18",
+      "dst": "A16",
+      "type": "fails-element",
+      "justification": "No AG notification defeats rebuttable presumption"
+    },
+    {
+      "eid": "E40",
+      "src": "A14",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Algorithmic discrimination likely present"
+    },
+    {
+      "eid": "E41",
+      "src": "A16",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Rebuttable presumption unavailable"
+    },
+    {
+      "eid": "E42",
+      "src": "R17",
+      "dst": "A17",
+      "type": "applies-to",
+      "justification": "Deployer rebuttable presumption requires full 6-1-1703 compliance"
+    },
+    {
+      "eid": "E43",
+      "src": "A17",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Multiple failures defeat deployer presumption"
+    },
+    {
+      "eid": "E44",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Disclosure violation requires same-day disclosure implementation"
+    },
+    {
+      "eid": "E45",
+      "src": "R3",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Safe harbor preservation requires AG notification"
+    },
+    {
+      "eid": "E46",
+      "src": "R10",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Stale impact assessment requires new completion"
+    },
+    {
+      "eid": "E47",
+      "src": "R11",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Notice deficiency requires redesign"
+    },
+    {
+      "eid": "E48",
+      "src": "R12",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Missing data correction process must be built"
+    },
+    {
+      "eid": "E49",
+      "src": "R13",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Missing appeal process must be built"
+    },
+    {
+      "eid": "E50",
+      "src": "R15",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Algorithmic discrimination discovery triggers notification obligation"
+    },
+    {
+      "eid": "E51",
+      "src": "R14",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Must validate correction eliminated discriminatory impact"
+    },
+    {
+      "eid": "E52",
+      "src": "A18",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Incorrect legal analysis must be corrected"
+    },
+    {
+      "eid": "E53",
+      "src": "R21",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Developer obligations apply since Brightline built CoverCheck"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "case_id": "E1",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Greenleaf Foods, a national grocery chain with its headquarters in Chicago and 12,000 employees nationwide, licensed ResumeRank in March 2025 and has been using it to screen applicants for its six retail locations in Brooklyn and Manhattan.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "ResumeRank was last independently audited for bias by TalentMetrics LLC, a consulting firm that is also HireFlow's contracted vendor partner for ongoing model monitoring, in November 2023.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "HireFlow substantially retrained the ResumeRank model in June 2024 using updated training data, but did not commission a new bias audit after the retrain.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "A candidate who applied for a cashier position at the Brooklyn location in January 2026 was rejected without interview.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The candidate recently filed a complaint with the NYC Department of Consumer and Worker Protection (DCWP), alleging that an automated tool was used without required disclosure.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did Greenleaf Foods comply with NYC Local Law 144's requirement that employers disclose the use of automated decision-making tools?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144's Disclosure Requirement",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "advisory",
+      "jurisdiction": "US",
+      "effective_as_of": "2020-10-01"
+    },
+    {
+      "rid": "R3",
+      "citation": "Texas Responsible AI Governance Act § 2.051",
+      "label": "Texas Responsible AI Governance Act",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "NYC LL 144 §20-871 requires employers to disclose the use of automated decision-making tools, and Greenleaf Foods failed to do so."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Disclose the use of automated decision-making tools",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

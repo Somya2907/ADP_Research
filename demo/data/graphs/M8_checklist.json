@@ -1,0 +1,233 @@
+{
+  "case_id": "M8",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Clearwater Auto Insurance is based in Lakewood, Colorado.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Clearwater trained PremiumPath on its own policy and claims data.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "An internal review found that PremiumPath charged materially higher premiums to policyholders who had chosen Spanish as their preferred language.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Clearwater removed the \"preferred language\" field and released a corrected model on April 6, 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "About 3,100 policyholders are still paying premiums that were set by the earlier model.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Clearwater has not told the Attorney General or any policyholder about the finding.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Clearwater has a risk management program aligned with the NIST AI Risk Management Framework.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Clearwater completed an impact assessment of PremiumPath in January 2026.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the March 2026 finding is algorithmic discrimination under the statutory definition.",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system.",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance.",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Conduct annual deployment review for algorithmic discrimination.",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2027-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements.",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered.",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation.",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Definition of algorithmic discrimination.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "NYC LL 144 §20-872",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "NYC LL 144 §20-873",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R11",
+      "citation": "TX HB 149 §1",
+      "label": "Definition of artificial intelligence system.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R12",
+      "citation": "TX HB 149 §2",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R13",
+      "citation": "TX HB 149 §3",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R14",
+      "citation": "TX HB 149 §4",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Clearwater's model is an AI system that sets auto insurance premiums for Colorado policyholders, and it has been found to charge materially higher premiums to policyholders who had chosen Spanish as their preferred language."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered.",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Clearwater's model has been found to charge materially higher premiums to policyholders who had chosen Spanish as their preferred language."
+    },
+    {
+      "eid": "E2",
+      "src": "R5",
+      "dst": "O1",
+      "type": "applies-to",
+      "justification": "Clearwater's model is an AI system that sets auto insurance premiums for Colorado policyholders, and it has been found to charge materially higher premiums to policyholders who had chosen Spanish as their preferred language."
+    },
+    {
+      "eid": "E3",
+      "src": "O1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Clearwater has not provided the required 90-day notification to AG and consumers if algorithmic discrimination discovered."
+    }
+  ]
+}

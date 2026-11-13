@@ -1,0 +1,158 @@
+{
+  "case_id": "M8",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Clearwater Auto Insurance is based in Lakewood, Colorado, and has 240 full-time employees.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Its data science team built PremiumPath, a model that sets auto insurance premiums for Colorado policyholders.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "PremiumPath was trained on Clearwater's own policy and claims data.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "An internal review found that PremiumPath charged materially higher premiums to policyholders who had chosen Spanish as their preferred language, after controlling for driving record and vehicle.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The cause was a 'preferred language' field that the model had learned to use.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Engineers removed the field and released a corrected model on April 6, 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "About 3,100 policyholders are still paying premiums that were set by the earlier model.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Clearwater has not told the Attorney General or any policyholder about the finding.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Clearwater's general counsel advises against doing so, on three grounds: the problem was found and fixed before the law takes effect; language preference is not a protected characteristic; and, having cured the problem itself, Clearwater will have a presumption of reasonable care in any case.",
+      "polarity": "disputed",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the March 2026 finding is algorithmic discrimination under the statutory definition.",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 2-101",
+      "label": "Colorado AI Act",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "advisory",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The model's use of a 'preferred language' field to discriminate against Spanish-speaking policyholders violates the statutory definition of algorithmic discrimination."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Notice duties to policyholders",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

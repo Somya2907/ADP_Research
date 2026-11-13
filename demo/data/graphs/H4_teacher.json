@@ -1,0 +1,1181 @@
+{
+  "case_id": "H4",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Sagebrush is a private health insurer HQ in Dallas TX with 2300 employees, insuring individuals in TX and CO",
+      "polarity": "present",
+      "support_quote": "Sagebrush Health Plan is a health insurer headquartered in Dallas, Texas, with 2,300 employees"
+    },
+    {
+      "fid": "F2",
+      "label": "AuthStream is an AI system licensed from Calyx Decision Systems processing prior-auth requests since 2024",
+      "polarity": "present",
+      "support_quote": "Since 2024 Sagebrush has used AuthStream to process prior-authorization requests"
+    },
+    {
+      "fid": "F3",
+      "label": "AuthStream auto-approves 62% of requests and flags 38% as recommend deny for nurse review",
+      "polarity": "present",
+      "support_quote": "AuthStream approves 62% of requests automatically. It marks the remaining 38% recommend deny"
+    },
+    {
+      "fid": "F4",
+      "label": "Nurse reviewers spend average 90 seconds per flagged request and agree with recommendation 94% of the time",
+      "polarity": "present",
+      "support_quote": "nurse reviewers spend an average of 90 seconds on each flagged request and agree with the recommendation in 94% of cases"
+    },
+    {
+      "fid": "F5",
+      "label": "In-house counsel memo concludes AuthStream is not high-risk citing nurse review and preparatory task exception",
+      "polarity": "present",
+      "support_quote": "in-house counsel memo concludes that AuthStream is not high-risk because a licensed nurse makes every denial"
+    },
+    {
+      "fid": "F6",
+      "label": "Outside counsel Halvorsen & Reyes memo concludes AuthStream is high-risk as substantial factor",
+      "polarity": "present",
+      "support_quote": "outside counsel concludes that AuthStream is a substantial factor in consequential decisions and is high-risk"
+    },
+    {
+      "fid": "F7",
+      "label": "Trade association bulletin states utilization-management software is outside the Act",
+      "polarity": "present",
+      "support_quote": "Western Health Plans Association states that utilization-management software is outside the Act"
+    },
+    {
+      "fid": "F8",
+      "label": "No AG final rule on whether AuthStream is covered",
+      "polarity": "present",
+      "support_quote": "The Attorney General has issued no final rule on the question"
+    },
+    {
+      "fid": "F9",
+      "label": "Sagebrush has NIST AI RMF-aligned risk management program since 2025",
+      "polarity": "present",
+      "support_quote": "a risk management program aligned with the NIST AI Risk Management Framework, in place since 2025"
+    },
+    {
+      "fid": "F10",
+      "label": "No impact assessment has been completed",
+      "polarity": "present",
+      "support_quote": "no impact assessment"
+    },
+    {
+      "fid": "F11",
+      "label": "Denial letters state request was reviewed by clinical staff with no mention of AI",
+      "polarity": "present",
+      "support_quote": "denial letters stating that the request was reviewed by clinical staff with no mention of AI"
+    },
+    {
+      "fid": "F12",
+      "label": "No website statement about high-risk AI systems",
+      "polarity": "present",
+      "support_quote": "no statement on its website"
+    },
+    {
+      "fid": "F13",
+      "label": "No process for consumers to correct data used by AuthStream",
+      "polarity": "present",
+      "support_quote": "no process to correct data"
+    },
+    {
+      "fid": "F14",
+      "label": "Standard insurance appeal exists but reviewing physician not shown AuthStream output",
+      "polarity": "present",
+      "support_quote": "physician reviews the file but is not shown AuthStream output"
+    },
+    {
+      "fid": "F15",
+      "label": "Red-team testing in Feb 2026 found 1.4x higher denial rate for Spanish-preferred-language members",
+      "polarity": "present",
+      "support_quote": "denial recommendations were 1.4 times more frequent for members whose preferred language is Spanish"
+    },
+    {
+      "fid": "F16",
+      "label": "No evidence of intentional discrimination",
+      "polarity": "present",
+      "support_quote": "No document or testimony suggests anyone intended this"
+    },
+    {
+      "fid": "F17",
+      "label": "Model retrained March 2026 and Sagebrush believes gap is closed",
+      "polarity": "present",
+      "support_quote": "Sagebrush retrained the model in March 2026 and believes the gap is closed"
+    },
+    {
+      "fid": "F18",
+      "label": "Texas AG not notified of disparity or retraining",
+      "polarity": "present",
+      "support_quote": "It has not notified the Texas Attorney General"
+    },
+    {
+      "fid": "F19",
+      "label": "Colorado AG not notified and no affected members notified",
+      "polarity": "present",
+      "support_quote": "Sagebrush has not notified the Colorado Attorney General or any member"
+    },
+    {
+      "fid": "F20",
+      "label": "Same language disparity appeared in Colorado data",
+      "polarity": "present",
+      "support_quote": "The same disparity appeared in the Colorado data"
+    },
+    {
+      "fid": "F21",
+      "label": "San Antonio has ordinance requiring annual algorithmic transparency reports from insurers",
+      "polarity": "present",
+      "support_quote": "City of San Antonio has an ordinance requiring insurers to file annual algorithmic transparency reports"
+    },
+    {
+      "fid": "F22",
+      "label": "Sagebrush has not filed San Antonio algorithmic transparency report",
+      "polarity": "present",
+      "support_quote": "Sagebrush has not filed one"
+    },
+    {
+      "fid": "F23",
+      "label": "Sagebrush is a private insurer not a governmental entity and does not provide medical treatment",
+      "polarity": "present",
+      "support_quote": "Sagebrush is a private insurer. It does not provide medical treatment and is not a governmental entity"
+    },
+    {
+      "fid": "F24",
+      "label": "CEO asks whether NIST program protects Sagebrush in both states",
+      "polarity": "present",
+      "support_quote": "chief executive has asked whether our NIST program protects us in both states"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is AuthStream a high-risk AI system under Colorado AIA, resolving conflict among three advisory sources",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does the 90-second nurse review prevent AuthStream from being a substantial factor under CO AIA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "What are Sagebrush Colorado deployer obligations and compliance gaps including timeline",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does the language disparity constitute algorithmic discrimination under CO AIA and what does discovery trigger",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does the language disparity violate Texas TRAIGA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Are either Texas safe harbors available element by element",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Can the San Antonio algorithmic transparency ordinance be enforced",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Does any Texas disclosure duty apply to Sagebrush",
+      "status": "collateral"
+    },
+    {
+      "iid": "I9",
+      "label": "What does the NIST program achieve and not achieve in each state",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA 6-1-1701(7)",
+      "label": "High-risk AI system definition: AI system that makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA 6-1-1701(9)",
+      "label": "Substantial factor definition with anti-rubber-stamp provision for human review based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA 6-1-1701(3)(e),(g)",
+      "label": "Consequential decision includes provision/denial of health-care services and insurance",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA 6-1-1701(1)",
+      "label": "Algorithmic discrimination: unlawful differential treatment/impact based on protected class including limited English proficiency",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA 6-1-1703(2)(a)-(g)",
+      "label": "Deployer obligations: risk mgmt program, impact assessment, annual review, website statement, consumer notice, data correction, appeal",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA 6-1-1704",
+      "label": "Discovery of algorithmic discrimination requires AG and consumer notification within 90 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA 6-1-1702",
+      "label": "Developer obligations: documentation on limitations, training data, uses, monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA 6-1-1706(4)",
+      "label": "CO safe harbor: rebuttable presumption if violation discovered through own testing and cured with AG notice within 60 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "TX TRAIGA 551.051(a)",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate; requires intentional discrimination",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R11",
+      "citation": "TX TRAIGA 551.301(c)",
+      "label": "TX safe harbor: internal testing discovery plus reasonable cure steps plus AG notification",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R12",
+      "citation": "TX TRAIGA 551.301(d)",
+      "label": "TX safe harbor: substantial compliance with NIST AI RMF or recognized AI governance standards",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R13",
+      "citation": "TX TRAIGA 551.201",
+      "label": "TRAIGA expressly preempts all local AI ordinances in Texas",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R14",
+      "citation": "TX TRAIGA 551.101",
+      "label": "AI disclosure obligation applies only to governmental entities not private entities",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA 6-1-1701(7)(d)",
+      "label": "Exception for AI performing a preparatory task to an assessment relevant to consequential decision categories",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA 6-1-1703(2)(a)(III)",
+      "label": "Risk management program must be consistent with NIST AI 100-1 or substantially equivalent framework",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA 6-1-1703(2)(b)(I)",
+      "label": "Impact assessment for pre-existing systems due within 90 days after June 30 2026",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "TX TRAIGA 551.102",
+      "label": "Healthcare provider AI disclosure applies to providers using AI in patient treatment",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Prior-authorization decisions directly affect provision/denial of health-care services (3)(e) and insurance coverage terms (3)(g). AuthStream processes these requests, making consequential decisions."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "Nurse reviewers spend only 90 seconds and agree 94% of the time. The statute states human review does not negate substantial factor status if based primarily on AI output. The 90-second review time and 94% agreement rate demonstrate the review is based primarily on AuthStream output."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The preparatory task exception does not apply. AuthStream does not prepare materials for independent human assessment; it generates the substantive recommendation that drives the outcome. The 94% agreement rate shows the nurse ratifies rather than independently assesses. In-house memo incorrectly relies on this exception."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "AuthStream is a substantial factor in consequential decisions (health care and insurance). No exception applies. AuthStream is a high-risk AI system. Outside counsel memo is correct; in-house memo and trade bulletin are wrong."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Sagebrush has 2300 employees, far exceeding the 50-employee threshold. The small deployer exception in 6-1-1703(6) does not apply regardless of whether Sagebrush uses its own data to train."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F9",
+        "F10",
+        "F11",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Sagebrush satisfies only the NIST framework element (2)(a)(III). It fails: no impact assessment (2)(b); no annual review (2)(c); no website statement (2)(d); denial letters omit AI disclosure (2)(e); no data correction process (2)(f); appeal process does not address AI component (2)(g). Six of seven obligations unmet."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F15",
+        "F20"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "The 1.4x higher denial rate for Spanish-preferred-language members constitutes differential impact on basis of limited English proficiency and national origin. Whether this rises to algorithmic discrimination depends on whether it violates underlying antidiscrimination law, but the disparity is significant enough to trigger the notification obligation under a reasonable interpretation."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F15",
+        "F19",
+        "F20"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Sagebrush discovered the disparity in February 2026 and has not notified the Colorado AG or affected consumers. Under 6-1-1704, notification is required within 90 days of discovery. While the statute takes effect June 30 2026, the ongoing deployment and historical harm require notification promptly after the effective date."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F15",
+        "F16"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "TRAIGA 551.051(a) requires intent to unlawfully discriminate. No evidence suggests intentional discrimination. Disparate impact alone does not violate TRAIGA. Sagebrush has not violated the Texas prohibition."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F15",
+        "F17",
+        "F18"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "Element 1 (internal testing discovery): satisfied - red-team testing found the disparity. Element 2 (reasonable cure steps): likely satisfied - model retrained March 2026. Element 3 (AG notification): NOT satisfied - Sagebrush has not notified the Texas AG. Safe harbor unavailable due to missing element 3."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "Sagebrush has a NIST AI RMF-aligned program since 2025. If this constitutes substantial compliance with NIST AI 100-1, the NIST safe harbor under 551.301(d) is available. Confidence is medium as depth of compliance is not fully established."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F21",
+        "F22"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "TRAIGA 551.201 expressly preempts all local AI ordinances in Texas. The San Antonio algorithmic transparency ordinance regulates AI systems and is therefore preempted. Sagebrush has no obligation to file the report."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F23"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "TRAIGA 551.101 disclosure obligation applies only to governmental entities. Sagebrush is a private insurer. No Texas disclosure duty applies."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F23"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "TRAIGA 551.102 applies to health care service providers using AI in patient treatment. Sagebrush is an insurer, not a provider, and does not provide medical treatment. This provision does not apply."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I9",
+      "result": "satisfied",
+      "reasoning": "The NIST AI RMF program satisfies CO AIA 6-1-1703(2)(a)(III) framework consistency requirement. However, this is only one element of seven deployer obligations."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F15",
+        "F17",
+        "F19"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "CO safe harbor requires discovery through own testing (satisfied - red-team testing) AND cure plus AG notification within 60 days (NOT satisfied - no AG notification). Safe harbor unavailable in Colorado."
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "AuthStream was deployed before June 30 2026. Impact assessment must be completed within 90 days after June 30 2026 (by September 28 2026). No impact assessment exists. Deadline is approaching."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6",
+        "A15",
+        "A17"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A7",
+        "A8",
+        "A16"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A12"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A13",
+        "A14"
+      ]
+    },
+    {
+      "cid": "C9",
+      "determination": "conditional",
+      "confidence": "high",
+      "support_refs": [
+        "A15",
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Formally classify AuthStream as high-risk AI system and adopt outside counsel analysis",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Before 2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Complete impact assessment for AuthStream per 6-1-1701(8) requirements",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O3",
+      "label": "Redesign denial letters to disclose AI involvement before consequential decision per 6-1-1703(2)(e)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Publish website statement summarizing high-risk AI systems and discrimination risk management per 6-1-1703(2)(d)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement consumer data correction process for AuthStream per 6-1-1703(2)(f)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Redesign appeal process to address AI component and show AuthStream output to reviewer per 6-1-1703(2)(g)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Notify Colorado AG of language disparity algorithmic discrimination per 6-1-1704(a)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "90 days from 2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Notify affected Colorado consumers of language disparity per 6-1-1704(b)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "90 days from 2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Conduct annual review of AuthStream deployment for algorithmic discrimination per 6-1-1703(2)(c)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Annually from 2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Notify Texas AG of disparity and retraining to preserve internal testing safe harbor per 551.301(c)",
+      "required_by": "R11",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": "As soon as practicable"
+    },
+    {
+      "oid": "O11",
+      "label": "Document TRAIGA preemption of San Antonio ordinance; do not file transparency report",
+      "required_by": "R13",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O12",
+      "label": "Request developer documentation from Calyx Decision Systems per 6-1-1702 requirements",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Before 2026-06-30"
+    },
+    {
+      "oid": "O13",
+      "label": "Audit NIST AI RMF program for completeness against all four core functions and algorithmic discrimination requirements",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Before 2026-06-30"
+    },
+    {
+      "oid": "O14",
+      "label": "Advise CEO that NIST program alone is insufficient for Colorado compliance - satisfies only one of seven obligations",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Immediate"
+    },
+    {
+      "oid": "O15",
+      "label": "Verify effectiveness of March 2026 model retraining and document closure of language disparity",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Before 2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "AuthStream deployment raises question of high-risk classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Auto-approval and recommend-deny outputs indicate consequential decision-making"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "90-second review and 94% agreement rate raise substantial factor question"
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "In-house memo creates conflict requiring resolution"
+    },
+    {
+      "eid": "E5",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Outside counsel memo creates conflict requiring resolution"
+    },
+    {
+      "eid": "E6",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Trade bulletin creates conflict requiring resolution"
+    },
+    {
+      "eid": "E7",
+      "src": "R3",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to prior-auth decisions"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Substantial factor anti-rubber-stamp provision applied to nurse review"
+    },
+    {
+      "eid": "E9",
+      "src": "R15",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Preparatory task exception tested against AuthStream facts"
+    },
+    {
+      "eid": "E10",
+      "src": "R1",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "High-risk definition applied to AuthStream"
+    },
+    {
+      "eid": "E11",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Consequential decision element confirmed"
+    },
+    {
+      "eid": "E12",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Substantial factor element confirmed"
+    },
+    {
+      "eid": "E13",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "No exception applies"
+    },
+    {
+      "eid": "E14",
+      "src": "A4",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "High-risk classification confirmed"
+    },
+    {
+      "eid": "E15",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Nurse review does not negate substantial factor status"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Small deployer exception tested"
+    },
+    {
+      "eid": "E17",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Exception unavailable due to employee count"
+    },
+    {
+      "eid": "E18",
+      "src": "R5",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "All seven deployer obligations tested against Sagebrush measures"
+    },
+    {
+      "eid": "E19",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Six of seven obligations unmet"
+    },
+    {
+      "eid": "E20",
+      "src": "F15",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Language disparity discovery raises algorithmic discrimination question"
+    },
+    {
+      "eid": "E21",
+      "src": "R4",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Algorithmic discrimination definition applied to language disparity"
+    },
+    {
+      "eid": "E22",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Notification obligation applied to discovered disparity"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "Disparity likely constitutes algorithmic discrimination"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No notification provided to AG or consumers"
+    },
+    {
+      "eid": "E25",
+      "src": "F16",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Lack of intent raises question under TRAIGA intent requirement"
+    },
+    {
+      "eid": "E26",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "TRAIGA intent requirement applied to unintentional disparity"
+    },
+    {
+      "eid": "E27",
+      "src": "A9",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "No intent means no TRAIGA violation"
+    },
+    {
+      "eid": "E28",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "TX internal testing safe harbor elements tested"
+    },
+    {
+      "eid": "E29",
+      "src": "R12",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "TX NIST safe harbor tested against existing program"
+    },
+    {
+      "eid": "E30",
+      "src": "A10",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Internal testing safe harbor unavailable - no AG notification"
+    },
+    {
+      "eid": "E31",
+      "src": "A11",
+      "dst": "C6",
+      "type": "satisfies-element",
+      "justification": "NIST safe harbor likely available"
+    },
+    {
+      "eid": "E32",
+      "src": "R13",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "TRAIGA preemption applied to San Antonio ordinance"
+    },
+    {
+      "eid": "E33",
+      "src": "A12",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "Ordinance preempted - no filing obligation"
+    },
+    {
+      "eid": "E34",
+      "src": "R13",
+      "dst": "F21",
+      "type": "preempts",
+      "justification": "TRAIGA 551.201 preempts San Antonio local AI ordinance"
+    },
+    {
+      "eid": "E35",
+      "src": "R14",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Government-only disclosure tested against private insurer"
+    },
+    {
+      "eid": "E36",
+      "src": "A13",
+      "dst": "C8",
+      "type": "satisfies-element",
+      "justification": "No disclosure duty for private entities"
+    },
+    {
+      "eid": "E37",
+      "src": "R16",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "NIST framework requirement tested against existing program"
+    },
+    {
+      "eid": "E38",
+      "src": "A15",
+      "dst": "C9",
+      "type": "satisfies-element",
+      "justification": "NIST program satisfies framework consistency element only"
+    },
+    {
+      "eid": "E39",
+      "src": "A6",
+      "dst": "C9",
+      "type": "fails-element",
+      "justification": "NIST program does not satisfy other six deployer obligations"
+    },
+    {
+      "eid": "E40",
+      "src": "R5",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Consumer notice obligation requires denial letter redesign"
+    },
+    {
+      "eid": "E41",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Website statement obligation"
+    },
+    {
+      "eid": "E42",
+      "src": "R5",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Data correction obligation"
+    },
+    {
+      "eid": "E43",
+      "src": "R5",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Appeal process obligation"
+    },
+    {
+      "eid": "E44",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "AG notification obligation upon discovery of algorithmic discrimination"
+    },
+    {
+      "eid": "E45",
+      "src": "R7",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Consumer notification obligation upon discovery of algorithmic discrimination"
+    },
+    {
+      "eid": "E46",
+      "src": "R17",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Impact assessment deadline for pre-existing systems"
+    },
+    {
+      "eid": "E47",
+      "src": "R11",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "TX AG notification recommended to preserve safe harbor"
+    },
+    {
+      "eid": "E48",
+      "src": "R13",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Preemption analysis should be documented"
+    },
+    {
+      "eid": "E49",
+      "src": "R8",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Developer documentation needed from Calyx for impact assessment"
+    },
+    {
+      "eid": "E50",
+      "src": "R9",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "CO safe harbor elements tested"
+    },
+    {
+      "eid": "E51",
+      "src": "A16",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "CO safe harbor unavailable - no AG notification within 60 days"
+    },
+    {
+      "eid": "E52",
+      "src": "F5",
+      "dst": "A3",
+      "type": "contradicts",
+      "justification": "In-house memo incorrectly relies on preparatory task exception"
+    },
+    {
+      "eid": "E53",
+      "src": "F6",
+      "dst": "A4",
+      "type": "supports",
+      "justification": "Outside counsel correctly identifies substantial factor status"
+    },
+    {
+      "eid": "E54",
+      "src": "F7",
+      "dst": "A4",
+      "type": "contradicts",
+      "justification": "Trade bulletin blanket exclusion is unsupported by statutory text"
+    },
+    {
+      "eid": "E55",
+      "src": "R18",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Healthcare provider disclosure tested against insurer status"
+    },
+    {
+      "eid": "E56",
+      "src": "A14",
+      "dst": "C8",
+      "type": "satisfies-element",
+      "justification": "Sagebrush is not a healthcare provider"
+    },
+    {
+      "eid": "E57",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "High-risk classification requires formal adoption"
+    },
+    {
+      "eid": "E58",
+      "src": "R5",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Annual review obligation"
+    },
+    {
+      "eid": "E59",
+      "src": "R16",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "NIST program must be audited for completeness"
+    },
+    {
+      "eid": "E60",
+      "src": "F24",
+      "dst": "O14",
+      "type": "triggers",
+      "justification": "CEO question requires corrective advice on NIST program limitations"
+    },
+    {
+      "eid": "E61",
+      "src": "F17",
+      "dst": "O15",
+      "type": "triggers",
+      "justification": "Retraining effectiveness must be verified and documented"
+    },
+    {
+      "eid": "E62",
+      "src": "A17",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No impact assessment completed against September 28 2026 deadline"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "case_id": "M9",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Hudson Commonwealth Bank uses AEDT for employment screening in NYC.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "A single bias audit covers both positions as one group.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "The audit was completed on May 12, 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "The bank retrained CareerGauge on updated data and added new scoring features in July 2025.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The bank used CareerGauge for an analyst hiring cycle in March 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "The bank plans to use CareerGauge for a promotion cycle in June 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "A summary of the May 2025 audit and CareerGauge's distribution date are posted in a clearly labeled section of the bank's careers page.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "The bank emailed a notice to candidates on Monday, March 2, 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "The bank relies on a written policy distributed to all employees in January 2026.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether one bias audit may cover two positions.",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "The effect of the July 2025 retraining on the audit.",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the audit was current for the March 2026 hiring cycle and will be current for the June 2026 promotion cycle.",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the timing and content of notice were sufficient for candidates and for employees.",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "The bank's penalty exposure and the obligations it must undertake.",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871(a)(1); DCWP Section 5-301(a)",
+      "label": "Bias audit required no more than one year prior to use of AEDT.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Applies to employers/employment agencies using AEDT for employment screening in NYC.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 §20-870 and DCWP Rule Section 5-300",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 §20-871(a)(1)",
+      "label": "Bias audit required no more than one year prior to use by independent auditor.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "DCWP Rules Section 5-302",
+      "label": "Bias audit must use historical data; test data only if insufficient historical data available.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "DCWP Rules Section 5-301(a)",
+      "label": "AEDT may not be used if more than one year has passed since most recent bias audit.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "DCWP Rules Section 5-304(d)",
+      "label": "Post instructions on website for how candidates can make written requests for AEDT data information.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "DCWP Rules Section 5-303(a),(b)",
+      "label": "Publish compliant bias audit results on employment section of First Meridian website.",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The bank's use of a single bias audit covering both positions as one group fails the element that the audit must be current for each position separately."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "NYC LL 144 §20-874",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "DCWP Rules Section 5-304(d)",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "DCWP Rules Section 5-303(a),(b)",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

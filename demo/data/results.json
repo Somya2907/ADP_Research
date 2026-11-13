@@ -1,0 +1,80 @@
+{
+  "run": "checklist_t4",
+  "n_train": 15,
+  "n_test": 15,
+  "baseline": 133.63333333333333,
+  "checklist": 115.16666666666667,
+  "reduction_percent": 13.818907458219007,
+  "mean_reduction": 18.466666666666665,
+  "bootstrap_reduction_ci": [
+    14.2,
+    22.6
+  ],
+  "improved": 15,
+  "wilcoxon_p": 0.0006533107814151373,
+  "rounds": [
+    {
+      "round": "0",
+      "mean_training": "141.6",
+      "ro_recovery_training": "0.1931",
+      "unparsed_training": "0",
+      "rules_training": "3.5",
+      "mean_test": "133.63",
+      "ro_recovery_test": "0.1784",
+      "unparsed_test": "0",
+      "rules_test": "3.1",
+      "test_easy": "114.2",
+      "test_medium": "123.5",
+      "test_hard": "163.2"
+    },
+    {
+      "round": "1",
+      "mean_training": "129.97",
+      "ro_recovery_training": "0.3747",
+      "unparsed_training": "0",
+      "rules_training": "9",
+      "mean_test": "115.17",
+      "ro_recovery_test": "0.402",
+      "unparsed_test": "0",
+      "rules_test": "8.6",
+      "test_easy": "95.7",
+      "test_medium": "102.7",
+      "test_hard": "147.1"
+    },
+    {
+      "round": "2",
+      "mean_training": "131.37",
+      "ro_recovery_training": "0.3218",
+      "unparsed_training": "1",
+      "rules_training": "7.5",
+      "mean_test": "122.27",
+      "ro_recovery_test": "0.3141",
+      "unparsed_test": "0",
+      "rules_test": "6.7",
+      "test_easy": "101.3",
+      "test_medium": "113.9",
+      "test_hard": "151.6"
+    },
+    {
+      "round": "3",
+      "mean_training": "126.23",
+      "ro_recovery_training": "0.354",
+      "unparsed_training": "0",
+      "rules_training": "8.7",
+      "mean_test": "118.43",
+      "ro_recovery_test": "0.3844",
+      "unparsed_test": "0",
+      "rules_test": "8.8",
+      "test_easy": "94.6",
+      "test_medium": "111.8",
+      "test_hard": "148.9"
+    }
+  ],
+  "retrieval": {
+    "bm25_k10_precision": 0.33,
+    "combined_k10_precision": 0.52
+  },
+  "placebo_mean_reduction": 1.3,
+  "placebo_wilcoxon_p": 0.66,
+  "important": "L-GED excludes citation disagreements; references are not expert validated."
+}

@@ -1,0 +1,677 @@
+{
+  "case_id": "M10",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Gulfstream Regional Medical is a private hospital system in Houston, TX with 6,000 employees",
+      "polarity": "present",
+      "support_quote": "Gulfstream Regional Medical is a private hospital system in Houston, Texas, with 6,000 employees"
+    },
+    {
+      "fid": "F2",
+      "label": "Gulfstream uses TalentSieve, an AI resume-screening tool licensed from Pecos Analytics",
+      "polarity": "present",
+      "support_quote": "Gulfstream uses TalentSieve, a resume-screening tool licensed from Pecos Analytics"
+    },
+    {
+      "fid": "F3",
+      "label": "TalentSieve advances women at 0.71 times the rate of men per 2025 internal analysis",
+      "polarity": "present",
+      "support_quote": "TalentSieve advances women at 0.71 times the rate of men"
+    },
+    {
+      "fid": "F4",
+      "label": "No evidence of discriminatory intent in TalentSieve design or Gulfstream records for gender disparity",
+      "polarity": "present",
+      "support_quote": "Nothing in the tool's design documents or in Gulfstream's records suggests that anyone intended that result"
+    },
+    {
+      "fid": "F5",
+      "label": "Hiring manager configured TalentSieve to exclude pre-1995 graduation years with stated intent to screen out over-50s",
+      "polarity": "present",
+      "support_quote": "I want a young team -- screen out the over-50s"
+    },
+    {
+      "fid": "F6",
+      "label": "Gulfstream does not tell job applicants that an AI tool screens their applications",
+      "polarity": "present",
+      "support_quote": "Gulfstream does not tell job applicants that an AI tool screens their applications"
+    },
+    {
+      "fid": "F7",
+      "label": "City of Houston adopted 2024 ordinance requiring annual bias audit of AI hiring tools and sent demand in Feb 2026",
+      "polarity": "present",
+      "support_quote": "the City of Houston adopted an ordinance requiring employers in the city to obtain an annual bias audit of any AI hiring tool"
+    },
+    {
+      "fid": "F8",
+      "label": "Gulfstream uses DischargePredict AI system for patient discharge timing",
+      "polarity": "present",
+      "support_quote": "Gulfstream uses DischargePredict, an AI system that helps plan the timing of each patient's discharge"
+    },
+    {
+      "fid": "F9",
+      "label": "Every patient is told in writing on admission form on day care begins that DischargePredict is used",
+      "polarity": "present",
+      "support_quote": "Every patient is told that the system is being used, in writing, on the admission form signed on the day care begins"
+    },
+    {
+      "fid": "F10",
+      "label": "Gulfstream has maintained NIST AI RMF-based governance program since 2025",
+      "polarity": "present",
+      "support_quote": "Gulfstream has maintained a documented AI governance program built on the NIST AI Risk Management Framework"
+    },
+    {
+      "fid": "F11",
+      "label": "Gulfstream discovered the age filter through internal review in March 2026 and removed it same week",
+      "polarity": "present",
+      "support_quote": "It found the hiring manager's filter itself, during an internal review in March 2026, and removed it the same week"
+    },
+    {
+      "fid": "F12",
+      "label": "Gulfstream did not notify the Texas Attorney General of the discovery or cure",
+      "polarity": "present",
+      "support_quote": "It did not notify the Attorney General"
+    },
+    {
+      "fid": "F13",
+      "label": "Texas AG sent written notice of alleged violation on March 30, 2026",
+      "polarity": "present",
+      "support_quote": "On March 30, 2026, the Texas Attorney General sent Gulfstream a written notice of an alleged violation concerning the filter"
+    },
+    {
+      "fid": "F14",
+      "label": "No indication Gulfstream screens NYC-resident candidates or operates in Colorado",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does TalentSieve's 0.71 gender impact ratio violate TRAIGA absent discriminatory intent?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does the hiring manager's intentional age-based filter violate TRAIGA Section 551.051(a)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Can the Houston AI hiring audit ordinance be enforced against Gulfstream given TRAIGA preemption?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does Gulfstream owe any AI disclosure to job applicants under applicable law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does Gulfstream's patient disclosure for DischargePredict satisfy TRAIGA Section 551.102?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Who enforces TRAIGA, what are penalties, and are safe harbors available on these facts?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "TRAIGA §551.051(a)",
+      "label": "Prohibition on deploying AI with intent to unlawfully discriminate against protected class",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R2",
+      "citation": "TRAIGA §551.201",
+      "label": "Express preemption of all local ordinances regulating AI systems in Texas",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R3",
+      "citation": "TRAIGA §551.101",
+      "label": "AI disclosure obligation applies only to governmental entities, not private employers",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R4",
+      "citation": "TRAIGA §551.102",
+      "label": "Healthcare provider must disclose AI use to patient on date treatment or service is provided",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R5",
+      "citation": "TRAIGA §551.301(a)-(b)",
+      "label": "Only TX AG may enforce TRAIGA; no private right of action; penalties $10,000-$200,000 per violation with daily accrual",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R6",
+      "citation": "TRAIGA §551.301(c)",
+      "label": "Internal discovery safe harbor requires: (1) internal discovery, (2) reasonable cure steps, (3) AG notification",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R7",
+      "citation": "TRAIGA §551.301(d)",
+      "label": "Substantial compliance with NIST AI RMF provides safe harbor against TRAIGA violations",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R8",
+      "citation": "TRAIGA §551.301(e)",
+      "label": "AG must provide written notice and allow 60 days to cure before initiating enforcement",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R9",
+      "citation": "TRAIGA §551.001(2) and Key Compliance Notes",
+      "label": "TRAIGA does not require private employers to disclose AI use to job applicants or employees",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R10",
+      "citation": "NYC LL 144 §20-871 and §20-874",
+      "label": "LL 144 applies based on candidate location in NYC; not applicable to Houston-only operations",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "Colorado AIA §6-1-1703",
+      "label": "Colorado AIA deployer obligations apply to persons doing business in Colorado; effective June 30, 2026",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TRAIGA §551.051(a) requires intent to unlawfully discriminate. TalentSieve produces a 0.71 gender impact ratio, but F4 establishes no evidence of discriminatory intent exists. Disparate impact alone does not violate TRAIGA. All elements except intent are met; the intent element fails, so the prohibition is not violated and Gulfstream is compliant on this issue."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The hiring manager's email stating 'I want a young team -- screen out the over-50s' is direct evidence of intent to discriminate on the basis of age, a protected class under federal (ADEA) and Texas law. The graduation-year filter was configured within the AI system to effectuate this intent. All three elements of §551.051(a) are satisfied: (1) AI system deployed, (2) intent to discriminate, (3) against a protected class. Gulfstream is liable as deployer for its employee's actions."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "TRAIGA §551.201 expressly preempts any local ordinance regulating AI systems. The Houston 2024 ordinance requiring bias audits of AI hiring tools is a local regulation of AI systems by a political subdivision of Texas. It is preempted as of January 1, 2026. The February 2026 demand is legally void and unenforceable."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F1",
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "TRAIGA §551.101 disclosure obligation applies only to governmental entities. Gulfstream is a private hospital system, not a governmental entity. §551.001(2) excludes employment contexts from the consumer definition. TRAIGA imposes no AI disclosure obligation on private employers regarding job applicants."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F6",
+        "F14"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "TRAIGA Key Compliance Notes confirm private employers need not disclose AI use in hiring. NYC LL 144 does not apply because there is no indication Gulfstream screens NYC-resident candidates. Colorado AIA is not yet in force and Gulfstream has no Colorado nexus. No applicable statute requires applicant AI disclosure."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "TRAIGA §551.102 requires healthcare providers to disclose AI use to patients on the date treatment or service is provided. Gulfstream discloses DischargePredict use in writing on the admission form signed on the day care begins. This satisfies both the timing requirement (on the date service is provided) and the content requirement (disclosure that AI is being used in relation to patient service)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "The internal discovery safe harbor under §551.301(c) requires three conjunctive elements: (1) internal discovery -- satisfied, Gulfstream found the filter through internal review; (2) reasonable cure steps -- satisfied, filter removed same week; (3) AG notification -- NOT satisfied, Gulfstream did not notify the AG. Failure on element 3 is fatal. The safe harbor is unavailable."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "TRAIGA §551.301(d) provides a safe harbor for substantial compliance with NIST AI RMF. Gulfstream has maintained a NIST AI RMF-based program since 2025. The safe harbor is facially available. However, whether a governance-framework safe harbor can shield against an employee's intentional discrimination is analytically uncertain and likely contested. The program's detection of the violation supports the defense, but the AG may argue intentional discrimination should not be immunized by process compliance."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "The AG sent written notice on March 30, 2026, triggering the 60-day cure period under §551.301(e). Gulfstream has until approximately May 29, 2026 to cure. The filter was already removed in March 2026, so the technical cure is accomplished. Gulfstream should formally document the cure in response to the AG notice within the 60-day window."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A8"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Formally respond to AG March 30 notice documenting cure of age-based filter within 60-day cure period",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "2026-05-29"
+    },
+    {
+      "oid": "O2",
+      "label": "Ensure age-based filter remains removed and no similar discriminatory configurations exist",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Maintain and document NIST AI RMF governance program to preserve safe harbor defense under §551.301(d)",
+      "required_by": "R7",
+      "status": "safe-harbor",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Take remedial employment action regarding hiring manager who configured discriminatory filter",
+      "required_by": "R1",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Respond to Houston ordinance demand citing TRAIGA §551.201 preemption; no bias audit required",
+      "required_by": "R2",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Conduct validation study of TalentSieve under EEOC Uniform Guidelines to assess federal Title VII exposure from 0.71 gender impact ratio",
+      "required_by": "R1",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "If expanding to Colorado, prepare for Colorado AIA compliance including impact assessments, notices, and appeal rights",
+      "required_by": "R11",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Gender impact ratio raises question of TRAIGA violation"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Absence of intent is dispositive under TRAIGA intent requirement"
+    },
+    {
+      "eid": "E3",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "TRAIGA §551.051(a) is the governing rule for gender impact analysis"
+    },
+    {
+      "eid": "E4",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "No intent found; TRAIGA not violated for gender disparity"
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Manager email expressing age discrimination intent raises TRAIGA violation issue"
+    },
+    {
+      "eid": "E6",
+      "src": "R1",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "TRAIGA §551.051(a) governs intentional discrimination analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "All elements of §551.051(a) satisfied; Gulfstream violated TRAIGA"
+    },
+    {
+      "eid": "E8",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Houston ordinance demand raises preemption question"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "TRAIGA §551.201 preemption applies to Houston ordinance"
+    },
+    {
+      "eid": "E10",
+      "src": "A3",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "Houston ordinance is preempted; Gulfstream need not comply"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Preemption provides basis for responding to Houston demand"
+    },
+    {
+      "eid": "E12",
+      "src": "F6",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Lack of applicant disclosure raises question of legal obligation"
+    },
+    {
+      "eid": "E13",
+      "src": "R3",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "TRAIGA §551.101 limits disclosure to government entities"
+    },
+    {
+      "eid": "E14",
+      "src": "R9",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "TRAIGA confirms no private employer disclosure obligation for hiring"
+    },
+    {
+      "eid": "E15",
+      "src": "A4",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "No disclosure obligation exists under any applicable statute"
+    },
+    {
+      "eid": "E16",
+      "src": "A5",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "Neither LL 144 nor Colorado AIA applies to Gulfstream"
+    },
+    {
+      "eid": "E17",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Patient disclosure practice raises sufficiency question under §551.102"
+    },
+    {
+      "eid": "E18",
+      "src": "R4",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "TRAIGA §551.102 governs healthcare AI disclosure"
+    },
+    {
+      "eid": "E19",
+      "src": "A6",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "Written disclosure on admission form on day care begins satisfies §551.102"
+    },
+    {
+      "eid": "E20",
+      "src": "F12",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Failure to notify AG raises safe harbor availability question"
+    },
+    {
+      "eid": "E21",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "§551.301(c) internal discovery safe harbor analysis"
+    },
+    {
+      "eid": "E22",
+      "src": "A7",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Safe harbor unavailable due to missing AG notification"
+    },
+    {
+      "eid": "E23",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "§551.301(d) NIST AI RMF safe harbor analysis"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "NIST safe harbor conditionally available but application to intentional discrimination uncertain"
+    },
+    {
+      "eid": "E25",
+      "src": "F13",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "AG notice triggers 60-day cure period analysis"
+    },
+    {
+      "eid": "E26",
+      "src": "R8",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "§551.301(e) cure period applies to AG March 30 notice"
+    },
+    {
+      "eid": "E27",
+      "src": "R8",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "60-day cure period creates mandatory response deadline"
+    },
+    {
+      "eid": "E28",
+      "src": "R1",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Ongoing compliance requires ensuring no discriminatory configurations"
+    },
+    {
+      "eid": "E29",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "NIST AI RMF safe harbor requires continued program maintenance"
+    },
+    {
+      "eid": "E30",
+      "src": "R1",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Remedial action against manager supports good faith and prevents recurrence"
+    },
+    {
+      "eid": "E31",
+      "src": "F14",
+      "dst": "I4",
+      "type": "supports",
+      "justification": "No NYC or Colorado nexus means LL 144 and Colorado AIA do not apply"
+    },
+    {
+      "eid": "E32",
+      "src": "R10",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "LL 144 geographic scope analysis confirms inapplicability"
+    },
+    {
+      "eid": "E33",
+      "src": "R11",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Colorado AIA readiness obligation if Gulfstream expands to Colorado"
+    },
+    {
+      "eid": "E34",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "AG exclusive enforcement authority and penalty structure frame response urgency"
+    },
+    {
+      "eid": "E35",
+      "src": "A9",
+      "dst": "O1",
+      "type": "supports",
+      "justification": "Cure period analysis confirms deadline for formal AG response"
+    }
+  ]
+}

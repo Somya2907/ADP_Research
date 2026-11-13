@@ -1,0 +1,1112 @@
+{
+  "case_id": "H1",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "TalentMatrix Inc. is developer of PeopleScore, headquartered in Atlanta, 800 employees",
+      "polarity": "present",
+      "support_quote": "TalentMatrix Inc. (headquartered in Atlanta, Georgia; 800 employees) sells 'PeopleScore'"
+    },
+    {
+      "fid": "F2",
+      "label": "PeopleScore uses NLP, interview scoring, predictive modeling to generate score 0-100 and hiring recommendation",
+      "polarity": "present",
+      "support_quote": "composite candidate score from 0 to 100 and a hiring recommendation (Strong Hire / Hire / No Hire)"
+    },
+    {
+      "fid": "F3",
+      "label": "RetailCo is national retailer headquartered in Dallas TX with 85,000 employees, deployer of PeopleScore",
+      "polarity": "present",
+      "support_quote": "RetailCo, a national big-box retailer headquartered in Dallas, Texas with 85,000 total employees"
+    },
+    {
+      "fid": "F4",
+      "label": "PeopleScore used to evaluate candidates for hourly retail associate positions (employment decisions)",
+      "polarity": "present",
+      "support_quote": "RetailCo uses PeopleScore to evaluate candidates for hourly retail associate positions"
+    },
+    {
+      "fid": "F5",
+      "label": "PeopleScore deployed in 400 TX stores (since 2024), 80 CO stores (since March 2026), 30 NYC stores (since 2023)",
+      "polarity": "present",
+      "support_quote": "400 stores across Texas, 80 stores in Colorado, 30 stores in the five boroughs of New York City"
+    },
+    {
+      "fid": "F6",
+      "label": "Last bias audit conducted August 2025",
+      "polarity": "present",
+      "support_quote": "PeopleScore was last bias-audited in August 2025"
+    },
+    {
+      "fid": "F7",
+      "label": "Audit conducted by TM Analytics LLC, wholly owned subsidiary of TalentMatrix",
+      "polarity": "present",
+      "support_quote": "conducted by TM Analytics, LLC, a wholly owned subsidiary of TalentMatrix Inc."
+    },
+    {
+      "fid": "F8",
+      "label": "Audit used RetailCo 2024-2025 historical data, covered selection rates across sex/race/intersectional categories, impact ratios above 0.80",
+      "polarity": "present",
+      "support_quote": "covered selection rates across sex, race/ethnicity, and intersectional categories using RetailCo 2024-2025 historical hiring data"
+    },
+    {
+      "fid": "F9",
+      "label": "Bias audit summary posted on sub-page labeled NYC Applicants, not visible from main careers page or job listings",
+      "polarity": "present",
+      "support_quote": "not visible from the main careers page or from job listings; candidates must navigate to a sub-page"
+    },
+    {
+      "fid": "F10",
+      "label": "Boilerplate notice sent at application time says may use technology-assisted tools, no specifics on AEDT, qualifications assessed, or alternative process",
+      "polarity": "present",
+      "support_quote": "does not name PeopleScore, does not specify which job qualifications or characteristics are evaluated, and does not inform candidates of their right to request an alternative selection process"
+    },
+    {
+      "fid": "F11",
+      "label": "December 2025 impact assessment references NIST 800-53 and EU AI Act, not Colorado AIA or NIST AI 100-1",
+      "polarity": "present",
+      "support_quote": "references compliance with NIST 800-53 and the EU AI Act as the governing frameworks"
+    },
+    {
+      "fid": "F12",
+      "label": "No consumer notification issued to Colorado applicants regarding AI-assisted hiring",
+      "polarity": "present",
+      "support_quote": "RetailCo has not issued any consumer notification to Colorado applicants"
+    },
+    {
+      "fid": "F13",
+      "label": "No appeal process or data-correction mechanism exists for Colorado applicants",
+      "polarity": "present",
+      "support_quote": "No appeal process or data-correction mechanism exists for Colorado applicants"
+    },
+    {
+      "fid": "F14",
+      "label": "No written AI risk management policy; no alignment with NIST AI 100-1 or ISO/IEC 42001",
+      "polarity": "present",
+      "support_quote": "RetailCo does not have a written AI risk management policy"
+    },
+    {
+      "fid": "F15",
+      "label": "No Texas-specific compliance measures implemented",
+      "polarity": "present",
+      "support_quote": "No Texas-specific compliance measures have been implemented"
+    },
+    {
+      "fid": "F16",
+      "label": "General counsel states TRAIGA does not apply because it only covers intentional discrimination",
+      "polarity": "present",
+      "support_quote": "TRAIGA does not really apply to our hiring process because it only covers intentional discrimination"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does NYC LL 144 apply to RetailCo use of PeopleScore for NYC positions and is RetailCo compliant",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Does TM Analytics LLC qualify as independent auditor under NYC LL 144",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Is RetailCo public disclosure of bias audit results compliant with LL 144 and DCWP rules",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Is RetailCo candidate notice compliant with LL 144 and DCWP rules",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does Colorado AIA apply to RetailCo deployment of PeopleScore and what is compliance timeline",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does NIST 800-53 satisfy Colorado AIA risk management framework requirement",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Is RetailCo December 2025 impact assessment compliant with Colorado AIA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "What are TalentMatrix developer obligations under Colorado AIA",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Does Texas TRAIGA apply to RetailCo hiring use and is general counsel position correct",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I10",
+      "label": "What are TalentMatrix developer obligations under TRAIGA",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 Section 20-870; DCWP Section 5-300",
+      "label": "AEDT definition: computational process from ML/AI issuing simplified output used to substantially assist or replace discretionary employment decisions",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 Section 20-871(a)(1); DCWP Section 5-301(a)",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 Section 20-870; DCWP Section 5-300 Independent Auditor definition",
+      "label": "Independent auditor must not have financial interest in employer or AEDT developer; subsidiary of developer does not qualify",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R4",
+      "citation": "DCWP Section 5-301(c)",
+      "label": "Scoring AEDT bias audit must calculate median score, scoring rate per category, and impact ratio per category for sex, race/ethnicity, and intersectional categories",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 Section 20-871(a)(2); DCWP Section 5-303(a)",
+      "label": "Published results must be on employment section of website in clear and conspicuous manner with audit date, data source, unknowns, applicant counts, rates, impact ratios, and distribution date",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R6",
+      "citation": "NYC LL 144 Section 20-872; DCWP Section 5-304",
+      "label": "Candidate notice at least 10 business days before AEDT use identifying AEDT use, qualifications assessed, and right to request alternative process",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 Section 20-875",
+      "label": "Penalties $500-$1500 per violation; each screening of single candidate may be separate violation",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R8",
+      "citation": "Colorado AIA SB 24-205 as amended by SB 25B-004",
+      "label": "Colorado AIA effective date June 30, 2026; not yet in force as of April 16, 2026",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "Colorado AIA Section 6-1-1701(7) and Section 6-1-1701(3)(b)",
+      "label": "High-risk AI system: AI system that makes or is substantial factor in consequential decision; employment is consequential decision",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "Colorado AIA Section 6-1-1703(2)(a)(III)",
+      "label": "Risk management program must be consistent with NIST AI 100-1 or substantially equivalent framework like ISO/IEC 42001; NIST 800-53 and EU AI Act are NOT sufficient",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "Colorado AIA Section 6-1-1703(2)(b); Section 6-1-1701(8)",
+      "label": "Impact assessment required before deployment or within 90 days of effective date for pre-existing systems; must include six enumerated elements",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "Colorado AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice required: AI system use, purpose, decision nature, contact info, plain-language description, link to public statement",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "Colorado AIA Section 6-1-1703(2)(f)-(g)",
+      "label": "Consumer right to correct data and meaningful opportunity to appeal consequential decisions",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "Colorado AIA Section 6-1-1703(2)(c)",
+      "label": "Annual review of deployment to ensure no algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "Colorado AIA Section 6-1-1703(2)(d)",
+      "label": "Public website statement summarizing deployed high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "Colorado AIA Section 6-1-1702(2)-(3)",
+      "label": "Developer must provide deployer documentation on limitations, training data, intended uses, monitoring guidance, impact assessment support; must publish public use case inventory",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "Colorado AIA Section 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own data to train; both conditions required",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "Colorado AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R19",
+      "citation": "Colorado AIA Section 6-1-1706",
+      "label": "AG exclusive enforcement; up to $20,000 per violation; rebuttable presumption if self-discovered and cured within 60 days",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R20",
+      "citation": "Texas TRAIGA HB 149 Section 551.001 et seq.",
+      "label": "TRAIGA effective January 1, 2026; in force as of April 16, 2026",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R21",
+      "citation": "Texas TRAIGA Section 551.051(a)",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate; requires intentional discrimination, not disparate impact",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R22",
+      "citation": "Texas TRAIGA Section 551.001(2)",
+      "label": "Consumer excludes individuals acting in employment context; TRAIGA consumer protections do not apply to job applicants",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R23",
+      "citation": "Texas TRAIGA Section 551.101",
+      "label": "AI disclosure obligation applies only to government agencies, not private employers",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R24",
+      "citation": "Texas TRAIGA HB 149 (enacted text)",
+      "label": "No private employer obligations for bias audits, impact assessments, risk management, candidate notices, or appeals",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R25",
+      "citation": "Texas TRAIGA Section 551.201",
+      "label": "TRAIGA preempts local Texas AI ordinances; does not preempt other states laws",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R26",
+      "citation": "Texas TRAIGA Section 551.301(d)",
+      "label": "Safe harbor for substantial compliance with NIST AI 100-1 or recognized AI governance standards",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R27",
+      "citation": "Texas TRAIGA Section 551.301",
+      "label": "AG-only enforcement; $10,000-$200,000 per violation; 60-day cure period",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": "2026-01-01"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "PeopleScore uses ML/AI (NLP, predictive modeling) to generate simplified output (score 0-100, hiring recommendation) used to screen candidates for employment. This satisfies all elements of the AEDT definition under Section 20-870 and DCWP Section 5-300."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "PeopleScore deployed in 30 NYC stores since 2023. Last audit August 2025. As of April 2026, the audit is within one year. However, the audit is invalid due to auditor independence failure (see A3), so the one-year timing is moot."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "TM Analytics LLC is a wholly owned subsidiary of TalentMatrix, the developer of PeopleScore. Under Section 20-870 and DCWP Section 5-300, an auditor with a financial interest in the AEDT developer is not independent. A wholly owned subsidiary has a direct financial interest in its parent. TM Analytics does not qualify as an independent auditor. The August 2025 audit is therefore invalid."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F2",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "PeopleScore generates a composite score (0-100), making it a scoring AEDT under DCWP Section 5-301(c). The audit used selection rate methodology rather than scoring rate methodology (median score, scoring rates, impact ratios). Even if the auditor were independent, the methodology would be deficient for a scoring AEDT."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The bias audit summary is posted on a sub-page labeled NYC Applicants that is not visible from the main careers page or job listings. DCWP Section 5-303(a) requires posting on the employment section of the website in a clear and conspicuous manner. Requiring candidates to navigate to a hidden sub-page fails the clear and conspicuous standard. Additionally, the published results are based on an invalid audit."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "RetailCo notice fails on three grounds: (1) does not identify PeopleScore as an AEDT or state that an AEDT will be used; (2) does not specify job qualifications or characteristics assessed; (3) does not include instructions for requesting alternative selection process. Additionally, notice is sent at application time rather than 10 business days before AEDT use as required by DCWP Section 5-304."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Each use of non-compliant AEDT to screen a single candidate is a separate violation at $500-$1500. RetailCo has screened candidates across 30 NYC stores since 2023 with an invalid audit, deficient notice, and deficient disclosure. Aggregate penalty exposure is substantial."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F2",
+        "F4"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "PeopleScore is an AI system that makes or is a substantial factor in making employment decisions (consequential decisions under Section 6-1-1701(3)(b)). The composite score and hiring recommendation materially contribute to hiring outcomes. PeopleScore is a high-risk AI system under Section 6-1-1701(7)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11",
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(a)(III) requires consistency with NIST AI 100-1 or substantially equivalent AI risk management framework such as ISO/IEC 42001. NIST 800-53 is a cybersecurity controls framework, not an AI risk management framework. The EU AI Act is foreign law. Neither satisfies the Colorado AIA requirement. RetailCo has no written AI risk management policy and no NIST AI 100-1 alignment."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F5",
+        "F11"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "RetailCo December 2025 impact assessment references wrong frameworks (NIST 800-53, EU AI Act) and does not address Colorado AIA Section 6-1-1701(8) required elements. PeopleScore was deployed in CO in March 2026 (before June 30, 2026 effective date), so RetailCo has until September 28, 2026 (90 days post-effective date) to complete a compliant assessment. Current assessment is non-compliant and must be substantially revised."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "No consumer notification has been issued to Colorado applicants. Section 6-1-1703(2)(e) requires pre-decision notice with six specified elements. This obligation attaches June 30, 2026. RetailCo has no readiness measures in place."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "No appeal process or data-correction mechanism exists for Colorado applicants. Sections 6-1-1703(2)(f) and (g) require both. Obligation attaches June 30, 2026."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "No public statement exists summarizing deployed high-risk AI systems and algorithmic discrimination risk management for Colorado. Section 6-1-1703(2)(d) requires this. Obligation attaches June 30, 2026."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I8",
+      "result": "requires-fact",
+      "reasoning": "TalentMatrix as developer must provide documentation per Section 6-1-1702(2) and publish public use case inventory per Section 6-1-1702(3). Facts do not indicate whether TalentMatrix has prepared any such documentation. Obligation attaches June 30, 2026."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "Small deployer exception requires fewer than 50 employees AND not using own data to train. RetailCo has 85,000 employees, failing the first condition. Exception is inapplicable; all deployer obligations apply."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R21",
+      "fact_refs": [
+        "F15",
+        "F16"
+      ],
+      "issue_ref": "I9",
+      "result": "satisfied",
+      "reasoning": "TRAIGA Section 551.051(a) prohibits deploying AI with intent to unlawfully discriminate. No facts suggest RetailCo has discriminatory intent. RetailCo is not in violation of this prohibition. However, the general counsel position is incomplete because it ignores the available safe harbor and federal law exposure."
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R22",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I9",
+      "result": "satisfied",
+      "reasoning": "TRAIGA Section 551.001(2) excludes individuals acting in employment context from consumer definition. Job applicants are in employment context. TRAIGA consumer-facing requirements do not apply to RetailCo hiring process."
+    },
+    {
+      "aid": "A18",
+      "rule_ref": "R24",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I9",
+      "result": "satisfied",
+      "reasoning": "TRAIGA imposes no private employer obligations for bias audits, impact assessments, risk management, candidate notices, or appeals. RetailCo has no affirmative compliance obligations under TRAIGA for its hiring process beyond the prohibition on intentional discrimination."
+    },
+    {
+      "aid": "A19",
+      "rule_ref": "R26",
+      "fact_refs": [
+        "F14",
+        "F15"
+      ],
+      "issue_ref": "I9",
+      "result": "partial",
+      "reasoning": "TRAIGA Section 551.301(d) provides safe harbor for substantial compliance with NIST AI 100-1. RetailCo has not aligned with NIST AI 100-1 and therefore does not benefit from this safe harbor. While not currently required, failing to obtain the safe harbor leaves RetailCo without an affirmative defense if intent is ever alleged."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A16",
+        "A17",
+        "A18",
+        "A19"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Retain truly independent auditor and conduct new bias audit using DCWP Section 5-301(c) scoring methodology before continued NYC use",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Immediate - before continued use of PeopleScore in NYC"
+    },
+    {
+      "oid": "O2",
+      "label": "Repost bias audit results on employment section of website in clear and conspicuous manner with all required elements per DCWP Section 5-303(a)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "Before continued use of AEDT after new audit completed"
+    },
+    {
+      "oid": "O3",
+      "label": "Revise candidate notice to identify AEDT use, specify qualifications assessed, include alternative process instructions, and provide 10 business days advance",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": "At least 10 business days before next AEDT use in NYC"
+    },
+    {
+      "oid": "O4",
+      "label": "Develop and implement AI risk management policy aligned with NIST AI 100-1 or ISO/IEC 42001",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Complete Colorado AIA-compliant impact assessment with all Section 6-1-1701(8) elements",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement pre-decision consumer notice for Colorado applicants with all Section 6-1-1703(2)(e) elements",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Implement data-correction opportunity and meaningful appeal process for Colorado applicants",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Publish public website statement summarizing deployed high-risk AI systems and discrimination risk management",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "TalentMatrix must prepare and deliver developer documentation per Section 6-1-1702(2) and publish public use case inventory per Section 6-1-1702(3)",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Adopt NIST AI 100-1 alignment to qualify for TRAIGA safe harbor under Section 551.301(d)",
+      "required_by": "R26",
+      "status": "safe-harbor",
+      "jurisdiction": "TX",
+      "deadline": null
+    },
+    {
+      "oid": "O11",
+      "label": "Document non-discriminatory intent and ongoing monitoring of PeopleScore outcomes in Texas",
+      "required_by": "R21",
+      "status": "recommended",
+      "jurisdiction": "TX",
+      "deadline": null
+    },
+    {
+      "oid": "O12",
+      "label": "Ensure federal Title VII disparate impact compliance for AI hiring tools across all jurisdictions",
+      "required_by": "R21",
+      "status": "recommended",
+      "jurisdiction": "ALL",
+      "deadline": null
+    },
+    {
+      "oid": "O13",
+      "label": "Implement annual review of PeopleScore deployment in Colorado for algorithmic discrimination",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "PeopleScore characteristics raise question of AEDT classification under LL 144"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "NYC deployment establishes jurisdictional nexus for LL 144"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Subsidiary relationship raises auditor independence question"
+    },
+    {
+      "eid": "E4",
+      "src": "F9",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Hidden sub-page placement raises clear and conspicuous disclosure question"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Boilerplate notice content and timing raise notice compliance question"
+    },
+    {
+      "eid": "E6",
+      "src": "F5",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Colorado deployment establishes jurisdictional nexus for CO AIA"
+    },
+    {
+      "eid": "E7",
+      "src": "F11",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "NIST 800-53 reference raises framework sufficiency question"
+    },
+    {
+      "eid": "E8",
+      "src": "F11",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Impact assessment content raises compliance question"
+    },
+    {
+      "eid": "E9",
+      "src": "F1",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "TalentMatrix developer status triggers developer obligation analysis"
+    },
+    {
+      "eid": "E10",
+      "src": "F16",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "General counsel statement raises TRAIGA applicability question"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AEDT definition applied to PeopleScore characteristics"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Bias audit timing requirement applied to August 2025 audit"
+    },
+    {
+      "eid": "E13",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Independent auditor definition applied to TM Analytics subsidiary status"
+    },
+    {
+      "eid": "E14",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Scoring AEDT methodology applied to PeopleScore audit approach"
+    },
+    {
+      "eid": "E15",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Published results requirements applied to sub-page disclosure"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Candidate notice requirements applied to boilerplate notice"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Penalty provisions applied to aggregate NYC violations"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "High-risk AI definition applied to PeopleScore employment use"
+    },
+    {
+      "eid": "E19",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Risk management framework requirement applied to NIST 800-53 reference"
+    },
+    {
+      "eid": "E20",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Impact assessment requirements applied to December 2025 assessment"
+    },
+    {
+      "eid": "E21",
+      "src": "R12",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Consumer notice requirement applied to absent CO notifications"
+    },
+    {
+      "eid": "E22",
+      "src": "R13",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Appeal and data correction requirements applied to absent CO mechanisms"
+    },
+    {
+      "eid": "E23",
+      "src": "R15",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Public statement requirement applied to absent CO disclosure"
+    },
+    {
+      "eid": "E24",
+      "src": "R16",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Developer obligations applied to TalentMatrix documentation status"
+    },
+    {
+      "eid": "E25",
+      "src": "R17",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Small deployer exception applied to RetailCo 85,000 employees"
+    },
+    {
+      "eid": "E26",
+      "src": "R21",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "Intentional discrimination prohibition applied to RetailCo hiring"
+    },
+    {
+      "eid": "E27",
+      "src": "R22",
+      "dst": "A17",
+      "type": "applies-to",
+      "justification": "Consumer definition exclusion applied to job applicants"
+    },
+    {
+      "eid": "E28",
+      "src": "R24",
+      "dst": "A18",
+      "type": "applies-to",
+      "justification": "Absence of private employer obligations applied to RetailCo"
+    },
+    {
+      "eid": "E29",
+      "src": "R26",
+      "dst": "A19",
+      "type": "applies-to",
+      "justification": "Safe harbor provision applied to RetailCo lack of NIST AI 100-1 alignment"
+    },
+    {
+      "eid": "E30",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Invalid auditor renders bias audit non-compliant"
+    },
+    {
+      "eid": "E31",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Wrong audit methodology for scoring AEDT"
+    },
+    {
+      "eid": "E32",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Disclosure not clear and conspicuous"
+    },
+    {
+      "eid": "E33",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Notice fails content and timing requirements"
+    },
+    {
+      "eid": "E34",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Per-candidate penalty exposure from multiple violations"
+    },
+    {
+      "eid": "E35",
+      "src": "A9",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "NIST 800-53 does not satisfy NIST AI 100-1 requirement"
+    },
+    {
+      "eid": "E36",
+      "src": "A10",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Impact assessment references wrong frameworks and likely lacks required elements"
+    },
+    {
+      "eid": "E37",
+      "src": "A11",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No consumer notice for Colorado applicants"
+    },
+    {
+      "eid": "E38",
+      "src": "A12",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No appeal or data correction mechanisms"
+    },
+    {
+      "eid": "E39",
+      "src": "A13",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No public statement on high-risk AI systems"
+    },
+    {
+      "eid": "E40",
+      "src": "A16",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "No intentional discrimination found; prohibition not violated"
+    },
+    {
+      "eid": "E41",
+      "src": "A17",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "Employment context excluded from consumer definition"
+    },
+    {
+      "eid": "E42",
+      "src": "A18",
+      "dst": "C3",
+      "type": "satisfies-element",
+      "justification": "No affirmative compliance obligations for private employers"
+    },
+    {
+      "eid": "E43",
+      "src": "A19",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Safe harbor not obtained due to lack of NIST AI 100-1 alignment"
+    },
+    {
+      "eid": "E44",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Invalid audit requires new independent audit before continued use"
+    },
+    {
+      "eid": "E45",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Deficient disclosure requires reposting in compliant manner"
+    },
+    {
+      "eid": "E46",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Deficient notice requires revision of content and timing"
+    },
+    {
+      "eid": "E47",
+      "src": "R10",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Risk management requirement triggers NIST AI 100-1 alignment obligation"
+    },
+    {
+      "eid": "E48",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Impact assessment requirement triggers compliant assessment obligation"
+    },
+    {
+      "eid": "E49",
+      "src": "R12",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Consumer notice requirement triggers CO notification obligation"
+    },
+    {
+      "eid": "E50",
+      "src": "R13",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Appeal and data correction requirements trigger mechanism implementation"
+    },
+    {
+      "eid": "E51",
+      "src": "R15",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Public statement requirement triggers website disclosure obligation"
+    },
+    {
+      "eid": "E52",
+      "src": "R16",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Developer obligations trigger TalentMatrix documentation requirement"
+    },
+    {
+      "eid": "E53",
+      "src": "R26",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Safe harbor availability triggers recommended NIST AI 100-1 adoption"
+    },
+    {
+      "eid": "E54",
+      "src": "R21",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Intent prohibition triggers recommended documentation of non-discriminatory purpose"
+    },
+    {
+      "eid": "E55",
+      "src": "R14",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Annual review requirement triggers ongoing monitoring obligation"
+    },
+    {
+      "eid": "E56",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Independence definition applied to wholly owned subsidiary relationship"
+    }
+  ]
+}

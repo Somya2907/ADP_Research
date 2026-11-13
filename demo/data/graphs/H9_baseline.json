@@ -1,0 +1,327 @@
+{
+  "case_id": "H9",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Juniper County administers the emergency rental and utility assistance program for residents in financial hardship.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "CivicSort Analytics, a company in Durango, Colorado, with 38 full-time employees, built and operates EligiCheck.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "EligiCheck recommends whether each application for assistance should be approved or denied.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "The County supplied eight years of historical case files to CivicSort under the contract.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Caseworkers entered the recommended outcome in 97% of applications, spending an average of two minutes on each.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "The parties disagree about who is responsible for what.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "The County Attorney's memo concludes that the Act regulates businesses, not governments.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "CivicSort's position is that it is only a contractor.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "The Colorado Counties Technology Council states that counties using AI in benefit decisions should treat themselves as deployers.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "The Attorney General's FAQ states that an entity that integrates or uses a high-risk system in a service is a deployer regardless of sector.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "No impact assessment exists.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Applicants are not told that an AI system is involved.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F13",
+      "label": "An applicant may request a county administrative hearing.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F14",
+      "label": "A County audit found that applications submitted in Spanish were denied at 1.6 times the rate of applications submitted in English.",
+      "polarity": "disputed",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is EligiCheck a high-risk AI system and a substantial factor given caseworker review?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Who is the developer and who is the deployer?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Can CivicSort rely on the small-deployer exception?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "What are the obligations of each party and their deadlines?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Is the January 2026 audit finding algorithmic discrimination?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does the existing administrative hearing satisfy the appeal requirement?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 2-101",
+      "label": "Colorado AI Act",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "persuasive",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "requires-fact",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F11",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "issue_ref": "I3",
+      "result": "requires-fact",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F11",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "issue_ref": "I5",
+      "result": "requires-fact",
+      "reasoning": "..."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "..."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "NYC Local Law 144",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Colorado AI Act",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R2",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "R2",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": null
+    }
+  ]
+}

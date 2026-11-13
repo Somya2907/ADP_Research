@@ -1,0 +1,481 @@
+{
+  "case_id": "H3",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "PathScore was last audited in July 2025 by Veridian Assurance Group.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "The audit used historical data pooled from nine Veridian customers.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "First Meridian did not provide any of its own data to the auditor.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "First Meridian has used PathScore 4.0 since February 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Job postings for New York City teller positions state that PathScore will be used.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Employees considered for promotion receive no notice of any kind.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Colorado applicants are not told that an AI system screens them.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Veridian has given First Meridian a marketing brochure.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Veridian's website does not list the high-risk systems it sells.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "First Meridian's general counsel has written: The vendor's audit covers us in New York, and Colorado isn't in force until June 30, so there is nothing to do now.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "Veridian's position is: We are a vendor, not an employer, so Local Law 144 is not our problem, and in Colorado the duties fall on whoever deploys the system.",
+      "polarity": "disputed",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is the July 2025 audit valid for First Meridian's New York City use?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Are publication and notice sufficient in New York City for both applicants and promotion candidates?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "How are New York City obligations allocated between the bank and the vendor?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does the Colorado AI Act apply to the bank's Colorado use?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "What does Veridian owe as a developer under Colorado law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Is a model-risk policy based on banking guidance sufficient for Colorado's risk management framework requirement?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Bias audit required no more than one year prior to use of AEDT",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Applies to employers/employment agencies using AEDTs for employment screening in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "NYC LL 144 §20-870",
+      "label": "Independent auditor must not be employed by or have financial interest in employer, agency, or developer",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "NYC LL 144 §20-870",
+      "label": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "90-day notification to AG and consumers if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Conduct annual deployment review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2027-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R11",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "Risk management framework requirement",
+      "authority": "binding",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "requires-fact",
+      "reasoning": "The audit used historical data pooled from nine Veridian customers, which may not be representative of First Meridian's current data."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Publication and notice are insufficient for promotion candidates, as they receive no notice of any kind."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The independent auditor must not be employed by or have a financial interest in First Meridian, as the auditor is a sister company of Veridian."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "requires-fact",
+      "reasoning": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios, but this information is not provided."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "requires-fact",
+      "reasoning": "Pre-decision consumer notice with five required elements are not provided for First Meridian's New York City use."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The Colorado AI Act applies to the bank's Colorado use, and a 90-day notification to AG and consumers is required."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Conduct annual deployment review for algorithmic discrimination is required by the Colorado AI Act."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation is required by the Colorado AI Act."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance, but this information is not provided."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "Definition of artificial intelligence system is required by the Colorado AI Act."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "Risk management framework requirement is required by the NIST AI Risk Management Framework."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "NYC: Implement independent auditor and publish results",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "CO: Conduct annual deployment review and provide documentation",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "CO: Provide pre-decision consumer notice",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "CO: Implement risk management framework",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "NIST",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "The audit used historical data pooled from nine Veridian customers, which may not be representative of First Meridian's current data."
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "The audit used historical data pooled from nine Veridian customers, which may not be representative of First Meridian's current data."
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "The audit used historical data pooled from nine Veridian customers, which may not be representative of First Meridian's current data."
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "The audit used historical data pooled from nine Veridian customers, which may not be representative of First Meridian's current data."
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Publication and notice are insufficient for promotion candidates, as they receive no notice of any kind."
+    },
+    {
+      "eid": "E6",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "The independent auditor must not be employed by or have a financial interest in First Meridian, as the auditor is a sister company of Veridian."
+    },
+    {
+      "eid": "E7",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Published results must include audit date, data source, unknown categories, applicant numbers, rates, and impact ratios, but this information is not provided."
+    },
+    {
+      "eid": "E8",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Pre-decision consumer notice with five required elements are not provided for First Meridian's New York City use."
+    },
+    {
+      "eid": "E9",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "The Colorado AI Act applies to the bank's Colorado use, and a 90-day notification to AG and consumers is required."
+    },
+    {
+      "eid": "E10",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Conduct annual deployment review for algorithmic discrimination is required by the Colorado AI Act."
+    },
+    {
+      "eid": "E11",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation is required by the Colorado AI Act."
+    },
+    {
+      "eid": "E12",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance, but this information is not provided."
+    },
+    {
+      "eid": "E13",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Definition of artificial intelligence system is required by the Colorado AI Act."
+    },
+    {
+      "eid": "E14",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Risk management framework requirement is required by the NIST AI Risk Management Framework."
+    }
+  ]
+}

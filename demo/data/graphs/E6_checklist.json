@@ -1,0 +1,401 @@
+{
+  "case_id": "E6",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Texas Department of Licensing Services deployed an AI chatbot on its website and telephone line.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "The chatbot introduces itself as \"Riley, your licensing assistant\" and displays a photograph of a person.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "The agency has no AI governance program and has not aligned its practices with the NIST AI Risk Management Framework.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "The agency has not changed how the chatbot presents itself.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The Texas Attorney General sent the agency a written notice of an alleged violation concerning the chatbot.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "The chatbot handles about 40,000 conversations each month.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "The agency's website terms of use do not mention artificial intelligence.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "The agency's IT director said a disclosure is unnecessary because the answers are accurate.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "The deadline for removing or supplementing deceptive human persona elements is May 19, 2026.",
+      "polarity": "absent",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "The Texas Department of Licensing Services is a state agency.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is the Texas Department of Licensing Services compliant with the Texas Responsible AI Governance Act?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "Texas TRAIGA Section 551.001(2)",
+      "label": "Consumer excludes individuals acting in employment context.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "TRAIGA §551.051",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate, incite harm, or infringe constitutional rights.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "TRAIGA §551.301(d)",
+      "label": "Consider implementing NIST AI RMF for TRAIGA safe harbor protection.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "TRAIGA §551.051",
+      "label": "Maintain prohibition on intentional discrimination in AI development and deployment under TRAIGA.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "TRAIGA §551.301(a)",
+      "label": "Only Texas AG may enforce TRAIGA; no private right of action.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "Texas TRAIGA Section 551.101",
+      "label": "AI disclosure obligation applies only to government agencies, not private employers.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "TRAIGA Section 551.201",
+      "label": "TRAIGA preempts only Texas local ordinances; no effect on other states laws.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R8",
+      "citation": "TRAIGA Section 551.101",
+      "label": "Remove or supplement deceptive human persona elements (human name and photograph without AI disclosure). Deadline: 2026-05-19.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "TRAIGA Section 551.201",
+      "label": "No action required on Dallas ordinance - document preemption analysis for the record.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R10",
+      "citation": "Texas TRAIGA Section 551.001(2), §551.101",
+      "label": "No private employer disclosure/audit/impact assessment requirements; consumer definition excludes employment context; disclosure only for government agencies.",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The chatbot presents itself as a human assistant, which is not allowed under Texas TRAIGA Section 551.001(2)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The chatbot's purpose is to provide information, which is not prohibited under TRAIGA §551.051."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "partial",
+      "reasoning": "The agency should consider implementing NIST AI RMF for TRAIGA safe harbor protection."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "partial",
+      "reasoning": "The agency should maintain the prohibition on intentional discrimination in AI development and deployment under TRAIGA."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The Texas AG is the only one who can enforce TRAIGA, and there is no private right of action."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The AI disclosure obligation only applies to government agencies, not private employers."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F1",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TRAIGA preempts only Texas local ordinances, and there is no effect on other states' laws."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "partial",
+      "reasoning": "The agency should remove or supplement deceptive human persona elements by May 19, 2026."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "No action is required on the Dallas ordinance, and the agency should document the preemption analysis for the record."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "No private employer disclosure/audit/impact assessment requirements apply, and the consumer definition excludes employment context."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement NIST AI RMF for TRAIGA safe harbor protection.",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Maintain prohibition on intentional discrimination in AI development and deployment under TRAIGA.",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Remove or supplement deceptive human persona elements by May 19, 2026.",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "2026-05-19"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "R2",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R3",
+      "dst": "A3",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R4",
+      "dst": "A4",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R5",
+      "dst": "A5",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "R6",
+      "dst": "A6",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "R7",
+      "dst": "A7",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "R8",
+      "dst": "A8",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E10",
+      "src": "R9",
+      "dst": "A9",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E11",
+      "src": "R10",
+      "dst": "A10",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

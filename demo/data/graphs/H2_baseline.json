@@ -1,0 +1,159 @@
+{
+  "case_id": "H2",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Helix Credit is a Colorado-based fintech lender headquartered in Denver with 310 employees and approximately $2.1 billion in annual loan originations.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Helix has deployed AutoApprove, an AI-powered underwriting system developed by FinLogic AI, a San Francisco-based AI developer.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "AutoApprove operates in a two-stage workflow: Stage 1 (Automated) and Stage 2 (Human Review).",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Internal data from Q4 2025 through Q1 2026 shows that 62% of all applications are decided at Stage 1 (automated, no human involvement), and 38% of applications reach Stage 2 (human review).",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Internal data from Q4 2025 through Q1 2026 shows that within Stage 2, human underwriters agree with the direction implied by AutoApprove's score in 71% of cases.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Helix's General Counsel has circulated an internal memo arguing that AutoApprove is not a 'substantial factor' in consequential decisions.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Morrison & Partners LLP has concluded that AutoApprove should be considered a 'substantial factor' in making consequential decisions under §6-1-1703 of the Colorado AI Act.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Helix has implemented an AI risk management program aligned with the NIST AI Risk Management Framework.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "FinLogic AI has provided Helix with a model card and training data summary.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether AutoApprove constitutes a 'high-risk artificial intelligence system' under the Colorado AI Act.",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144 definition of 'high-risk AI system'",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 §6-1-1703",
+      "label": "Colorado AI Act definition of 'substantial factor'",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "NIST AI 100-1",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "persuasive",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "AutoApprove's automated decisions may be considered a 'substantial factor' in consequential decisions under NYC LL 144 §20-871."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement measures to ensure compliance with the Colorado AI Act",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

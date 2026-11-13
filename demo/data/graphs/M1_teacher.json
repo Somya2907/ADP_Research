@@ -1,0 +1,976 @@
+{
+  "case_id": "M1",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "FinSpark is Colorado-chartered, headquartered in Denver, with 240 FTEs",
+      "polarity": "present",
+      "support_quote": "Colorado-chartered online lender headquartered in Denver with 240 full-time employees"
+    },
+    {
+      "fid": "F2",
+      "label": "LoanScore is an AI credit underwriting model producing binary approval/denial and interest rate tier",
+      "polarity": "present",
+      "support_quote": "AI-based credit underwriting model called LoanScore... returns a binary approval/denial decision along with a recommended interest rate tier"
+    },
+    {
+      "fid": "F3",
+      "label": "LoanScore is used for financial/lending service decisions",
+      "polarity": "present",
+      "support_quote": "AI-based credit underwriting model"
+    },
+    {
+      "fid": "F4",
+      "label": "Sub-$15K loans (73% of applications) are fully automated with no human review",
+      "polarity": "present",
+      "support_quote": "For loan applications under $15,000: LoanScore fully automates the approval/denial decision with no human review"
+    },
+    {
+      "fid": "F5",
+      "label": "For $15K+ loans, human officer agrees with AI recommendation 94% of the time",
+      "polarity": "present",
+      "support_quote": "human loan officer approves the AI recommendation without modification in 94% of cases"
+    },
+    {
+      "fid": "F6",
+      "label": "FinSpark licensed LoanScore from DataCredit Solutions; did not develop or substantially modify it",
+      "polarity": "present",
+      "support_quote": "FinSpark licensed LoanScore from DataCredit Solutions, a Delaware-based AI developer"
+    },
+    {
+      "fid": "F7",
+      "label": "DataCredit has provided no model card, dataset documentation, training data summaries, or impact assessment documentation",
+      "polarity": "present",
+      "support_quote": "DataCredit has not provided FinSpark with any model card, dataset documentation, training data summaries, or impact assessment documentation"
+    },
+    {
+      "fid": "F8",
+      "label": "FinSpark has never conducted an impact assessment of LoanScore",
+      "polarity": "present",
+      "support_quote": "FinSpark has never conducted its own impact assessment of LoanScore"
+    },
+    {
+      "fid": "F9",
+      "label": "FinSpark has no written risk management policy or program for AI deployment",
+      "polarity": "present",
+      "support_quote": "FinSpark does not have a written risk management policy or program governing AI deployment"
+    },
+    {
+      "fid": "F10",
+      "label": "FinSpark does not notify loan applicants that AI is used in underwriting",
+      "polarity": "present",
+      "support_quote": "FinSpark does not notify loan applicants that an AI system is used in the underwriting decision"
+    },
+    {
+      "fid": "F11",
+      "label": "No mechanism exists for applicants to correct personal data processed by AI",
+      "polarity": "present",
+      "support_quote": "There is no mechanism for applicants to correct personal data processed by the AI"
+    },
+    {
+      "fid": "F12",
+      "label": "No mechanism exists for applicants to appeal AI-involved adverse decisions",
+      "polarity": "present",
+      "support_quote": "no mechanism for applicants to... appeal an adverse lending decision through a process that accounts for AI involvement"
+    },
+    {
+      "fid": "F13",
+      "label": "CEO memo (Oct 2025) defers compliance to Q2 2026; no action taken as of April 2026",
+      "polarity": "present",
+      "support_quote": "Because the Colorado AI Act has been delayed to June 30, 2026, we have time to sort this out. Lets revisit in Q2 2026"
+    },
+    {
+      "fid": "F14",
+      "label": "FinSpark has 240 full-time employees, exceeding the 50-employee small deployer threshold",
+      "polarity": "present",
+      "support_quote": "240 full-time employees"
+    },
+    {
+      "fid": "F15",
+      "label": "Current date is April 16, 2026; CO AIA effective June 30, 2026 (75 days away)",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is LoanScore a high-risk AI system under CO AIA Section 6-1-1701(7)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is FinSpark a developer, deployer, or both under CO AIA?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "What specific deployer obligations apply to FinSpark under Section 6-1-1703?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does the 94% human agreement rate affect the substantial factor analysis under Section 6-1-1701(9)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does DataCredits failure to provide documentation relieve FinSpark of deployer obligations?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Does the small deployer exception under Section 6-1-1703(6) apply to FinSpark?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "What must FinSpark do to achieve compliance by June 30, 2026?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1701(3)(c)",
+      "label": "Consequential decision includes financial or lending service",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1701(7)",
+      "label": "High-risk AI system definition: makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1701(9)",
+      "label": "Substantial factor definition: human review based primarily on AI output does not negate",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA Section 6-1-1701(5)",
+      "label": "Deployer definition: person doing business in state that deploys high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA Section 6-1-1701(6)",
+      "label": "Developer definition: person that develops or substantially modifies AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA Section 6-1-1703(1)",
+      "label": "Deployer duty of reasonable care against algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA Section 6-1-1703(2)(a)",
+      "label": "Deployer must implement risk management policy consistent with NIST AI RMF or equivalent",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA Section 6-1-1703(2)(b)",
+      "label": "Deployer must complete impact assessment prior to deployment or within 90 days for pre-existing systems",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Deployer must conduct annual review for algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA Section 6-1-1703(2)(d)",
+      "label": "Deployer must publish website statement on high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA Section 6-1-1703(2)(e)",
+      "label": "Deployer must notify consumers before AI-assisted consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA Section 6-1-1703(2)(f)",
+      "label": "Deployer must provide data correction opportunity to consumers",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA Section 6-1-1703(2)(g)",
+      "label": "Deployer must provide meaningful appeal opportunity for AI-involved consequential decisions",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA Section 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 FTEs AND does not use own data to train",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Developer must provide documentation on limitations, training data, uses, and monitoring guidance",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "Notification to AG and consumers within 90 days if algorithmic discrimination discovered",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R18",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20K per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R19",
+      "citation": "CO AIA Section 6-1-1701(8)",
+      "label": "Impact assessment must include six specified elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "LoanScore is a machine-based system that processes financial inputs and produces outputs (approval/denial, interest rate tier) influencing real environments. Satisfies AI system definition."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Credit underwriting decisions on loan approval/denial and interest rate terms have material legal or similarly significant effect on provision, denial, cost, or terms of a financial or lending service under Section 6-1-1701(3)(c)."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "For sub-$15K loans (73% of volume), LoanScore makes the consequential decision with zero human review. The system directly makes the decision, satisfying the high-risk threshold."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "The 94% agreement rate demonstrates human review is based primarily on AI output. Section 6-1-1701(9) explicitly provides that such human review does not negate substantial factor finding. LoanScore is a substantial factor in $15K+ decisions."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "FinSpark does business in Colorado (Colorado-chartered, Denver HQ) and deploys LoanScore, a high-risk AI system. FinSpark is a deployer."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "FinSpark licensed LoanScore from DataCredit and did not develop or substantially modify it. FinSpark is NOT a developer. DataCredit is the developer."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "FinSpark has no written risk management policy or program, let alone one consistent with NIST AI RMF 1.0 or ISO/IEC 42001. Complete non-compliance with Section 6-1-1703(2)(a)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "FinSpark has never conducted an impact assessment. For pre-existing deployments, the 90-day grace period runs from June 30, 2026 to September 28, 2026. While not yet technically in violation, no preparatory work has begun."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "FinSpark has no public website statement summarizing its high-risk AI systems or algorithmic discrimination risk management. Complete non-compliance with Section 6-1-1703(2)(d)."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "FinSpark provides no notice to loan applicants that AI is used in underwriting decisions. Fails all five sub-requirements of Section 6-1-1703(2)(e)."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "No mechanism exists for applicants to correct incorrect personal data processed by LoanScore. Complete non-compliance with Section 6-1-1703(2)(f)."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "No mechanism exists for applicants to appeal adverse AI-involved lending decisions. Complete non-compliance with Section 6-1-1703(2)(g)."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The totality of FinSparks failures — no risk management, no impact assessment, no notice, no correction mechanism, no appeal process — demonstrates failure to use reasonable care to protect consumers from algorithmic discrimination risks."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "FinSpark has 240 FTEs, far exceeding the 50-employee threshold. Condition (a) of the small deployer exception is not met. The exception is inapplicable regardless of condition (b)."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "DataCredit has failed to provide any of the five categories of documentation required by Section 6-1-1702(2). However, this is DataCredits violation, not FinSparks. FinSparks deployer obligations remain independently binding."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "FinSpark has conducted no annual review of LoanScore for algorithmic discrimination. While the first annual review deadline is June 30, 2027, no review infrastructure exists."
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R19",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Without developer documentation and having conducted no independent analysis, FinSpark cannot complete the six required elements of an impact assessment, particularly training data categories and known limitations."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A14"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A15",
+        "A17"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement risk management policy and program consistent with NIST AI RMF 1.0 or ISO/IEC 42001",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Complete impact assessment of LoanScore with all six elements of Section 6-1-1701(8)",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O3",
+      "label": "Conduct annual deployment review for algorithmic discrimination",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Publish website statement summarizing high-risk AI systems and discrimination risk management",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement consumer notice system with all five sub-elements before each AI-assisted lending decision",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement mechanism for applicants to correct incorrect personal data processed by LoanScore",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Implement meaningful appeal process for adverse AI-involved lending decisions",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Demand and obtain developer documentation from DataCredit per Section 6-1-1702(2) requirements",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Establish reasonable care posture through totality of compliance measures to support rebuttable presumption",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O10",
+      "label": "Establish internal protocol for detecting and reporting algorithmic discrimination to AG and consumers within 90 days",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O11",
+      "label": "Reassess human review protocols for $15K+ loans to ensure meaningful independent review",
+      "required_by": "R4",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "LoanScore AI system raises question of high-risk classification"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Lending use case implicates consequential decision definition"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Full automation for 73% of decisions implicates high-risk status"
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "94% agreement rate raises substantial factor question"
+    },
+    {
+      "eid": "E5",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Licensing relationship raises developer vs deployer classification"
+    },
+    {
+      "eid": "E6",
+      "src": "F7",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Developer documentation failure raises question of deployer obligation scope"
+    },
+    {
+      "eid": "E7",
+      "src": "F14",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "240 FTEs raises question of small deployer exception applicability"
+    },
+    {
+      "eid": "E8",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AI system definition applied to LoanScore"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to credit underwriting"
+    },
+    {
+      "eid": "E10",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "High-risk AI definition applied to fully automated lending decisions"
+    },
+    {
+      "eid": "E11",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to 94% agreement rate scenario"
+    },
+    {
+      "eid": "E12",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to FinSpark"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Developer definition applied to FinSpark licensing relationship"
+    },
+    {
+      "eid": "E14",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Risk management obligation applied to FinSparks absence of policy"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Impact assessment obligation applied to FinSparks failure to assess"
+    },
+    {
+      "eid": "E16",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Public statement obligation applied to FinSparks website"
+    },
+    {
+      "eid": "E17",
+      "src": "R12",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Consumer notice obligation applied to FinSparks lending process"
+    },
+    {
+      "eid": "E18",
+      "src": "R13",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Data correction obligation applied to FinSparks lack of mechanism"
+    },
+    {
+      "eid": "E19",
+      "src": "R14",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Appeal right obligation applied to FinSparks lack of process"
+    },
+    {
+      "eid": "E20",
+      "src": "R7",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Reasonable care duty applied to totality of FinSparks failures"
+    },
+    {
+      "eid": "E21",
+      "src": "R15",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Small deployer exception applied to FinSparks 240 FTEs"
+    },
+    {
+      "eid": "E22",
+      "src": "R16",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Developer documentation obligation applied to DataCredits failure"
+    },
+    {
+      "eid": "E23",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "LoanScore meets AI system definition element"
+    },
+    {
+      "eid": "E24",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Credit underwriting meets consequential decision element"
+    },
+    {
+      "eid": "E25",
+      "src": "A3",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "Full automation satisfies makes-decision element for high-risk"
+    },
+    {
+      "eid": "E26",
+      "src": "A4",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "94% rate confirms substantial factor for human-reviewed decisions"
+    },
+    {
+      "eid": "E27",
+      "src": "A7",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No risk management policy violates deployer obligation"
+    },
+    {
+      "eid": "E28",
+      "src": "A8",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No impact assessment violates deployer obligation"
+    },
+    {
+      "eid": "E29",
+      "src": "A9",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No public statement violates deployer obligation"
+    },
+    {
+      "eid": "E30",
+      "src": "A10",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No consumer notice violates deployer obligation"
+    },
+    {
+      "eid": "E31",
+      "src": "A11",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No data correction mechanism violates deployer obligation"
+    },
+    {
+      "eid": "E32",
+      "src": "A12",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No appeal process violates deployer obligation"
+    },
+    {
+      "eid": "E33",
+      "src": "A13",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Totality of failures demonstrates lack of reasonable care"
+    },
+    {
+      "eid": "E34",
+      "src": "A14",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "240 FTEs disqualifies FinSpark from small deployer exception"
+    },
+    {
+      "eid": "E35",
+      "src": "A15",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "DataCredits documentation failure impairs but does not excuse FinSparks compliance"
+    },
+    {
+      "eid": "E36",
+      "src": "R8",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Risk management policy obligation flows from Section 6-1-1703(2)(a)"
+    },
+    {
+      "eid": "E37",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Impact assessment obligation flows from Section 6-1-1703(2)(b)"
+    },
+    {
+      "eid": "E38",
+      "src": "R10",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Annual review obligation flows from Section 6-1-1703(2)(c)"
+    },
+    {
+      "eid": "E39",
+      "src": "R11",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Public statement obligation flows from Section 6-1-1703(2)(d)"
+    },
+    {
+      "eid": "E40",
+      "src": "R12",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Consumer notice obligation flows from Section 6-1-1703(2)(e)"
+    },
+    {
+      "eid": "E41",
+      "src": "R13",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Data correction obligation flows from Section 6-1-1703(2)(f)"
+    },
+    {
+      "eid": "E42",
+      "src": "R14",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Appeal right obligation flows from Section 6-1-1703(2)(g)"
+    },
+    {
+      "eid": "E43",
+      "src": "R16",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Developer documentation obligation supports deployer compliance needs"
+    },
+    {
+      "eid": "E44",
+      "src": "R7",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Reasonable care duty requires comprehensive compliance posture"
+    },
+    {
+      "eid": "E45",
+      "src": "R17",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Discrimination notification obligation requires internal detection protocol"
+    },
+    {
+      "eid": "E46",
+      "src": "R4",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Substantial factor analysis suggests strengthening human review independence"
+    },
+    {
+      "eid": "E47",
+      "src": "F9",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of risk management policy raises deployer obligation compliance question"
+    },
+    {
+      "eid": "E48",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of impact assessment raises deployer obligation compliance question"
+    },
+    {
+      "eid": "E49",
+      "src": "F10",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of consumer notice raises deployer obligation compliance question"
+    },
+    {
+      "eid": "E50",
+      "src": "F13",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "CEO deferral memo raises compliance readiness question"
+    },
+    {
+      "eid": "E51",
+      "src": "A17",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Lack of documentation prevents completion of impact assessment elements"
+    },
+    {
+      "eid": "E52",
+      "src": "R18",
+      "dst": "C2",
+      "type": "applies-to",
+      "justification": "Enforcement provisions apply to all identified violations"
+    },
+    {
+      "eid": "E53",
+      "src": "R19",
+      "dst": "A17",
+      "type": "applies-to",
+      "justification": "Impact assessment content requirements applied to FinSparks documentation gap"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "case_id": "M5",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Cimarron Peak Insurance is a homeowners insurer in Colorado Springs, Colorado.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Cimarron Peak uses three AI tools supplied by Graywolf Analytics: DocParse, PatternWatch, and ClaimGuard.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "DocParse reads submitted claim forms and copies names, dates, and amounts into the claims system.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "PatternWatch runs once a quarter on claims that are already closed.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "ClaimGuard assigns a fraud score from 0 to 100 to every open claim.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "81% of claims in special handling were denied, and 37% of those policyholders were later non-renewed.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Cimarron Peak has an ISO/IEC 27001 certification.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "The website states: We use technology to process claims efficiently.",
+      "polarity": "disputed",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Denial and non-renewal letters do not mention any AI system.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "A policyholder may use the general claims-appeal process, in which a second adjuster reviews the file.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "There is no process for correcting data that ClaimGuard used.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is DocParse a high-risk AI system?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA Section 6-1-1702(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA Section 6-1-1703(2)(c)",
+      "label": "Obligation to conduct annual deployment review",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA Section 6-1-1704",
+      "label": "Obligation to notify AG and consumers within 90 days",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA Section 6-1-1706",
+      "label": "Enforcement: deceptive trade practice",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Enforcement: deceptive trade practice",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "DocParse is a high-risk AI system because it makes no evaluation of a claim and may lead to biased outcomes."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Annual deployment review",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Notification to AG and consumers",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Enforcement",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Documentation",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "F3",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "F4",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "F6",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "F7",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "F8",
+      "dst": "I1",
+      "type": "supports",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "F9",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E10",
+      "src": "F10",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E11",
+      "src": "F11",
+      "dst": "I1",
+      "type": "applies-to",
+      "justification": null
+    }
+  ]
+}

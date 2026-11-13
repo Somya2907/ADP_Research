@@ -1,0 +1,892 @@
+{
+  "case_id": "E5",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Front Range Mutual is headquartered in Denver, CO with 310 FTEs, doing business in Colorado",
+      "polarity": "present",
+      "support_quote": "auto insurer headquartered in Denver, Colorado, with 310 full-time employees"
+    },
+    {
+      "fid": "F2",
+      "label": "Front Range Mutual sells policies only to Colorado residents",
+      "polarity": "present",
+      "support_quote": "It sells policies only to Colorado residents"
+    },
+    {
+      "fid": "F3",
+      "label": "RateSense is a machine-learning system licensed from Kestrel Data, used since August 2025",
+      "polarity": "present",
+      "support_quote": "Since August 2025, Front Range Mutual has used 'RateSense,' a machine-learning system licensed from Kestrel Data"
+    },
+    {
+      "fid": "F4",
+      "label": "RateSense sets premiums and decides policy renewal/non-renewal automatically",
+      "polarity": "present",
+      "support_quote": "setting the premium each policyholder pays, and deciding whether a policy is renewed or non-renewed"
+    },
+    {
+      "fid": "F5",
+      "label": "No employee reviews individual premium or non-renewal decisions before they are sent",
+      "polarity": "present",
+      "support_quote": "No employee reviews an individual premium or non-renewal decision before it is sent to the policyholder"
+    },
+    {
+      "fid": "F6",
+      "label": "RateSense was trained by Kestrel Data on national dataset; Front Range did not supply its own training data",
+      "polarity": "present",
+      "support_quote": "RateSense was trained by Kestrel Data on a national dataset; Front Range Mutual has not supplied its own data for training"
+    },
+    {
+      "fid": "F7",
+      "label": "No written policy or program for managing AI system risks exists",
+      "polarity": "present",
+      "support_quote": "It has no written policy or program for managing the risks of its AI systems"
+    },
+    {
+      "fid": "F8",
+      "label": "No impact assessment of RateSense has ever been completed",
+      "polarity": "present",
+      "support_quote": "It has never completed an impact assessment of RateSense"
+    },
+    {
+      "fid": "F9",
+      "label": "Website does not mention RateSense or any AI use",
+      "polarity": "present",
+      "support_quote": "Its website does not mention RateSense or any use of artificial intelligence"
+    },
+    {
+      "fid": "F10",
+      "label": "Policyholders are not told before or after a decision that AI set their premium or decided renewal",
+      "polarity": "present",
+      "support_quote": "Policyholders are not told, before or after a decision, that an AI system set their premium or decided their renewal"
+    },
+    {
+      "fid": "F11",
+      "label": "No process exists for policyholders to correct personal data used by RateSense",
+      "polarity": "present",
+      "support_quote": "There is no process for a policyholder to correct personal data that RateSense used"
+    },
+    {
+      "fid": "F12",
+      "label": "Customer service agents have no authority to change RateSense decisions; appeal is illusory",
+      "polarity": "present",
+      "support_quote": "service agents have no authority to change a RateSense decision"
+    },
+    {
+      "fid": "F13",
+      "label": "Front Range Mutual plans no changes before June 30, 2026",
+      "polarity": "present",
+      "support_quote": "Front Range Mutual plans no changes before June 30, 2026"
+    },
+    {
+      "fid": "F14",
+      "label": "Compliance officer incorrectly believes Division of Insurance regulation preempts the AI Act",
+      "polarity": "present",
+      "support_quote": "Insurance pricing is already regulated by the Division of Insurance, so the AI Act adds nothing for us"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is RateSense a high-risk AI system under CO AIA?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is Front Range Mutual a deployer under CO AIA?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Does the small deployer exception under 6-1-1703(6) apply?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does Front Range Mutual violate the risk management program requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Does Front Range Mutual violate the impact assessment requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Does Front Range Mutual violate the annual review requirement?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Does Front Range Mutual violate the public disclosure requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Does Front Range Mutual violate the consumer notification requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Does Front Range Mutual violate the data correction requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I10",
+      "label": "Does Front Range Mutual violate the meaningful appeal requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I11",
+      "label": "Does Front Range Mutual satisfy the general duty of reasonable care?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I12",
+      "label": "Does insurance regulation by the Division of Insurance preempt the CO AIA?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA § 6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA § 6-1-1701(3)(g)",
+      "label": "Insurance is an enumerated category of consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA § 6-1-1701(7)",
+      "label": "Definition of high-risk AI system: makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA § 6-1-1701(9)",
+      "label": "Definition of substantial factor; human review based on AI output does not negate",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA § 6-1-1701(5)",
+      "label": "Definition of deployer: person doing business in state deploying high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA § 6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 FTEs AND does not use own training data",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA § 6-1-1703(1)",
+      "label": "Deployer duty of reasonable care to protect consumers from algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA § 6-1-1703(2)(a)",
+      "label": "Risk management policy and program consistent with NIST AI RMF or equivalent",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA § 6-1-1703(2)(b)",
+      "label": "Impact assessment required before deployment or within 90 days for pre-existing systems",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA § 6-1-1703(2)(c)",
+      "label": "Annual review of deployment to ensure no algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA § 6-1-1703(2)(d)",
+      "label": "Public website disclosure of high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA § 6-1-1703(2)(e)",
+      "label": "Consumer notification before consequential decision including five required elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA § 6-1-1703(2)(f)",
+      "label": "Consumer right to correct incorrect personal data processed by high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA § 6-1-1703(2)(g)",
+      "label": "Meaningful opportunity to appeal consequential decision involving high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA § 6-1-1706",
+      "label": "Enforcement: deceptive trade practice, AG exclusive authority, up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA § 6-1-1703(3)",
+      "label": "Rebuttable presumption of reasonable care if deployer complied with section 6-1-1703",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R17",
+      "citation": "CO AIA § 6-1-1702(2)",
+      "label": "Developer must provide documentation to deployer including limitations, training data, and use guidance",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "RateSense is a machine-learning system that processes inputs and produces outputs (premiums, renewal decisions) influencing real environments. This satisfies the definition of AI system under 6-1-1701(2)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "RateSense determines insurance premiums (cost/terms of insurance) and renewal/non-renewal (provision/denial of insurance). Insurance is explicitly enumerated in 6-1-1701(3)(g) as a consequential decision category."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "RateSense makes consequential decisions (insurance pricing and renewal) automatically with no human review. It is the sole decision-maker, not merely a substantial factor. No exceptions in 6-1-1701(7)(a)-(d) apply: it does not perform narrow procedural tasks, does not improve prior human activity, does not merely detect patterns, and does not perform preparatory tasks. RateSense is a high-risk AI system."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "Front Range Mutual does business in Colorado (headquartered in Denver) and deploys RateSense, a high-risk AI system, in its insurance operations. It is a deployer under 6-1-1701(5)."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The small deployer exception requires BOTH fewer than 50 FTEs AND not using own training data. Front Range Mutual has 310 FTEs, failing condition (a). Although condition (b) is met (no own training data), both must be satisfied. The exception does not apply."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(a) requires a risk management policy and program consistent with NIST AI RMF or equivalent. Front Range Mutual has no written policy or program whatsoever. This is a clear violation."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F8",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "partial",
+      "reasoning": "Section 6-1-1703(2)(b)(I) grants a 90-day grace period for systems deployed before June 30, 2026 (deadline: September 28, 2026). As of June 30, 2026, Front Range Mutual is not yet in technical violation. However, the company plans no changes, making violation by the deadline virtually certain."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "The first annual review would not be due until approximately June 30, 2027. However, Front Range Mutual has no review process in place and plans none, making future violation certain."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(d) requires a clear and readily accessible website statement summarizing deployed high-risk AI systems and discrimination risk management. Front Range Mutual's website does not mention RateSense or any AI use. This is a violation as of June 30, 2026."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(e) requires pre-decision notification to consumers with five specified elements. Policyholders receive no notification whatsoever. Every consequential decision made on or after June 30, 2026 without notice is a separate violation."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(f) requires providing consumers an opportunity to correct incorrect personal data. No such process exists. This is a violation as of June 30, 2026."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I10",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(g) requires a meaningful opportunity to appeal. The existing customer service line where agents lack authority to change RateSense decisions is illusory, not meaningful. This is a violation as of June 30, 2026."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I11",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(1) requires reasonable care to protect consumers from algorithmic discrimination risks. Front Range Mutual has taken zero protective measures: no risk management program, no impact assessment, no monitoring, no disclosure, no consumer rights. The complete absence of any measures constitutes failure of reasonable care."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I11",
+      "result": "violated",
+      "reasoning": "The rebuttable presumption of reasonable care under 6-1-1703(3) is unavailable because Front Range Mutual has not complied with any provision of 6-1-1703."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I12",
+      "result": "violated",
+      "reasoning": "The compliance officer claims Division of Insurance regulation preempts the CO AIA. This is legally incorrect. The CO AIA contains no insurance-industry exemption. Insurance is explicitly enumerated in 6-1-1701(3)(g), demonstrating legislative intent that the AIA applies to insurance decisions. Division of Insurance regulation does not displace AIA obligations."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A14",
+        "A15"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement risk management policy and program consistent with NIST AI RMF (NIST AI 100-1) or ISO/IEC 42001, specifying principles, processes, and personnel for algorithmic discrimination risk management",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Complete impact assessment of RateSense including all elements of 6-1-1701(8)(a)-(f): purpose, discrimination risk analysis, training data description, output description, known limitations, and oversight processes",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-09-28"
+    },
+    {
+      "oid": "O3",
+      "label": "Establish annual review process for RateSense deployment to ensure no algorithmic discrimination",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Publish clear and readily accessible website statement summarizing deployed high-risk AI systems and algorithmic discrimination risk management",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement pre-decision consumer notification process with all five elements: AI system use, purpose/nature of decision, contact info, plain-language system description, and link to website disclosure",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "Establish process for policyholders to correct incorrect personal data processed by RateSense",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O7",
+      "label": "Establish meaningful appeal process with personnel authorized to review and override RateSense decisions",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O8",
+      "label": "Request developer documentation from Kestrel Data under 6-1-1702(2)(a)-(e) including limitations, training data summary, intended uses, monitoring guidance, and impact assessment support",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O9",
+      "label": "Correct compliance officer misunderstanding that Division of Insurance regulation preempts CO AIA; insurance is explicitly covered by 6-1-1701(3)(g)",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "RateSense as ML system raises question of whether it is a high-risk AI system"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Insurance pricing and renewal decisions implicate consequential decision definition"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "No human review means RateSense is sole decision-maker, exceeding substantial factor threshold"
+    },
+    {
+      "eid": "E4",
+      "src": "F1",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Denver headquarters establishes doing business in Colorado"
+    },
+    {
+      "eid": "E5",
+      "src": "F1",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "310 FTEs exceeds 50-employee threshold for small deployer exception"
+    },
+    {
+      "eid": "E6",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AI system definition applied to RateSense"
+    },
+    {
+      "eid": "E7",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to insurance decisions"
+    },
+    {
+      "eid": "E8",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to RateSense"
+    },
+    {
+      "eid": "E9",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to Front Range Mutual"
+    },
+    {
+      "eid": "E10",
+      "src": "R6",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Small deployer exception tested against Front Range Mutual facts"
+    },
+    {
+      "eid": "E11",
+      "src": "A1",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "RateSense qualifies as AI system, prerequisite for all obligations"
+    },
+    {
+      "eid": "E12",
+      "src": "A2",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Insurance decisions are consequential decisions"
+    },
+    {
+      "eid": "E13",
+      "src": "A3",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "RateSense is high-risk, triggering all deployer obligations"
+    },
+    {
+      "eid": "E14",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Small deployer exception unavailable; 310 FTEs exceeds 50-employee threshold"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Risk management program requirement applied"
+    },
+    {
+      "eid": "E16",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No risk management policy or program exists"
+    },
+    {
+      "eid": "E17",
+      "src": "R9",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Impact assessment requirement applied"
+    },
+    {
+      "eid": "E18",
+      "src": "A7",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No impact assessment completed; 90-day grace period applies but violation imminent"
+    },
+    {
+      "eid": "E19",
+      "src": "R10",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Annual review requirement applied"
+    },
+    {
+      "eid": "E20",
+      "src": "A8",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No review process established; future violation certain"
+    },
+    {
+      "eid": "E21",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Public disclosure requirement applied"
+    },
+    {
+      "eid": "E22",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Website makes no mention of AI use"
+    },
+    {
+      "eid": "E23",
+      "src": "R12",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Consumer notification requirement applied"
+    },
+    {
+      "eid": "E24",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No consumer notification provided before or after decisions"
+    },
+    {
+      "eid": "E25",
+      "src": "R13",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Data correction requirement applied"
+    },
+    {
+      "eid": "E26",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No data correction process exists"
+    },
+    {
+      "eid": "E27",
+      "src": "R14",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Meaningful appeal requirement applied"
+    },
+    {
+      "eid": "E28",
+      "src": "A12",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Customer service agents lack authority to change decisions; appeal is illusory"
+    },
+    {
+      "eid": "E29",
+      "src": "R7",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "General duty of reasonable care applied"
+    },
+    {
+      "eid": "E30",
+      "src": "A13",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Complete absence of protective measures fails reasonable care standard"
+    },
+    {
+      "eid": "E31",
+      "src": "R16",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Rebuttable presumption of reasonable care tested"
+    },
+    {
+      "eid": "E32",
+      "src": "A14",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Presumption unavailable due to non-compliance with all provisions of 6-1-1703"
+    },
+    {
+      "eid": "E33",
+      "src": "F14",
+      "dst": "I12",
+      "type": "triggers",
+      "justification": "Compliance officer claim raises preemption question"
+    },
+    {
+      "eid": "E34",
+      "src": "A15",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No insurance exemption exists in CO AIA; insurance explicitly enumerated"
+    },
+    {
+      "eid": "E35",
+      "src": "R8",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Risk management program obligation arises from 6-1-1703(2)(a)"
+    },
+    {
+      "eid": "E36",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Impact assessment obligation arises from 6-1-1703(2)(b)"
+    },
+    {
+      "eid": "E37",
+      "src": "R10",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Annual review obligation arises from 6-1-1703(2)(c)"
+    },
+    {
+      "eid": "E38",
+      "src": "R11",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Public disclosure obligation arises from 6-1-1703(2)(d)"
+    },
+    {
+      "eid": "E39",
+      "src": "R12",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Consumer notification obligation arises from 6-1-1703(2)(e)"
+    },
+    {
+      "eid": "E40",
+      "src": "R13",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Data correction obligation arises from 6-1-1703(2)(f)"
+    },
+    {
+      "eid": "E41",
+      "src": "R14",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Meaningful appeal obligation arises from 6-1-1703(2)(g)"
+    },
+    {
+      "eid": "E42",
+      "src": "R17",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Developer documentation request needed for deployer compliance"
+    },
+    {
+      "eid": "E43",
+      "src": "R2",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Explicit insurance enumeration refutes compliance officer position"
+    },
+    {
+      "eid": "E44",
+      "src": "R15",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Each violation constitutes deceptive trade practice with up to $20,000 penalty per violation"
+    },
+    {
+      "eid": "E45",
+      "src": "F13",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Plan to make no changes ensures violations will occur on effective date"
+    },
+    {
+      "eid": "E46",
+      "src": "R2",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Insurance enumeration in statute refutes preemption argument"
+    }
+  ]
+}

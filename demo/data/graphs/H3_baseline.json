@@ -1,0 +1,361 @@
+{
+  "case_id": "H3",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "PathScore was last audited in July 2025 by Veridian Assurance Group.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "The audit used historical data pooled from nine Veridian customers.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "First Meridian did not provide any of its own data to the auditor.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "First Meridian has used PathScore 4.0 since February 2026.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "The audit summary appears on Veridian's website.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "Job postings for New York City teller positions state that PathScore will be used.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Employees considered for promotion receive no notice of any kind.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "First Meridian governs PathScore under its enterprise model-risk policy.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Colorado applicants are not told that an AI system screens them.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F10",
+      "label": "Veridian has given First Meridian a marketing brochure.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F11",
+      "label": "Veridian's website does not list the high-risk systems it sells.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is the July 2025 audit valid for First Meridian's New York City use?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Are publication and notice sufficient in New York City for both applicants and promotion candidates?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "How are New York City obligations allocated between the bank and the vendor?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does the Colorado AI Act apply to the bank's Colorado use?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "What does Veridian owe as a developer under Colorado law?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Is the model-risk policy based on banking guidance sufficient for Colorado's risk management framework requirement?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "NYC LL 144 §20-871",
+      "label": "NYC Local Law 144",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "CO SB 24-205 § 50-101",
+      "label": "Colorado AI Act",
+      "authority": "binding",
+      "jurisdiction": "CO",
+      "effective_as_of": "June 30, 2026"
+    },
+    {
+      "rid": "R3",
+      "citation": "NIST AI Risk Management Framework",
+      "label": "NIST AI Risk Management Framework",
+      "authority": "advisory",
+      "jurisdiction": "NIST",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The audit was not conducted on First Meridian's data, and the retraining of PathScore 4.0 was not audited."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Publication and notice are insufficient, as the audit summary is not publicly available, and job postings do not provide instructions for requesting an alternative selection process."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The model-risk policy is not sufficient, as it does not address the deployment of AI systems in the workplace."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "The Colorado AI Act applies to the bank's Colorado use, but the effective date is June 30, 2026."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "requires-fact",
+      "reasoning": "Veridian's obligations as a developer under Colorado law are unclear."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "The NIST AI Risk Management Framework is advisory, and its applicability is unclear."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "NYC Local Law 144 §20-871",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "NYC",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Colorado AI Act § 50-101",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "CO",
+      "deadline": "June 30, 2026"
+    },
+    {
+      "oid": "O3",
+      "label": "NIST AI Risk Management Framework",
+      "required_by": "R3",
+      "status": "recommended",
+      "jurisdiction": "NIST",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E5",
+      "src": "R1",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E6",
+      "src": "R1",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E7",
+      "src": "R2",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E10",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E11",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E12",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E13",
+      "src": "A4",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E14",
+      "src": "A5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E15",
+      "src": "A6",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E16",
+      "src": "O1",
+      "dst": "O2",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E17",
+      "src": "O1",
+      "dst": "O3",
+      "type": "applies-to",
+      "justification": null
+    }
+  ]
+}

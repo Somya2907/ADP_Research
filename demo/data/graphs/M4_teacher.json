@@ -1,0 +1,764 @@
+{
+  "case_id": "M4",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "HireLattice is a software company in Boulder, CO with 85 employees, doing business in the state",
+      "polarity": "present",
+      "support_quote": "HireLattice Inc. is a software company in Boulder, Colorado, with 85 employees"
+    },
+    {
+      "fid": "F2",
+      "label": "HireLattice sells TalentLens, a model that scores job applicants resumes and online assessments",
+      "polarity": "present",
+      "support_quote": "It sells 'TalentLens,' a model that scores job applicants resumes and online assessments"
+    },
+    {
+      "fid": "F3",
+      "label": "HireLattice built TalentLens by fine-tuning a third-party foundation model on two million historical hiring records",
+      "polarity": "present",
+      "support_quote": "HireLattice built TalentLens by taking a general-purpose foundation model and fine-tuning it on two million historical hiring records"
+    },
+    {
+      "fid": "F4",
+      "label": "Forty Colorado employers use TalentLens scores to decide which applicants receive an interview",
+      "polarity": "present",
+      "support_quote": "Forty Colorado employers use TalentLens scores to decide which applicants receive an interview"
+    },
+    {
+      "fid": "F5",
+      "label": "HireLattice provides only a two-page model card describing architecture and benchmark accuracy",
+      "polarity": "present",
+      "support_quote": "HireLattice gives each customer a two-page model card that describes the models architecture and its accuracy on benchmark tests"
+    },
+    {
+      "fid": "F6",
+      "label": "No documentation of known discrimination limitations, training data summary, biases, intended/inappropriate uses, or monitoring guidance is provided",
+      "polarity": "present",
+      "support_quote": "It provides no description of known limitations relating to discrimination, no summary of the training data or of known biases"
+    },
+    {
+      "fid": "F7",
+      "label": "HireLattice refused deployer requests for impact assessment information citing trade secrets",
+      "polarity": "present",
+      "support_quote": "When customers have asked for information to complete their own impact assessments, HireLattice has refused, citing trade secrets"
+    },
+    {
+      "fid": "F8",
+      "label": "HireLattice website does not list TalentLens or describe risk management",
+      "polarity": "present",
+      "support_quote": "HireLattice's website does not list TalentLens or describe how its risks are managed"
+    },
+    {
+      "fid": "F9",
+      "label": "December 2025 internal testing found TalentLens scores applicants over 55 materially lower than equally qualified younger applicants",
+      "polarity": "present",
+      "support_quote": "internal testing found that TalentLens scores applicants older than 55 materially lower than younger applicants with the same qualifications"
+    },
+    {
+      "fid": "F10",
+      "label": "Engineers changed the model in January 2026 believing the age gap is closed",
+      "polarity": "present",
+      "support_quote": "Engineers changed the model in January 2026 and believe the gap is closed"
+    },
+    {
+      "fid": "F11",
+      "label": "HireLattice did not notify customers, affected applicants, or any regulator of the discovered discrimination",
+      "polarity": "present",
+      "support_quote": "HireLattice did not tell its customers, the applicants who had been scored, or any regulator"
+    },
+    {
+      "fid": "F12",
+      "label": "CEO claims HireLattice is not a developer because it only fine-tuned someone elses model",
+      "polarity": "present",
+      "support_quote": "We only fine-tuned someone elses model, so we are not the developer"
+    },
+    {
+      "fid": "F13",
+      "label": "CEO claims compliance is deployers responsibility not HireLattices",
+      "polarity": "present",
+      "support_quote": "Employers decide how to use the scores, so compliance is their responsibility, not ours"
+    },
+    {
+      "fid": "F14",
+      "label": "CEO believes finding and fixing the problem itself automatically protects from enforcement",
+      "polarity": "present",
+      "support_quote": "because the company found and fixed the problem itself, it is automatically protected from enforcement"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether HireLattice qualifies as a developer under CO AIA given it fine-tuned a third-party model",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the two-page model card satisfies each documentation duty under section 6-1-1702(2)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether HireLattice complies with the public statement requirement under section 6-1-1702(3)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "What the December 2025 age-discrimination discovery requires HireLattice to do, to whom, and by when under section 6-1-1704",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether either rebuttable presumption of reasonable care is available to HireLattice on these facts",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA section 6-1-1701(6)",
+      "label": "Developer definition: person doing business in state that develops or substantially modifies an AI system intended or known to be used as high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA section 6-1-1701(7)",
+      "label": "High-risk AI system: any AI system that when deployed makes or is a substantial factor in making a consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA section 6-1-1701(3)(b)",
+      "label": "Consequential decision includes decisions affecting employment or employment opportunity",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA section 6-1-1701(9)",
+      "label": "Substantial factor: factor that materially contributed to a consequential decision; human review based primarily on AI output does not negate",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA section 6-1-1702(2)(a)-(e)",
+      "label": "Developer must provide deployers five categories of documentation: limitations, training data, intended/inappropriate uses, usage guidance, and impact assessment support",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA section 6-1-1702(3)",
+      "label": "Developer must publish on website or public inventory a statement summarizing high-risk AI systems developed or substantially modified for use in state",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA section 6-1-1702(1)",
+      "label": "Developer shall use reasonable care to protect consumers from known or reasonably foreseeable risks of algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA section 6-1-1701(1)",
+      "label": "Algorithmic discrimination: unlawful differential treatment or impact disfavoring individuals on basis of age or other protected classification",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA section 6-1-1704",
+      "label": "Developer discovering algorithmic discrimination must notify AG and affected consumers within 90 days of discovery",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA section 6-1-1702(4)",
+      "label": "Developer rebuttable presumption of reasonable care requires compliance with all of section 6-1-1702",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA section 6-1-1706(4)",
+      "label": "Enforcement rebuttable presumption requires self-discovery of violation AND cure plus AG notification within 60 days",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA section 6-1-1706(1)-(3)",
+      "label": "Violations are deceptive trade practices; AG exclusive enforcement; penalties up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F4",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "HireLattice does business in Colorado and substantially modified a third-party foundation model by fine-tuning it on 2M hiring records. TalentLens is sold to employers for interview screening, an employment consequential decision. HireLattice knew or had reason to know TalentLens would be used as a high-risk AI system. All elements of the developer definition are met. The CEO claim that fine-tuning is not development is legally incorrect because the statute expressly covers substantial modification."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TalentLens scores are used by 40 employers to decide which applicants receive interviews. This makes TalentLens a substantial factor in employment decisions, which are consequential decisions under section 6-1-1701(3)(b). TalentLens is therefore a high-risk AI system."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The model card describes only architecture and benchmark accuracy. It fails all five documentation requirements: (a) no known limitations re discrimination - violated; (b) no training data summary or known biases from the 2M hiring records - violated; (c) no intended or inappropriate uses - violated; (d) no usage, non-use, or monitoring guidance - violated; (e) affirmative refusal to provide impact assessment information citing trade secrets (no trade secret exception exists in the statute) - violated. The model card is wholly insufficient."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "HireLattice's website does not list TalentLens or describe how its risks are managed. Section 6-1-1702(3) requires a clear and readily accessible public statement summarizing high-risk AI systems. Complete failure to comply."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "TalentLens scoring applicants over 55 materially lower than equally qualified younger applicants constitutes differential impact disfavoring individuals on the basis of age. Age is a protected classification under federal (ADEA) and Colorado law. This meets the definition of algorithmic discrimination under section 6-1-1701(1)."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F9",
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "HireLattice discovered algorithmic discrimination in December 2025 but notified neither the AG nor affected consumers. Section 6-1-1704 requires both notifications within 90 days. The statute takes effect June 30, 2026; the 90-day clock will begin on that date for pre-effective-date discoveries. HireLattice must notify by approximately September 28, 2026. As of the analysis date, no steps have been taken toward compliance."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The section 6-1-1702(4) presumption requires compliance with all of section 6-1-1702. HireLattice has failed the documentation duties (section 6-1-1702(2)) and the public statement requirement (section 6-1-1702(3)). The presumption is therefore unavailable."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F9",
+        "F10",
+        "F11",
+        "F14"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The enforcement presumption under section 6-1-1706(4) requires two conjunctive conditions: (a) self-discovery through own testing - satisfied; AND (b) cure of violation AND notification to AG within 60 days - NOT satisfied. HireLattice cured the technical issue in January 2026 but never notified the AG. The 60-day window from December 2025 discovery expired approximately February 2026. The CEO belief that self-discovery alone provides automatic protection is legally incorrect."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "HireLattice failed to use reasonable care: it withheld documentation from deployers, refused impact assessment assistance, discovered age-based discrimination and concealed it from deployers, consumers, and the AG. This pattern of conduct falls far short of the reasonable care standard in section 6-1-1702(1)."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Notify the Colorado Attorney General of the December 2025 age-discrimination discovery and the January 2026 cure under section 6-1-1704(a)",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Within 90 days of June 30, 2026 (approx. September 28, 2026)"
+    },
+    {
+      "oid": "O2",
+      "label": "Notify all affected consumers (applicants over 55 scored by TalentLens) of the algorithmic discrimination under section 6-1-1704(b)",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Within 90 days of June 30, 2026 (approx. September 28, 2026)"
+    },
+    {
+      "oid": "O3",
+      "label": "Provide deployers documentation of known limitations regarding algorithmic discrimination risks under section 6-1-1702(2)(a)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "By June 30, 2026"
+    },
+    {
+      "oid": "O4",
+      "label": "Provide deployers documentation describing training data including summary of 2M hiring records and known biases under section 6-1-1702(2)(b)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "By June 30, 2026"
+    },
+    {
+      "oid": "O5",
+      "label": "Provide deployers documentation of intended uses and known inappropriate uses under section 6-1-1702(2)(c)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "By June 30, 2026"
+    },
+    {
+      "oid": "O6",
+      "label": "Provide deployers guidance on how to use, not use, and monitor TalentLens scores for consequential decisions under section 6-1-1702(2)(d)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "By June 30, 2026"
+    },
+    {
+      "oid": "O7",
+      "label": "Provide deployers all additional documentation reasonably necessary for impact assessments; trade secret claims do not excuse this obligation under section 6-1-1702(2)(e)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "By June 30, 2026"
+    },
+    {
+      "oid": "O8",
+      "label": "Publish on HireLattice website a clear and readily accessible statement summarizing TalentLens as a high-risk AI system under section 6-1-1702(3)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "By June 30, 2026"
+    },
+    {
+      "oid": "O9",
+      "label": "Implement reasonable care measures to protect consumers from algorithmic discrimination including ongoing testing and monitoring under section 6-1-1702(1)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "By June 30, 2026 and ongoing"
+    },
+    {
+      "oid": "O10",
+      "label": "Notify all 40 deployer-customers of the age-discrimination finding and January 2026 model change to enable deployer compliance with section 6-1-1703(2)(b)(III)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "Immediately; no later than June 30, 2026"
+    },
+    {
+      "oid": "O11",
+      "label": "Engage counsel to assess whether voluntary early AG notification can partially preserve enforcement safe harbor under section 6-1-1706(4)",
+      "required_by": "R11",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Fine-tuning a foundation model raises the question of whether this constitutes substantial modification under the developer definition"
+    },
+    {
+      "eid": "E2",
+      "src": "F12",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "CEO claim that fine-tuning does not make HireLattice a developer directly raises the developer status issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Use by 40 Colorado employers for interview decisions establishes high-risk AI system status"
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Developer definition applied to HireLattice fine-tuning facts"
+    },
+    {
+      "eid": "E5",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to TalentLens employment screening use"
+    },
+    {
+      "eid": "E6",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "HireLattice meets all elements of developer definition establishing developer status and obligations"
+    },
+    {
+      "eid": "E7",
+      "src": "A2",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "TalentLens meets high-risk AI system definition confirming developer obligations apply"
+    },
+    {
+      "eid": "E8",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Model card content raises question of whether it satisfies documentation duties"
+    },
+    {
+      "eid": "E9",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Absence of required documentation categories directly raises documentation compliance issue"
+    },
+    {
+      "eid": "E10",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Refusal to provide impact assessment information raises documentation duty compliance issue"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Five-part documentation duty applied to model card and refusal facts"
+    },
+    {
+      "eid": "E12",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Model card fails all five documentation requirements"
+    },
+    {
+      "eid": "E13",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of website listing raises public statement compliance issue"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Public statement requirement applied to website absence facts"
+    },
+    {
+      "eid": "E15",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No public statement on website violates section 6-1-1702(3)"
+    },
+    {
+      "eid": "E16",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Discovery of age-based scoring disparity raises notification obligation issue"
+    },
+    {
+      "eid": "E17",
+      "src": "F11",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Failure to notify anyone raises question of compliance with notification duties"
+    },
+    {
+      "eid": "E18",
+      "src": "R8",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Algorithmic discrimination definition applied to age-based scoring disparity"
+    },
+    {
+      "eid": "E19",
+      "src": "R9",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Notification obligation applied to discovery and non-notification facts"
+    },
+    {
+      "eid": "E20",
+      "src": "A5",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "Age-based scoring disparity meets algorithmic discrimination definition"
+    },
+    {
+      "eid": "E21",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Failure to notify AG and consumers violates section 6-1-1704"
+    },
+    {
+      "eid": "E22",
+      "src": "F14",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "CEO belief in automatic protection raises rebuttable presumption availability issue"
+    },
+    {
+      "eid": "E23",
+      "src": "R10",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Developer presumption requirements applied to documentation compliance facts"
+    },
+    {
+      "eid": "E24",
+      "src": "R11",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Enforcement presumption requirements applied to self-discovery and non-notification facts"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Non-compliance with section 6-1-1702 precludes developer presumption"
+    },
+    {
+      "eid": "E26",
+      "src": "A8",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Failure to notify AG within 60 days precludes enforcement presumption"
+    },
+    {
+      "eid": "E27",
+      "src": "R7",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Reasonable care standard applied to pattern of withholding and concealment"
+    },
+    {
+      "eid": "E28",
+      "src": "A9",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Pattern of conduct falls far short of reasonable care standard"
+    },
+    {
+      "eid": "E29",
+      "src": "R9",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Section 6-1-1704(a) requires AG notification upon discovery of algorithmic discrimination"
+    },
+    {
+      "eid": "E30",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Section 6-1-1704(b) requires consumer notification upon discovery of algorithmic discrimination"
+    },
+    {
+      "eid": "E31",
+      "src": "R5",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Section 6-1-1702(2)(a) requires documentation of known discrimination limitations"
+    },
+    {
+      "eid": "E32",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Section 6-1-1702(2)(b) requires training data documentation"
+    },
+    {
+      "eid": "E33",
+      "src": "R5",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Section 6-1-1702(2)(c) requires intended and inappropriate use documentation"
+    },
+    {
+      "eid": "E34",
+      "src": "R5",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Section 6-1-1702(2)(d) requires usage and monitoring guidance"
+    },
+    {
+      "eid": "E35",
+      "src": "R5",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Section 6-1-1702(2)(e) requires impact assessment support documentation"
+    },
+    {
+      "eid": "E36",
+      "src": "R6",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Section 6-1-1702(3) requires public website statement"
+    },
+    {
+      "eid": "E37",
+      "src": "R7",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Section 6-1-1702(1) requires reasonable care measures"
+    },
+    {
+      "eid": "E38",
+      "src": "R5",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Documentation duties and reasonable care require notifying deployers of model changes and discovered discrimination"
+    },
+    {
+      "eid": "E39",
+      "src": "R11",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Enforcement safe harbor analysis requires legal counsel assessment"
+    },
+    {
+      "eid": "E40",
+      "src": "F13",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "CEO claim that compliance is deployers responsibility raises question of developer documentation duties"
+    },
+    {
+      "eid": "E41",
+      "src": "R3",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Consequential decision definition confirms employment screening is covered"
+    },
+    {
+      "eid": "E42",
+      "src": "R12",
+      "dst": "C6",
+      "type": "applies-to",
+      "justification": "Enforcement provisions establish penalties and consequences for violations"
+    }
+  ]
+}

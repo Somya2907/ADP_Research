@@ -1,0 +1,655 @@
+{
+  "case_id": "E6",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Texas Department of Licensing Services is a Texas state government agency",
+      "polarity": "present",
+      "support_quote": "The Texas Department of Licensing Services is a state agency that issues and renews occupational licenses"
+    },
+    {
+      "fid": "F2",
+      "label": "Agency deployed AskTexLicense AI chatbot in January 2026",
+      "polarity": "present",
+      "support_quote": "In January 2026 the agency deployed 'AskTexLicense,' an artificial intelligence chatbot built by Brazos AI"
+    },
+    {
+      "fid": "F3",
+      "label": "Chatbot deployed on website and telephone line",
+      "polarity": "present",
+      "support_quote": "on its website and its telephone line"
+    },
+    {
+      "fid": "F4",
+      "label": "Chatbot answers questions from individual Texas residents about licensing",
+      "polarity": "present",
+      "support_quote": "The chatbot answers questions from individual Texas residents about license renewal deadlines, fees, and eligibility requirements"
+    },
+    {
+      "fid": "F5",
+      "label": "Chatbot handles approximately 40,000 conversations per month",
+      "polarity": "present",
+      "support_quote": "It handles about 40,000 conversations each month"
+    },
+    {
+      "fid": "F6",
+      "label": "Chatbot introduces itself as 'Riley, your licensing assistant' with a human photograph",
+      "polarity": "present",
+      "support_quote": "The chatbot introduces itself as 'Riley, your licensing assistant' and displays a photograph of a person"
+    },
+    {
+      "fid": "F7",
+      "label": "No disclosure at any point that Riley is an AI system",
+      "polarity": "present",
+      "support_quote": "At no point before or during a conversation is the resident told that Riley is an artificial intelligence system"
+    },
+    {
+      "fid": "F8",
+      "label": "Website terms of use do not mention artificial intelligence",
+      "polarity": "present",
+      "support_quote": "The agency's website terms of use do not mention artificial intelligence"
+    },
+    {
+      "fid": "F9",
+      "label": "IT director stated disclosure is unnecessary because answers are accurate",
+      "polarity": "present",
+      "support_quote": "a disclosure is unnecessary because 'the answers are accurate, and people would trust it less if they knew'"
+    },
+    {
+      "fid": "F10",
+      "label": "Texas AG sent written notice of alleged violation on March 20, 2026",
+      "polarity": "present",
+      "support_quote": "On March 20, 2026, the Texas Attorney General sent the agency a written notice of an alleged violation"
+    },
+    {
+      "fid": "F11",
+      "label": "Agency has not changed chatbot presentation as of mid-April 2026",
+      "polarity": "present",
+      "support_quote": "As of mid-April 2026 the agency has not changed how the chatbot presents itself"
+    },
+    {
+      "fid": "F12",
+      "label": "Agency has no AI governance program and no NIST AI RMF alignment",
+      "polarity": "present",
+      "support_quote": "The agency has no AI governance program and has not aligned its practices with the NIST AI Risk Management Framework"
+    },
+    {
+      "fid": "F13",
+      "label": "No evidence of intent to discriminate or cause harm",
+      "polarity": "present",
+      "support_quote": "There is no evidence that the chatbot was built or deployed with any intent to discriminate or to cause harm"
+    },
+    {
+      "fid": "F14",
+      "label": "Users are Texas residents acting in individual capacity regarding personal licenses",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F15",
+      "label": "No nexus to New York City or Colorado",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does the agency violate TRAIGA 551.101 by failing to disclose AI interaction to consumers?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "What is the status and effect of the 60-day cure period under TRAIGA 551.301(e)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Are any TRAIGA safe harbors available to the agency?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Does the agency violate TRAIGA 551.051 prohibited conduct provisions?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I5",
+      "label": "Does NYC LL 144 apply to the agency?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Does the Colorado AIA apply to the agency?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "TRAIGA §551.101(a)",
+      "label": "Government agency must disclose to consumer before or at time of interaction that consumer is interacting with an AI system",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R2",
+      "citation": "TRAIGA §551.001(1)",
+      "label": "Definition of artificial intelligence system - machine-based system that infers from inputs how to generate outputs",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R3",
+      "citation": "TRAIGA §551.001(2)",
+      "label": "Definition of consumer - Texas resident acting in individual or household context, excludes commercial or employment context",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R4",
+      "citation": "TRAIGA §551.301(a)",
+      "label": "Only Texas AG may enforce TRAIGA; no private right of action",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R5",
+      "citation": "TRAIGA §551.301(b)",
+      "label": "Civil penalties of $10,000 to $200,000 per violation, may accrue on continuing daily basis",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R6",
+      "citation": "TRAIGA §551.301(e)",
+      "label": "AG must provide written notice and allow 60 days to cure before initiating enforcement",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R7",
+      "citation": "TRAIGA §551.301(c)",
+      "label": "Safe harbor for violations discovered through internal testing with reasonable cure steps and AG notification",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R8",
+      "citation": "TRAIGA §551.301(d)",
+      "label": "Safe harbor for substantial compliance with NIST AI RMF or equivalent AI governance standards",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R9",
+      "citation": "TRAIGA §551.051",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate, incite harm, or infringe constitutional rights",
+      "authority": "binding",
+      "jurisdiction": "Texas",
+      "effective_as_of": "2026-01-01"
+    },
+    {
+      "rid": "R10",
+      "citation": "NYC LL 144 §20-874",
+      "label": "Applies to employers/employment agencies using AEDTs for employment screening in NYC",
+      "authority": "binding",
+      "jurisdiction": "NYC",
+      "effective_as_of": "2023-07-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "Colorado AIA §6-1-1703",
+      "label": "Deployer obligations for high-risk AI systems making consequential decisions in Colorado",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8",
+        "F14"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The agency is a governmental entity of Texas (F1) that deployed an AI system (F2, F3) that interacts with consumers - Texas residents acting in individual capacity about personal licenses (F4, F14). The statute requires disclosure before or at the time of interaction that the consumer is interacting with an AI system. The chatbot presents as human 'Riley' with a photograph (F6), makes no AI disclosure at any point (F7), and the website terms of use do not mention AI (F8). All elements of the obligation are met; the disclosure requirement is completely unsatisfied."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "AskTexLicense is an AI chatbot that processes natural language inputs and generates responsive content about licensing. It is a machine-based system that infers from inputs how to generate outputs (content and recommendations), satisfying the statutory definition of an AI system."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F14"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Texas residents seeking information about their personal occupational license renewals are acting in an individual capacity, not in a commercial or employment context. They qualify as consumers under TRAIGA."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I2",
+      "result": "partial",
+      "reasoning": "The AG sent written notice on March 20, 2026, triggering the 60-day cure period expiring approximately May 19, 2026. As of mid-April 2026, the agency has not cured. The agency still has approximately one month remaining but has shown no intent to cure. If it fails to cure by the deadline, the AG may initiate enforcement proceedings."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The internal-discovery safe harbor requires the person to have discovered the violation through internal testing. Here, the AG discovered and notified the agency of the violation (F10). The agency did not self-discover. Additionally, the agency has taken no steps to cure (F11). This safe harbor is unavailable."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The NIST AI RMF safe harbor requires substantial compliance with NIST AI 100-1 or equivalent standards. The agency has no AI governance program and has not aligned with the NIST AI RMF (F12). This safe harbor is unavailable."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "Section 551.051 requires intent to unlawfully discriminate, incite harm, or infringe constitutional rights. There is no evidence of any such intent (F13). No violation of this provision."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F1",
+        "F4",
+        "F15"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "NYC LL 144 applies to employers/employment agencies using AEDTs for employment screening in NYC. The agency is a Texas government entity (F1), the chatbot provides licensing information not employment screening (F4), and there is no NYC nexus (F15). LL 144 is inapplicable."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F1",
+        "F4",
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "Colorado AIA applies to deployers doing business in Colorado making consequential decisions. The agency operates only in Texas (F1, F15), the chatbot provides informational responses not consequential decisions (F4), and the Colorado AIA is not yet effective until June 30, 2026. Inapplicable on all grounds."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "conditional",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement AI disclosure in chatbot: inform consumers before or at time of interaction that they are interacting with an AI system",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "2026-05-19"
+    },
+    {
+      "oid": "O2",
+      "label": "Remove or supplement deceptive human persona elements (human name and photograph without AI disclosure)",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "2026-05-19"
+    },
+    {
+      "oid": "O3",
+      "label": "Notify Texas AG that the violation has been cured once disclosure is implemented",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Texas",
+      "deadline": "2026-05-19"
+    },
+    {
+      "oid": "O4",
+      "label": "Establish AI governance program aligned with NIST AI RMF (NIST AI 100-1) to obtain safe harbor protection",
+      "required_by": "R8",
+      "status": "safe-harbor",
+      "jurisdiction": "Texas",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Audit all current and planned AI deployments for TRAIGA compliance including disclosure and prohibited conduct requirements",
+      "required_by": "R1",
+      "status": "recommended",
+      "jurisdiction": "Texas",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Agency status as Texas governmental entity triggers applicability of TRAIGA 551.101"
+    },
+    {
+      "eid": "E2",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of AI disclosure is the core factual predicate for the violation"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Human persona presentation aggravates the non-disclosure"
+    },
+    {
+      "eid": "E4",
+      "src": "F10",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "AG written notice triggers the 60-day cure period"
+    },
+    {
+      "eid": "E5",
+      "src": "F12",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of AI governance program raises safe harbor availability question"
+    },
+    {
+      "eid": "E6",
+      "src": "F13",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Absence of discriminatory intent is relevant to 551.051 analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "F15",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "No NYC nexus raises jurisdictional applicability question"
+    },
+    {
+      "eid": "E8",
+      "src": "F15",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "No Colorado nexus raises jurisdictional applicability question"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Government disclosure obligation is the primary rule applied"
+    },
+    {
+      "eid": "E10",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "AI system definition determines whether chatbot qualifies"
+    },
+    {
+      "eid": "E11",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Consumer definition determines whether users qualify"
+    },
+    {
+      "eid": "E12",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Cure period provision governs enforcement timeline"
+    },
+    {
+      "eid": "E13",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Internal discovery safe harbor analyzed for availability"
+    },
+    {
+      "eid": "E14",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "NIST AI RMF safe harbor analyzed for availability"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Prohibited conduct provision analyzed for violation"
+    },
+    {
+      "eid": "E16",
+      "src": "R10",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "NYC LL 144 applicability analyzed"
+    },
+    {
+      "eid": "E17",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Colorado AIA applicability analyzed"
+    },
+    {
+      "eid": "E18",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Agency fails disclosure requirement - non-compliant with TRAIGA 551.101"
+    },
+    {
+      "eid": "E19",
+      "src": "A2",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Chatbot meets AI system definition, confirming 551.101 applies"
+    },
+    {
+      "eid": "E20",
+      "src": "A3",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Users meet consumer definition, confirming 551.101 applies"
+    },
+    {
+      "eid": "E21",
+      "src": "A4",
+      "dst": "C2",
+      "type": "supports",
+      "justification": "Cure period is running but agency has not yet cured - conditional status"
+    },
+    {
+      "eid": "E22",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Internal discovery safe harbor unavailable - AG discovered violation"
+    },
+    {
+      "eid": "E23",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "NIST AI RMF safe harbor unavailable - no governance program exists"
+    },
+    {
+      "eid": "E24",
+      "src": "A7",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "No intent to discriminate - compliant with 551.051"
+    },
+    {
+      "eid": "E25",
+      "src": "A8",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "No NYC nexus - LL 144 inapplicable"
+    },
+    {
+      "eid": "E26",
+      "src": "A9",
+      "dst": "C6",
+      "type": "satisfies-element",
+      "justification": "No Colorado nexus and statute not yet effective - CO AIA inapplicable"
+    },
+    {
+      "eid": "E27",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Disclosure obligation requires implementation of AI disclosure"
+    },
+    {
+      "eid": "E28",
+      "src": "R1",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Disclosure obligation requires addressing deceptive human persona"
+    },
+    {
+      "eid": "E29",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Cure period requires AG notification upon cure"
+    },
+    {
+      "eid": "E30",
+      "src": "R8",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "NIST AI RMF safe harbor motivates governance program establishment"
+    },
+    {
+      "eid": "E31",
+      "src": "R5",
+      "dst": "C2",
+      "type": "supports",
+      "justification": "Penalty provisions of $10,000-$200,000 per violation with daily accrual define enforcement exposure"
+    },
+    {
+      "eid": "E32",
+      "src": "C1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Non-compliance determination necessitates remedial disclosure obligation"
+    },
+    {
+      "eid": "E33",
+      "src": "C3",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Unavailability of safe harbors motivates establishing AI governance program"
+    }
+  ]
+}

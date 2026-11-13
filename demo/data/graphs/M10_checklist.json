@@ -1,0 +1,249 @@
+{
+  "case_id": "M10",
+  "source": "agent",
+  "model_name": "unsloth/Llama-3.2-3B-Instruct@colab-t4",
+  "agent_id": "llama3_2b",
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Gulfstream Regional Medical is a private hospital system in Houston, Texas.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F2",
+      "label": "Gulfstream uses TalentSieve, a résumé-screening tool licensed from Pecos Analytics.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F3",
+      "label": "TalentSieve advances women at 0.71 times the rate of men.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "A hiring manager configured TalentSieve to exclude every applicant whose graduation year was before 1995.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F5",
+      "label": "Gulfstream does not tell job applicants that an AI tool screens their applications.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F6",
+      "label": "The City of Houston adopted an ordinance requiring employers in the city to obtain an annual bias audit of any AI hiring tool.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F7",
+      "label": "Gulfstream uses DischargePredict, an AI system that helps plan the timing of each patient’s discharge.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F8",
+      "label": "Gulfstream has maintained a documented AI governance program built on the NIST AI Risk Management Framework.",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "The Texas Attorney General sent Gulfstream a written notice of an alleged violation concerning the filter.",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether TalentSieve’s lower advancement rate for women violates TRAIGA.",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "TRAIGA §551.001(2)",
+      "label": "Consumer excludes individuals acting in employment context.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R2",
+      "citation": "TRAIGA §551.051",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate, incite harm, or infringe constitutional rights.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R3",
+      "citation": "TRAIGA §551.301(a)",
+      "label": "Only Texas AG may enforce TRAIGA; no private right of action.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R4",
+      "citation": "TRAIGA §551.301(d)",
+      "label": "Consider implementing NIST AI RMF for TRAIGA safe harbor protection.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R5",
+      "citation": "TRAIGA §551.201",
+      "label": "TRAIGA preempts only Texas local ordinances; no effect on other states laws.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R6",
+      "citation": "TRAIGA §551.101",
+      "label": "AI disclosure obligation applies only to government agencies, not private employers.",
+      "authority": "binding",
+      "jurisdiction": "TX",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R7",
+      "citation": "NYC LL 144 §20-871",
+      "label": "Prohibits deploying AI with intent to unlawfully discriminate, incite harm, or infringe constitutional rights.",
+      "authority": "persuasive",
+      "jurisdiction": "NYC",
+      "effective_as_of": null
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Gulfstream is not a consumer in the employment context."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "requires-fact",
+      "reasoning": "The intent to discriminate is not present."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The Texas Attorney General is enforcing TRAIGA."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Gulfstream has implemented the NIST AI RMF."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "TRAIGA preempts the Houston ordinance."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Gulfstream is a private employer."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "requires-fact",
+      "reasoning": "The intent to discriminate is not present."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Remove or supplement deceptive human persona elements (human name and photograph without AI disclosure) by May 19, 2026.",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "TX",
+      "deadline": "2026-05-19"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": null
+    },
+    {
+      "eid": "E2",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": null
+    },
+    {
+      "eid": "E3",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": null
+    },
+    {
+      "eid": "E4",
+      "src": "R6",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": null
+    }
+  ]
+}

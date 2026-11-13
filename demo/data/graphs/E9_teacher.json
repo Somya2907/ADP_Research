@@ -1,0 +1,802 @@
+{
+  "case_id": "E9",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Pinecrest is a private university based in Aurora, Colorado, doing business in the state",
+      "polarity": "present",
+      "support_quote": "Pinecrest Online University is a private university based in Aurora, Colorado"
+    },
+    {
+      "fid": "F2",
+      "label": "Pinecrest has 620 full-time employees",
+      "polarity": "present",
+      "support_quote": "with 620 full-time employees"
+    },
+    {
+      "fid": "F3",
+      "label": "Pinecrest enrolls students from across Colorado",
+      "polarity": "present",
+      "support_quote": "It enrolls students from across Colorado"
+    },
+    {
+      "fid": "F4",
+      "label": "Pinecrest uses AdmitIQ from Lumina Learning Analytics for admission and scholarship decisions",
+      "polarity": "present",
+      "support_quote": "Pinecrest uses 'AdmitIQ,' a system licensed from Lumina Learning Analytics"
+    },
+    {
+      "fid": "F5",
+      "label": "Applications below cutoff are denied automatically with no human review",
+      "polarity": "present",
+      "support_quote": "Applications that score below a fixed cutoff are denied automatically, and...No admissions officer reviews a denial"
+    },
+    {
+      "fid": "F6",
+      "label": "Scholarship amounts are set directly from the AdmitIQ score without human review",
+      "polarity": "present",
+      "support_quote": "scholarship amounts are set directly from the score"
+    },
+    {
+      "fid": "F7",
+      "label": "Lumina trained AdmitIQ on its own data; Pinecrest did not supply training data",
+      "polarity": "present",
+      "support_quote": "Lumina trained AdmitIQ on its own multi-institution dataset; Pinecrest has not supplied its own data"
+    },
+    {
+      "fid": "F8",
+      "label": "Pinecrest adopted a written AI risk management program aligned with ISO/IEC 42001 in January 2026",
+      "polarity": "present",
+      "support_quote": "In January 2026 it adopted a written AI risk management program aligned with ISO/IEC 42001"
+    },
+    {
+      "fid": "F9",
+      "label": "Pinecrest completed an impact assessment of AdmitIQ in March 2026 covering all required elements",
+      "polarity": "present",
+      "support_quote": "In March 2026 it completed an impact assessment of AdmitIQ covering the system's purpose, data categories, discrimination risks, outputs, limitations, and monitoring"
+    },
+    {
+      "fid": "F10",
+      "label": "No website statement about AdmitIQ or discrimination risk management",
+      "polarity": "present",
+      "support_quote": "Its website carries no statement about AdmitIQ or about how discrimination risks are managed"
+    },
+    {
+      "fid": "F11",
+      "label": "Applicants not told before decision that AI will make it; learn only from denial letter after the fact",
+      "polarity": "present",
+      "support_quote": "Applicants are not told before a decision that an AI system will make it. They learn this only from the denial letter"
+    },
+    {
+      "fid": "F12",
+      "label": "No mechanism for applicants to correct personal data used by AdmitIQ",
+      "polarity": "present",
+      "support_quote": "Applicants have no way to correct personal data that AdmitIQ used"
+    },
+    {
+      "fid": "F13",
+      "label": "Denial letter states decisions are final and not subject to review; no appeal process",
+      "polarity": "present",
+      "support_quote": "The denial letter states that admission decisions are 'final and not subject to review'"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is AdmitIQ a high-risk AI system under the Colorado AI Act?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Is Pinecrest a deployer subject to the Act's obligations?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Does the small-deployer exception under 6-1-1703(6) apply to Pinecrest?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Has Pinecrest satisfied the risk management policy requirement?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I5",
+      "label": "Has Pinecrest satisfied the impact assessment requirement?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Has Pinecrest satisfied the annual review requirement?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Has Pinecrest satisfied the public disclosure requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Has Pinecrest satisfied the pre-decision consumer notice requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Has Pinecrest satisfied the data correction requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I10",
+      "label": "Has Pinecrest satisfied the appeal opportunity requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I11",
+      "label": "Is the rebuttable presumption of reasonable care available to Pinecrest?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "CO AIA §6-1-1701(2)",
+      "label": "Definition of artificial intelligence system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R2",
+      "citation": "CO AIA §6-1-1701(3)(a)",
+      "label": "Consequential decision includes education enrollment or education opportunity",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R3",
+      "citation": "CO AIA §6-1-1701(7)",
+      "label": "High-risk AI system: makes or is substantial factor in consequential decision",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R4",
+      "citation": "CO AIA §6-1-1701(9)",
+      "label": "Substantial factor definition; human review insufficient if based primarily on AI output",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R5",
+      "citation": "CO AIA §6-1-1701(5)",
+      "label": "Deployer: person doing business in state that deploys high-risk AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R6",
+      "citation": "CO AIA §6-1-1703(6)",
+      "label": "Small deployer exception: fewer than 50 employees AND does not use own training data",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R7",
+      "citation": "CO AIA §6-1-1703(2)(a)",
+      "label": "Risk management policy consistent with NIST AI RMF or equivalent such as ISO/IEC 42001",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R8",
+      "citation": "CO AIA §6-1-1703(2)(b)",
+      "label": "Impact assessment required before deployment or within 90 days of effective date",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R9",
+      "citation": "CO AIA §6-1-1703(2)(c)",
+      "label": "Annual review to ensure system is not causing algorithmic discrimination",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R10",
+      "citation": "CO AIA §6-1-1703(2)(d)",
+      "label": "Public website disclosure summarizing high-risk AI systems and discrimination risk management",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R11",
+      "citation": "CO AIA §6-1-1703(2)(e)",
+      "label": "Pre-decision consumer notice with five required elements",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R12",
+      "citation": "CO AIA §6-1-1703(2)(f)",
+      "label": "Consumer right to correct incorrect personal data processed by AI system",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R13",
+      "citation": "CO AIA §6-1-1703(2)(g)",
+      "label": "Meaningful opportunity to appeal consequential decision involving high-risk AI",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R14",
+      "citation": "CO AIA §6-1-1703(3)",
+      "label": "Rebuttable presumption of reasonable care if deployer complied with section 6-1-1703",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R15",
+      "citation": "CO AIA §6-1-1703(1)",
+      "label": "Deployer duty to use reasonable care to protect consumers from algorithmic discrimination risks",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    },
+    {
+      "rid": "R16",
+      "citation": "CO AIA §6-1-1706",
+      "label": "Violations are deceptive trade practices; AG enforcement; up to $20,000 per violation",
+      "authority": "binding",
+      "jurisdiction": "Colorado",
+      "effective_as_of": "2026-06-30"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "AdmitIQ is a machine-based system that processes application inputs and produces scores (outputs) used to make admission and scholarship decisions, satisfying the definition of AI system under 6-1-1701(2)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Admission decisions and scholarship awards directly affect education enrollment or an education opportunity under 6-1-1701(3)(a). Denial of admission has a material legal or similarly significant effect on provision of education enrollment. Scholarship amounts affect cost or terms of education."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "AdmitIQ makes the consequential decision for denials (sole decision-maker, no human review) and is at minimum a substantial factor for scholarships. None of the exceptions in 6-1-1701(7)(a)-(d) apply. AdmitIQ is a high-risk AI system."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "AdmitIQ is the sole decision-maker for denials with zero human review. Even if review existed, 6-1-1701(9) provides that human review based primarily on AI output does not negate substantial factor status. AdmitIQ exceeds the substantial factor threshold."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F1",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "satisfied",
+      "reasoning": "Pinecrest is a person doing business in Colorado that deploys AdmitIQ, a high-risk AI system, in its admissions process. Pinecrest is a deployer under 6-1-1701(5)."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F2",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The small deployer exception requires BOTH fewer than 50 employees AND not using own training data. Pinecrest has 620 employees, failing condition (a). Even though condition (b) is met (no own training data), both must be satisfied. Exception does not apply."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "Pinecrest adopted a written AI risk management program aligned with ISO/IEC 42001, which is explicitly recognized as a substantially equivalent framework under 6-1-1703(2)(a)(III). Requirement is satisfied assuming the program addresses all substantive elements of 6-1-1703(2)(a)(I)-(II)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "Pinecrest completed an impact assessment in March 2026 covering purpose, data categories, discrimination risks, outputs, limitations, and monitoring - corresponding to all elements in 6-1-1701(8)(a)-(f). For pre-existing systems, the deadline is 90 days after June 30, 2026. Pinecrest is ahead of schedule."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "The facts do not indicate whether Pinecrest has conducted or scheduled an annual review. This obligation is triggered upon the effective date. Not yet a violation but will become one if not performed within one year."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(d) requires a clear and readily accessible website statement summarizing deployed high-risk AI systems and discrimination risk management. Pinecrest's website carries no such statement. This is a clear violation."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(e) requires notice BEFORE the consequential decision. Pinecrest provides notice only in the denial letter, AFTER the decision. The notice also lacks required content elements (purpose, contact info, plain-language description, instructions for public disclosure). All five sub-elements of 6-1-1703(2)(e)(I)-(V) are violated."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(f) requires an opportunity for consumers to correct incorrect personal data processed by the AI system. Pinecrest provides no such mechanism. Clear violation."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I10",
+      "result": "violated",
+      "reasoning": "Section 6-1-1703(2)(g) requires a meaningful opportunity to appeal. Pinecrest affirmatively denies this right by stating decisions are 'final and not subject to review.' This is not merely an omission but an active contradiction of the statutory requirement."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R14",
+      "fact_refs": [],
+      "issue_ref": "I11",
+      "result": "violated",
+      "reasoning": "The rebuttable presumption under 6-1-1703(3) requires compliance with section 6-1-1703. Pinecrest has violated subsections (2)(d), (2)(e), (2)(f), and (2)(g). The presumption is unavailable."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F5",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "issue_ref": "I11",
+      "result": "violated",
+      "reasoning": "The pattern of four violations, combined with zero human oversight for denials and affirmative denial of appeal rights, demonstrates a failure to use reasonable care to protect consumers from algorithmic discrimination risks under 6-1-1703(1)."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Publish website disclosure summarizing AdmitIQ deployment and algorithmic discrimination risk management",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O2",
+      "label": "Implement pre-decision notice to all applicants before AdmitIQ processes their application, including all five elements of 6-1-1703(2)(e)(I)-(V)",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O3",
+      "label": "Establish mechanism for applicants to correct incorrect personal data processed by AdmitIQ",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O4",
+      "label": "Establish meaningful appeal process for admission denials and scholarship decisions; revise denial letter to remove 'final and not subject to review' language",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2026-06-30"
+    },
+    {
+      "oid": "O5",
+      "label": "Conduct annual review of AdmitIQ deployment to ensure system is not causing algorithmic discrimination",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": "2027-06-30"
+    },
+    {
+      "oid": "O6",
+      "label": "If algorithmic discrimination is discovered, notify Attorney General and affected consumers within 90 days",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "After remediating all violations, document full compliance to establish rebuttable presumption of reasonable care",
+      "required_by": "R14",
+      "status": "recommended",
+      "jurisdiction": "Colorado",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Use of AdmitIQ raises question of whether it is a high-risk AI system"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Automated denial without human review indicates high-risk classification"
+    },
+    {
+      "eid": "E3",
+      "src": "F1",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Colorado location triggers deployer status analysis"
+    },
+    {
+      "eid": "E4",
+      "src": "F2",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Employee count relevant to small deployer exception"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Absence of website disclosure raises public disclosure compliance issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F11",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Post-decision-only notice raises pre-decision notice compliance issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F12",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "No data correction mechanism raises compliance issue"
+    },
+    {
+      "eid": "E8",
+      "src": "F13",
+      "dst": "I10",
+      "type": "triggers",
+      "justification": "Final and not subject to review language raises appeal right compliance issue"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "AI system definition applied to AdmitIQ"
+    },
+    {
+      "eid": "E10",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Consequential decision definition applied to admission and scholarship decisions"
+    },
+    {
+      "eid": "E11",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "High-risk AI system definition applied to AdmitIQ"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Substantial factor definition applied to AdmitIQ sole decision-making"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Deployer definition applied to Pinecrest"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Small deployer exception applied to Pinecrest"
+    },
+    {
+      "eid": "E15",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Risk management requirement applied to Pinecrest ISO 42001 program"
+    },
+    {
+      "eid": "E16",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Impact assessment requirement applied to Pinecrest March 2026 assessment"
+    },
+    {
+      "eid": "E17",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Annual review requirement applied; insufficient facts to determine compliance"
+    },
+    {
+      "eid": "E18",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Public disclosure requirement applied to absent website statement"
+    },
+    {
+      "eid": "E19",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Pre-decision notice requirement applied to post-decision-only notification"
+    },
+    {
+      "eid": "E20",
+      "src": "R12",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Data correction requirement applied to absent correction mechanism"
+    },
+    {
+      "eid": "E21",
+      "src": "R13",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Appeal right requirement applied to affirmative denial of appeal"
+    },
+    {
+      "eid": "E22",
+      "src": "R14",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Rebuttable presumption requirement applied to non-compliant deployer"
+    },
+    {
+      "eid": "E23",
+      "src": "A1",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "AdmitIQ is an AI system, establishing jurisdiction of the Act"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "High-risk classification triggers all deployer obligations"
+    },
+    {
+      "eid": "E25",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Small deployer exception fails; Pinecrest has 620 employees exceeding 50-employee threshold"
+    },
+    {
+      "eid": "E26",
+      "src": "A7",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Risk management program satisfies 6-1-1703(2)(a)"
+    },
+    {
+      "eid": "E27",
+      "src": "A8",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Impact assessment satisfies 6-1-1703(2)(b)"
+    },
+    {
+      "eid": "E28",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No website disclosure violates 6-1-1703(2)(d)"
+    },
+    {
+      "eid": "E29",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Post-decision-only notice violates 6-1-1703(2)(e) pre-decision requirement"
+    },
+    {
+      "eid": "E30",
+      "src": "A12",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No data correction mechanism violates 6-1-1703(2)(f)"
+    },
+    {
+      "eid": "E31",
+      "src": "A13",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Affirmative denial of appeal violates 6-1-1703(2)(g)"
+    },
+    {
+      "eid": "E32",
+      "src": "A14",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Rebuttable presumption unavailable due to multiple violations"
+    },
+    {
+      "eid": "E33",
+      "src": "R10",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Public disclosure obligation arises from 6-1-1703(2)(d)"
+    },
+    {
+      "eid": "E34",
+      "src": "R11",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Pre-decision notice obligation arises from 6-1-1703(2)(e)"
+    },
+    {
+      "eid": "E35",
+      "src": "R12",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Data correction obligation arises from 6-1-1703(2)(f)"
+    },
+    {
+      "eid": "E36",
+      "src": "R13",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Appeal process obligation arises from 6-1-1703(2)(g)"
+    },
+    {
+      "eid": "E37",
+      "src": "R9",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Annual review obligation arises from 6-1-1703(2)(c)"
+    },
+    {
+      "eid": "E38",
+      "src": "R16",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Notification obligation arises from 6-1-1704 upon discovery of algorithmic discrimination"
+    },
+    {
+      "eid": "E39",
+      "src": "R14",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Rebuttable presumption incentivizes full compliance documentation"
+    },
+    {
+      "eid": "E40",
+      "src": "R15",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "General reasonable care duty applied to pattern of violations"
+    }
+  ]
+}
