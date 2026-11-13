@@ -9,7 +9,7 @@ Prepared for 12 November 2026. The presentation covers the completed T4 checklis
 - [Public FIRACO graph demo](https://firaco-research.streamlit.app/?case=E2)
 - [Speaker notes and demonstration script](SPEAKER_NOTES.md)
 
-The deck is designed for approximately 11 minutes of slides, 3 minutes of graph exploration, and 1 minute to agree next steps. The PowerPoint text, tables and pipeline shapes are editable; chart figures and their underlying data are supplied separately.
+The deck is designed for approximately 11 minutes of slides, 3 minutes of graph exploration, and 1 minute to agree next steps. PowerPoint text and tables are editable. Slides 4–5 use high-resolution exports of the approved draw.io panels, adapted to widescreen; click either panel to open it in draw.io. Their shapes are editable in the included draw.io source. Chart figures and underlying data are supplied separately.
 
 ## Supporting documents
 
@@ -19,6 +19,7 @@ The deck is designed for approximately 11 minutes of slides, 3 minutes of graph 
 - [Similarity and robustness report](SIMILARITY_AND_ROBUSTNESS.md)
 - [Per-case similarity data](case_similarity.csv) · [all-case pair data](case_pairs.csv)
 - Architecture: [PDF](../figures/CHECKLIST_ARCHITECTURE.pdf) · [editable draw.io](../figures/CHECKLIST_ARCHITECTURE.drawio)
+- [Editable widescreen draw.io panels used in slides 4–5](../figures/CHECKLIST_ARCHITECTURE_SLIDES.drawio)
 - [Slide index](SLIDE_INDEX.md) · [verification record](QA.md)
 - Offline demonstration images: [E2 app view](figures/demo_e2.png) · [focused reasoning trace](figures/demo_trace.png)
 

@@ -21,7 +21,8 @@
 
 - The PPTX reloads with python-pptx and contains eighteen slides: twelve main slides and six appendix slides. All slides have speaker notes.
 - The PDF contains eighteen 16:9 pages. All slides were rendered and inspected for clipping and legibility; the build checks text-box height.
-- Both presentation formats use the same layout, content and figure inputs. PowerPoint text, tables and pipelines are native editable objects.
+- Both presentation formats use the same layout, content and figure inputs. PowerPoint text and tables are native editable objects. Slides 4–5 embed the approved draw.io architecture as widescreen image exports; their editable draw.io source and editor links are included.
+- The embedded picture bytes on slides 4–5 match the draw.io exports exactly. Both pictures link to the corresponding draw.io editor, and both revised PDF pages were visually checked.
 - The app address and QR code target the public deployment. The results and question briefs are one PDF page each.
 - An A100 result is not included. The A100 stash and unrelated existing working-tree edits are preserved.
 

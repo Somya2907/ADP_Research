@@ -26,11 +26,15 @@ Both models analyze each training case. The teacher gets the law packet. Code al
 
 Source: T4 checklist experiment · research references await expert validation
 
+Diagram: widescreen export of the approved draw.io MCP source. Click the panel to open its editable diagram. Source file: docs/figures/CHECKLIST_ARCHITECTURE_SLIDES.drawio.
+
 ## 5. Use reminders on a separate test case
 
 For a test case, code filters the frozen store to relevant jurisdictions and ranks clusters using embedding similarity plus training support. It selects up to ten items and formats a conditional checklist requiring a Rule or Obligation and an Application when the case facts trigger it. The student creates a new graph. We compare both baseline and checklist outputs against the same test teacher reference. Test reference content does not create the store or select test reminders. Later rounds update the store from training results only.
 
 Source: T4 checklist experiment · research references await expert validation
+
+Diagram: widescreen export of the approved draw.io MCP source. Click the panel to open its editable diagram. Source file: docs/figures/CHECKLIST_ARCHITECTURE_SLIDES.drawio.
 
 ## 6. One real example: H1 → checklist → E2
 

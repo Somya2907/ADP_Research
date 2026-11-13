@@ -223,6 +223,19 @@ class Deck:
         )
         self.pdf.drawImage(str(path), x * 72, (H - y - nh) * 72, nw * 72, nh * 72, mask="auto")
 
+    def drawio_panel(self, stage):
+        """Insert the approved diagram's widescreen draw.io export, linked to its editor."""
+        diagrams = ROOT / "docs/figures"
+        self.image(diagrams / f"checklist_{stage}_slide.png", 0.5, 1.65, 12.2, 5.15)
+        picture = self.slide.shapes[-1]
+        picture.name = f"Approved draw.io architecture: {stage}"
+        url = json.loads((diagrams / "checklist_slide_links.json").read_text())[stage]
+        picture.click_action.hyperlink.address = url
+        self.pdf.linkURL(url, (0.5 * 72, (H - 6.8) * 72, 12.7 * 72, (H - 1.65) * 72), relative=0)
+        note = "\nDiagram: widescreen export of the approved draw.io MCP source. Click the panel to open its editable diagram. Source file: docs/figures/CHECKLIST_ARCHITECTURE_SLIDES.drawio.\n"
+        self.slide.notes_slide.notes_text_frame.text += note
+        self.notes[-1] += note
+
     def finish(self):
         self.prs.save(OUT / "PROF_PHILIPP_REVIEW.pptx")
         self.pdf.save()
@@ -375,88 +388,13 @@ def main():
         "Build reminders from training-case gaps",
         "Both models analyze each training case. The teacher gets the law packet. Code aligns the graphs, computes L-GED and identifies detailed discrepancies. Only missing teacher Rules and Obligations supply current checklist items. The code excludes citations flagged as fabricated and labels containing supplied party names, then groups items by node type and normalized statute section set. This is exact grouping, not LLM clustering. The T4 round-1 store has 219 source items in 49 clusters. Student-only nodes and bad connections do not directly generate checklist items.",
     )
-    d.card("Training case", "Facts + question", 0.6, 2.15, 2.2, 1.15)
-    d.card("Teacher + laws", "FIRACO graph", 3.4, 1.75, 2.7, 1.15, fill="#FAF5FF", color=PURPLE)
-    d.card("Baseline student", "FIRACO graph", 3.4, 3.15, 2.7, 1.15, fill="#FAF5FF", color=PURPLE)
-    d.card("Align and compare", "L-GED + detailed gaps", 7.0, 2.45, 2.8, 1.2)
-    d.arrow(2.8, 2.5, 3.4, 2.3)
-    d.arrow(2.8, 2.8, 3.4, 3.6)
-    d.arrow(6.1, 2.3, 7, 2.8)
-    d.arrow(6.1, 3.7, 7, 3.2)
-    d.card("Keep missed R / O", "Teacher content only", 0.6, 5.0, 3.4, 1.25)
-    d.card("Filter and group", "Node type + section set", 4.85, 5.0, 3.4, 1.25)
-    d.card(
-        "Checklist store",
-        "219 items · 49 clusters",
-        9.1,
-        5.0,
-        3.6,
-        1.25,
-        fill="#FFFBEB",
-        color=GOLD,
-    )
-    d.arrow(8.4, 3.65, 8.4, 4.6)
-    d.arrow(8.4, 4.6, 2.3, 4.6)
-    d.arrow(2.3, 4.6, 2.3, 5)
-    d.arrow(4, 5.6, 4.85, 5.6)
-    d.arrow(8.25, 5.6, 9.1, 5.6)
+    d.drawio_panel("training")
 
     d.new(
         "Use reminders on a separate test case",
         "For a test case, code filters the frozen store to relevant jurisdictions and ranks clusters using embedding similarity plus training support. It selects up to ten items and formats a conditional checklist requiring a Rule or Obligation and an Application when the case facts trigger it. The student creates a new graph. We compare both baseline and checklist outputs against the same test teacher reference. Test reference content does not create the store or select test reminders. Later rounds update the store from training results only.",
     )
-    items = [
-        ("New case", "Facts + question"),
-        ("Retrieve ≤ 10", "Jurisdiction + similarity"),
-        ("Checklist", "Applicable R / O + A"),
-        ("Student graph", "FIRACO output"),
-        ("Evaluate", "Same teacher reference"),
-    ]
-    for i, (t, b) in enumerate(items):
-        x = 0.55 + i * 2.56
-        d.card(
-            t,
-            b,
-            x,
-            2.65,
-            2.3,
-            1.5,
-            fill="#FAF5FF" if i == 3 else "#EFF6FF",
-            color=PURPLE if i == 3 else BLUE,
-            size=18,
-        )
-        if i < 4:
-            d.arrow(x + 2.3, 3.4, x + 2.54, 3.4)
-    d.card(
-        "Frozen training store",
-        "Wording · citation · support",
-        2.9,
-        1.65,
-        3,
-        0.8,
-        fill="#FFFBEB",
-        color=GOLD,
-        size=16,
-    )
-    d.arrow(4.4, 2.45, 4.4, 2.65)
-    d.text(
-        "First-round rank = meaning similarity + 0.5 × normalized training support",
-        0.65,
-        4.8,
-        12,
-        1.0,
-        23,
-        BLUE,
-        True,
-    )
-    d.text(
-        "The test teacher graph is used for evaluation.\nRetrieval augmentation = inserting stored reminders into the student prompt.",
-        0.65,
-        6.0,
-        12,
-        0.7,
-        18,
-    )
+    d.drawio_panel("test")
 
     d.new(
         "One real example: H1 → checklist → E2",
