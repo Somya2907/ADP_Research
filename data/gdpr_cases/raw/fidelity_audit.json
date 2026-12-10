@@ -1,0 +1,308 @@
+[
+ {
+  "case_id": "GE1",
+  "etid": 583,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 22,
+  "facts_dropped": 14,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE2",
+  "etid": 547,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 24,
+  "facts_dropped": 9,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM11",
+  "etid": 752,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 37,
+  "facts_dropped": 14,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE4",
+  "etid": 815,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 20,
+  "facts_dropped": 10,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE5",
+  "etid": 1398,
+  "facts_by": "decision",
+  "review": true,
+  "facts_kept": 10,
+  "facts_dropped": 9,
+  "unsupported": [],
+  "outcome_hints": [
+   "In 2021, the company received a warning regarding this arrangement."
+  ]
+ },
+ {
+  "case_id": "GE6",
+  "etid": 1561,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 22,
+  "facts_dropped": 11,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE7",
+  "etid": 1600,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 9,
+  "facts_dropped": 8,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE8",
+  "etid": 2833,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 23,
+  "facts_dropped": 12,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH11",
+  "etid": 3063,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 29,
+  "facts_dropped": 18,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE10",
+  "etid": 3119,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 28,
+  "facts_dropped": 18,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM1",
+  "etid": 501,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 27,
+  "facts_dropped": 17,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM2",
+  "etid": 600,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 26,
+  "facts_dropped": 15,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM3",
+  "etid": 588,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 31,
+  "facts_dropped": 16,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM4",
+  "etid": 783,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 10,
+  "facts_dropped": 9,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM5",
+  "etid": 846,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 15,
+  "facts_dropped": 9,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM6",
+  "etid": 1747,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 29,
+  "facts_dropped": 16,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM7",
+  "etid": 1100,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 30,
+  "facts_dropped": 16,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM8",
+  "etid": 1540,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 11,
+  "facts_dropped": 5,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM9",
+  "etid": 3310,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 20,
+  "facts_dropped": 20,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM10",
+  "etid": 3397,
+  "facts_by": "decision",
+  "review": true,
+  "facts_kept": 20,
+  "facts_dropped": 20,
+  "unsupported": [
+   "Founded as a start-up in 2017, the company describes itself as a leader in the ready-to-eat meal box market in Italy."
+  ],
+  "outcome_hints": [
+   "contesting the lawfulness of the company's conduct"
+  ]
+ },
+ {
+  "case_id": "GH1",
+  "etid": 67,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 22,
+  "facts_dropped": 20,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH2",
+  "etid": 344,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 36,
+  "facts_dropped": 12,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH3",
+  "etid": 744,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 39,
+  "facts_dropped": 11,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH4",
+  "etid": 821,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 27,
+  "facts_dropped": 20,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH5",
+  "etid": 1668,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 24,
+  "facts_dropped": 17,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH6",
+  "etid": 1891,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 24,
+  "facts_dropped": 12,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH7",
+  "etid": 2113,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 12,
+  "facts_dropped": 7,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH8",
+  "etid": 2148,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 10,
+  "facts_dropped": 13,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH9",
+  "etid": 2521,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 39,
+  "facts_dropped": 20,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH10",
+  "etid": 3267,
+  "facts_by": "decision",
+  "review": false,
+  "facts_kept": 27,
+  "facts_dropped": 20,
+  "unsupported": [],
+  "outcome_hints": []
+ }
+]

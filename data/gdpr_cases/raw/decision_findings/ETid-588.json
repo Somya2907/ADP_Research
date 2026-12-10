@@ -1,0 +1,171 @@
+{
+ "case_id": "GM3",
+ "etid": 588,
+ "chars": 76393,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "violated",
+   "quote": "IMPONER a FILIGRANA COMUNICACIÓN S.L.U., con NIF B04770632, las sanciones por infracción del: - artículo 6.1 del RGPD, multa de 2.000 euros"
+  },
+  {
+   "law": "GDPR",
+   "article": "14",
+   "status": "violated",
+   "quote": "artículo 14 del RGPD, multa de 2.000 euros, de conformidad con el artículo 83.5.b) y 83.2 b) del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "violated",
+   "quote": "artículo 13 del RGPD, multa de con 4.000 euros, de conformidad con el artículo 83.5.b) y 83.2.a) y d) del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "En virtud de los poderes que el artículo 58.2 del RGPD reconoce a cada autoridad de control"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "multas administrativas de 20 000 000 EUR como máximo o, tratándose de una empresa, de una cuantía equivalente al 4 %"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "discussed",
+   "quote": "constituye un tratamiento de datos de carácter personal según se indica en el artículo 4.2 del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "discussed",
+   "quote": "resultarían aplicables las obligaciones que impone el artículo 12 del RGPD que indica que se facilite el interesado toda la información"
+  },
+  {
+   "law": "GDPR",
+   "article": "22",
+   "status": "discussed",
+   "quote": "Todo interesado tendrá derecho a no ser objeto de una decisión basada únicamente en el tratamiento automatizado, incluida la elaboración de perfiles"
+  },
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "mentioned",
+   "quote": "los principios básicos para el tratamiento, incluidas las condiciones para el consentimiento a tenor de los artículos 5, 6, 7 y 9"
+  },
+  {
+   "law": "GDPR",
+   "article": "7",
+   "status": "mentioned",
+   "quote": "los principios básicos para el tratamiento, incluidas las condiciones para el consentimiento a tenor de los artículos 5, 6, 7 y 9"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "mentioned",
+   "quote": "los principios básicos para el tratamiento, incluidas las condiciones para el consentimiento a tenor de los artículos 5, 6, 7 y 9"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "habida cuenta de las medidas técnicas u organizativas que hayan aplicado en virtud de los artículos 25 y 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "mentioned",
+   "quote": "habida cuenta de las medidas técnicas u organizativas que hayan aplicado en virtud de los artículos 25 y 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "40",
+   "status": "mentioned",
+   "quote": "la adhesión a códigos de conducta en virtud del artículo 40 o a mecanismos de certificación aprobados"
+  },
+  {
+   "law": "GDPR",
+   "article": "42",
+   "status": "mentioned",
+   "quote": "a mecanismos de certificación aprobados con arreglo al artículo 42"
+  },
+  {
+   "law": "GDPR",
+   "article": "46",
+   "status": "mentioned",
+   "quote": "en el caso de las transferencias indicadas en los artículos 46 o 47 o el artículo 49"
+  },
+  {
+   "law": "GDPR",
+   "article": "47",
+   "status": "mentioned",
+   "quote": "en el caso de las transferencias indicadas en los artículos 46 o 47 o el artículo 49"
+  },
+  {
+   "law": "GDPR",
+   "article": "49",
+   "status": "mentioned",
+   "quote": "en el caso de las transferencias indicadas en los artículos 46 o 47 o el artículo 49, apartado 1"
+  },
+  {
+   "law": "GDPR",
+   "article": "34",
+   "status": "mentioned",
+   "quote": "cualquier comunicación con arreglo a los artículos 15 a 22 y 34 relativa al tratamiento"
+  },
+  {
+   "law": "GDPR",
+   "article": "89",
+   "status": "mentioned",
+   "quote": "a reserva de las condiciones y garantías indicadas en el artículo 89, apartado 1"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "47",
+   "status": "mentioned",
+   "quote": "según lo establecido en los arts. 47 y 48.1 de la LOPDGDD, la Directora de la Agencia"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "48",
+   "status": "mentioned",
+   "quote": "según lo establecido en los arts. 47 y 48.1 de la LOPDGDD, la Directora de la Agencia"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "72",
+   "status": "mentioned",
+   "quote": "La LOPDGDD indica en su artículo 72: 1. En función de lo que establece el artículo 83.5 del Reglamento"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "74",
+   "status": "mentioned",
+   "quote": "Y el artículo 74 de la LOPDGDD: Se consideran leves y prescribirán al año las restantes infracciones"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "76",
+   "status": "mentioned",
+   "quote": "la LOPDGDD contempla en su artículo 76, titulado Sanciones y medidas correctivas"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "11",
+   "status": "discussed",
+   "quote": "Este artículo se desarrolla en el 11 de la LOPDGDD, que indica: 1. Cuando los datos personales sean obtenidos del afectado"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "50",
+   "status": "mentioned",
+   "quote": "De conformidad con lo establecido en el artículo 50 de la LOPDGDD, la presente Resolución se hará pública"
+  }
+ ],
+ "dropped": []
+}

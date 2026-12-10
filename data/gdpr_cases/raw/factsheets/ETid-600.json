@@ -1,0 +1,227 @@
+{
+ "case_id": "GM2",
+ "kept": [
+  {
+   "fact": "The Italian Data Protection Authority (Garante) received a complaint regarding the processing of personal data by Regione Lazio through the portal 'Salute Lazio'.",
+   "origin": "background",
+   "quote": "Questa Autorità ha ricevuto una segnalazione in relazione al trattamento di dati personali effettuato dalla Regione Lazio attraverso il portale \"Salute Lazio\""
+  },
+  {
+   "fact": "The Garante requested information about the processing of personal data through the regional ReCUP service, with particular reference to the roles of Laziocrea S.p.a. and Società Cooperativa sociale integrata Capodarco.",
+   "origin": "authority_request",
+   "quote": "l'Ufficio ha richiesto elementi in merito al trattamento di dati personali effettuato tramite il servizio ReCUP regionale, con particolare riferimento al ruolo della società Laziocrea S.p.a. e della Società Cooperativa sociale integrata Capodarco"
+  },
+  {
+   "fact": "The Garante sent requests to Regione Lazio on 23 July 2018 and 1 October 2018, and held a meeting on 5 November 2018.",
+   "origin": "authority_request",
+   "quote": "note del 23.7.2018 - prot. n. 22072; del 1.10.2018 – prot. n. 28604; incontro del 5.11.2018"
+  },
+  {
+   "fact": "Regione Lazio provided the requested information during the meeting on 5 November 2018 and through communications dated 17 September 2018, 9 November 2018, 20 November 2018, 11 January 2019, 2 April 2019, and 27 May 2019.",
+   "origin": "controller_reply",
+   "quote": "La Regione Lazio ha fornito gli elementi richiesti durante l'incontro svoltosi presso l'Autorità il 5 novembre 2018, nonché con le comunicazioni del 17.9.2018"
+  },
+  {
+   "fact": "Since 1999, the regional call center service (ReCUP) for booking healthcare services was entrusted by Regione Lazio to Società Cooperativa sociale integrata Capodarco through a public procurement procedure.",
+   "origin": "conduct",
+   "quote": "dal 1999, il servizio di call center regionale (ReCUP) è stato affidato dalla Regione Lazio alla Società Cooperativa sociale integrata Capodarco"
+  },
+  {
+   "fact": "The public procurement procedure was initiated in 1999 through Azienda Farmasociosanitaria Capitolina FARMACAP and continued in 2002 by Regione Lazio itself.",
+   "origin": "conduct",
+   "quote": "procedura avviata nel 1999 attraverso l'Azienda Farmasociosanitaria Capitolina FARMACAP e proseguita nel 2002 dalla stessa Regione"
+  },
+  {
+   "fact": "In 2003, Regione Lazio entered into a convention with Laziomatica (later Lait S.p.A., now Laziocrea S.p.a.) for the creation, organisation and management of the regional information system.",
+   "origin": "conduct",
+   "quote": "nel 2003, la Regione Lazio ha stipulato una convenzione con la società Laziomatica (poi Lait S.p.A., oggi Laziocrea S.p.a.) per la realizzazione, organizzazione e gestione del sistema informativo regionale"
+  },
+  {
+   "fact": "In 2005, Regione Lazio entrusted Laziomatica S.p.A. with the organisation, coordination and technological management of the ReCUP call center service and transferred the contract with Cooperativa Capodarco to Laziomatica S.p.A.",
+   "origin": "conduct",
+   "quote": "nel 2005, la Regione Lazio ha affidato a Laziomatica S.p.A. l'organizzazione, il coordinamento e la gestione tecnologica del servizio di call center di prenotazioni delle prestazioni sanitarie (ReCUP)"
+  },
+  {
+   "fact": "In 2006, Laziomatica was designated as a data processor by Regione Lazio for the ReCUP activity, by decree of the President of Regione Lazio dated 7 August 2006.",
+   "origin": "conduct",
+   "quote": "nel 2006, la società Laziomatica è stata designata, per la suddetta attività, responsabile del trattamento (nomine in atti, cfr., in particolare, decreto Presidente Regione Lazio 7.8.2006, n. T04223)"
+  },
+  {
+   "fact": "Regione Lazio subsequently updated the tasks and responsibilities of Laziocrea and provided instructions through DGR n. 797 of 29 November 2017 and DGR n. 891 of 19 December 2017.",
+   "origin": "conduct",
+   "quote": "la Regione ha aggiornato i compiti e le responsabilità di Laziocrea, fornendo le istruzioni di cui all'art. 28 del Regolamento (DGR n. 797 del 29.11.2017, DGR n. 891 del 19 dicembre 2017)"
+  },
+  {
+   "fact": "In 2008, Lait S.p.A. designated Cooperativa Capodarco as a data processor for the ReCUP call center service, even though Lait S.p.A. was itself only a processor for Regione Lazio.",
+   "origin": "conduct",
+   "quote": "la Società Cooperativa Capodarco sia stata designata responsabile del trattamento dalla Lait S.p.A. per i trattamenti di dati personali effettuati per la gestione ed erogazione del servizio di call center"
+  },
+  {
+   "fact": "The 2008 designation by Lait S.p.A. of Cooperativa Capodarco as processor explicitly stated that the controllership of data processed within the ReCUP system remained with Regione Lazio.",
+   "origin": "conduct",
+   "quote": "la titolarità dei trattamenti di dati effettuati nell'ambito del sistema ReCUP rimane attribuita alla Regione Lazio"
+  },
+  {
+   "fact": "In April 2018, Laziocrea S.p.A. designated the call center operators employed by Cooperativa Capodarco as persons authorised to process data.",
+   "origin": "conduct",
+   "quote": "nel 2018 gli operatori di call center, dipendenti della predetta Società Cooperativa, sono stati designati dalla società Laziocrea quali incaricati del trattamento"
+  },
+  {
+   "fact": "The call center operators designated as authorised persons were employees of Cooperativa Capodarco, an external company, and were not under the direct authority of Regione Lazio or Laziocrea.",
+   "origin": "conduct",
+   "quote": "non è possibile designare le persone fisiche che operano esclusivamente presso società esterne al titolare e al responsabile del trattamento quali incaricati del trattamento"
+  },
+  {
+   "fact": "Cooperativa Capodarco, as operator of the ReCUP call center since its inception, appointed a data protection officer and maintained a record of processing activities covering personal data including health data.",
+   "origin": "conduct",
+   "quote": "ha designato un responsabile della protezione dei dati e ha censito i trattamenti di dati personali, anche relativi alla salute, raccolti in occasione della predetta attività di call center nel Registro delle attività di trattamento"
+  },
+  {
+   "fact": "The sub-processor contract with Cooperativa Capodarco dated 7 January 2019 was revised, most recently in May 2019.",
+   "origin": "conduct",
+   "quote": "contratto del 7.1.2019, prot. n. 79 in atti, revisionato, da ultimo, nel maggio 2019"
+  },
+  {
+   "fact": "Regione Lazio did not itself designate Cooperativa Capodarco as a data processor at any point from 1999 until the Laziocrea sub-processor designation in January 2019.",
+   "origin": "conduct",
+   "quote": "la Regione non ha provveduto a designare responsabile del trattamento la Società Cooperativa Capodarco in relazione ai trattamenti di dati personali effettuati dalla stessa attraverso l'erogazione del servizio di call center ReCUP"
+  },
+  {
+   "fact": "Regione Lazio did not provide written instructions to Cooperativa Capodarco specifying the subject matter, duration, nature and purposes of processing, the types of personal data, the categories of data subjects, or the obligations and rights of the controller.",
+   "origin": "conduct",
+   "quote": "la Regione, a prescindere dall'atto di designazione a responsabile della Società Cooperativa Capodarco, non ha impartito istruzioni a tale Società"
+  },
+  {
+   "fact": "The ReCUP call center service involved the processing of health data of numerous data subjects in connection with booking healthcare services provided by the regional health service.",
+   "origin": "background",
+   "quote": "il trattamento dei dati effettuato dalla Regione Lazio, attraverso il servizio di call center per la prenotazione delle prestazioni sanitarie a carico del servizio sanitario regionale, riguarda dati idonei a rilevare informazioni sulla salute di numerosi interessati"
+  },
+  {
+   "fact": "Regione Lazio submitted its defence memorandum on 6 August 2019.",
+   "origin": "controller_reply",
+   "quote": "Con nota del 6 agosto 2019 (prot. n. 649803), l'Azienda ha fatto pervenire le proprie memorie difensive"
+  },
+  {
+   "fact": "Regione Lazio stated that a 2016 procurement procedure for the new ReCUP service was subject to litigation that delayed the award, which was made on 19 September 2017.",
+   "origin": "controller_statement",
+   "quote": "Tale procedura, che doveva concludersi nelle migliori prospettive entro un anno, è stata oggetto di contenziosi che ne hanno pregiudicato l'effettiva aggiudicazione, effettuata con determinazione n. G12641 del 19/09/2017"
+  },
+  {
+   "fact": "Regione Lazio stated that it had promptly verified the characteristics of the ReCUP service together with Laziocrea and modified its functionalities.",
+   "origin": "controller_statement",
+   "quote": "ha provveduto tempestivamente a verificare le caratteristiche del servizio RECUP, di concerto con Lazio crea spa, e a modificarne le funzionalità"
+  },
+  {
+   "fact": "Regione Lazio argued that despite the absence of a formal designation, Cooperativa Capodarco had carried out its activities in compliance with the privacy of data subjects.",
+   "origin": "controller_statement",
+   "quote": "nonostante la mancanza dell'atto di nomina, la cooperativa Capodarco ha comunque effettuato le attività nel rispetto della riservatezza degli interessati"
+  },
+  {
+   "fact": "Regione Lazio stated that it had cooperated constantly with the Garante from 24 May 2018 to 2 May 2019.",
+   "origin": "controller_statement",
+   "quote": "ha cooperato costantemente con l'Autorità nel periodo dal 24 maggio 2018 al 2 maggio 2019"
+  },
+  {
+   "fact": "Regione Lazio stated that the new ReCUP service was managed in clear discontinuity with the previous arrangement with Cooperativa Capodarco, including the designation of a data protection officer for the new operator.",
+   "origin": "controller_statement",
+   "quote": "il nuovo servizio Recup è gestito in netta discontinuità con il precedete affidamento alla cooperativa Capodarco"
+  },
+  {
+   "fact": "The period during which Cooperativa Capodarco processed personal data through the ReCUP service without a valid processor designation lasted from 1999 to January 2019, approximately 20 years.",
+   "origin": "conduct",
+   "quote": "la durata del trattamento illecito si è protratta per un arco temporale particolarmente esteso"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "On 7 January 2019, Laziocrea, as processor for Regione Lazio, designated Cooperativa Capodarco as a sub-processor for the ReCUP service, in accordance with the 2017 framework contract with the Region.",
+   "origin": "conduct",
+   "quote": "il 7 gennaio 2019 la Società Laziocrea, in qualità di responsabile del trattamento della Regione Lazio, ha fatto ricorso, ai sensi dell'art. 28 del Regolamento, alla Società Cooperativa Capodarco a responsabile del trattamento",
+   "reason": "leak: uses the regulator's legal standard"
+  },
+  {
+   "fact": "The Garante notified Regione Lazio of the initiation of proceedings on 24 June 2019.",
+   "origin": "assessment",
+   "quote": "l'Ufficio, con atto n. 21813 del 24 giugno 2019, ha notificato alla Regione Lazio, ai sensi dell'art. 166, comma 5, del Codice, l'avvio del procedimento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Regione Lazio argued that the ReCUP project managed by Capodarco under extended contract was transitional, as from 2012 the Region intended to re-engineer the ReCUP with adequate security measures.",
+   "origin": "controller_statement",
+   "quote": "il progetto RECUP, affidato e gestito da Capodarco in regime di prorogatio, ha rivestito un carattere transitorio, in quanto già a partire dal 2012",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "No data breaches, thefts, losses, or other unlawful processing by the various parties involved were reported during the period in question.",
+   "origin": "conduct",
+   "quote": "non sono stati denunciati furti, perdite di dati o trattamenti illeciti da parte di dei diversi soggetti coinvolti nel trattamento dei dati",
+   "reason": "leak: draws a legal conclusion"
+  },
+  {
+   "fact": "The Garante considered the conduct to be of a continuing nature, with the cessation date being 7 January 2019, after the GDPR became fully applicable on 25 May 2018.",
+   "origin": "assessment",
+   "quote": "considerando la natura permanente della condotta contestata - deve essere individuato nel momento di cessazione della condotta illecita, che dagli atti dell'istruttoria risulta essersi protratta almeno fino 7 gennaio 2019",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante found that the 2008 designation of Cooperativa Capodarco as processor by Lait S.p.A. was without effect because Lait S.p.A. was itself only a processor and not the controller.",
+   "origin": "assessment",
+   "quote": "la predetta nomina deve considerarsi priva di effetti, in quanto, seppure la stessa risulta essere stata perfezionata dalla Lait S.p.A., in qualità di titolare, la titolarità di tale trattamento di dati personali",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante found that the April 2018 designation of Cooperativa Capodarco's employees as authorised persons by Laziocrea was without effect because those employees were not under the direct authority of the controller or processor.",
+   "origin": "assessment",
+   "quote": "tale adempimento deve ritenersi privo di effetti, in quanto, qualora il trattamento sia effettuato da persone fisiche che operano esclusivamente presso società esterne",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante concluded that Regione Lazio's defence arguments did not overcome the objections raised in the notice of proceedings.",
+   "origin": "assessment",
+   "quote": "gli elementi forniti dal titolare del trattamento nelle memorie difensive non consentono di superare i rilievi notificati dall'Ufficio con l'atto di avvio del procedimento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante noted that the conduct had ceased and that Regione Lazio had designated a processor for the new operator managing the healthcare booking service, so no corrective measures were necessary.",
+   "origin": "assessment",
+   "quote": "considerando, in ogni caso, che la condotta ha esaurito i suoi effetti, atteso che la Regione Lazio ha dichiarato che è stata effettuata la designazione a responsabile del trattamento del nuovo operatore",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante imposed a fine of EUR 75,000 on Regione Lazio.",
+   "origin": "sanction",
+   "quote": "si ritiene di determinare l'ammontare della sanzione pecuniaria prevista dall'art. 83, par. 4, lett. a) e par. 5, lett. b) del Regolamento, nella misura di euro 75.000",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Garante took into account the first-application phase of the sanctioning provisions under d.lgs. 101/2018 as a mitigating factor.",
+   "origin": "sanction",
+   "quote": "tenendo anche conto della fase di prima applicazione delle disposizioni sanzionatorie ai sensi dell'art. 22, comma 13, del d. lgs. 10/08/2018, n. 101",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Garante ordered the publication of the full decision on its website as an accessory sanction, considering the potential number of affected data subjects and the type of personal data involved.",
+   "origin": "sanction",
+   "quote": "debba applicarsi la sanzione accessoria della pubblicazione sul sito del Garante del presente provvedimento, prevista dall'art. 166, comma 7 del Codice",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "Regione Lazio was given the option to settle the matter by paying half the fine within 30 days of notification.",
+   "origin": "sanction",
+   "quote": "il contravventore, ai sensi dell'art. 166, comma 8, del Codice, ha facoltà di definire la controversia mediante pagamento, entro il termine di 30 giorni, di un importo pari alla metà della sanzione comminata",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Garante considered as aggravating factors the extended duration of the conduct, the involvement of health data, and the large number of affected data subjects.",
+   "origin": "sanction",
+   "quote": "la durata del trattamento illecito si è protratta per un arco temporale particolarmente esteso",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Garante considered as a mitigating factor that no data breaches or losses had been reported.",
+   "origin": "sanction",
+   "quote": "non sono stati denunciati furti, perdite di dati o trattamenti illeciti da parte di dei diversi soggetti coinvolti nel trattamento dei dati",
+   "reason": "origin: sanction"
+  }
+ ]
+}

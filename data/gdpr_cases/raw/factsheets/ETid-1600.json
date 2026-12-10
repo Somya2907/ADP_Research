@@ -1,0 +1,100 @@
+{
+ "case_id": "GE7",
+ "kept": [
+  {
+   "fact": "Dent Estet Clinic SA is a dental practice operating as a data controller.",
+   "origin": "background",
+   "quote": "operatorul Dent Estet Clinic SA"
+  },
+  {
+   "fact": "A dentist worked as a collaborator of Dent Estet Clinic SA and was also considered a separate data controller.",
+   "origin": "background",
+   "quote": "operatorul medic stomatolog, colaborator al Dent Estet Clinic SA"
+  },
+  {
+   "fact": "The investigations were initiated following a complaint from a data subject who claimed that Dent Estet Clinic SA and the collaborating dentist had disclosed the complainant's health data online.",
+   "origin": "complainant_statement",
+   "quote": "s-a reclamat faptul că operatorii Dent Estet Clinic SA și medicul colaborator i-au divulgat datele de sănătate în mediul online"
+  },
+  {
+   "fact": "The collaborating dentist published an article on a specialist medical blog containing medical information about the complainant's orthodontic treatment.",
+   "origin": "conduct",
+   "quote": "prin publicarea unui articol pe un blog de specialitate"
+  },
+  {
+   "fact": "The published article included a set of photographs and X-rays that could be correlated with the patient's name.",
+   "origin": "conduct",
+   "quote": "constând într-un set de fotografii și radiografii care se puteau corela cu numele persoanei"
+  },
+  {
+   "fact": "The medical information was published for both scientific and commercial purposes.",
+   "origin": "conduct",
+   "quote": "Aceste informații au fost publicate atât în scop științific, cât și în scop comercial"
+  },
+  {
+   "fact": "The collaborating dentist did not present evidence of having obtained the explicit consent of the patient before publishing the health data.",
+   "origin": "conduct",
+   "quote": "fără să prezinte dovezi privind obținerea consimțământului expres al persoanei implicate"
+  },
+  {
+   "fact": "The collaborating dentist did not provide prior information to the data subject about the processing of their personal data.",
+   "origin": "conduct",
+   "quote": "fără informarea sa prealabilă"
+  },
+  {
+   "fact": "Dent Estet Clinic SA did not notify the National Supervisory Authority within 72 hours of becoming aware of the security breach.",
+   "origin": "conduct",
+   "quote": "nu a notificat Autoritatea Națională de Supraveghere, în termen de cel mult 72 de ore de la data la care a luat la cunoștință"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The Romanian National Supervisory Authority completed two investigations in December 2022 concerning the dental clinic and the collaborating dentist.",
+   "origin": "assessment",
+   "quote": "Autoritatea Națională de Supraveghere a finalizat în luna decembrie 2022 două investigații la un cabinet stomatologic și la un medic stomatolog",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The patient personally informed Dent Estet Clinic SA about the unauthorised disclosure of their health data.",
+   "origin": "conduct",
+   "quote": "a fost încunoștiințat chiar de petiționar despre divulgarea neautorizată a datelor sale personale",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "The authority found that Dent Estet Clinic SA violated the obligation to notify the supervisory authority of a personal data breach.",
+   "origin": "assessment",
+   "quote": "operatorul Dent Estet Clinic SA a încălcat dispozițiile art. 33 din Regulamentul (UE) 2016/679",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the collaborating dentist violated the requirements for consent as a legal basis for processing personal data and for processing special categories of data, combined with transparency and information obligations.",
+   "origin": "assessment",
+   "quote": "a încălcat dispozițiile art. 6 alin. (1) lit. a) și ale art. 9 alin. (2) lit. a) din Regulamentul (UE) 2016/679 coroborat cu art. 12-14",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Dent Estet Clinic SA was fined 4,919.2 lei (equivalent to EUR 1,000).",
+   "origin": "sanction",
+   "quote": "i s-a aplicat sancțiunea contravențională a amenzii în cuantum de 4.919,2 lei (echivalentul a 1000 EURO)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The collaborating dentist was also fined 4,919.2 lei (equivalent to EUR 1,000).",
+   "origin": "sanction",
+   "quote": "i s-a aplicat sancțiunea contravențională a amenzii în cuantum de 4.919,2 lei (echivalentul a 1000 EURO) și o măsură corectivă",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "Dent Estet Clinic SA was ordered to ensure compliance by implementing adequate technical and organisational security measures throughout the entire data processing cycle, including proper training of processors and other persons processing data under its authority, and ensuring lawful processing conditions and complete information of data subjects.",
+   "origin": "sanction",
+   "quote": "punerea în aplicare a unor măsuri de securitate tehnice și organizatorice adecvate specificului prelucrării și riscurilor identificate",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The collaborating dentist was ordered to ensure that patients' personal data are processed in strict compliance with medical services and data protection rules, and to apply anonymisation or pseudonymisation measures where appropriate when using personal data for other purposes.",
+   "origin": "sanction",
+   "quote": "cu luarea a măsurilor necesare de anonimizare sau pseudonimizare a datelor, acolo unde este cazul",
+   "reason": "origin: sanction"
+  }
+ ]
+}

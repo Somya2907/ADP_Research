@@ -1,0 +1,20 @@
+{
+ "case_id": "GM4",
+ "asked": [
+  "LOPDGDD Art. 22",
+  "LOPDGDD Art. 72"
+ ],
+ "answers": [
+  {
+   "provision": "LOPDGDD Art. 22",
+   "status": "violated",
+   "quote": "El art. 22.4 LOPDGDD dispone lo siguiente: \"El deber de información previsto en el artículo 12 del Reglamento (UE) 2016/679 se entenderá cumplido mediante la colocación de un dispositivo informativo en lugar suficientemente visible",
+   "grounded": true
+  },
+  {
+   "provision": "LOPDGDD Art. 72",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

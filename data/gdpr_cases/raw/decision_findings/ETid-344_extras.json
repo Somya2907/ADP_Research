@@ -1,0 +1,20 @@
+{
+ "case_id": "GH2",
+ "asked": [
+  "GDPR Art. 9",
+  "GDPR Art. 13"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 9",
+   "status": "not_violated",
+   "quote": "la référence à un « étiquetage » politique d'un mandataire d'une fonction publique ou d'un haut fonctionnaire ne révèle pas à lui seul et automatiquement une « opinion » politique",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 13",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

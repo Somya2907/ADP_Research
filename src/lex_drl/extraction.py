@@ -47,25 +47,47 @@ def _ensure_dirs():
     ANALYSIS_DIR.mkdir(parents=True, exist_ok=True)
 
 
-def load_statutes() -> str:
-    statutes_dir = Path("data/statutes")
-    if not statutes_dir.exists():
-        return "(No statute files found in data/statutes/)"
+US_STATUTES_DIR = Path("data/statutes")
+GDPR_STATUTES_DIR = Path("data/statutes_gdpr")
+
+
+def load_statutes(statutes_dir: Path | list[Path] = US_STATUTES_DIR) -> str:
+    """Every .txt file of a folder in name order (US), or the given files in order (GDPR packets)."""
+    if isinstance(statutes_dir, list):
+        files = statutes_dir
+    elif not statutes_dir.exists():
+        return f"(No statute files found in {statutes_dir}/)"
+    else:
+        files = sorted(statutes_dir.glob("*.txt"))
     chunks = []
-    for fp in sorted(statutes_dir.glob("*.txt")):
+    for fp in files:
         chunks.append(f"--- {fp.stem} ---\n{fp.read_text(encoding='utf-8')}\n")
     if not chunks:
-        return "(No .txt files found in data/statutes/)"
+        return f"(No statute files found in {statutes_dir})"
     return "\n".join(chunks)
 
 
-def extract_teacher_graph(case: Case) -> LegalReasoningGraph:
-    """Run teacher (Claude Opus 4.6) with statutory context → G_ref."""
+def extract_teacher_graph(
+    case: Case,
+    *,
+    prompt_file: str = "teacher_firaco.txt",
+    statutes_dir: Path | list[Path] = US_STATUTES_DIR,
+    placeholders: dict[str, str] | None = None,
+) -> LegalReasoningGraph:
+    """Run teacher (Claude Opus 4.6) with statutory context → G_ref.
+
+    The defaults are the US setting. The GDPR verification run passes
+    prompt_file="teacher_firaco_gdpr.txt", statutes_dir=[GDPR text, national law]
+    and placeholders={"OPERATIVE_DATE": ...}. Placeholders are filled in the
+    template before the case text goes in, so they never touch the facts.
+    """
     client = TeacherClient()
-    template = (PROMPT_DIR / "teacher_firaco.txt").read_text(encoding="utf-8")
+    template = (PROMPT_DIR / prompt_file).read_text(encoding="utf-8")
+    for key, value in (placeholders or {}).items():
+        template = template.replace(f"<<{key}>>", value)
     system = (
         template
-        .replace("<<STATUTES>>", load_statutes())
+        .replace("<<STATUTES>>", load_statutes(statutes_dir))
         .replace("<<CASE_FACTS>>", case.facts)
         .replace("<<CASE_QUESTION>>", case.question)
     )

@@ -1,0 +1,262 @@
+{
+ "case_id": "GH10",
+ "kept": [
+  {
+   "fact": "Banco Bilbao Vizcaya Argentaria S.A., Italian branch, is located at Corso Vittorio Emanuele 9, 20122 Milano, with tax code and VAT number 06862150155.",
+   "origin": "background",
+   "quote": "Banco Bilbao Vizcaya Argentaria, S.A., succursale italiana, con sede in Corso Vittorio Emanuele 9, 20122 Milano, Cod. Fisc. e P.IVA 06862150155"
+  },
+  {
+   "fact": "On 11 March 2026, the Italian Data Protection Authority received a complaint about the reception of in-app commercial communications from the controller.",
+   "origin": "background",
+   "quote": "Con nota del 11 marzo 2026 (prot. n. 37012) è pervenuto un reclamo a questa Autorità"
+  },
+  {
+   "fact": "The complainant reported receiving commercial communications via the controller's app despite having deactivated the relevant setting and having expressed opposition to such processing.",
+   "origin": "complainant_statement",
+   "quote": "nonostante la relativa impostazione fosse stata disattivata dall'utente e malgrado quest'ultimo avesse manifestato la propria opposizione a tale trattamento"
+  },
+  {
+   "fact": "On 28 April 2026, the Authority sent the controller a request for information regarding the complaint.",
+   "origin": "authority_request",
+   "quote": "Con comunicazione del 28 aprile 2026 (rif. prot. n. 64723/26) l'Ufficio ha trasmesso alla Società una richiesta di informazioni"
+  },
+  {
+   "fact": "On 20 May 2026, the controller replied to the Authority's request for information.",
+   "origin": "controller_reply",
+   "quote": "Con propria nota del 20 maggio 2026 (prot. n. 77887/26) la Società ha rappresentato quanto segue"
+  },
+  {
+   "fact": "The controller stated that the deactivation of commercial notifications had been recorded in its internal systems but had not been synchronised with the Customer Relationship Management (CRM) unit responsible for sending commercial communications.",
+   "origin": "controller_statement",
+   "quote": "non era stata sincronizzata con l'unità di Customer Relationship Management (\"CRM\") deputata all'invio delle comunicazioni commerciali"
+  },
+  {
+   "fact": "The lack of synchronisation between internal systems and the CRM caused a delay in implementing the deactivation, resulting in notifications erroneously continuing to be sent.",
+   "origin": "conduct",
+   "quote": "così generando un ritardo implementativo della disattivazione delle notifiche, circostanza per cui queste ultime sono erroneamente proseguite"
+  },
+  {
+   "fact": "After the Authority's request, the controller corrected the user's profile, and from 13 May 2026 the user no longer received commercial notifications.",
+   "origin": "conduct",
+   "quote": "è stato corretto il profilo dell'utente che dal 13 maggio non riceve più tali notifiche"
+  },
+  {
+   "fact": "The controller stated it had strengthened the alignment systems between opt-out requests and commercial communications after the incident.",
+   "origin": "controller_statement",
+   "quote": "sono stati rafforzati i sistemi di allineamento tra le richieste di opt-out e le comunicazioni commerciali"
+  },
+  {
+   "fact": "The controller submitted its defence on 22 July 2026.",
+   "origin": "controller_reply",
+   "quote": "Con memoria difensiva del 22 luglio 2026 (prot. n. 112376)"
+  },
+  {
+   "fact": "The controller stated it had provided the complainant, through its call centre, with correct instructions for deactivating in-app commercial notifications.",
+   "origin": "controller_statement",
+   "quote": "di aver fornito al reclamante, attraverso il proprio call center, le indicazioni corrette per disattivare le notifiche commerciali in-app"
+  },
+  {
+   "fact": "The controller argued that the problem was a punctual and isolated technical coordination defect between internal systems.",
+   "origin": "controller_statement",
+   "quote": "un difetto tecnico di coordinamento di sistemi interni puntuale e isolato"
+  },
+  {
+   "fact": "The controller argued that the complainant should have used the dedicated email addresses for exercising data protection rights (dirittiprotezionedati@bbva.it or dpo.italy@bbva.com) as indicated in the privacy policy, rather than contacting only the customer service.",
+   "origin": "controller_statement",
+   "quote": "senza utilizzare l'indirizzo di posta dedicato all'esercizio dei diritti (i.e. dirittiprotezionedati@bbva.it) né quello del DPO di BBVA (dpo.italy@bbva.com)"
+  },
+  {
+   "fact": "The controller stated it had sent a communication of clarification and apology to the complainant once it understood the inconvenience caused.",
+   "origin": "controller_statement",
+   "quote": "di aver inviato una comunicazione di chiarimento e di scuse per l'accaduto al reclamante una volta compreso il disagio arrecato"
+  },
+  {
+   "fact": "The controller stated it had verified internally that the alignment defect was limited to the complainant only and had been resolved.",
+   "origin": "controller_statement",
+   "quote": "il difetto di allineamento occorso era limitato al solo reclamante e che, in ogni caso, era stato risolto"
+  },
+  {
+   "fact": "The controller described technical, organisational and training measures it had adopted to improve its data protection posture.",
+   "origin": "controller_statement",
+   "quote": "le misure tecniche, organizzative e formative adottate per implementare la propria postura in materia di protezione dei dati personali"
+  },
+  {
+   "fact": "The complainant communicated opposition to commercial communications processing to the controller's customer service on 2 October 2025 and 9 December 2025.",
+   "origin": "conduct",
+   "quote": "il reclamante, con le comunicazioni del 2 ottobre e del 9 dicembre 2025, risulta aver manifestato al Servizio Clienti del titolare opposizione"
+  },
+  {
+   "fact": "The complainant had also deactivated commercial notifications through the settings of the BBVA app, which was the standard procedure for exercising that right.",
+   "origin": "conduct",
+   "quote": "aveva anche regolarmente indicato l'opposizione attraverso le impostazioni della app BBVA"
+  },
+  {
+   "fact": "On 10 December 2025, the controller's customer service told the complainant that only email communications could be changed, that the app was the same for all clients, and that pop-up notifications could not be removed, advising the complainant to ignore them.",
+   "origin": "conduct",
+   "quote": "si possono regolare solamente le comunicazioni tramite email, l'app è uguale per tutti i clienti e non possiamo rimuovere le notifiche pop-up"
+  },
+  {
+   "fact": "The customer service representative told the complainant to ignore promotional notifications if not interested in them.",
+   "origin": "conduct",
+   "quote": "se non ha bisogno dei servizi delle notifiche promozionali, può ignorare le notifiche"
+  },
+  {
+   "fact": "The controller's subsequent technical intervention demonstrated that it was in fact possible to block in-app commercial notifications, contradicting what customer service had told the complainant.",
+   "origin": "conduct",
+   "quote": "appare smentito dagli interventi tecnici posti in essere dalla stessa Società che, al fine di rendere effettiva l'opposizione espressa dal reclamante"
+  },
+  {
+   "fact": "The customer service operator understood the complainant's request and provided instructions on how to adjust the BBVA app settings, which was the standard procedure.",
+   "origin": "conduct",
+   "quote": "la richiesta formulata era stata ben compresa dall'operatore del Servizio Clienti, tanto che questi ha fornito indicazioni in merito al settaggio delle impostazioni della app BBVA"
+  },
+  {
+   "fact": "The customer service failed to communicate the complainant's request to the competent internal departments.",
+   "origin": "conduct",
+   "quote": "il Servizio Clienti del titolare del trattamento il quale ha evidentemente mancato di comunicare la relativa richiesta ai dipartimenti competenti"
+  },
+  {
+   "fact": "Between October 2025 and May 2026, the complainant received at least ten unwanted commercial notification messages.",
+   "origin": "conduct",
+   "quote": "Nel periodo ottobre 2025 - maggio 2026, però, sono risultate almeno dieci notifiche di comunicazioni commerciali non richieste"
+  },
+  {
+   "fact": "The controller did not provide the complainant with information about actions taken in response to the opposition request; responses were limited to indicating the standard procedure for modifying app settings.",
+   "origin": "conduct",
+   "quote": "Le risposte fornite all'interessato, infatti, si sono limitate ad indicare la procedura standard per modificare le impostazioni della app BBVA"
+  },
+  {
+   "fact": "The personal data involved were contact data.",
+   "origin": "conduct",
+   "quote": "la natura dei dati personali coinvolti (dati di contatto)"
+  },
+  {
+   "fact": "The purpose of the processing was marketing.",
+   "origin": "conduct",
+   "quote": "la finalità perseguita, quella di marketing"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "On 25 May 2026, the complainant reiterated the complaint, emphasising that the processing was not compliant with applicable rules.",
+   "origin": "complainant_statement",
+   "quote": "il reclamante ha insistito su quanto lamentato sottolineando come il trattamento contestato fosse non conforme alla normativa applicabile",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "On 23 June 2026, the Authority initiated proceedings against the controller for the adoption of corrective and sanctioning measures.",
+   "origin": "assessment",
+   "quote": "con nota del 23 giugno 2026 (prot. n. 97228), notificata ai sensi dell'art. 166, comma 5, del Codice, l'Ufficio ha avviato il procedimento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The controller only took action to resolve the issue after receiving the Authority's request in May 2026, despite the relative simplicity of the technical fix required.",
+   "origin": "conduct",
+   "quote": "La Società ha dichiarato di essersi attivata solo dopo la nota dell'Ufficio del Garante, e dunque a maggio 2026",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "After the complainant's second complaint in December 2025, the controller had all the elements needed to carry out internal checks but the customer service did not properly handle the issue.",
+   "origin": "conduct",
+   "quote": "già all'esito della seconda segnalazione del dicembre 2025 la Società aveva tutti gli elementi per effettuare le stesse verifiche interne",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "The controller had been the subject of a prior decision (no. 413 of 10 July 2025) by the same Authority, which found a late response to a data subject's access request.",
+   "origin": "background",
+   "quote": "la Società è già stata destinataria del provvedimento n. 413 del 10 luglio 2025 (doc. web. n. 10168555)",
+   "reason": "leak: mentions the sanction stage"
+  },
+  {
+   "fact": "The prior decision concerned violations pertinent to those in the present case, specifically regarding late responses to data subject rights requests.",
+   "origin": "background",
+   "quote": "sono state accertate nei confronti della Società violazioni pertinenti con quelle oggetto della presente istruttoria",
+   "reason": "leak: says violation"
+  },
+  {
+   "fact": "The Authority confirmed violations relating to the controller's failure to correctly and timely follow up on the complainant's opposition and failure to provide a proper response.",
+   "origin": "assessment",
+   "quote": "la Società, dunque, risulta non aver dato seguito, né riscontro, all'opposizione del reclamante in modo corretto",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Authority found that the informational misalignment between what the controller told the Authority and what customer service told the complainant resulted from organisational measures that were not adequate.",
+   "origin": "assessment",
+   "quote": "Il disallineamento informativo tra quanto posto in essere e dichiarato dalla Società a questo Ufficio e quanto comunicato dal Servizio Clienti al reclamante appare conseguenza di misure organizzative non adeguate",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Authority assessed the violation as negligent in character.",
+   "origin": "assessment",
+   "quote": "il carattere colposo della violazione",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The violation lasted seven months, from October 2025 to May 2026.",
+   "origin": "assessment",
+   "quote": "la durata della stessa, protrattasi per 7 mesi (da ottobre 2025 a maggio 2026)",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Only one data subject was involved in the violation.",
+   "origin": "assessment",
+   "quote": "il coinvolgimento di un solo interessato",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Authority assessed the intensity level of the violation as low.",
+   "origin": "assessment",
+   "quote": "il livello di intensità della violazione commessa dal titolare del trattamento sia basso",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The controller has an annual turnover exceeding 500 million euros.",
+   "origin": "background",
+   "quote": "il titolare del trattamento è un soggetto con fatturato d'affari superiore a 500 milioni di euro",
+   "reason": "leak: mentions an amount, mentions the sanction stage"
+  },
+  {
+   "fact": "The Authority considered as a mitigating factor the adoption of measures during the investigation to cease the violation.",
+   "origin": "sanction",
+   "quote": "come fattore attenuante l'adozione di misure, in pendenza di istruttoria, atte a far cessare la violazione",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority considered as an aggravating factor the controller's medium-degree responsibility for not having adopted adequate organisational measures, including proper training of customer service staff.",
+   "origin": "sanction",
+   "quote": "come fattore aggravante la responsabilità, che si giudica di grado medio, per non aver adottato misure organizzative (idonea formazione del Servizi Clienti)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority considered as an aggravating factor the prior decision no. 413 of 10 July 2025 concerning pertinent violations against the same controller.",
+   "origin": "sanction",
+   "quote": "come fattore aggravante il precedente provvedimento del Garante n. 413 del 10 luglio 2025",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority imposed a fine of EUR 5,508,000 on the controller.",
+   "origin": "sanction",
+   "quote": "si ritiene di determinare l'ammontare della sanzione pecuniaria nella misura di euro 5.508.000,00",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority ordered the controller to adopt technical and organisational measures to facilitate the exercise of data protection rights and to satisfy data subject requests without unjustified delay.",
+   "origin": "sanction",
+   "quote": "di adottare misure tecniche e organizzative adeguate a facilitare l'esercizio dei diritti previsti dalla normativa",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority ordered the controller to communicate within 30 days the initiatives undertaken to implement the imposed measures.",
+   "origin": "sanction",
+   "quote": "di comunicare all'Autorità, nel termine di 30 giorni dalla notifica del presente provvedimento, le iniziative intraprese",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority ordered publication of the decision on the Authority's website.",
+   "origin": "sanction",
+   "quote": "la pubblicazione del presente provvedimento sul sito internet del Garante",
+   "reason": "origin: sanction"
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+{
+  "case_id": "GM7",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Region of Tuscany is a public authority in Italy acting as data controller for a public competition",
+      "polarity": "present",
+      "support_quote": "The Region of Tuscany, headquartered in Florence at Piazza Duomo 10, announced by executive decree no. 1076 of 24 January 2020 a public competition"
+    },
+    {
+      "fid": "F2",
+      "label": "Region designated Scanshare S.r.l. as data processor via contract signed 17 July 2020",
+      "polarity": "present",
+      "support_quote": "On 17 July 2020 the Region signed a contract with Scanshare S.r.l., designating it as data processor"
+    },
+    {
+      "fid": "F3",
+      "label": "Scanshare engaged Hostinger as sub-processor without Region's prior authorisation",
+      "polarity": "present",
+      "support_quote": "The Region had not received any communication or authorisation request from Scanshare regarding the involvement of third parties as sub-processors"
+    },
+    {
+      "fid": "F4",
+      "label": "No authentication or access control configured on server during upload operation on 27 July 2020",
+      "polarity": "present",
+      "support_quote": "no authentication or access control system had been configured on the server, so the data were available to anyone who had the link"
+    },
+    {
+      "fid": "F5",
+      "label": "Scanshare mistakenly sent email to candidate containing the URL where data was being uploaded",
+      "polarity": "present",
+      "support_quote": "Scanshare mistakenly sent an email to a candidate... The email contained the URL that would host the candidate access portal"
+    },
+    {
+      "fid": "F6",
+      "label": "Data of 3,548 candidates exposed including name, surname, date of birth, tax code, and test scores",
+      "polarity": "present",
+      "support_quote": "The exposed data included name, surname, date of birth, tax code... of approximately 3,600 candidates - specifically 3,548 individuals"
+    },
+    {
+      "fid": "F7",
+      "label": "Screenshot with download URL published in WhatsApp group confirming unauthorised access",
+      "polarity": "present",
+      "support_quote": "a screenshot had been published in a WhatsApp group... showing a communication apparently exchanged between a candidate and Scanshare"
+    },
+    {
+      "fid": "F8",
+      "label": "Region notified Garante on 30 July 2020 with supplements on 31 July and 6 August 2020",
+      "polarity": "present",
+      "support_quote": "The Region of Tuscany notified the Italian Data Protection Authority of the breach on 30 July 2020, with supplementary notes on 31 July and 6 August 2020"
+    },
+    {
+      "fid": "F9",
+      "label": "Region communicated breach to each of the more than 3,500 affected candidates",
+      "polarity": "present",
+      "support_quote": "The Region communicated the breach to each of the more than 3,500 affected candidates"
+    },
+    {
+      "fid": "F10",
+      "label": "Region argued URL discovery was virtually impossible and only one unauthorised access occurred",
+      "polarity": "present",
+      "support_quote": "finding the URL through ordinary web browsing during the limited upload timeframe was so difficult as to be virtually impossible"
+    },
+    {
+      "fid": "F11",
+      "label": "Scanshare technical offer specified candidates would access results via username and password",
+      "polarity": "present",
+      "support_quote": "Scanshare's technical offer... specified that candidates would access their own test results online using a username and password"
+    },
+    {
+      "fid": "F12",
+      "label": "Several dozen complaints received by Garante from competition participants between 31 July and 17 September 2020",
+      "polarity": "present",
+      "support_quote": "Between 31 July and 17 September 2020, the authority received several dozen complaints from competition participants"
+    },
+    {
+      "fid": "F13",
+      "label": "Region sent formal warning to Scanshare on 29 July 2020",
+      "polarity": "present",
+      "support_quote": "The Region sent a formal warning to Scanshare on 29 July 2020"
+    },
+    {
+      "fid": "F14",
+      "label": "Upload operation ran from 14:49 to 15:49 on 27 July 2020 on Hostinger cloud",
+      "polarity": "present",
+      "support_quote": "On 27 July 2020, during an upload operation that ran from 14:49 to 15:49, Scanshare was transferring candidate data to a server"
+    },
+    {
+      "fid": "F15",
+      "label": "Processing was for public interest task - recruitment of public employees",
+      "polarity": "present",
+      "support_quote": "a public competition for the permanent recruitment of 84 administrative assistants"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did the Region comply with the integrity and confidentiality principle under Article 5(1)(f) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did the Region comply with the accountability principle under Article 5(2) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did the Region comply with controller responsibility obligations under Article 24 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did the Region comply with data protection by default under Article 25(2) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did the Region comply with processor selection obligations under Article 28(1) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did the Region ensure compliance with sub-processor authorisation requirements under Article 28(2) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Did the Region comply with security of processing obligations under Article 32 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Did the Region comply with breach notification obligations under Articles 33 and 34 GDPR?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle - personal data must be processed with appropriate security against unauthorised or unlawful processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller must be responsible for and able to demonstrate compliance with data protection principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure and demonstrate GDPR-compliant processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 25(2)",
+      "label": "Data protection by default - by default personal data shall not be made accessible without individual intervention to indefinite number of persons",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 28(1)",
+      "label": "Controller shall use only processors providing sufficient guarantees for appropriate technical and organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 28(2)",
+      "label": "Processor shall not engage sub-processor without prior specific or general written authorisation of controller",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 28(3)",
+      "label": "Processor contract must set out subject-matter, duration, nature and purpose of processing, and stipulate specific obligations",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 32(1)",
+      "label": "Controller and processor must implement appropriate technical and organisational measures ensuring security appropriate to risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 32(1)(b)",
+      "label": "Security measures must include ability to ensure ongoing confidentiality, integrity, availability and resilience of processing systems",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Controller must notify supervisory authority of breach without undue delay and where feasible within 72 hours",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 34(1)",
+      "label": "Controller must communicate breach to data subjects without undue delay when likely to result in high risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of controller/processor obligations under Arts. 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of basic principles under Arts. 5, 6, 7 and 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "D.Lgs. 196/2003 Art. 2-ter",
+      "label": "Legal basis for public authority processing for public interest tasks requires norm of law, regulation, or general administrative act",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R15",
+      "citation": "D.Lgs. 196/2003 Art. 166",
+      "label": "Garante competence to adopt corrective measures and impose sanctions under GDPR Art. 58(2) and Art. 83",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 83(7)",
+      "label": "Member States may determine whether and to what extent administrative fines may be imposed on public authorities",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 28(3)(h)",
+      "label": "Processor must make available to controller all information necessary to demonstrate compliance and allow for audits",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 5(1)(f) requires processing with appropriate security. During the upload, no authentication or access control was configured, exposing data of 3,548 candidates to anyone with the link. The accidental email disclosure of the URL and subsequent WhatsApp sharing confirm the data were not processed with appropriate security. The Region as controller bears ultimate responsibility for ensuring this principle is respected."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The accountability principle requires the controller to demonstrate compliance. The Region cannot demonstrate it verified Scanshare's actual security practices, failed to detect the unauthorised sub-processor engagement, and its defence relies on the improbability of URL discovery rather than demonstrating affirmative security measures. Contractual provisions alone do not satisfy the accountability obligation without active verification."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Article 24(1) requires appropriate measures taking into account the nature, scope, context and purposes of processing and the risks. Processing data of 3,548 candidates including tax codes for a public competition required robust oversight. The Region failed to verify that Scanshare's operational practices matched contractual commitments, and did not detect the sub-processor engagement or the absence of access controls during upload."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Article 25(2) requires that by default personal data are not made accessible without individual intervention to an indefinite number of persons. The upload procedure made data accessible to anyone with the link - the opposite of data protection by default. The Region failed to ensure the processing system was designed so that only authorised persons could access candidate data during all phases of operation."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Article 28(1) requires using only processors providing sufficient guarantees. Despite the contractual specification of username/password access, Scanshare uploaded data without any access controls, engaged an unauthorised sub-processor, and accidentally disclosed the data URL. These failures demonstrate that Scanshare did not provide sufficient guarantees, and the Region's due diligence in selecting and monitoring the processor was inadequate."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F3",
+        "F14"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Article 28(2) requires prior specific or general written authorisation before engaging sub-processors. Scanshare engaged Hostinger as hosting provider without any prior authorisation from the Region. The Region confirmed it received no communication about sub-processor involvement. While the primary obligation falls on the processor, the controller is responsible for ensuring the processor contract enforces this requirement and for monitoring compliance."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F14"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Article 32(1) requires appropriate technical and organisational measures ensuring security appropriate to the risk. The data of 3,548 candidates including unique identifiers were uploaded without any access controls. The ability to ensure ongoing confidentiality under Art. 32(1)(b) was entirely absent during the upload. The Region as controller shares responsibility for failing to verify that the processor implemented adequate security for all processing phases."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Article 32(1)(b) specifically requires the ability to ensure ongoing confidentiality of processing systems. During the upload window, confidentiality was completely absent as data were accessible to anyone with the link. No measures were in place to maintain confidentiality during this critical phase of data handling."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "The breach was discovered on 27 July 2020 and the Region notified the Garante on 30 July 2020, within the 72-hour window. Supplementary information was provided on 31 July and 6 August 2020, which is permitted under Article 33(4) for phased provision of information. The notification was timely."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F9"
+      ],
+      "issue_ref": "I8",
+      "result": "satisfied",
+      "reasoning": "The breach involved personal identifiers including tax codes of 3,548 individuals, likely resulting in high risk to rights and freedoms. The Region communicated the breach to each of the more than 3,500 affected candidates, satisfying Article 34(1). The communication appears to have been made without undue delay."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement robust processor oversight mechanisms including periodic audits and verification of actual security practices, not merely contractual provisions",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Verify and enforce sub-processor authorisation requirements in all processor contracts and monitor actual compliance with Article 28(2)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Ensure data protection by design and by default for all processing operations including those delegated to processors, requiring access controls at all phases",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Conduct comprehensive review and strengthening of technical and organisational security measures for all processing operations involving candidate data",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Maintain documentation demonstrating compliance with data protection principles including records of processor oversight, security assessments, and sub-processor verification",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Cooperate fully with the Garante in ongoing investigation and implement any corrective measures ordered under Article 58(2) GDPR",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "IT",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Conduct DPIA under Article 35 GDPR for future large-scale public competition processing operations involving new processors or technologies",
+      "required_by": "R3",
+      "status": "recommended",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of access controls during upload raises integrity and confidentiality issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Accidental URL disclosure compounds the security failure"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Scale of exposed data (3,548 candidates) demonstrates severity of security failure"
+    },
+    {
+      "eid": "E4",
+      "src": "F3",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Unauthorised sub-processor engagement raises Article 28(2) compliance issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Failure to detect sub-processor demonstrates inadequate accountability"
+    },
+    {
+      "eid": "E6",
+      "src": "F10",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Defence based on improbability rather than demonstrated compliance raises accountability issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F8",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Breach notification timing raises compliance question under Article 33"
+    },
+    {
+      "eid": "E8",
+      "src": "F9",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Communication to data subjects raises compliance question under Article 34"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Article 5(1)(f) applied to assess security of processing during upload"
+    },
+    {
+      "eid": "E10",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Article 5(2) applied to assess whether controller can demonstrate compliance"
+    },
+    {
+      "eid": "E11",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Article 24(1) applied to assess controller responsibility measures"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Article 25(2) applied to assess data protection by default"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Article 28(1) applied to assess processor selection and guarantees"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Article 28(2) applied to assess sub-processor authorisation"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Article 32(1) applied to assess security measures during upload"
+    },
+    {
+      "eid": "E16",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Article 32(1)(b) applied to assess ongoing confidentiality"
+    },
+    {
+      "eid": "E17",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Article 33(1) applied to assess breach notification timing"
+    },
+    {
+      "eid": "E18",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Article 34(1) applied to assess communication to data subjects"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No access controls during upload violates integrity and confidentiality principle"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Inability to demonstrate compliance violates accountability principle"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Inadequate oversight measures violate controller responsibility"
+    },
+    {
+      "eid": "E22",
+      "src": "A4",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Data accessible to indefinite persons violates data protection by default"
+    },
+    {
+      "eid": "E23",
+      "src": "A5",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Processor did not provide sufficient guarantees"
+    },
+    {
+      "eid": "E24",
+      "src": "A6",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Sub-processor engaged without authorisation"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "No access controls during upload violates security obligations"
+    },
+    {
+      "eid": "E26",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Ongoing confidentiality not ensured during upload"
+    },
+    {
+      "eid": "E27",
+      "src": "A9",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "Breach notification within 72 hours satisfies Article 33"
+    },
+    {
+      "eid": "E28",
+      "src": "A10",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "Communication to all affected candidates satisfies Article 34"
+    },
+    {
+      "eid": "E29",
+      "src": "R1",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Violation of integrity and confidentiality requires security review"
+    },
+    {
+      "eid": "E30",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Violation of processor selection obligation requires oversight mechanisms"
+    },
+    {
+      "eid": "E31",
+      "src": "R6",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Sub-processor violation requires enforcement of authorisation requirements"
+    },
+    {
+      "eid": "E32",
+      "src": "R4",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Data protection by default violation requires design improvements"
+    },
+    {
+      "eid": "E33",
+      "src": "R2",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Accountability violation requires documentation of compliance measures"
+    },
+    {
+      "eid": "E34",
+      "src": "R15",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Italian law requires cooperation with Garante investigation"
+    },
+    {
+      "eid": "E35",
+      "src": "R13",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Higher tier fines applicable for violation of Article 5(1)(f)"
+    },
+    {
+      "eid": "E36",
+      "src": "R12",
+      "dst": "C5",
+      "type": "applies-to",
+      "justification": "Lower tier fines applicable for violations of Articles 25 and 28"
+    },
+    {
+      "eid": "E37",
+      "src": "R16",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Member State discretion on fines for public authorities may limit monetary sanctions"
+    },
+    {
+      "eid": "E38",
+      "src": "F11",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Contractual specification of username/password access contrasts with actual practice"
+    },
+    {
+      "eid": "E39",
+      "src": "F15",
+      "dst": "I3",
+      "type": "supports",
+      "justification": "Public interest context heightens controller responsibility obligations"
+    },
+    {
+      "eid": "E40",
+      "src": "R3",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Controller responsibility requires DPIA for future large-scale processing"
+    }
+  ]
+}

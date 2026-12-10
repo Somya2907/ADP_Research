@@ -1,0 +1,876 @@
+{
+  "case_id": "GM11",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Mermaids is a UK registered charity (no. 1160575), established in the UK, subject to UK GDPR and DPA 2018 from 1 January 2021",
+      "polarity": "present",
+      "support_quote": "Mermaids is a United Kingdom registered charity (number 1160575)"
+    },
+    {
+      "fid": "F2",
+      "label": "Mermaids offers support to children, young people and families regarding gender non-conformity, processing sensitive personal data as core activity",
+      "polarity": "present",
+      "support_quote": "offering support to children, young people and their families regarding gender non-conformity"
+    },
+    {
+      "fid": "F3",
+      "label": "CEO created Groups.IO email group on 15 August 2016 for communication between CEO and 12 trustees",
+      "polarity": "present",
+      "support_quote": "the CEO created an internet-based email group on Groups.IO"
+    },
+    {
+      "fid": "F4",
+      "label": "No records existed relating to the group creation or security controls considered; CEO could not recall if public access was deliberate or oversight",
+      "polarity": "present",
+      "support_quote": "No records existed relating to the group creation or the controls considered at the time"
+    },
+    {
+      "fid": "F5",
+      "label": "Default Groups.IO setting was least secure: group listed in directory with publicly viewable messages; more secure alternatives were available",
+      "polarity": "present",
+      "support_quote": "The default Groups.IO setting was the least secure option: group listed in the directory with publicly viewable messages"
+    },
+    {
+      "fid": "F6",
+      "label": "Group actively used 15 Aug 2016 to 21 Jul 2017, then dormant but still holding emails, listed in search directory and indexed by Google",
+      "polarity": "present",
+      "support_quote": "actively used from 15 August 2016 to 21 July 2017, after which it became dormant but continued to hold emails"
+    },
+    {
+      "fid": "F7",
+      "label": "780 pages of confidential emails visible, containing personal data of 550 data subjects; 24 higher-risk emails; 15 subjects with special category data; 4 children aged 13 or under",
+      "polarity": "present",
+      "support_quote": "Approximately 780 pages of confidential emails were visible, containing personal data of 550 data subjects"
+    },
+    {
+      "fid": "F8",
+      "label": "Some emails showed exchanges with Tavistock and Portman NHS Foundation Trust disclosing health information",
+      "polarity": "present",
+      "support_quote": "Some emails showed exchanges with Tavistock and Portman NHS Foundation Trust disclosing health information"
+    },
+    {
+      "fid": "F9",
+      "label": "On 14 June 2019, a service user informed CEO that a journalist could view personal data online including child names, DOB, health details",
+      "polarity": "present",
+      "support_quote": "a service user informed the CEO that a Sunday Times journalist had contacted her"
+    },
+    {
+      "fid": "F10",
+      "label": "Mermaids took immediate steps to block access, reported to Commissioner same day, instructed specialist media law firm",
+      "polarity": "present",
+      "support_quote": "took immediate steps to block access, reported the matter to the Commissioner"
+    },
+    {
+      "fid": "F11",
+      "label": "Data protection consultant engaged 17 June 2019; specialist reviewed all systems; security assessment completed June-July 2019; CEO completed DP training 25 July 2019",
+      "polarity": "present",
+      "support_quote": "Mermaids engaged a data protection consultant on 17 June 2019"
+    },
+    {
+      "fid": "F12",
+      "label": "All staff and volunteers received mandatory DP training in December 2018, updated annually, but no one identified the insecure email group",
+      "polarity": "present",
+      "support_quote": "All staff and volunteers had received mandatory data protection training in December 2018"
+    },
+    {
+      "fid": "F13",
+      "label": "Mermaids cooperated with the Commissioner and replied to enquiries promptly",
+      "polarity": "present",
+      "support_quote": "Mermaids cooperated with the Commissioner and replied to enquiries promptly"
+    },
+    {
+      "fid": "F14",
+      "label": "Groups.IO is overseen by a third party based in the United States, constituting an international transfer of personal data",
+      "polarity": "present",
+      "support_quote": "Groups.IO was overseen by a third party based in the United States"
+    },
+    {
+      "fid": "F15",
+      "label": "Personal data was publicly accessible from 15 August 2016 until at least 14 June 2019, approximately 34 months",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F16",
+      "label": "No evidence of a data processing agreement with Groups.IO",
+      "polarity": "absent",
+      "support_quote": null
+    },
+    {
+      "fid": "F17",
+      "label": "No evidence of a DPIA being conducted prior to or during the processing",
+      "polarity": "absent",
+      "support_quote": null
+    },
+    {
+      "fid": "F18",
+      "label": "No evidence of any transfer mechanism (SCCs, adequacy decision, Privacy Shield certification) for the US transfer",
+      "polarity": "absent",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Mermaids violated the integrity and confidentiality principle under Article 5(1)(f) UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Mermaids failed to implement appropriate security measures under Article 32 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether Mermaids violated the accountability principle under Article 5(2) UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Mermaids processed special category data without a valid condition under Article 9 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Mermaids violated data protection by design and by default under Article 25 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether Mermaids maintained adequate records of processing activities under Article 30 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Mermaids complied with breach notification obligations under Articles 33 and 34 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether a DPIA was required and conducted under Article 35 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Whether Mermaids complied with international transfer requirements under Articles 44-49 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I10",
+      "label": "Whether Mermaids had a compliant data processing agreement with Groups.IO under Article 28 UK GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I11",
+      "label": "Whether Mermaids violated the storage limitation principle under Article 5(1)(e) UK GDPR",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "UK GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle: personal data must be processed with appropriate security against unauthorised or unlawful processing",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "UK GDPR Art. 5(2)",
+      "label": "Accountability principle: controller must be responsible for and able to demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "UK GDPR Art. 9(1) and 9(2)",
+      "label": "Processing of special categories of data (health, sexual orientation) is prohibited unless an exception in Art. 9(2) applies",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "UK GDPR Art. 25(1) and 25(2)",
+      "label": "Data protection by design and by default: controller must implement measures ensuring by default data is not accessible to indefinite number of persons",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "UK GDPR Art. 28(1) and 28(3)",
+      "label": "Processor obligations: controller must use processors with sufficient guarantees and have a binding contract with mandatory provisions",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "UK GDPR Art. 30(1) and 30(5)",
+      "label": "Records of processing activities must be maintained; exemption for sub-250 organisations does not apply where special category data is processed",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "UK GDPR Art. 32(1) and 32(2)",
+      "label": "Security of processing: controller must implement appropriate technical and organisational measures appropriate to the risk",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "UK GDPR Art. 33(1)",
+      "label": "Breach notification to supervisory authority without undue delay and where feasible within 72 hours",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "UK GDPR Art. 34(1)",
+      "label": "Communication of breach to data subjects without undue delay where high risk to rights and freedoms",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "UK GDPR Art. 35(1) and 35(3)(b)",
+      "label": "DPIA required where processing likely to result in high risk, particularly large-scale processing of special category data",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "UK GDPR Art. 44 read with Arts. 45-49",
+      "label": "International transfers to third countries only permitted with adequacy decision, appropriate safeguards, or derogations",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "UK GDPR Art. 83(2), (4) and (5)",
+      "label": "Administrative fines criteria and tiers: up to GBP 8.7m/2% for Arts. 25-39 violations; up to GBP 17.5m/4% for Arts. 5, 6, 7, 9 violations",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "UK GDPR Art. 5(1)(e)",
+      "label": "Storage limitation: personal data kept in identifiable form no longer than necessary for the purposes of processing",
+      "authority": "binding",
+      "jurisdiction": "UK",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F15"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Mermaids used the least secure default setting on Groups.IO, making 780 pages of confidential emails including special category data of 550 subjects publicly viewable and searchable for approximately 34 months. No security controls were applied. This is a fundamental failure to ensure appropriate security against unauthorised processing."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "No records existed relating to the group creation or security controls considered. The CEO could not recall whether public accessibility was deliberate or an oversight. Mermaids cannot demonstrate compliance with Art. 5(1) as required by the accountability principle."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Fifteen data subjects had special category data (health, sexual orientation) made publicly accessible. Four were children aged 13 or under. The inadvertent public disclosure of this data to an indefinite audience cannot be justified under any exception in Art. 9(2). No explicit consent was obtained for public disclosure; the data was not manifestly made public by the data subjects themselves."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F5"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 25(2) specifically requires that by default personal data are not made accessible without the individual's intervention to an indefinite number of natural persons. The Groups.IO default setting did exactly the opposite. Mermaids failed to select the most privacy-protective configuration despite more secure alternatives being available at no additional cost. The processing continued beyond 25 May 2018 when Art. 25 became applicable."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3",
+        "F14",
+        "F16"
+      ],
+      "issue_ref": "I10",
+      "result": "violated",
+      "reasoning": "Groups.IO acted as a processor hosting Mermaids email data. There is no evidence of a data processing agreement meeting Art. 28(3) requirements. The absence of such an agreement covering subject-matter, duration, nature and purpose of processing, data types, and controller obligations is a violation."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F4",
+        "F7"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Mermaids processed special category data, so the sub-250 employee exemption in Art. 30(5) does not apply. No records existed for the Groups.IO processing activity. This is a failure to maintain required records of processing activities."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The risk was high given special category data of vulnerable individuals including children. The least secure default setting was used with no encryption, access controls, or regular security testing. Basic access restrictions (password protection, private group settings) were available at no cost but not selected. This fails every element of Art. 32(1)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "Mermaids became aware of the breach on 14 June 2019 and reported to the Commissioner the same day, well within the 72-hour window required by Art. 33(1)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F7",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "requires-fact",
+      "reasoning": "The breach involved special category data of children and vulnerable individuals, clearly meeting the high risk threshold of Art. 34(1). While Mermaids took immediate steps, the facts do not specify whether all affected data subjects (particularly the 24 higher-risk and 550 total) were individually notified. Compliance depends on whether individual notifications were actually sent without undue delay."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F2",
+        "F7",
+        "F17"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Mermaids core activities involve processing special category data of vulnerable individuals including children, triggering Art. 35(3)(b). No evidence exists that a DPIA was conducted prior to or during the Groups.IO processing. This is a violation of the DPIA obligation."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F3",
+        "F14",
+        "F18"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Groups.IO is based in the US, making the data transfer an international transfer under Art. 44. No evidence exists of an adequacy decision, standard contractual clauses, binding corporate rules, or any other valid transfer mechanism. The absence of any documented transfer safeguard violates Chapter V."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I11",
+      "result": "violated",
+      "reasoning": "The email group became dormant in July 2017 but data remained publicly accessible until June 2019. No retention policy required deletion of dormant data. Keeping personal data publicly accessible for nearly two years after active use ceased, without any identified continuing purpose, violates the storage limitation principle."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A10",
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct a comprehensive DPIA for all processing activities involving special category data, particularly those involving children and health data",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Implement appropriate technical and organisational security measures for all platforms and systems, including access controls, encryption, and regular security testing",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Establish and maintain comprehensive records of all processing activities under Art. 30, including purposes, data categories, recipients, transfers, retention periods, and security measures",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Enter into compliant data processing agreements with all processors including cloud-based and US-based service providers, containing all mandatory Art. 28(3) provisions",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Implement data protection by design and by default, adopting most privacy-protective default settings for all systems ensuring data is not accessible to indefinite number of persons",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Establish a lawful mechanism for any international transfers of personal data to third countries (e.g., standard contractual clauses with supplementary measures for US transfers)",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Ensure all affected data subjects whose data was exposed at high risk have been individually notified of the breach, the nature of data exposed, and measures taken",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Establish and enforce data retention and deletion policies ensuring personal data is not kept longer than necessary and dormant repositories are identified and purged",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Provide enhanced and ongoing data protection training covering practical security configuration and regular audits of all systems holding personal data",
+      "required_by": "R7",
+      "status": "recommended",
+      "jurisdiction": "UK",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Document all processing decisions, security assessments, and compliance measures to demonstrate ongoing accountability under Art. 5(2)",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "UK",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Least secure default setting directly raises integrity and confidentiality issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Scale and sensitivity of exposed data establishes severity of security failure"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of records directly raises accountability issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F7",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Public exposure of health and sexual orientation data raises special category issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Default public accessibility contradicts data protection by default requirement"
+    },
+    {
+      "eid": "E6",
+      "src": "F14",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "US-based processor triggers international transfer requirements"
+    },
+    {
+      "eid": "E7",
+      "src": "F14",
+      "dst": "I10",
+      "type": "triggers",
+      "justification": "Use of third-party platform triggers processor agreement requirements"
+    },
+    {
+      "eid": "E8",
+      "src": "F9",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Discovery of breach triggers notification obligations"
+    },
+    {
+      "eid": "E9",
+      "src": "F6",
+      "dst": "I11",
+      "type": "triggers",
+      "justification": "Dormant group retaining data raises storage limitation issue"
+    },
+    {
+      "eid": "E10",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(f) integrity and confidentiality principle applied to security failure"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability principle applied to absence of records"
+    },
+    {
+      "eid": "E12",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 9 special category rules applied to public exposure of health and sexual orientation data"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 25 data protection by default applied to default public accessibility"
+    },
+    {
+      "eid": "E14",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 28 processor requirements applied to Groups.IO relationship"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 30 records obligation applied to absence of processing records"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 32 security requirements applied to inadequate security measures"
+    },
+    {
+      "eid": "E17",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 33 breach notification applied to same-day reporting"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 34 data subject notification applied to high-risk breach"
+    },
+    {
+      "eid": "E19",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 35 DPIA requirement applied to special category data processing"
+    },
+    {
+      "eid": "E20",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Arts. 44-49 transfer rules applied to US-based Groups.IO"
+    },
+    {
+      "eid": "E21",
+      "src": "R13",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(e) storage limitation applied to dormant data retention"
+    },
+    {
+      "eid": "E22",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Security failure establishes non-compliance"
+    },
+    {
+      "eid": "E23",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Accountability failure establishes non-compliance"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Special category data violation establishes non-compliance"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Data protection by default violation establishes non-compliance"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Processor agreement violation establishes non-compliance"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Records obligation violation establishes non-compliance"
+    },
+    {
+      "eid": "E28",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Security of processing violation establishes non-compliance"
+    },
+    {
+      "eid": "E29",
+      "src": "A8",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Same-day notification satisfies Art. 33 72-hour requirement"
+    },
+    {
+      "eid": "E30",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "DPIA failure establishes non-compliance"
+    },
+    {
+      "eid": "E31",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "International transfer violation establishes non-compliance"
+    },
+    {
+      "eid": "E32",
+      "src": "A12",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Storage limitation violation establishes non-compliance"
+    },
+    {
+      "eid": "E33",
+      "src": "A9",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Insufficient facts to determine full compliance with Art. 34 data subject notification"
+    },
+    {
+      "eid": "E34",
+      "src": "R1",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Integrity and confidentiality violation requires implementation of appropriate security measures"
+    },
+    {
+      "eid": "E35",
+      "src": "R2",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Accountability violation requires documentation of all compliance measures"
+    },
+    {
+      "eid": "E36",
+      "src": "R4",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Data protection by default violation requires privacy-protective default settings"
+    },
+    {
+      "eid": "E37",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Processor obligation violation requires compliant data processing agreements"
+    },
+    {
+      "eid": "E38",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Records violation requires establishment of comprehensive processing records"
+    },
+    {
+      "eid": "E39",
+      "src": "R7",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Security violation requires implementation of appropriate technical and organisational measures"
+    },
+    {
+      "eid": "E40",
+      "src": "R9",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "High-risk breach requires individual notification to affected data subjects"
+    },
+    {
+      "eid": "E41",
+      "src": "R10",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "DPIA obligation requires comprehensive impact assessment"
+    },
+    {
+      "eid": "E42",
+      "src": "R11",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "International transfer violation requires lawful transfer mechanism"
+    },
+    {
+      "eid": "E43",
+      "src": "R13",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Storage limitation violation requires retention and deletion policies"
+    },
+    {
+      "eid": "E44",
+      "src": "F13",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Cooperation with Commissioner is a mitigating factor under Art. 83(2)(f) but does not negate violations"
+    },
+    {
+      "eid": "E45",
+      "src": "F10",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Immediate remedial action is a mitigating factor under Art. 83(2)(c) but does not negate violations"
+    },
+    {
+      "eid": "E46",
+      "src": "R12",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Art. 83 fine tiers applicable to the identified violations"
+    },
+    {
+      "eid": "E47",
+      "src": "F2",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Core activity of processing special category data of children triggers DPIA requirement"
+    },
+    {
+      "eid": "E48",
+      "src": "R7",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Security obligation supports need for enhanced practical training on security configuration"
+    }
+  ]
+}

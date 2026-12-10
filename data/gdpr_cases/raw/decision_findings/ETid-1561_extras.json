@@ -1,0 +1,50 @@
+{
+ "case_id": "GE6",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 14",
+  "GDPR Art. 24",
+  "GDPR Art. 25",
+  "GDPR Art. 28",
+  "LOPDGDD Art. 6",
+  "LOPDGDD Art. 28"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 14",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 24",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 25",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 28",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "LOPDGDD Art. 6",
+   "status": "violated",
+   "quote": "se sancione a SUMINISTRADOR IBÉRICO DE ENERGÍA, S.L., con NIF B67421867, por una infracción del Artículo 6.1 del RGPD, tipificada en el Artículo 83.5 del RGPD",
+   "grounded": true
+  },
+  {
+   "provision": "LOPDGDD Art. 28",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

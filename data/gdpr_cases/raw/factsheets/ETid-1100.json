@@ -1,0 +1,253 @@
+{
+ "case_id": "GM7",
+ "kept": [
+  {
+   "fact": "The Region of Tuscany notified the Italian Data Protection Authority of a personal data breach on 30 July 2020, with supplementary notes on 31 July and 6 August 2020.",
+   "origin": "conduct",
+   "quote": "Con nota del 30 luglio 2020 - integrata con le successive note del 31 luglio e del 6 agosto 2020 - la Regione Toscana ha notificato a questa Autorità"
+  },
+  {
+   "fact": "The data breach occurred on 27 July 2020.",
+   "origin": "conduct",
+   "quote": "una violazione dei dati personali, avvenuta il 27 luglio 2020"
+  },
+  {
+   "fact": "Personal data of 3,548 individuals who participated as candidates in pre-selection tests were accidentally published.",
+   "origin": "conduct",
+   "quote": "la pubblicazione accidentale di alcuni dati personali, riferiti a 3.548 interessati, che hanno partecipato, in qualità di candidati, alle prove preselettive"
+  },
+  {
+   "fact": "The pre-selection tests took place on 21, 22 and 23 July 2020 as part of a public competition for the permanent recruitment of 84 administrative assistants.",
+   "origin": "background",
+   "quote": "prove preselettive, svoltesi nelle giornate del 21, 22 e 23 luglio 2020, del concorso pubblico per esami per l'assunzione a tempo indeterminato di n. 84 assistenti amministrativi"
+  },
+  {
+   "fact": "The competition was announced by executive decree no. 1076 of 24 January 2020.",
+   "origin": "background",
+   "quote": "indetto con decreto dirigenziale n. 1076 del 24 gennaio 2020"
+  },
+  {
+   "fact": "On 27 July 2020 at 15:45, the person responsible for the competition procedure received a report that a screenshot had been published in a WhatsApp group related to the competition.",
+   "origin": "conduct",
+   "quote": "in data 27 luglio 2020, alle ore 15.45, la responsabile del predetto procedimento concorsuale riceveva una segnalazione circa l'avvenuta pubblicazione"
+  },
+  {
+   "fact": "The screenshot showed a communication apparently exchanged between a candidate and the company Scanshare S.r.l.",
+   "origin": "conduct",
+   "quote": "dello screenshot di una comunicazione apparentemente intercorsa tra un candidato e la società Scanshare S.r.l."
+  },
+  {
+   "fact": "Scanshare S.r.l. had been contracted to organise and manage the pre-selection phase of the competition and was designated as data processor.",
+   "origin": "background",
+   "quote": "affidataria del servizio di organizzazione e gestione della preselezione delle prove concorsuali e Responsabile del trattamento dei dati"
+  },
+  {
+   "fact": "The contract between the Region and Scanshare was signed on 17 July 2020.",
+   "origin": "background",
+   "quote": "contratto di affidamento del servizio di \"Organizzazione e gestione della preselezione delle prove concorsuali\" CIG 815268507F, siglato dalle parti in data 17/07/2020"
+  },
+  {
+   "fact": "The screenshot contained a web address from which a file with the personal details and test scores of candidates who participated on 21, 22 and 23 July 2020 could be downloaded.",
+   "origin": "conduct",
+   "quote": "un indirizzo web dal quale era possibile scaricare un file con le anagrafiche di coloro che avevano partecipato alla preselezione nei giorni 21, 22 e 23 luglio 2020 e i punteggi delle relative prove"
+  },
+  {
+   "fact": "During the upload phase of candidate data to prepare files for the administration, Scanshare mistakenly sent an email to a candidate who had asked about the timing of results publication, containing the URL that would host the candidate access portal.",
+   "origin": "conduct",
+   "quote": "è stata erroneamente inviata una email ad una candidata che chiedeva, direttamente all'affidatario, informazioni riguardo i tempi della pubblicazione dei risultati, contenente l'url"
+  },
+  {
+   "fact": "The URL coincided with the path where data was being uploaded, making the data accessible to anyone with the link.",
+   "origin": "conduct",
+   "quote": "La violazione è avvenuta a causa della casuale coincidenza dell'url del portale con il percorso in cui i dati erano in trasmissione"
+  },
+  {
+   "fact": "The data upload started at 14:49 and ended at 15:49 on 27 July 2020, lasting approximately one hour.",
+   "origin": "conduct",
+   "quote": "L'upload è iniziato alle 14:49 e terminato alle 15:49"
+  },
+  {
+   "fact": "During the upload phase, no authentication or access control system had been configured on the server, so the data were available to anyone with the link.",
+   "origin": "conduct",
+   "quote": "Nella fase di upload dei dati il sistema di protezione non era stato configurato e quindi i dati sono stati resi disponibili a chiunque avesse il link"
+  },
+  {
+   "fact": "The data were hosted on a system entirely managed by Scanshare, placed on a cloud service of its own choosing.",
+   "origin": "conduct",
+   "quote": "durante la violazione i dati erano presenti sul sistema interamente gestito da parte del Responsabile e collocato presso un sistema di cloud di sua scelta"
+  },
+  {
+   "fact": "Scanshare had requested access logs from the hosting provider Hostinger.",
+   "origin": "conduct",
+   "quote": "è stata inoltrata ad Hostinger richiesta dei log degli indirizzi IP che hanno avuto accesso ai dati"
+  },
+  {
+   "fact": "Scanshare reported that it was presumable only a small number of candidates had accessed the data.",
+   "origin": "conduct",
+   "quote": "È presumibile che un numero esiguo di candidati abbia avuto accesso"
+  },
+  {
+   "fact": "Scanshare stated that the accidentally published data were contained in files and tables that were not easy to interpret.",
+   "origin": "conduct",
+   "quote": "i dati pubblicati accidentalmente erano contenuti in file e tabelle non di facile interpretazione"
+  },
+  {
+   "fact": "The exposed data included name, surname, date of birth, tax code, day and session of the test, questionnaire number, detailed results of individual questionnaires, and overall score of approximately 3,600 candidates.",
+   "origin": "conduct",
+   "quote": "nome, cognome, data di nascita, codice fiscale, giorno della prova e sessione di convocazione, numero di questionario estratto"
+  },
+  {
+   "fact": "The Region had not received any communication or authorisation request from Scanshare regarding the involvement of third parties as sub-processors.",
+   "origin": "conduct",
+   "quote": "non ha mai \"ricevuto comunicazioni né richieste di autorizzazione, da parte della [stessa], riguardanti il coinvolgimento di soggetti terzi e la loro nomina a sub-responsabili del trattamento dei dati\""
+  },
+  {
+   "fact": "The Region sent a formal warning to Scanshare on 29 July 2020.",
+   "origin": "conduct",
+   "quote": "ha provveduto ad inviare diffida nei confronti della Ditta responsabile \"Scanshare\" già in data 29/07/2020"
+  },
+  {
+   "fact": "The Region communicated the data breach to each of the more than 3,500 candidates.",
+   "origin": "conduct",
+   "quote": "comunicando ad ognuno degli oltre tremilacinquecento candidati, tempestivamente, […], l'incidente del \"data breach\" occorso"
+  },
+  {
+   "fact": "Between 31 July and 17 September 2020, the authority received several dozen complaints from competition participants regarding the breach.",
+   "origin": "background",
+   "quote": "sono pervenuti a questa Autorità numerosi reclami (diverse decine) relativi alla questione sopra descritta"
+  },
+  {
+   "fact": "The Region argued that finding the URL through ordinary web browsing during the limited upload timeframe was so difficult as to be virtually impossible.",
+   "origin": "controller_statement",
+   "quote": "rintracciare la URL tramite una ordinaria \"navigazione\" sul web nel lasso temporale (comunque limitato) di upload dei dati fosse, se pur non impossibile, talmente arduo"
+  },
+  {
+   "fact": "The Region stated that, as far as it knew, the exposure resulted in only one unauthorised access.",
+   "origin": "controller_statement",
+   "quote": "l'esposizione ha comunque prodotto un solo accesso non consentito"
+  },
+  {
+   "fact": "The Region argued it had taken all precautions, including contractual provisions requiring Scanshare to implement security measures and ensure confidentiality.",
+   "origin": "controller_statement",
+   "quote": "nonostante tutte le cautele adottate da parte dell'Ente, la Ditta affidataria si è resa comunque responsabile dell'incidente"
+  },
+  {
+   "fact": "Scanshare's technical offer, which was an integral part of the contract, specified that candidates would access their own test results online using a username and password.",
+   "origin": "background",
+   "quote": "la Scanshare garantirà, immediatamente dopo la conclusione delle prove, l'accesso on-line degli elaborati, della scheda anagrafica, del codice di abbinamento e del correttore al Candidato che, con username e password"
+  },
+  {
+   "fact": "Scanshare did not adopt any measure to ensure that each candidate's personal data were accessible only to that candidate or authorised persons during the upload operation.",
+   "origin": "conduct",
+   "quote": "la Società non avesse tuttavia adottato alcuna misura idonea a garantire che i dati personali di ciascun interessato fossero resi disponibili esclusivamente allo stesso o a soggetti autorizzati"
+  },
+  {
+   "fact": "The Region submitted its defence memorandum on 4 January 2021.",
+   "origin": "controller_reply",
+   "quote": "La Regione ha fatto pervenire le proprie memorie difensive con nota del 4 gennaio 2021"
+  },
+  {
+   "fact": "The Region of Tuscany is headquartered in Florence, Piazza Duomo 10.",
+   "origin": "background",
+   "quote": "con sede legale in Firenze (FI), Piazza Duomo 10, C.F. 01386030488"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The Region immediately contacted Scanshare upon learning of the breach to suspend the unauthorised publication.",
+   "origin": "conduct",
+   "quote": "si metteva immediatamente in contatto con l'affidatario, al fine di sospendere immediatamente la pubblicazione non autorizzata",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "The Region sent a further formal warning to Scanshare on 23 December 2020, reserving the right to seek reimbursement if a sanction were imposed.",
+   "origin": "conduct",
+   "quote": "in data 23/12/2020, Regione Toscana ha inviato ulteriore diffida alla Ditta affidataria",
+   "reason": "leak: mentions a sanction"
+  },
+  {
+   "fact": "The Region argued that the direct email communication to the candidate was never authorised by the administration and was in open violation of contractual clauses.",
+   "origin": "controller_statement",
+   "quote": "tale comunicazione diretta non [è] mai stata autorizzata dall'Amministrazione, risultando al contrario fornita in aperta violazione delle clausole contrattuali",
+   "reason": "leak: says violation"
+  },
+  {
+   "fact": "Article 16 of the service contract required Scanshare to provide sufficient guarantees in terms of specialist knowledge, reliability and resources to implement technical and organisational measures meeting GDPR requirements.",
+   "origin": "background",
+   "quote": "L'appaltatore, in quanto Responsabile, fornisce garanzie sufficienti, in particolare in termini di conoscenze specialistiche, affidabilità e risorse",
+   "reason": "leak: cites an article, names the GDPR, judges the conduct, uses the regulator's legal standard"
+  },
+  {
+   "fact": "The authority sent the Region a notice of initiation of proceedings on 4 December 2020.",
+   "origin": "assessment",
+   "quote": "Con nota del 4 dicembre 2020, l'Ufficio, sulla base degli elementi acquisiti, dalle verifiche compiute e dei fatti emersi a seguito dell'attività istruttoria, ha notificato alla Regione Toscana",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority acknowledged that the Region had promptly notified the breach and informed the affected individuals, and had adopted measures the authority considered adequate to remedy the breach.",
+   "origin": "assessment",
+   "quote": "la Regione ha tempestivamente notificato la violazione dei dati personali all'Autorità e ha prontamente informato, mediante un messaggio di posta elettronica, gli interessati coinvolti",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the Region, as controller, remained responsible for the breach even though it was primarily caused by the processor's failure to implement access controls.",
+   "origin": "assessment",
+   "quote": "le argomentazioni difensive della stessa seppur tenute in debita considerazione ai fini del presente provvedimento, non sono infatti sufficienti a escludere completamente la responsabilità del titolare del trattamento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that the absence of adequate technical and organisational measures during the upload operation led to the online dissemination of candidates' personal data.",
+   "origin": "assessment",
+   "quote": "l'assenza di misure tecniche e organizzative adeguate ai rischi connessi alla specifica operazione di upload dei dati",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the high number of affected data subjects (over three thousand) as an aggravating factor.",
+   "origin": "sanction",
+   "quote": "è stato considerato l'elevato numero (oltre tremila partecipanti al concorso) di interessati i cui dati sono stati diffusi",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered as mitigating that the breach lasted only about one hour.",
+   "origin": "sanction",
+   "quote": "protrattasi comunque per un breve arco temporale (circa un'ora)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered as mitigating that the breach was primarily attributable to the processor's failure to implement security measures.",
+   "origin": "sanction",
+   "quote": "è risultata essere riconducibile principalmente alla mancata predisposizione di specifiche misure di sicurezza da parte del responsabile del trattamento",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered as mitigating that the controller adopted adequate measures to remedy the breach and mitigate its effects after becoming aware of it.",
+   "origin": "sanction",
+   "quote": "il titolare del trattamento, dopo essere venuto a conoscenza della stessa, ha adottato adeguate misure per porvi rimedio e attenuarne i possibili effetti negativi",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Region provided extensive cooperation during the investigation.",
+   "origin": "sanction",
+   "quote": "La Regione ha inoltre prestato la propria ampia collaborazione nel corso dell'istruttoria",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "No prior relevant violations or prior corrective measures had been imposed on the Region.",
+   "origin": "sanction",
+   "quote": "Non risultano precedenti violazioni pertinenti commesse dal titolare del trattamento o precedenti provvedimenti",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority imposed a fine of EUR 10,000 on the Region of Tuscany.",
+   "origin": "sanction",
+   "quote": "si ritiene di determinare l'ammontare della sanzione pecuniaria, nella misura di euro 10.000 (diecimila)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered publication of the decision on the Garante's website as an accessory sanction.",
+   "origin": "sanction",
+   "quote": "debba applicarsi la sanzione accessoria della pubblicazione sul sito web del Garante del presente provvedimento",
+   "reason": "origin: sanction"
+  }
+ ]
+}

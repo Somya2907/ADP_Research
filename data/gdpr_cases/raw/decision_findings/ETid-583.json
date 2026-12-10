@@ -1,0 +1,111 @@
+{
+ "case_id": "GE1",
+ "etid": 583,
+ "chars": 22907,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "31",
+   "status": "violated",
+   "quote": "stwierdzając naruszenie przez Anwara Sp. z o.o. z siedzibą w Warszawie przy Al. Jerozolimskich 81, przepisu art. 31 oraz art. 58 ust. 1 lit. a) Rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "violated",
+   "quote": "Takie działanie Spółki stanowi naruszenie art. 58 ust. 1 lit. a) Rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "podlega zaś – zgodnie z art. 83 ust 5 lit e) in fine Rozporządzenia 2016/679 – administracyjnej karze pieniężnej w wysokości do 20 000 000 EUR"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "Zgodnie z art. 57 ust. 1 lit. a) Rozporządzenia 2016/679, Prezes UODO – jako organ nadzorczy w rozumieniu art. 51 Rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "51",
+   "status": "mentioned",
+   "quote": "Prezes UODO – jako organ nadzorczy w rozumieniu art. 51 Rozporządzenia 2016/679 – na swoim terytorium monitoruje"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "mentioned",
+   "quote": "czy Skarżący zwracał się do Spółki z żądaniem spełnienia wobec niego obowiązku informacyjnego, wynikającego z art. 13, 14 lub 15 Rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "14",
+   "status": "mentioned",
+   "quote": "czy Skarżący zwracał się do Spółki z żądaniem spełnienia wobec niego obowiązku informacyjnego, wynikającego z art. 13, 14 lub 15 Rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "15",
+   "status": "mentioned",
+   "quote": "czy Skarżący zwracał się do Spółki z żądaniem spełnienia wobec niego obowiązku informacyjnego, wynikającego z art. 13, 14 lub 15 Rozporządzenia 2016/679"
+  },
+  {
+   "law": "Kodeks postępowania administracyjnego",
+   "article": "104",
+   "status": "mentioned",
+   "quote": "Na podstawie art. 104 § 1 ustawy z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego"
+  },
+  {
+   "law": "Kodeks postępowania administracyjnego",
+   "article": "12",
+   "status": "mentioned",
+   "quote": "określonymi w art. 12 ust. 1 ustawy z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego zasadami wnikliwości i szybkości postępowania"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "7",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i ust. 2, art. 60, art. 101, art. 101a ust. 2, art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "60",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i ust. 2, art. 60, art. 101, art. 101a ust. 2, art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "101",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i ust. 2, art. 60, art. 101, art. 101a ust. 2, art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "101a",
+   "status": "mentioned",
+   "quote": "w oparciu o art. 101a ust. 1 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych – do przedstawienia sprawozdania finansowego Spółki za rok 2019"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "103",
+   "status": "mentioned",
+   "quote": "Stosownie do treści art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych równowartość wyrażonych w euro kwot"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "74",
+   "status": "mentioned",
+   "quote": "Zgodnie z art. 74 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych wniesienie przez stronę skargi do sądu administracyjnego wstrzymuje wykonanie decyzji"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "105",
+   "status": "mentioned",
+   "quote": "Zgodnie z art. 105 ust. 1 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych, administracyjną karę pieniężną należy uiścić w terminie 14 dni"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,199 @@
+{
+ "case_id": "GH6",
+ "kept": [
+  {
+   "fact": "KG COM operates several websites offering fortune-telling consultations to customers via online chat or telephone.",
+   "origin": "background",
+   "quote": "La société KG COM exploite plusieurs sites web afin de proposer à ses clients des consultations de voyance via une interface de dialogue en ligne (chat) ou par téléphone."
+  },
+  {
+   "fact": "In 2020, a press article revealed the existence of a personal data leak involving KG COM.",
+   "origin": "background",
+   "quote": "la publication d'un article de presse en 2020 révélant l'existence d'une fuite de données personnelles impliquant la société"
+  },
+  {
+   "fact": "Following the press article, the CNIL conducted three control missions.",
+   "origin": "background",
+   "quote": "la CNIL a procédé à trois missions de contrôle"
+  },
+  {
+   "fact": "KG COM has clients and prospects in several EU Member States, including Belgium, Luxembourg, Italy, Spain, Portugal, Bulgaria, and Berlin.",
+   "origin": "background",
+   "quote": "KG COM a des clients et prospects de plusieurs États membres de l'Union européenne"
+  },
+  {
+   "fact": "KG COM employs only a few staff members.",
+   "origin": "background",
+   "quote": "a tenu compte de la structure de la société qui n'emploie que quelques salariés"
+  },
+  {
+   "fact": "KG COM systematically recorded all telephone calls between teleoperators and prospects, as well as between fortune-tellers and clients.",
+   "origin": "conduct",
+   "quote": "La société enregistrait systématiquement l'intégralité des appels téléphoniques passés entre les téléopérateurs et les prospects, ainsi qu'entre les voyants et les clients"
+  },
+  {
+   "fact": "The stated purposes of the call recordings were quality control, proof of contract subscription, and potential judicial requisitions.",
+   "origin": "conduct",
+   "quote": "à des fins de contrôle de la qualité du service, de preuve de la souscription du contrat et dans la perspective de réquisitions judiciaires"
+  },
+  {
+   "fact": "KG COM subsequently stopped telephone fortune-telling consultations and therefore the telephone recordings.",
+   "origin": "conduct",
+   "quote": "la société a désormais arrêté les consultations de voyance par téléphone, et donc les enregistrements téléphoniques"
+  },
+  {
+   "fact": "KG COM did not provide justification for why it had been necessary to systematically record all conversations in their entirety for the stated purposes.",
+   "origin": "conduct",
+   "quote": "elle n'a cependant pas donné de justification, pour le passé, concernant la nécessité d'enregistrer systématiquement l'intégralité des conversations"
+  },
+  {
+   "fact": "KG COM stored customers' banking data beyond the time strictly necessary for completing transactions.",
+   "origin": "conduct",
+   "quote": "La société conserve les données bancaires de ses clients, au-delà du temps strictement nécessaire à la réalisation de la transaction"
+  },
+  {
+   "fact": "The banking data was retained for fraud prevention purposes and to facilitate customers' purchase of further fortune-telling consultations.",
+   "origin": "conduct",
+   "quote": "à des fins de lutte contre la fraude et pour faciliter l'achat de nouvelles consultations de voyance par les clients"
+  },
+  {
+   "fact": "KG COM did not obtain customer consent for storing banking data to facilitate future purchases.",
+   "origin": "conduct",
+   "quote": "la société aurait dû recueillir le consentement des personnes"
+  },
+  {
+   "fact": "During consultations, clients communicated data relating to their health status and sexual orientation, which fortune-tellers noted on records they kept.",
+   "origin": "conduct",
+   "quote": "les clients peuvent communiquer des données relatives à leur état de santé et à leur orientation sexuelle, qui sont notées sur des fiches conservées par les voyants"
+  },
+  {
+   "fact": "KG COM did not obtain prior explicit consent from clients for the processing of their health and sexual orientation data.",
+   "origin": "conduct",
+   "quote": "La société aurait dû recueillir un consentement préalable et explicite des clients au traitement de leurs données sensibles"
+  },
+  {
+   "fact": "KG COM did not provide specific information to clients about the collection of their sensitive data.",
+   "origin": "conduct",
+   "quote": "La société aurait dû également fournir une information spécifique sur la collecte de leurs données sensibles"
+  },
+  {
+   "fact": "KG COM used insufficiently robust passwords for user accounts.",
+   "origin": "conduct",
+   "quote": "la société a mis en place des mots de passe insuffisamment robustes pour les comptes utilisateurs"
+  },
+  {
+   "fact": "KG COM used the HTTP protocol instead of HTTPS for access to the website www.voyance-en-direct.tv.",
+   "origin": "conduct",
+   "quote": "n'a pas sécurisé l'accès au site web www.voyance-en-direct.tv en utilisant le protocole HTTP au lieu du protocole HTTPS"
+  },
+  {
+   "fact": "KG COM used an encryption mechanism for banking data that had vulnerabilities.",
+   "origin": "conduct",
+   "quote": "utilisé un mécanisme de chiffrement des données bancaires qui présentait des vulnérabilités"
+  },
+  {
+   "fact": "On 29 September 2020, a journalist informed KG COM of a data leak and provided the company with a sample of its database.",
+   "origin": "conduct",
+   "quote": "La société a été informée le 29 septembre 2020 être l'objet d'une fuite de données par un journaliste qui lui a communiqué un échantillon de sa base de données"
+  },
+  {
+   "fact": "KG COM did not notify the CNIL of the data breach.",
+   "origin": "conduct",
+   "quote": "La société n'a pourtant pas notifié à la CNIL la violation de données"
+  },
+  {
+   "fact": "KG COM argued it could not confirm the breach because its server had been shut down and its subcontractor had not retained server connection logs.",
+   "origin": "controller_statement",
+   "quote": "Elle a estimé ne pas pouvoir constater la violation en raison de la fermeture de son serveur et de l'absence de conservation des journaux de connexion (logs) au serveur par son sous-traitant"
+  },
+  {
+   "fact": "The CNIL initially found no cookie information banner on KG COM's website and that three cookies were deposited on users' devices without consent upon arrival at the site.",
+   "origin": "conduct",
+   "quote": "l'absence de bandeau d'information relatif aux cookies et le dépôt de trois cookies sur le terminal de l'utilisateur sans son consentement et dès son arrivée sur le site"
+  },
+  {
+   "fact": "KG COM subsequently implemented a cookie information banner, but it did not allow users to refuse cookies as easily as accepting them.",
+   "origin": "conduct",
+   "quote": "La société a ensuite mis en place un bandeau d'information, mais qui ne permettait pas de refuser le dépôt de cookies aussi facilement que de les accepter"
+  },
+  {
+   "fact": "During the proceedings, KG COM implemented a compliant cookie banner and stopped depositing consent-required cookies without obtaining user consent.",
+   "origin": "conduct",
+   "quote": "la société a mis en place un bandeau d'information conforme aux exigences de la CNIL et a cessé de déposer des cookies soumis à consentement sans avoir recueilli le consentement"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "KG COM reported a negative net result for the year 2020 after a significant decline in turnover in recent years.",
+   "origin": "background",
+   "quote": "un résultat net négatif sur l'année 2020 après une baisse importante de son chiffre d'affaires sur les dernières années",
+   "reason": "leak: mentions the sanction stage"
+  },
+  {
+   "fact": "The CNIL found that KG COM could have identified the data breach by comparing the sample provided by the journalist to its own database.",
+   "origin": "assessment",
+   "quote": "la société pouvait identifier la violation de données en comparant l'échantillon de données communiqué par le journaliste à sa base de données",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The CNIL concluded that KG COM, as data controller, was obligated to notify the breach even if it originated from a subcontractor's error.",
+   "origin": "assessment",
+   "quote": "la société, en sa qualité de responsable du traitement, avait l'obligation de notifier la violation de données même si celle-ci avait pour origine une erreur de la part du sous-traitant",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The CNIL found that the legitimate interest basis applied to storing banking data for fraud prevention but not for facilitating future purchases.",
+   "origin": "assessment",
+   "quote": "Si la base légale pour la conservation des données bancaires à des fins de lutte contre la fraude est l'intérêt légitime, cela ne s'applique pas à la conservation en vue d'achats ultérieurs",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The CNIL concluded that clients' willingness to receive fortune-telling services and spontaneously sharing sensitive information could not be considered explicit consent.",
+   "origin": "assessment",
+   "quote": "La simple volonté de recevoir des prestations de voyance et de livrer spontanément des informations sensibles ne peut être considérée comme un consentement explicite",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The CNIL found that the use of HTTP instead of HTTPS exposed data to risks of computer attacks or data leaks.",
+   "origin": "assessment",
+   "quote": "qui exposait alors les données à des risques d'attaques informatiques ou de fuite de données",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The decision was adopted in cooperation with European counterparts from Belgium, Luxembourg, Italy, Spain, Portugal, Bulgaria, and Berlin under the one-stop-shop mechanism.",
+   "origin": "assessment",
+   "quote": "Cette amende a été prise en coopération avec les homologues européens de la CNIL (Belgique, Luxembourg, Italie, Espagne, Portugal, Bulgarie, Berlin) dans le cadre du guichet unique",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The CNIL's restricted committee imposed a fine of EUR 120,000 for GDPR violations.",
+   "origin": "sanction",
+   "quote": "une amende de 120 000 euros au regard des manquements au règlement général sur la protection des données (RGPD)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The CNIL imposed a separate fine of EUR 30,000 for the cookie-related violation.",
+   "origin": "sanction",
+   "quote": "une amende de 30 000 euros concernant le manquement relatif à l'utilisation des cookies",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "In determining the fine amount, the CNIL considered the particularly high number of violations, the sensitivity of the data involved (health data, sexual orientation information), and the number of persons affected.",
+   "origin": "sanction",
+   "quote": "la CNIL a pris en compte le nombre particulièrement élevé de manquements aux règles relatives à la protection des données, la sensibilité des données personnelles en cause",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The CNIL also took into account the company's negative financial result for 2020, its declining turnover, and its small number of employees to set a dissuasive but proportionate fine.",
+   "origin": "sanction",
+   "quote": "pour retenir une amende dissuasive mais proportionnée",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The decision was dated 8 June 2023.",
+   "origin": "sanction",
+   "quote": "Délibération de la formation restreinte no SAN-2023-008 du 8 juin 2023 concernant la société KG COM",
+   "reason": "origin: sanction"
+  }
+ ]
+}

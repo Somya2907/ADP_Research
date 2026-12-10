@@ -1,0 +1,27 @@
+{
+ "case_id": "GH7",
+ "etid": 2113,
+ "chars": 14456,
+ "document": "summary",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "violated",
+   "quote": "Il primo contatto telefonico avveniva quindi senza aver verificato il consenso degli interessati"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "violated",
+   "quote": "senza aver fornito loro alcuna informativa, la cui visione era subordinata all'accesso alla landing page"
+  },
+  {
+   "law": "GDPR",
+   "article": "7",
+   "status": "violated",
+   "quote": "il consenso non informato non può essere considerato un valido presupposto per l'attività di marketing di Comparafacile"
+  }
+ ],
+ "dropped": []
+}

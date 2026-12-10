@@ -1,0 +1,38 @@
+{
+ "case_id": "GM2",
+ "asked": [
+  "GDPR Art. 9",
+  "GDPR Art. 24",
+  "GDPR Art. 29",
+  "Codice privacy Art. 2-quaterdecies",
+  "Codice privacy Art. 2-septies"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 9",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 24",
+   "status": "not_violated",
+   "quote": "una \"responsabilità generale\" sui trattamenti posti in essere (v. art. 5, par. 2 c.d. \"accountability\" e 24 del Regolamento)",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 29",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "Codice privacy Art. 2-quaterdecies",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "Codice privacy Art. 2-septies",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

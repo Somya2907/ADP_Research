@@ -1,0 +1,38 @@
+{
+ "case_id": "GM3",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 7",
+  "GDPR Art. 12",
+  "GDPR Art. 31",
+  "LOPDGDD Art. 6"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 7",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 12",
+   "status": "not_decided",
+   "quote": "resultarían aplicables las obligaciones que impone el artículo 12 del RGPD que indica que se facilite el interesado toda la información indicada en los artículos artículo 13",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 31",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "LOPDGDD Art. 6",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

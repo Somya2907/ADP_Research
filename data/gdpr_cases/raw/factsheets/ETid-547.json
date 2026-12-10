@@ -1,0 +1,181 @@
+{
+ "case_id": "GE2",
+ "kept": [
+  {
+   "fact": "On 30 January 2020, the complainant (A.A.A.) filed a complaint with the Spanish Data Protection Agency against B.B.B.",
+   "origin": "background",
+   "quote": "Doña A.A.A. (en adelante, la reclamante) con fecha 30 de enero de 2020 interpuso reclamación ante la Agencia Española de Protección de Datos"
+  },
+  {
+   "fact": "B.B.B. was the owner of the apartment where the camera was installed.",
+   "origin": "background",
+   "quote": "el cual es el propietario del inmueble dónde se encontraba instalada la cámara"
+  },
+  {
+   "fact": "The complainant had rented two rooms in the apartment of B.B.B.",
+   "origin": "background",
+   "quote": "ha alquilado dos habitaciones a una chica llamada A.A.A."
+  },
+  {
+   "fact": "B.B.B. installed a desktop webcam, purchased on Amazon, on the hallway furniture of the apartment.",
+   "origin": "conduct",
+   "quote": "La cámara es de sobremesa comprada en Amazon, situada en el mueble del recibidor"
+  },
+  {
+   "fact": "B.B.B. told the complainant that the camera only focused on the entrance door for security purposes and that the sound was deactivated.",
+   "origin": "complainant_statement",
+   "quote": "me dijo que solo enfocaba a la puerta de entrada por seguridad y el sonido estaba desactivado"
+  },
+  {
+   "fact": "The complainant accidentally broke a television while vacuuming, and B.B.B. sent her the video of the incident.",
+   "origin": "complainant_statement",
+   "quote": "Por un percance pasando la aspiradora rompí la televisión, el me mando el vídeo"
+  },
+  {
+   "fact": "The video sent by B.B.B. showed that the camera did not only focus on the entrance door and also recorded sound.",
+   "origin": "complainant_statement",
+   "quote": "el cual no enfoca la puerta de entrada como aseguraba y encima tiene sonido"
+  },
+  {
+   "fact": "The camera captured part of the living room where the complainant had private telephone conversations.",
+   "origin": "complainant_statement",
+   "quote": "enfoca parte del salón donde yo he tenido conversaciones privadas por teléfono"
+  },
+  {
+   "fact": "An expert came to assess the damage to the television, and B.B.B. used the camera to listen to and watch the expert's visit.",
+   "origin": "complainant_statement",
+   "quote": "tuvo que venir un perito a ver los daños y estuvo escuchando la conversación y vigilándonos"
+  },
+  {
+   "fact": "The complainant submitted a CD as evidence supporting her claims about the device's presence on the hallway table of the rented premises.",
+   "origin": "complainant_statement",
+   "quote": "aporta un CD en apoyo a su reclamación sobre los hechos descritos"
+  },
+  {
+   "fact": "On 18 June 2020, B.B.B. requested a copy of the administrative file from the Agency.",
+   "origin": "controller_reply",
+   "quote": "En fecha 18/06/20 el denunciado solicita de esta Agencia copia del expediente administrativo"
+  },
+  {
+   "fact": "On 24 March 2020, the complaint was forwarded to B.B.B. for his response.",
+   "origin": "authority_request",
+   "quote": "En fecha 24/03/20 se procede al TRASLADO de la reclamación al denunciado"
+  },
+  {
+   "fact": "B.B.B. stated that the camera was inside his private home, not a commercial premises, and was pointed inward to deter potential burglars.",
+   "origin": "controller_statement",
+   "quote": "la cámara está dentro de mi casa, no es un local como se indica en el escrito sino mi vivienda particular"
+  },
+  {
+   "fact": "B.B.B. stated that the data was stored on a memory card inside the camera and that he was the only person with access.",
+   "origin": "controller_statement",
+   "quote": "Los datos se almacenan en una tarjeta de memoria instalada en la misma cámara y la única persona que tiene acceso soy yo"
+  },
+  {
+   "fact": "B.B.B. stated before the police on 17 January 2020 that the complainant knew about the camera from the beginning and that it functioned as a deterrent against burglars.",
+   "origin": "controller_statement",
+   "quote": "desde el principio A.A.A. sabía de la existencia de la cámara en la entrada de la vivienda y que funciona a modo disuasorio para ladrones"
+  },
+  {
+   "fact": "In his police declaration of 17 January 2020, B.B.B. acknowledged being responsible for installing the camera in the interior of the room rented to the complainant.",
+   "origin": "conduct",
+   "quote": "reconoce ser el responsable de la instalación de una cámara en el interior de la habitación alquilada a la denunciante"
+  },
+  {
+   "fact": "B.B.B. declared to the police that upon viewing the images he saw how the complainant, while using the vacuum cleaner, knocked over a folding screen and broke the television and a designer table behind it.",
+   "origin": "conduct",
+   "quote": "al ver las imágenes ve como la Sra. A.A.A., mientras usaba el aspirador. Ha tirado el biombo y ha roto la televisión, el biombo y una mesa de diseño que hay detrás"
+  },
+  {
+   "fact": "B.B.B. used the recorded images to confront the complainant about the broken television, and when shown the images, she denied what happened.",
+   "origin": "conduct",
+   "quote": "Que al mostrar las imágenes a A.A.A., esta niega lo sucedido"
+  },
+  {
+   "fact": "No rental contract with a specific clause on data protection informing about the purpose of data processing was in place.",
+   "origin": "conduct",
+   "quote": "No consta contrato con cláusula específica en materia de protección de datos, informando de la finalidad del tratamiento"
+  },
+  {
+   "fact": "No informational sign was displayed at the entrance to the rented premises indicating that the area was under video surveillance.",
+   "origin": "conduct",
+   "quote": "No consta que el denunciado dispusiera de cartel informativo en la puerta de acceso al local alquilado"
+  },
+  {
+   "fact": "The camera's orientation allowed recording of the interior of the rented living space, not exclusively the entrance door as B.B.B. claimed.",
+   "origin": "conduct",
+   "quote": "la orientación de la cámara no era en exclusiva como asevera \"solo hacia la entrada de la puerta\""
+  },
+  {
+   "fact": "The television was located in the interior part of the dwelling, so only by viewing the camera footage could B.B.B. have known the precise details of how it was broken.",
+   "origin": "conduct",
+   "quote": "la televisión estaba en el parte interior del habitáculo, y solo mediante el visionado de las imágenes pudo saber con tal precisión de detalle"
+  },
+  {
+   "fact": "The camera also recorded audio, enabling B.B.B. to listen to what occurred inside the rented space.",
+   "origin": "conduct",
+   "quote": "permite al arrendador obtener imágenes del interior de la habitación (local a modo de vivienda) y proceder a escuchar lo que acontece"
+  },
+  {
+   "fact": "As of 30 November 2020, no allegations had been received from B.B.B. in response to the proposed resolution, nor had any payment been made.",
+   "origin": "controller_reply",
+   "quote": "no se ha recibido alegación alguna en relación a la misma, ni se ha acreditado el pago de cantidad alguna"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "On 1 September 2020, the Director of the AEPD initiated a sanctioning procedure against B.B.B.",
+   "origin": "assessment",
+   "quote": "la Directora de la Agencia Española de Protección de Datos acordó iniciar procedimiento sancionador al reclamado",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority determined that once the property was rented to a third party, the personal and domestic use exception no longer applied to the camera recordings.",
+   "origin": "assessment",
+   "quote": "desparece la noción de \"ámbito personal y doméstico\", estando la captación de imágenes de terceros sujeta a la normativa de protección de datos",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the recording an attack on the inviolability of the complainant's home, as the rented space constituted her domicile.",
+   "origin": "assessment",
+   "quote": "suponen un ataque a la inviolabilidad del domicilio, en este caso objeto de arrendamiento a la denunciante",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that B.B.B. processed the complainant's personal data through the camera without justified cause, using the images to reproach her for breaking the television.",
+   "origin": "assessment",
+   "quote": "habiendo obtenido datos personales de la denunciada, para una finalidad no permitida por el ordenamiento jurídico",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority assessed B.B.B.'s conduct as at least grossly negligent.",
+   "origin": "assessment",
+   "quote": "queda acreditada la intencionalidad del imputado a título de negligencia grave al menos",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the gravity of the infraction, as data was obtained from a space reserved for the complainant's privacy, including listening to her conversations.",
+   "origin": "assessment",
+   "quote": "la gravedad de la infracción al obtener dato(s) de un espacio reservado a la intimidad",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority noted the intentionality or negligence in failing to inform in the rental contract about the purpose of data processing and exceeding the stated recording zone.",
+   "origin": "assessment",
+   "quote": "no informar en el contrato de arrendamiento de la finalidad del tratamiento de los datos obtenidos con el dispositivo denunciado y extralimitarse en la zona de grabación",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "A proposed resolution was issued proposing a sanction of 5,000 euros.",
+   "origin": "assessment",
+   "quote": "proponiendo una sanción en la cuantía de 5.000€ (Cinco Mil Euros)",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "B.B.B. was fined 5,000 euros for the infraction.",
+   "origin": "sanction",
+   "quote": "IMPONER a Don B.B.B., con NIF ***NIF.1, por una infracción del Artículo 5.1.c) del RGPD, tipificada en el Artículo 83.5 del RGPD, una multa de 5.000 €",
+   "reason": "origin: sanction"
+  }
+ ]
+}

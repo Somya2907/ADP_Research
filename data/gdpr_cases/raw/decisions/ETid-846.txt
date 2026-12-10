@@ -1,0 +1,88 @@
+DSGVO: Vattenfall muss 900.000 Euro nach Bonushopper-Auslese zahlen | heise online
+heise+ entdecken
+Suchen
+Abo
+Suchen
+Alle Magazine im Browser lesen
+Newsletter
+heise-Bot
+Push
+-Nachrichten
+${lead}
+${lead}
+${content}
+${content}
+${content}
+${content}
+Anzeige
+Anzeige
+Vattenfall hat zwischen August 2018 und Dezember 2019 routinemäßig mögliche Neukunden daraufhin überprüft, ob sie "wechselauffälliges Verhalten" an den Tag legten und es so offenbar hauptsächlich auf gezahlte Bonusbeträge abgesehen hatten. Der Energiekonzern spricht von einem "Datenabgleich von Kundendaten zur Verhinderung einer missbräuchlichen Ausnutzung bonus-relevanter Verträge". Die Hamburgische Datenschutzbehörde habe wegen mangelnder Aufklärung der betroffenen Kunden über diesen Ansatz "ein sechsstelliges Bußgeld" verhängt.
+Weiterlesen nach der Anzeige
+Mit Daten zu Altkunden abgeglichen
+Nach Recherchen von NDR und "Süddeutscher Zeitung" glich der Energiekonzern personenbezogene Daten von Interessenten, die eine Anfrage für einen Sondervertrag gestellt hatten, mit Abschlüssen der Altkunden ab. Fiel dabei auf, dass ein Antragsteller schon einmal bei Vattenfall war, dann zu einem anderen Lieferanten gewechselt war und nun wieder einen Vertrag bekommen wollte, habe der Strom- und Gasversorger dies so feststellen und das Wechselersuchen gegebenenfalls ablehnen können. So wollte der Konzern "Bonushopping" verhindern, das für Energiefirmen in der Regel nicht lukrativ ist.
+Videos by heise
+mehr Videos
+c't 3003
+heise & ct
+Peertube
+Vattenfall hat die potenziellen Kunden aber nicht hinreichend über den im Hintergrund durchgeführten Abgleich informiert und laut der Datenschutzbehörde damit gegen die Transparenzanforderungen aus der Datenschutz-Grundverordnung (
+DSGVO
+) verstoßen. Den
+Berichten zufolge
+beträgt die deswegen festgesetzte Strafe über 900.000 Euro. Potenziell habe die rechtswidrige Aktion rund 500.000 Bundesbürger betroffen. Insgesamt hat der Konzern hierzulande etwa 2,8 Millionen Kunden.
+Vattenfall hat die Sanktion akzeptiert. Die Kontrollinstanz habe "auf ein Versäumnis ausreichender Informationspflichten gegenüber den Neukunden" hingewiesen,
+schreibt das Unternehmen
+. In Abstimmung mit der Datenschutzbehörde würden die notwendigen Angaben derzeit "optimiert", sodass die geforderte Transparenz gemäß DSGVO "künftig bestmöglich gewährleistet ist".
+Abgleich "prinzipiell rechtmäßig"
+Verbraucher sollen dann vorab auch gefragt werden, ob ihre Daten für den Abgleich genutzt werden dürfen. Verweigern sie ihre Einwilligung, gäbe es für sie aber keinen Bonus. Dies könnte dann wiederum mit dem Kopplungsverbot der DSGVO zusammenstoßen, wonach jede Zustimmung freiwillig erfolgen muss und nicht an Zusatzleistungen wie Bonuszahlungen geknüpft sein darf.
+Der Konzern betont, dass die erfolgte Datenverarbeitung und der Abgleich prinzipiell rechtmäßig gewesen seien. Dies habe die Aufsicht "nunmehr final bestätigt". Mit dieser "verbindlichen Klärung" sei für Vattenfall "ein wichtiges Ziel erreicht".
+Vor einem Jahr waren Pläne der Schufa und der Wirtschaftsauskunftei Crif Bürgel bekannt geworden,
+Daten von Strom- und Gaskunden branchenweit zusammenzuführen
+. Dabei sollte es ebenfalls vor allem darum gehen, Bonushopper zu identifizieren. Verbraucher- und Datenschützer hatten damals gewarnt, dass solche Pools dazu führen dürften, dass Konsumenten Anbieter nicht mehr frei wählen könnten und zum "Freiwild der gesamten Branche" würden. Die auf Bonitätsprüfungen per Scoring ausgerichteten Datenmakler legten ihre Vorhaben nach der Kritik zunächst weitgehend auf Eis.
+Weiterlesen nach der Anzeige
+Umfassende Kooperation Vattenfalls
+Der amtierende Hamburgische Datenschutzbeauftragte Ulrich Kühn bestätigte mittlerweile, dass das Bußgeld 901.388 Euro beträgt. Es sei dabei zu berücksichtigen gewesen, dass Vattenfall umfassend kooperiert und den "intransparenten Datenabgleich unmittelbar nach dem ersten Tätigwerden" der Behörde gestoppt habe. Die Strafe berühre nicht die "weitergehende Frage, ob ein solcher Abgleich überhaupt zulässig ist". Dies sei in der DSGVO nicht ausdrücklich geregelt. Man habe mit dem Konzern daher ein Einwilligungsverfahren abgestimmt, das die Belange aller Beteiligten berücksichtige.
+(
+mho
+)
+Dieser Link ist leider nicht mehr gültig.
+Links zu verschenkten Artikeln werden ungültig,
+wenn diese älter als 7 Tage sind oder zu oft aufgerufen wurden.
+Sie benötigen ein heise+ Paket, um diesen Artikel zu lesen. Jetzt eine Woche unverbindlich testen – ohne Verpflichtung!
+Wochenpass bestellen
+Sie haben heise+ bereits abonniert?
+Hier anmelden.
+Oder benötigen Sie
+mehr Informationen zum heise+ Abo
+Keine News verpassen! Jeden Morgen der frische Nachrichtenüberblick von heise online
+E-Mail-Adresse
+Jetzt anmelden
+Ausführliche Informationen zum Versandverfahren und zu Ihren
+Widerrufsmöglichkeiten erhalten Sie in unserer
+Datenschutzerklärung
+.
+Anzeige
+Anzeige
+Der ideale Einstieg ins digitale Lesen
+3D-Modelle per Prompt umbauen
+Managed Kubernetes – aber souverän
+Menschen und Technologien verbinden
+Wie Algorithmen Geschäftsmodelle verändern
+Vertrauen statt Blindflug in einer komplexen IT
+Bedrohungen brauchen integrierte Security-Modelle
+Welches Tool passt zu meiner Webanalyse?
+Datenhoheit und -sicherheit im Mittelstand
+Wie moderne Flughäfen auf KI setzen
+Anzeige
+Anzeige
+Newsletter
+heise-Bot
+heise-Bot
+Push Nachrichten
+Push
+Push-Nachrichten
+kopieren
+Black Friday by heise mit 50 % Rabatt ⏳
+Black Friday by heise mit 50 % Rabatt ⏳
+Nur noch dieses Wochenende: Sichern Sie sich attraktive Angebote auf heise-Magazine, Sonderhefte sowie unser exklusives heise+-Special: 6 Monate heise+ All-Inclusive mit 50 % Rabatt.
+Jetzt entdecken

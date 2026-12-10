@@ -1,0 +1,2407 @@
+{
+ "summary": {
+  "all": {
+   "n": 30,
+   "non_compliant": 30,
+   "type_match": 27,
+   "cited": {
+    "micro_recall": 0.8804347826086957,
+    "micro_precision": 0.3584070796460177,
+    "macro_recall": 0.9255555555555556,
+    "all_found": 23
+   },
+   "violated": {
+    "micro_recall": 0.8586956521739131,
+    "micro_precision": 0.43169398907103823,
+    "macro_recall": 0.8866666666666667,
+    "all_found": 22
+   },
+   "violated_or_partial": {
+    "micro_recall": 0.8695652173913043,
+    "micro_precision": 0.41237113402061853,
+    "macro_recall": 0.92,
+    "all_found": 23
+   }
+  },
+  "easy": {
+   "n": 8,
+   "non_compliant": 8,
+   "type_match": 7,
+   "cited": {
+    "micro_recall": 1.0,
+    "micro_precision": 0.13114754098360656,
+    "macro_recall": 1.0,
+    "all_found": 8
+   },
+   "violated": {
+    "micro_recall": 0.875,
+    "micro_precision": 0.14583333333333334,
+    "macro_recall": 0.875,
+    "all_found": 7
+   },
+   "violated_or_partial": {
+    "micro_recall": 1.0,
+    "micro_precision": 0.16,
+    "macro_recall": 1.0,
+    "all_found": 8
+   }
+  },
+  "medium": {
+   "n": 11,
+   "non_compliant": 11,
+   "type_match": 9,
+   "cited": {
+    "micro_recall": 0.92,
+    "micro_precision": 0.27058823529411763,
+    "macro_recall": 0.9090909090909091,
+    "all_found": 9
+   },
+   "violated": {
+    "micro_recall": 0.92,
+    "micro_precision": 0.359375,
+    "macro_recall": 0.9090909090909091,
+    "all_found": 9
+   },
+   "violated_or_partial": {
+    "micro_recall": 0.92,
+    "micro_precision": 0.3194444444444444,
+    "macro_recall": 0.9090909090909091,
+    "all_found": 9
+   }
+  },
+  "hard": {
+   "n": 11,
+   "non_compliant": 11,
+   "type_match": 11,
+   "cited": {
+    "micro_recall": 0.847457627118644,
+    "micro_precision": 0.625,
+    "macro_recall": 0.8878787878787879,
+    "all_found": 6
+   },
+   "violated": {
+    "micro_recall": 0.8305084745762712,
+    "micro_precision": 0.6901408450704225,
+    "macro_recall": 0.8727272727272727,
+    "all_found": 6
+   },
+   "violated_or_partial": {
+    "micro_recall": 0.8305084745762712,
+    "micro_precision": 0.6805555555555556,
+    "macro_recall": 0.8727272727272727,
+    "all_found": 6
+   }
+  }
+ },
+ "cases": [
+  {
+   "case_id": "GE1",
+   "tier": "easy",
+   "country": "Poland",
+   "authority_articles": [
+    31
+   ],
+   "violation_type": "Insufficient cooperation with supervisory authority",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    13,
+    14,
+    17,
+    31
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    13,
+    14,
+    31
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    13,
+    14,
+    31
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.16666666666666666,
+    "hit": 1,
+    "n_pred": 6
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.2,
+    "hit": 1,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.2,
+    "hit": 1,
+    "n_pred": 5
+   },
+   "missed": [],
+   "extra": [
+    5,
+    6,
+    13,
+    14
+   ],
+   "type_match": true,
+   "n_rules": 17,
+   "n_applications": 9,
+   "national_rules": []
+  },
+  {
+   "case_id": "GE2",
+   "tier": "easy",
+   "country": "Spain",
+   "authority_articles": [
+    5
+   ],
+   "violation_type": "Non-compliance with general data processing principles",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    25,
+    32
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    25,
+    32
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    25,
+    32
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "missed": [],
+   "extra": [
+    6,
+    7,
+    12,
+    13,
+    25,
+    32
+   ],
+   "type_match": true,
+   "n_rules": 15,
+   "n_applications": 12,
+   "national_rules": [
+    "LOPDGDD Art. 22 (Spain)",
+    "CJEU C-212/13 Rynes"
+   ]
+  },
+  {
+   "case_id": "GE4",
+   "tier": "easy",
+   "country": "Spain",
+   "authority_articles": [
+    13
+   ],
+   "violation_type": "Insufficient fulfilment of information obligations",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "conditional",
+    "compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    12,
+    13,
+    24,
+    31,
+    37
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    13,
+    24,
+    31
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    12,
+    13,
+    24,
+    31
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.2,
+    "hit": 1,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.2,
+    "hit": 1,
+    "n_pred": 5
+   },
+   "missed": [],
+   "extra": [
+    5,
+    12,
+    24,
+    31
+   ],
+   "type_match": true,
+   "n_rules": 16,
+   "n_applications": 11,
+   "national_rules": [
+    "Spain LOPDGDD Art. 11",
+    "Spain LOPDGDD Art. 34"
+   ]
+  },
+  {
+   "case_id": "GE5",
+   "tier": "easy",
+   "country": "Germany",
+   "authority_articles": [
+    38
+   ],
+   "violation_type": "Insufficient involvement of data protection officer",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    31,
+    37,
+    38,
+    39
+   ],
+   "teacher_violated": [
+    37,
+    38,
+    39
+   ],
+   "teacher_violated_or_partial": [
+    37,
+    38,
+    39
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.2,
+    "hit": 1,
+    "n_pred": 5
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "hit": 1,
+    "n_pred": 3
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "hit": 1,
+    "n_pred": 3
+   },
+   "missed": [],
+   "extra": [
+    37,
+    39
+   ],
+   "type_match": true,
+   "n_rules": 12,
+   "n_applications": 7,
+   "national_rules": [
+    "BDSG s.38",
+    "BDSG s.6(4)",
+    "EDPB Guidelines on DPOs (WP 243 rev.01)"
+   ]
+  },
+  {
+   "case_id": "GE6",
+   "tier": "easy",
+   "country": "Spain",
+   "authority_articles": [
+    6
+   ],
+   "violation_type": "Insufficient legal basis for data processing",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    14,
+    24,
+    25,
+    28,
+    32
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    14,
+    24,
+    25,
+    28,
+    32
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    14,
+    24,
+    25,
+    28,
+    32
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "missed": [],
+   "extra": [
+    5,
+    14,
+    24,
+    25,
+    28,
+    32
+   ],
+   "type_match": true,
+   "n_rules": 17,
+   "n_applications": 12,
+   "national_rules": [
+    "LOPDGDD Art. 72(1)(b)"
+   ]
+  },
+  {
+   "case_id": "GE7",
+   "tier": "easy",
+   "country": "Romania",
+   "authority_articles": [
+    33
+   ],
+   "violation_type": "Insufficient fulfilment of data breach notification obligations",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    9,
+    13,
+    24,
+    25,
+    26,
+    30,
+    32,
+    33,
+    34,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    9,
+    13,
+    24,
+    25,
+    26,
+    33,
+    34
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    9,
+    13,
+    24,
+    25,
+    26,
+    33,
+    34
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.07692307692307693,
+    "hit": 1,
+    "n_pred": 13
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.1111111111111111,
+    "hit": 1,
+    "n_pred": 9
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.1111111111111111,
+    "hit": 1,
+    "n_pred": 9
+   },
+   "missed": [],
+   "extra": [
+    5,
+    6,
+    9,
+    13,
+    24,
+    25,
+    26,
+    34
+   ],
+   "type_match": true,
+   "n_rules": 22,
+   "n_applications": 11,
+   "national_rules": []
+  },
+  {
+   "case_id": "GE8",
+   "tier": "easy",
+   "country": "Czech Republic",
+   "authority_articles": [
+    12
+   ],
+   "violation_type": "Insufficient fulfilment of data subjects rights",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    12,
+    15,
+    18,
+    24,
+    25,
+    31
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    15,
+    18,
+    24,
+    25
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    12,
+    15,
+    18,
+    24,
+    25,
+    31
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.16666666666666666,
+    "hit": 1,
+    "n_pred": 6
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "missed": [],
+   "extra": [
+    5,
+    15,
+    18,
+    24,
+    25
+   ],
+   "type_match": true,
+   "n_rules": 12,
+   "n_applications": 10,
+   "national_rules": []
+  },
+  {
+   "case_id": "GE10",
+   "tier": "easy",
+   "country": "Italy",
+   "authority_articles": [
+    28
+   ],
+   "violation_type": "Insufficient data processing agreement",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    9,
+    12,
+    17,
+    24,
+    25,
+    28,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    9,
+    12,
+    17,
+    25
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    9,
+    12,
+    17,
+    25,
+    28
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.1111111111111111,
+    "hit": 1,
+    "n_pred": 9
+   },
+   "violated": {
+    "recall": 0.0,
+    "precision": 0.0,
+    "hit": 0,
+    "n_pred": 6
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "missed": [
+    28
+   ],
+   "extra": [
+    5,
+    6,
+    9,
+    12,
+    17,
+    25
+   ],
+   "type_match": false,
+   "n_rules": 15,
+   "n_applications": 10,
+   "national_rules": [
+    "Italian Privacy Code Art. 2-sexies (D.lgs. 196/2003 as amended)"
+   ]
+  },
+  {
+   "case_id": "GH1",
+   "tier": "hard",
+   "country": "Sweden",
+   "authority_articles": [
+    5,
+    9,
+    35,
+    36
+   ],
+   "violation_type": "Insufficient legal basis for data processing",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    9,
+    35,
+    36
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    9,
+    35,
+    36
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    7,
+    9,
+    35,
+    36
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 4,
+    "n_pred": 6
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 4,
+    "n_pred": 6
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 4,
+    "n_pred": 6
+   },
+   "missed": [],
+   "extra": [
+    6,
+    7
+   ],
+   "type_match": true,
+   "n_rules": 18,
+   "n_applications": 10,
+   "national_rules": [
+    "EDPB Guidelines on Consent (WP259 rev.01)"
+   ]
+  },
+  {
+   "case_id": "GH2",
+   "tier": "hard",
+   "country": "Belgium",
+   "authority_articles": [
+    5,
+    6,
+    12,
+    17
+   ],
+   "violation_type": "Insufficient fulfilment of data subjects rights",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    9,
+    12,
+    14,
+    17,
+    26,
+    31
+   ],
+   "teacher_violated": [
+    5,
+    9,
+    12,
+    14,
+    17,
+    31
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    9,
+    12,
+    14,
+    17,
+    31
+   ],
+   "cited": {
+    "recall": 0.75,
+    "precision": 0.42857142857142855,
+    "hit": 3,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 0.75,
+    "precision": 0.5,
+    "hit": 3,
+    "n_pred": 6
+   },
+   "violated_or_partial": {
+    "recall": 0.75,
+    "precision": 0.5,
+    "hit": 3,
+    "n_pred": 6
+   },
+   "missed": [
+    6
+   ],
+   "extra": [
+    9,
+    14,
+    31
+   ],
+   "type_match": true,
+   "n_rules": 18,
+   "n_applications": 13,
+   "national_rules": [
+    "CJEU C-131/12 Google Spain"
+   ]
+  },
+  {
+   "case_id": "GH3",
+   "tier": "hard",
+   "country": "Finland",
+   "authority_articles": [
+    5,
+    7,
+    12,
+    21,
+    24,
+    28
+   ],
+   "violation_type": "Insufficient legal basis for data processing",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    15,
+    21,
+    25,
+    28
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    15,
+    21,
+    25,
+    28
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    15,
+    21,
+    25,
+    28
+   ],
+   "cited": {
+    "recall": 0.8333333333333334,
+    "precision": 0.5555555555555556,
+    "hit": 5,
+    "n_pred": 9
+   },
+   "violated": {
+    "recall": 0.8333333333333334,
+    "precision": 0.5555555555555556,
+    "hit": 5,
+    "n_pred": 9
+   },
+   "violated_or_partial": {
+    "recall": 0.8333333333333334,
+    "precision": 0.5555555555555556,
+    "hit": 5,
+    "n_pred": 9
+   },
+   "missed": [
+    24
+   ],
+   "extra": [
+    6,
+    13,
+    15,
+    25
+   ],
+   "type_match": true,
+   "n_rules": 18,
+   "n_applications": 13,
+   "national_rules": [
+    "Finnish Information Society Code s.200 (917/2014) implementing ePrivacy Directive Art. 13(1)"
+   ]
+  },
+  {
+   "case_id": "GH4",
+   "tier": "hard",
+   "country": "Spain",
+   "authority_articles": [
+    5,
+    6,
+    12,
+    13,
+    21
+   ],
+   "violation_type": "Insufficient fulfilment of information obligations",
+   "determinations": [
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    21,
+    31
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    21,
+    31
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    21,
+    31
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.7142857142857143,
+    "hit": 5,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.7142857142857143,
+    "hit": 5,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.7142857142857143,
+    "hit": 5,
+    "n_pred": 7
+   },
+   "missed": [],
+   "extra": [
+    7,
+    31
+   ],
+   "type_match": true,
+   "n_rules": 20,
+   "n_applications": 17,
+   "national_rules": [
+    "Directive 2002/58/EC Art. 5(3) as transposed by Spanish LSSI (Ley 34/2002)"
+   ]
+  },
+  {
+   "case_id": "GH5",
+   "tier": "hard",
+   "country": "Italy",
+   "authority_articles": [
+    5,
+    12,
+    13,
+    14,
+    28,
+    35
+   ],
+   "violation_type": "Insufficient fulfilment of information obligations",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "conditional"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    12,
+    13,
+    24,
+    26,
+    28,
+    30,
+    35,
+    37
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    13,
+    24,
+    26,
+    35
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    12,
+    13,
+    24,
+    26,
+    35
+   ],
+   "cited": {
+    "recall": 0.8333333333333334,
+    "precision": 0.5,
+    "hit": 5,
+    "n_pred": 10
+   },
+   "violated": {
+    "recall": 0.6666666666666666,
+    "precision": 0.6666666666666666,
+    "hit": 4,
+    "n_pred": 6
+   },
+   "violated_or_partial": {
+    "recall": 0.6666666666666666,
+    "precision": 0.5714285714285714,
+    "hit": 4,
+    "n_pred": 7
+   },
+   "missed": [
+    14,
+    28
+   ],
+   "extra": [
+    24,
+    26
+   ],
+   "type_match": true,
+   "n_rules": 20,
+   "n_applications": 12,
+   "national_rules": [
+    "EDPB Guidelines 3/2019 on video surveillance"
+   ]
+  },
+  {
+   "case_id": "GH6",
+   "tier": "hard",
+   "country": "France",
+   "authority_articles": [
+    5,
+    6,
+    9,
+    12,
+    13,
+    28,
+    32,
+    33
+   ],
+   "violation_type": "Non-compliance with general data processing principles",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    9,
+    13,
+    25,
+    32,
+    33
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    9,
+    13,
+    25,
+    32,
+    33
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    9,
+    13,
+    25,
+    32,
+    33
+   ],
+   "cited": {
+    "recall": 0.75,
+    "precision": 0.8571428571428571,
+    "hit": 6,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 0.75,
+    "precision": 0.8571428571428571,
+    "hit": 6,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 0.75,
+    "precision": 0.8571428571428571,
+    "hit": 6,
+    "n_pred": 7
+   },
+   "missed": [
+    12,
+    28
+   ],
+   "extra": [
+    25
+   ],
+   "type_match": true,
+   "n_rules": 15,
+   "n_applications": 11,
+   "national_rules": [
+    "Art. 82 Loi Informatique et Libertes (transposing ePrivacy Directive Art. 5(3))"
+   ]
+  },
+  {
+   "case_id": "GH7",
+   "tier": "hard",
+   "country": "Italy",
+   "authority_articles": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    15,
+    17,
+    21,
+    24,
+    25
+   ],
+   "violation_type": "Non-compliance with general data processing principles",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    14,
+    17,
+    21,
+    25,
+    28
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    14,
+    17,
+    21,
+    25
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    7,
+    14,
+    17,
+    21,
+    25
+   ],
+   "cited": {
+    "recall": 0.6,
+    "precision": 0.75,
+    "hit": 6,
+    "n_pred": 8
+   },
+   "violated": {
+    "recall": 0.6,
+    "precision": 0.8571428571428571,
+    "hit": 6,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 0.6,
+    "precision": 0.8571428571428571,
+    "hit": 6,
+    "n_pred": 7
+   },
+   "missed": [
+    12,
+    13,
+    15,
+    24
+   ],
+   "extra": [
+    14
+   ],
+   "type_match": true,
+   "n_rules": 15,
+   "n_applications": 10,
+   "national_rules": [
+    "Italian RPO provisions (national telemarketing law)"
+   ]
+  },
+  {
+   "case_id": "GH8",
+   "tier": "hard",
+   "country": "Romania",
+   "authority_articles": [
+    12,
+    15,
+    32,
+    33
+   ],
+   "violation_type": "Insufficient technical and organisational measures to ensure information security",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    12,
+    15,
+    32,
+    33,
+    34
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    12,
+    15,
+    32,
+    33,
+    34
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    12,
+    15,
+    32,
+    33,
+    34
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.5714285714285714,
+    "hit": 4,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.5714285714285714,
+    "hit": 4,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.5714285714285714,
+    "hit": 4,
+    "n_pred": 7
+   },
+   "missed": [],
+   "extra": [
+    5,
+    6,
+    34
+   ],
+   "type_match": true,
+   "n_rules": 15,
+   "n_applications": 11,
+   "national_rules": []
+  },
+  {
+   "case_id": "GH9",
+   "tier": "hard",
+   "country": "Belgium",
+   "authority_articles": [
+    5,
+    24,
+    32,
+    35
+   ],
+   "violation_type": "Insufficient technical and organisational measures to ensure information security",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    9,
+    24,
+    25,
+    32,
+    33,
+    34,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    25,
+    32,
+    35
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    24,
+    25,
+    32,
+    35
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.5,
+    "hit": 4,
+    "n_pred": 8
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.8,
+    "hit": 4,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.8,
+    "hit": 4,
+    "n_pred": 5
+   },
+   "missed": [],
+   "extra": [
+    25
+   ],
+   "type_match": true,
+   "n_rules": 16,
+   "n_applications": 13,
+   "national_rules": [
+    "EDPB Guidelines on DPIAs (WP248 rev.01)"
+   ]
+  },
+  {
+   "case_id": "GH10",
+   "tier": "hard",
+   "country": "Italy",
+   "authority_articles": [
+    5,
+    12,
+    21,
+    24
+   ],
+   "violation_type": "Insufficient fulfilment of data subjects rights",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    12,
+    21,
+    24,
+    25
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    21,
+    24,
+    25
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    12,
+    21,
+    24,
+    25
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.8,
+    "hit": 4,
+    "n_pred": 5
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.8,
+    "hit": 4,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.8,
+    "hit": 4,
+    "n_pred": 5
+   },
+   "missed": [],
+   "extra": [
+    25
+   ],
+   "type_match": true,
+   "n_rules": 14,
+   "n_applications": 11,
+   "national_rules": [
+    "Italian D.Lgs. 196/2003 Art. 130 (as amended by D.Lgs. 101/2018)"
+   ]
+  },
+  {
+   "case_id": "GH11",
+   "tier": "hard",
+   "country": "Poland",
+   "authority_articles": [
+    5,
+    24,
+    29,
+    32
+   ],
+   "violation_type": "Insufficient data processing agreement",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "conditional"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    24,
+    25,
+    28,
+    29,
+    32
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    25,
+    28,
+    29,
+    32
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    24,
+    25,
+    28,
+    29,
+    32
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 4,
+    "n_pred": 6
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 4,
+    "n_pred": 6
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 4,
+    "n_pred": 6
+   },
+   "missed": [],
+   "extra": [
+    25,
+    28
+   ],
+   "type_match": true,
+   "n_rules": 14,
+   "n_applications": 14,
+   "national_rules": [
+    "Polish Act on Personal Data Protection Art. 29"
+   ]
+  },
+  {
+   "case_id": "GM1",
+   "tier": "medium",
+   "country": "Poland",
+   "authority_articles": [
+    33,
+    34
+   ],
+   "violation_type": "Insufficient fulfilment of data breach notification obligations",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    24,
+    28,
+    31,
+    32,
+    33,
+    34
+   ],
+   "teacher_violated": [
+    5,
+    28,
+    32,
+    33,
+    34
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    28,
+    31,
+    32,
+    33,
+    34
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.2857142857142857,
+    "hit": 2,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.4,
+    "hit": 2,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "hit": 2,
+    "n_pred": 6
+   },
+   "missed": [],
+   "extra": [
+    5,
+    28,
+    32
+   ],
+   "type_match": true,
+   "n_rules": 18,
+   "n_applications": 11,
+   "national_rules": []
+  },
+  {
+   "case_id": "GM2",
+   "tier": "medium",
+   "country": "Italy",
+   "authority_articles": [
+    5,
+    28
+   ],
+   "violation_type": "Insufficient data processing agreement",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    9,
+    24,
+    28,
+    29,
+    32,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    9,
+    28,
+    29,
+    32
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    9,
+    24,
+    28,
+    29,
+    32
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.2857142857142857,
+    "hit": 2,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.4,
+    "hit": 2,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "hit": 2,
+    "n_pred": 6
+   },
+   "missed": [],
+   "extra": [
+    9,
+    29,
+    32
+   ],
+   "type_match": true,
+   "n_rules": 18,
+   "n_applications": 14,
+   "national_rules": [
+    "D.Lgs. 196/2003 Art. 2-quaterdecies"
+   ]
+  },
+  {
+   "case_id": "GM3",
+   "tier": "medium",
+   "country": "Spain",
+   "authority_articles": [
+    6,
+    13,
+    14
+   ],
+   "violation_type": "Insufficient fulfilment of information obligations",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    31
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    31
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    31
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.42857142857142855,
+    "hit": 3,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.42857142857142855,
+    "hit": 3,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.42857142857142855,
+    "hit": 3,
+    "n_pred": 7
+   },
+   "missed": [],
+   "extra": [
+    5,
+    7,
+    12,
+    31
+   ],
+   "type_match": true,
+   "n_rules": 20,
+   "n_applications": 15,
+   "national_rules": []
+  },
+  {
+   "case_id": "GM4",
+   "tier": "medium",
+   "country": "Spain",
+   "authority_articles": [
+    5,
+    13
+   ],
+   "violation_type": "Non-compliance with general data processing principles",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    12,
+    13,
+    24,
+    28
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    13
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    12,
+    13
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "hit": 2,
+    "n_pred": 6
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 2,
+    "n_pred": 3
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.5,
+    "hit": 2,
+    "n_pred": 4
+   },
+   "missed": [],
+   "extra": [
+    12
+   ],
+   "type_match": true,
+   "n_rules": 14,
+   "n_applications": 9,
+   "national_rules": [
+    "Spanish LOPDGDD Art. 22"
+   ]
+  },
+  {
+   "case_id": "GM5",
+   "tier": "medium",
+   "country": "Germany",
+   "authority_articles": [
+    12,
+    13
+   ],
+   "violation_type": "Insufficient data processing agreement",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "conditional",
+    "conditional"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    7,
+    13,
+    14,
+    21,
+    25,
+    31,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    13,
+    14,
+    21,
+    25,
+    35
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    7,
+    13,
+    14,
+    21,
+    25,
+    35
+   ],
+   "cited": {
+    "recall": 0.5,
+    "precision": 0.1111111111111111,
+    "hit": 1,
+    "n_pred": 9
+   },
+   "violated": {
+    "recall": 0.5,
+    "precision": 0.16666666666666666,
+    "hit": 1,
+    "n_pred": 6
+   },
+   "violated_or_partial": {
+    "recall": 0.5,
+    "precision": 0.125,
+    "hit": 1,
+    "n_pred": 8
+   },
+   "missed": [
+    12
+   ],
+   "extra": [
+    5,
+    14,
+    21,
+    25,
+    35
+   ],
+   "type_match": false,
+   "n_rules": 16,
+   "n_applications": 12,
+   "national_rules": []
+  },
+  {
+   "case_id": "GM6",
+   "tier": "medium",
+   "country": "Luxembourg",
+   "authority_articles": [
+    37,
+    38,
+    39
+   ],
+   "violation_type": "Insufficient involvement of data protection officer",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "conditional"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    13,
+    14,
+    31,
+    37,
+    38,
+    39
+   ],
+   "teacher_violated": [
+    13,
+    14,
+    37,
+    38,
+    39
+   ],
+   "teacher_violated_or_partial": [
+    13,
+    14,
+    37,
+    38,
+    39
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.5,
+    "hit": 3,
+    "n_pred": 6
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.6,
+    "hit": 3,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.6,
+    "hit": 3,
+    "n_pred": 5
+   },
+   "missed": [],
+   "extra": [
+    13,
+    14
+   ],
+   "type_match": true,
+   "n_rules": 11,
+   "n_applications": 10,
+   "national_rules": [
+    "EDPB Guidelines on DPOs (WP 243 rev.01)"
+   ]
+  },
+  {
+   "case_id": "GM7",
+   "tier": "medium",
+   "country": "Italy",
+   "authority_articles": [
+    5,
+    6
+   ],
+   "violation_type": "Insufficient legal basis for data processing",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "conditional",
+    "compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    24,
+    25,
+    28,
+    32,
+    33,
+    34
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    25,
+    28,
+    32
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    24,
+    25,
+    28,
+    32,
+    33
+   ],
+   "cited": {
+    "recall": 0.5,
+    "precision": 0.14285714285714285,
+    "hit": 1,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 0.5,
+    "precision": 0.2,
+    "hit": 1,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 0.5,
+    "precision": 0.16666666666666666,
+    "hit": 1,
+    "n_pred": 6
+   },
+   "missed": [
+    6
+   ],
+   "extra": [
+    24,
+    25,
+    28,
+    32
+   ],
+   "type_match": false,
+   "n_rules": 15,
+   "n_applications": 10,
+   "national_rules": [
+    "Italian Data Protection Code Art. 166 (D.Lgs. 196/2003 as amended)"
+   ]
+  },
+  {
+   "case_id": "GM8",
+   "tier": "medium",
+   "country": "Romania",
+   "authority_articles": [
+    29,
+    32
+   ],
+   "violation_type": "Insufficient technical and organisational measures to ensure information security",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "conditional"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    24,
+    25,
+    29,
+    32,
+    33,
+    34,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    25,
+    29,
+    32
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    24,
+    25,
+    29,
+    32,
+    33
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.25,
+    "hit": 2,
+    "n_pred": 8
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.4,
+    "hit": 2,
+    "n_pred": 5
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "hit": 2,
+    "n_pred": 6
+   },
+   "missed": [],
+   "extra": [
+    5,
+    24,
+    25
+   ],
+   "type_match": true,
+   "n_rules": 17,
+   "n_applications": 14,
+   "national_rules": []
+  },
+  {
+   "case_id": "GM9",
+   "tier": "medium",
+   "country": "Poland",
+   "authority_articles": [
+    37,
+    38
+   ],
+   "violation_type": "Lack of appointment of data protection officer",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    33,
+    34,
+    37,
+    38,
+    39
+   ],
+   "teacher_violated": [
+    5,
+    37,
+    38
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    34,
+    37,
+    38
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.3333333333333333,
+    "hit": 2,
+    "n_pred": 6
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.6666666666666666,
+    "hit": 2,
+    "n_pred": 3
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.5,
+    "hit": 2,
+    "n_pred": 4
+   },
+   "missed": [],
+   "extra": [
+    5
+   ],
+   "type_match": true,
+   "n_rules": 14,
+   "n_applications": 9,
+   "national_rules": [
+    "Polish Act of 22 March 2018 on court bailiffs",
+    "EDPB Guidelines on DPOs (WP 243 rev.01)"
+   ]
+  },
+  {
+   "case_id": "GM10",
+   "tier": "medium",
+   "country": "Italy",
+   "authority_articles": [
+    5,
+    17,
+    21
+   ],
+   "violation_type": "Insufficient fulfilment of data subjects rights",
+   "determinations": [
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant",
+    "non-compliant"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    6,
+    12,
+    17,
+    21,
+    24,
+    25
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    12,
+    17,
+    21,
+    24,
+    25
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    6,
+    12,
+    17,
+    21,
+    24,
+    25
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.42857142857142855,
+    "hit": 3,
+    "n_pred": 7
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.42857142857142855,
+    "hit": 3,
+    "n_pred": 7
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.42857142857142855,
+    "hit": 3,
+    "n_pred": 7
+   },
+   "missed": [],
+   "extra": [
+    6,
+    12,
+    24,
+    25
+   ],
+   "type_match": true,
+   "n_rules": 12,
+   "n_applications": 10,
+   "national_rules": [
+    "Italian Data Protection Code Art. 130 (D.Lgs. 196/2003 as amended)"
+   ]
+  },
+  {
+   "case_id": "GM11",
+   "tier": "medium",
+   "country": "United Kingdom",
+   "authority_articles": [
+    5,
+    32
+   ],
+   "violation_type": "Insufficient technical and organisational measures to ensure information security",
+   "determinations": [
+    "non-compliant",
+    "compliant",
+    "conditional"
+   ],
+   "non_compliant": true,
+   "teacher_cited": [
+    5,
+    9,
+    25,
+    28,
+    30,
+    32,
+    33,
+    34,
+    35,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "teacher_violated": [
+    5,
+    9,
+    25,
+    28,
+    30,
+    32,
+    35,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "teacher_violated_or_partial": [
+    5,
+    9,
+    25,
+    28,
+    30,
+    32,
+    35,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "cited": {
+    "recall": 1.0,
+    "precision": 0.13333333333333333,
+    "hit": 2,
+    "n_pred": 15
+   },
+   "violated": {
+    "recall": 1.0,
+    "precision": 0.15384615384615385,
+    "hit": 2,
+    "n_pred": 13
+   },
+   "violated_or_partial": {
+    "recall": 1.0,
+    "precision": 0.15384615384615385,
+    "hit": 2,
+    "n_pred": 13
+   },
+   "missed": [],
+   "extra": [
+    9,
+    25,
+    28,
+    30,
+    35,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "type_match": true,
+   "n_rules": 13,
+   "n_applications": 12,
+   "national_rules": []
+  }
+ ]
+}

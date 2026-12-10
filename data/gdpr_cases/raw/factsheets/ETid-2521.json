@@ -1,0 +1,322 @@
+{
+ "case_id": "GH9",
+ "kept": [
+  {
+   "fact": "The controller is a hospital institution established in Belgium, organized as a non-profit association (vzw).",
+   "origin": "background",
+   "quote": "De verweerder is een ziekenhuisinstelling gevestigd in België"
+  },
+  {
+   "fact": "The hospital notified the Belgian DPA of a ransomware data breach that occurred between 16 and [date] 2021.",
+   "origin": "conduct",
+   "quote": "Op [datum] 2021 stelt de verweerder de GBA in kennis van een gegevensinbreuk waarbij losgeld werd geëist (\"ransomware\")"
+  },
+  {
+   "fact": "The hospital submitted a supplementary notification regarding the data breach on [date] 2021.",
+   "origin": "conduct",
+   "quote": "Op [datum] 2021 dient de verweerder een aanvullende melding in met betrekking tot deze gegevensinbreuk"
+  },
+  {
+   "fact": "The hospital published a press release informing the public that a cyberattack had occurred and that its servers were affected, causing disruption to part of the computer system.",
+   "origin": "conduct",
+   "quote": "de verweerder ook een persbericht gepubliceerd om het publiek te informeren dat een cyberaanval had plaatsgevonden"
+  },
+  {
+   "fact": "The breach notifications indicated that numerous categories of personal data were compromised, including special categories such as health data and electronic communications data.",
+   "origin": "conduct",
+   "quote": "tal van categorieën van persoonsgegevens in het gedrang waren gebracht, waaronder bijzondere categorieën van persoonsgegevens"
+  },
+  {
+   "fact": "The supplementary notification confirmed that the maximum number of data subjects affected by the breach was 300,000 and that the risk level for their rights and freedoms was assessed as 'high'.",
+   "origin": "conduct",
+   "quote": "het maximale aantal betrokkenen bij de inbreuk 300.000 bedroeg, en dat het risiconiveau voor de rechten en vrijheden van de betrokkenen als \"hoog\" was ingeschat"
+  },
+  {
+   "fact": "The intrusion was carried out by a hacker from servers on the Asian continent, via the Microsoft Exchange email server.",
+   "origin": "conduct",
+   "quote": "de inbraak werd gepleegd door een hacker vanaf servers op het Aziatische continent, via de e-mailserver Microsoft Exchange"
+  },
+  {
+   "fact": "The hacker removed the antivirus program and then installed malware, enabling the creation of an account with administrator access.",
+   "origin": "conduct",
+   "quote": "De hacker had het antivirusprogramma verwijderd en vervolgens malware geïnstalleerd. Op die manier kon hij een account aanmaken met \"beheerderstoegang\""
+  },
+  {
+   "fact": "The hacker activated BitLocker, blocking all access to data on the hospital's Windows servers, and a ransom demand appeared when anyone tried to log in.",
+   "origin": "conduct",
+   "quote": "De hacker had vervolgens BitLocker geactiveerd, waardoor alle toegang tot de gegevens op de Windows-servers van het ziekenhuis werd geblokkeerd"
+  },
+  {
+   "fact": "The hacker changed the passwords of the Windows computer servers to prevent access, and approximately 5 gigabytes of information was exported during the attack.",
+   "origin": "conduct",
+   "quote": "De hacker had bovendien de wachtwoorden van de Windows-computerservers gewijzigd om de toegang te verhinderen. Tijdens de aanval werd door de hacker ongeveer 5 gigabyte aan informatie geëxporteerd"
+  },
+  {
+   "fact": "During the attack, external network connections were severed and the hospital emergency plan was activated to ensure continuity of patient care.",
+   "origin": "conduct",
+   "quote": "Tijdens de aanval werden de netwerkverbindingen naar buiten verbroken. Het ziekenhuisnoodplan (hierna \"ZNP\") werd geactiveerd"
+  },
+  {
+   "fact": "The hospital's emergency department was closed for 3 days, during which patients were referred to emergency departments of other institutions.",
+   "origin": "conduct",
+   "quote": "met uitzondering van de spoedeisende hulp van het ziekenhuis, die gedurende 3 dagen gesloten was"
+  },
+  {
+   "fact": "Three days after the breach, the software providing access to patient records was 95% operational; twelve days after the breach, staff email services were operational again.",
+   "origin": "conduct",
+   "quote": "op 20 september 2021 − 3 dagen na de gegevensinbreuk − de software die toegang geeft tot de patiëntendossiers voor 95 % operationeel was"
+  },
+  {
+   "fact": "This was the second ransomware data breach the hospital had suffered in two and a half years; the first occurred on [date] 2019.",
+   "origin": "conduct",
+   "quote": "Het gaat om de tweede gegevensinbreuk van het type \"ransomware\" die het ziekenhuis in tweeënhalf jaar tijd heeft ondergaan"
+  },
+  {
+   "fact": "The first ransomware breach in 2019 was duly notified to the DPA.",
+   "origin": "conduct",
+   "quote": "Die eerste inbreuk werd rechtmatig aan de GBA gemeld"
+  },
+  {
+   "fact": "The vulnerability exploited by the hacker was on the Microsoft Exchange server and was considered 'critical' due to the ease with which it could be exploited.",
+   "origin": "conduct",
+   "quote": "de kwetsbaarheid die door de hacker werd misbruikt, als \"kritiek\" werd beschouwd vanwege het gemak waarmee deze kon worden misbruikt"
+  },
+  {
+   "fact": "The hospital confirmed in its answers to the Inspection Service that it had not carried out a data protection impact assessment.",
+   "origin": "conduct",
+   "quote": "de verweerder in zijn antwoorden op de vragen van de Inspectiedienst bevestigd dat de verwerkingsverantwoordelijke geen GEB heeft uitgevoerd"
+  },
+  {
+   "fact": "The hospital argued that a DPIA had been performed, stating that security measures taken were the result of risk analyses.",
+   "origin": "controller_statement",
+   "quote": "de verweerder stelt dat er een effectbeoordeling is uitgevoerd"
+  },
+  {
+   "fact": "The hospital argued it was entitled to a three-year grace period granted by the EDPB for carrying out DPIAs for existing processing operations.",
+   "origin": "controller_statement",
+   "quote": "de EDPB een respijtperiode van drie jaar zou hebben toegekend voor het uitvoeren van GEB's voor bestaande verwerkingen"
+  },
+  {
+   "fact": "The first version of the hospital's information security policy document dated from 3 March 2022, which was after the data breach.",
+   "origin": "conduct",
+   "quote": "het bovengenoemde beleid voor informatieveiligheid, waarvan de eerste versie dateert van 3 maart 2022"
+  },
+  {
+   "fact": "The hospital confirmed during the hearing that before 3 March 2022, its information security policy consisted of a collection of separate documents.",
+   "origin": "controller_statement",
+   "quote": "Tijdens de hoorzitting heeft de verweerder bevestigd dat het beleid voor informatieveiligheid vóór die datum bestond uit een reeks documenten"
+  },
+  {
+   "fact": "The hospital argued that its information security policy should be seen as part of a set of documents and procedures constituting its organizational and technical measures.",
+   "origin": "controller_statement",
+   "quote": "het beleid voor informatieveiligheid van het ziekenhuis moet worden gezien als een onderdeel van een reeks documenten en procedures"
+  },
+  {
+   "fact": "The hospital confirmed during the hearing that the 'clear and transparent' information security policy it was supposed to implement according to its own baseline document had not been implemented.",
+   "origin": "controller_statement",
+   "quote": "de verweerder heeft tijdens de hoorzitting bevestigd dat het \"duidelijk en helder\" beleid voor informatieveiligheid, dat hij volgens het bovengenoemde basisdocument had moeten invoeren, niet is ingevoerd"
+  },
+  {
+   "fact": "Most documents submitted by the hospital to demonstrate its security measures were created after the second data breach.",
+   "origin": "conduct",
+   "quote": "de meeste overgelegde documenten zijn na de tweede gegevensinbreuk opgesteld"
+  },
+  {
+   "fact": "The hospital did not explain what security update policy or procedure for IT equipment (software) was in place at the time of the data breach.",
+   "origin": "conduct",
+   "quote": "de verweerder noch in zijn antwoorden aan de Inspectiedienst, noch in zijn conclusie uitlegt welk(e) beleid en/of procedure voor het bijwerken van de beveiliging van IT-apparatuur (software) op het moment van de gegevensinbreuk van kracht was"
+  },
+  {
+   "fact": "The hospital stated that its security update policy consisted of consultancy contracts to ensure monthly checks of its installations.",
+   "origin": "controller_statement",
+   "quote": "het beleid voor het bijwerken van de beveiliging van IT-apparatuur bestaat uit consultancycontracten die door het ziekenhuis zijn gesloten om een maandelijkse controle van zijn installaties te waarborgen"
+  },
+  {
+   "fact": "The hospital installed a Web Application Firewall in March 2022, after the data breach.",
+   "origin": "conduct",
+   "quote": "de installatie van een Web Application Firewall in maart 2022"
+  },
+  {
+   "fact": "The hospital's employee training consisted of a phishing training given after the first 2019 breach, an IT charter handed out at hiring, confidentiality obligations, safety exercises, emergency plan training, and participation of some employees in Cyber-Europe days.",
+   "origin": "conduct",
+   "quote": "een opleiding over phishing die werd gegeven na de eerste gegevensinbreuk in 2019, het informaticahandvest dat bij indiensttreding aan werknemers wordt overhandigd"
+  },
+  {
+   "fact": "The hospital did not have a structured, continuous and systematic training program on data protection for all staff at the time of the breach.",
+   "origin": "conduct",
+   "quote": "Geen van de in punt 97 genoemde documenten vormt, zelfs niet samen, een echt voortgezet en systematisch opleidingsprogramma"
+  },
+  {
+   "fact": "The hospital's log files were either deleted or encrypted by the attacker; the hospital initially stated they were deleted, then during the hearing stated they were encrypted.",
+   "origin": "conduct",
+   "quote": "de aanvaller bewust een deel van deze logbestanden heeft verwijderd om sporen van zijn aanwezigheid uit te wissen"
+  },
+  {
+   "fact": "The hospital did not have a system to preserve log files separately on secure equipment protected against encryption for later incident analysis.",
+   "origin": "conduct",
+   "quote": "de logbestanden niet konden worden bewaard met het oog op latere analyses"
+  },
+  {
+   "fact": "After the breach, the hospital improved its backup system so that log files could no longer be deleted and could be restored if that happened.",
+   "origin": "conduct",
+   "quote": "de door het ziekenhuis aangebrachte verbeteringen in het back-upsysteem ervoor zorgen dat logbestanden niet langer verwijderd kunnen worden"
+  },
+  {
+   "fact": "No audit of the quality of personal data security had been carried out at the time of the breach; several audits were conducted only after the breach.",
+   "origin": "conduct",
+   "quote": "er op het moment van de inbreuk geen audit van de kwaliteit van de beveiliging van persoonsgegevens was uitgevoerd"
+  },
+  {
+   "fact": "At the time of the attack, the password for access to the electronic patient record system required between 6 and 8 characters and could not match the user's first name, last name, department or initials.",
+   "origin": "conduct",
+   "quote": "dit wachtwoord tussen de 6 en 8 tekens bevatten en mocht het niet overeenkomen met de voornaam, achternaam, dienst of initialen van de gebruiker"
+  },
+  {
+   "fact": "The hospital stated it depended on its medical records software supplier for setting password criteria.",
+   "origin": "controller_statement",
+   "quote": "het ziekenhuis verklaart dat het voor het vaststellen van de wachtwoordcriteria afhankelijk is van de leverancier van zijn software voor het beheer van medische dossiers"
+  },
+  {
+   "fact": "After the breach, the hospital tightened its password policy to require a minimum of 8 characters.",
+   "origin": "conduct",
+   "quote": "het wachtwoordbeleid binnen het ziekenhuis is aangescherpt en dat wachtwoorden voortaan uit minimaal 8 tekens moeten bestaan"
+  },
+  {
+   "fact": "The hospital is organized as a private-law non-profit association (vzw), with its board of directors and general assembly consisting exclusively of private individuals.",
+   "origin": "background",
+   "quote": "Het beheer van het ziekenhuis, als vzw, is onderworpen aan het Wetboek van vennootschappen en verenigingen"
+  },
+  {
+   "fact": "The Inspection Service sent an information request to the hospital on 22 November 2021; the hospital responded on 22 December 2021.",
+   "origin": "authority_request",
+   "quote": "Op 22 november 2021 richt de Inspectiedienst, in het kader van een inspectieonderzoek naar de gegevensinbreuk, een verzoek om informatie aan de verweerder"
+  },
+  {
+   "fact": "The Inspection Service requested additional information on 11 February 2022; the hospital provided its answers on 10 March 2022.",
+   "origin": "authority_request",
+   "quote": "Op 11 februari 2022 verzoekt de Inspectiedienst om aanvullende informatie"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "Only firewalls and antivirus gateways were being checked, which was not sufficient to prevent exploitation of the type of vulnerability used in the attack.",
+   "origin": "conduct",
+   "quote": "Het feit dat alleen firewalls en antivirusgateways werden gecontroleerd, was niet voldoende om misbruik van dit soort beveiligingslekken te voorkomen",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "The hospital's database contained 300,000 patients, and the hospital processed health data and genetic data of patients on a large scale.",
+   "origin": "background",
+   "quote": "de verwerkingsverantwoordelijke op grote schaal (300 000 patiënten in de databank) gevoelige gegevens (met name gezondheidsgegevens en genetische gegevens)",
+   "reason": "leak: uses the regulator's legal standard"
+  },
+  {
+   "fact": "The hospital argued that since the processing predated the GDPR's entry into force in May 2018, it was not subject to the obligation to carry out a DPIA.",
+   "origin": "controller_statement",
+   "quote": "aangezien de verwerking vóór de inwerkingtreding van de AVG in mei 2018 is uitgevoerd, hij niet onderworpen is aan de verplichting om een GEB uit te voeren",
+   "reason": "leak: names the GDPR"
+  },
+  {
+   "fact": "After the breach, the hospital trained about twenty 'GDPR champions' through an external service provider and some employees participated in a cyber week in October 2023.",
+   "origin": "conduct",
+   "quote": "een externe dienstverlener, die een twintigtal \"AVG-kampioenen\" heeft opgeleid",
+   "reason": "leak: names the GDPR"
+  },
+  {
+   "fact": "The hospital argued it should be classified as a 'public authority' under Belgian law and therefore exempt from administrative fines.",
+   "origin": "controller_statement",
+   "quote": "het ziekenhuis moet worden beschouwd als een \"overheid\" in de zin van artikel 5",
+   "reason": "leak: mentions a fine"
+  },
+  {
+   "fact": "The Inspection Service completed a technological investigation report on 28 April 2022 and closed the investigation on 20 June 2022.",
+   "origin": "assessment",
+   "quote": "Op 28 april 2022 stelt de Inspectiedienst een technologisch onderzoeksverslag op",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber decided on 27 September 2022 that the case was ready for substantive treatment.",
+   "origin": "assessment",
+   "quote": "Op 27 september 2022 beslist de Geschillenkamer op grond van artikel 95, § 1, 1°",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The parties were heard by the Litigation Chamber on 4 July 2024.",
+   "origin": "assessment",
+   "quote": "Op 4 juli 2024 worden de partijen gehoord door de Geschillenkamer",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "On 13 August 2024, the Litigation Chamber communicated to the hospital its intention to impose an administrative fine and the proposed amount.",
+   "origin": "assessment",
+   "quote": "deelt de Geschillenkamer de verweerder haar voornemen mee om een administratieve geldboete op te leggen, evenals het bedrag daarvan",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the hospital had not carried out a data protection impact assessment despite processing special categories of data on a large scale.",
+   "origin": "assessment",
+   "quote": "de verweerder zijn verplichting om een GEB uit te voeren in de zin van artikel 35.3 van de AVG niet is nagekomen",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the hospital could not demonstrate it had a formal and up-to-date information security policy at the time of the breach.",
+   "origin": "assessment",
+   "quote": "de verweerder niet aantonen dat hij voldoet aan de artikelen 5.1.f) en 32 van de AVG door middel van een formeel en geactualiseerd beleid voor informatieveiligheid",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the hospital had not established a policy or procedure for security updates of IT equipment at the time of the breach.",
+   "origin": "assessment",
+   "quote": "de verweerder op het moment van de gegevensinbreuk niet heeft voldaan aan zijn verplichting om een beleid en/of procedure voor het bijwerken van de beveiliging van IT-apparatuur",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the hospital lacked a genuine employee training and awareness program regarding data protection.",
+   "origin": "assessment",
+   "quote": "het ziekenhuis niet beschikte over een echt opleidings-/bewustmakingsprogramma voor werknemers met betrekking tot de AVG",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the hospital's log file preservation system was absent or inadequate at the time of the breach.",
+   "origin": "assessment",
+   "quote": "het ontbreken, of op zijn minst de ontoereikendheid, van het systeem voor het bewaren van logbestanden van het ziekenhuis",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that no systematic security audits had been conducted before the breach.",
+   "origin": "assessment",
+   "quote": "de verweerder zijn beveiligingsverplichting niet is nagekomen, doordat hij op het moment van de gegevensinbreuk geen regelmatige en systematische audits had ingevoerd",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the password length of 6 to 8 characters for access to electronic patient records was weak and did not provide protection against brute force attacks.",
+   "origin": "assessment",
+   "quote": "Een wachtwoord van 6 tot 8 tekens is echter zwak. Het biedt geen bescherming tegen brute force-aanvallen",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber classified the hospital as a private-law entity and rejected its claim to be exempt from fines as a public authority.",
+   "origin": "assessment",
+   "quote": "de Geschillenkamer de kwalificatie van Y als een privaatrechtelijke vzw handhaven",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber decided to impose an administrative fine, considering the severity of the infringements given the sensitive nature of health data processed in a hospital context and the recurrence of a ransomware breach.",
+   "origin": "sanction",
+   "quote": "gezien de gevoelige aard van de gegevens die in deze ziekenhuiscontext worden verwerkt, zijn de vastgestelde inbreuken bijzonder ernstig",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "On appeal, the Brussels Court of Appeal reduced the fine imposed by the Litigation Chamber to EUR 50,000 in its judgment of 3 September 2025.",
+   "origin": "sanction",
+   "quote": "het Hof van Beroep deze beslissing gedeeltelijk vernietigd en heeft het, gebruikmakend van haar volle rechtsmacht, de door de Geschillenkamer opgelegde administratieve boete verlaagd tot 50.000 euro",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The DPA filed a cassation appeal against the Court of Appeal's judgment of 3 September 2025.",
+   "origin": "sanction",
+   "quote": "De GBA heeft een cassatievoorziening ingesteld tegen het arrest 2025/AR/74 van het Marktenhof",
+   "reason": "origin: sanction"
+  }
+ ]
+}

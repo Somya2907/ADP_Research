@@ -1,0 +1,853 @@
+{
+  "case_id": "GM1",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "TUiR WARTA S.A. is an insurance company headquartered in Warsaw, Poland, established in the EU",
+      "polarity": "present",
+      "support_quote": "TUiR WARTA S.A. is an insurance and reinsurance company headquartered in Warsaw, Poland"
+    },
+    {
+      "fid": "F2",
+      "label": "Insurance agent P.U.J.K. acted as data processor for the company",
+      "polarity": "present",
+      "support_quote": "An insurance agent (P. U. J. K., based in O.) acted as a data processor for the company"
+    },
+    {
+      "fid": "F3",
+      "label": "Agent sent insurance policy by email to unauthorized recipient due to customer providing incorrect email",
+      "polarity": "present",
+      "support_quote": "The agent sent an insurance policy by email to an unauthorized recipient after a customer provided an incorrect email address"
+    },
+    {
+      "fid": "F4",
+      "label": "Policy contained personal data of two individuals including PESEL numbers, names, addresses, phone numbers, email addresses",
+      "polarity": "present",
+      "support_quote": "first names, surnames, residential or correspondence addresses, PESEL numbers, telephone numbers, email addresses"
+    },
+    {
+      "fid": "F5",
+      "label": "Company processes personal data of very large number of clients on mass scale",
+      "polarity": "present",
+      "support_quote": "processing personal data of a very large number of clients on a mass scale"
+    },
+    {
+      "fid": "F6",
+      "label": "Company had not implemented email address verification or encryption of files sent by email",
+      "polarity": "present",
+      "support_quote": "the company had not implemented email address verification or encryption of files containing personal data sent by email"
+    },
+    {
+      "fid": "F7",
+      "label": "Company became aware of breach in May 2020 when unauthorized recipient contacted UODO and the company",
+      "polarity": "present",
+      "support_quote": "the unauthorized recipient contacted both the supervisory authority (UODO) and the company about the incident"
+    },
+    {
+      "fid": "F8",
+      "label": "UODO sent first letter in June 2020 asking about risk analysis and how to report breach",
+      "polarity": "present",
+      "support_quote": "In June 2020, the President of UODO wrote to the company asking whether a risk analysis had been carried out"
+    },
+    {
+      "fid": "F9",
+      "label": "Company replied in July 2020 blaming customer error and arguing low probability of misuse",
+      "polarity": "present",
+      "support_quote": "the company confirmed the breach had occurred but argued that the customer error in providing the wrong email address was the cause"
+    },
+    {
+      "fid": "F10",
+      "label": "UODO sent second letter in August 2020 explaining breach qualification and requesting risk analysis",
+      "polarity": "present",
+      "support_quote": "The letter highlighted that the breach involved PESEL numbers together with names, addresses, phone numbers"
+    },
+    {
+      "fid": "F11",
+      "label": "Company did not report breach to supervisory authority until after proceedings initiated in October 2020, approximately five months after awareness",
+      "polarity": "present",
+      "support_quote": "approximately five months after learning of the breach did the company report the breach to the President of UODO"
+    },
+    {
+      "fid": "F12",
+      "label": "Company did not notify affected data subjects until after proceedings initiated in October 2020",
+      "polarity": "present",
+      "support_quote": "did not notify the affected data subjects until after administrative proceedings were initiated in October 2020"
+    },
+    {
+      "fid": "F13",
+      "label": "Company indicated future remedial measures including agent training and encryption procedures",
+      "polarity": "present",
+      "support_quote": "the company indicated it would conduct a conversation with the agent and train agency staff on encrypting electronic correspondence"
+    },
+    {
+      "fid": "F14",
+      "label": "Company had reported similar or comparable breaches to UODO in the past",
+      "polarity": "present",
+      "support_quote": "The company had reported similar or comparable breaches to the President of UODO in the past"
+    },
+    {
+      "fid": "F15",
+      "label": "Company submitted financial statement for 2019 to UODO in October 2020; decision dated 9 December 2020",
+      "polarity": "present",
+      "support_quote": "The company submitted its financial statement for January-December 2019 to UODO in October 2020"
+    },
+    {
+      "fid": "F16",
+      "label": "PESEL numbers are Polish national identification numbers uniquely identifying individuals",
+      "polarity": "present",
+      "support_quote": "PESEL numbers"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether TUiR WARTA violated Art. 33(1) GDPR by failing to notify the supervisory authority within 72 hours of becoming aware of the breach",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether TUiR WARTA violated Art. 34(1)-(2) GDPR by failing to communicate the breach to affected data subjects without undue delay",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether TUiR WARTA violated Art. 32(1) GDPR by failing to implement appropriate technical and organisational security measures",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether TUiR WARTA violated Art. 5(1)(f) GDPR integrity and confidentiality principle",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether TUiR WARTA violated Art. 5(2) GDPR accountability principle",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "What administrative fine tier and aggravating/mitigating factors apply under Art. 83 GDPR",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 4(12)",
+      "label": "Definition of personal data breach: breach of security leading to accidental or unlawful unauthorised disclosure of personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Controller must notify supervisory authority of breach without undue delay, where feasible within 72 hours, unless unlikely to result in risk to rights and freedoms",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 33(2)",
+      "label": "Processor must notify controller without undue delay after becoming aware of breach",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 34(1)",
+      "label": "Controller must communicate breach to data subject without undue delay when breach likely to result in high risk to rights and freedoms",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 34(2)",
+      "label": "Communication to data subject must describe breach in clear language and contain information per Art. 33(3)(b)(c)(d)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 34(3)",
+      "label": "Exceptions to data subject notification: encryption applied, subsequent measures eliminating high risk, or disproportionate effort",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 32(1)",
+      "label": "Controller and processor must implement appropriate technical and organisational measures including encryption to ensure security appropriate to risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Personal data must be processed ensuring appropriate security including protection against unauthorised processing using appropriate technical or organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Controller shall be responsible for and able to demonstrate compliance with Art. 5(1) principles (accountability)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure and demonstrate processing complies with GDPR",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 28(1)",
+      "label": "Controller must use only processors providing sufficient guarantees to implement appropriate measures meeting GDPR requirements",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% worldwide turnover for infringements of Arts. 25-39 including breach notification obligations",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% worldwide turnover for infringements of basic principles including Art. 5",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(2)",
+      "label": "Criteria for determining fine amount including gravity, duration, negligence, cooperation, prior infringements, categories of data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "Polish Act Art. 101",
+      "label": "President of UODO may impose administrative fines on non-public entities on basis and conditions of Art. 83 GDPR",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 87",
+      "label": "Member States may determine specific conditions for processing national identification numbers under appropriate safeguards",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "Polish Act Art. 105",
+      "label": "Administrative fine must be paid within 14 days from expiry of deadline for filing complaint or from final court judgment",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "Polish Act Art. 74",
+      "label": "Filing complaint with administrative court suspends execution of decision regarding administrative fine",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Sending policy by email to unauthorized recipient constitutes accidental unauthorised disclosure of personal data transmitted, meeting the Art. 4(12) definition. The customer error does not change the qualification as Art. 4(12) explicitly covers accidental events."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F7",
+        "F11",
+        "F8",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Company became aware in May 2020 but did not notify UODO until October 2020, approximately five months later, vastly exceeding the 72-hour benchmark. The breach involved PESEL numbers combined with names and addresses, clearly likely to result in risk to rights and freedoms, so the exception does not apply. UODO sent two letters (June and August 2020) guiding the company, yet it still failed to notify. No valid reasons for delay were provided."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4",
+        "F7",
+        "F12",
+        "F16"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The breach involved PESEL numbers (unique national identifiers enabling identity theft) combined with names, addresses, phone numbers, and email addresses of two individuals disclosed to an unauthorized third party. This creates a high risk to rights and freedoms. The company did not notify the two affected data subjects until October 2020, approximately five months after awareness, violating the without undue delay requirement."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "No Art. 34(3) exception applies: (a) no encryption was implemented on the data; (b) merely requesting deletion from unauthorized recipient without confirmation does not ensure high risk no longer likely to materialise; (c) disproportionate effort inapplicable as only two individuals affected."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F4",
+        "F16"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "For a major insurance company processing PESEL numbers on mass scale, the absence of email encryption (explicitly mentioned in Art. 32(1)(a)) and email address verification procedures constitutes failure to implement appropriate measures. The state of the art supports these as standard measures. The cost is minimal relative to company resources. The risk of misdirected emails is foreseeable."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Personal data including PESEL numbers were disclosed to an unauthorized third party due to absence of basic security measures (no encryption, no address verification). This fails the requirement to process data ensuring appropriate security against unauthorised processing."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F6",
+        "F9",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Company failed to demonstrate compliance: no timely risk analysis after breach despite two UODO letters, resistance to supervisory guidance for months, inability to demonstrate appropriate security measures were in place. This violates the accountability obligation to be responsible for and demonstrate compliance with Art. 5(1)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F11",
+        "F12",
+        "F14",
+        "F16"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Aggravating factors: (a) gravity - PESEL numbers plus other identifiers, five-month duration; (b) negligent - informed twice by UODO yet failed to act; (d) inadequate technical measures; (e) prior similar infringements; (f) low cooperation - resisted guidance for months; (g) PESEL numbers are sensitive identifiers; (h) breach discovered through third-party complaint not company detection. Mitigating: eventual notification, only two subjects affected, indicated future remedial measures."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F2",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Controller used processor (insurance agent) who lacked adequate security procedures. Controller had not ensured the processor implemented appropriate measures such as encryption and address verification, failing the Art. 28(1) requirement to use only processors providing sufficient guarantees."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3",
+        "A5",
+        "A6",
+        "A7",
+        "A8"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Notify supervisory authority of any personal data breach without undue delay and where feasible within 72 hours of becoming aware",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "72 hours from awareness of breach"
+    },
+    {
+      "oid": "O2",
+      "label": "Communicate personal data breaches likely to result in high risk to affected data subjects without undue delay",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "Without undue delay from awareness of qualifying breach"
+    },
+    {
+      "oid": "O3",
+      "label": "Implement encryption of files containing personal data sent by email",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Implement email address verification procedures before sending documents containing personal data",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Ensure processors (insurance agents) implement appropriate technical and organisational measures including encryption and verification",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Establish and maintain procedures for timely risk assessment following any personal data breach to determine notification obligations",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Train agent staff on data security procedures including encryption and contact data verification",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Pay administrative fine imposed by President of UODO within 14 days from expiry of complaint deadline or final court judgment",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "PL",
+      "deadline": "14 days per Polish Act Art. 105(1)"
+    },
+    {
+      "oid": "O9",
+      "label": "Maintain documentation demonstrating compliance with all data protection principles including security measures and breach response procedures",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Regularly test, assess and evaluate effectiveness of technical and organisational security measures per Art. 32(1)(d)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Unauthorized email disclosure triggers breach notification analysis"
+    },
+    {
+      "eid": "E2",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Awareness in May 2020 starts the 72-hour notification clock"
+    },
+    {
+      "eid": "E3",
+      "src": "F11",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Five-month delay in notification raises Art. 33(1) violation issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "PESEL numbers and other identifiers create high risk requiring data subject notification"
+    },
+    {
+      "eid": "E5",
+      "src": "F12",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Five-month delay in data subject notification raises Art. 34(1) violation issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of encryption and verification raises Art. 32(1) security issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F6",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Lack of security measures leading to unauthorized disclosure raises Art. 5(1)(f) issue"
+    },
+    {
+      "eid": "E8",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Resistance to supervisory guidance and failure to demonstrate compliance raises accountability issue"
+    },
+    {
+      "eid": "E9",
+      "src": "F14",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Prior similar breaches are aggravating factor for fine determination"
+    },
+    {
+      "eid": "E10",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 4(12) definition applied to determine whether breach occurred"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 33(1) notification obligation applied to five-month delay"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 34(1) data subject communication obligation applied to delay"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 34(3) exceptions analyzed and found inapplicable"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 32(1) security requirements applied to absent measures"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(f) integrity and confidentiality principle applied"
+    },
+    {
+      "eid": "E16",
+      "src": "R9",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability principle applied to failure to demonstrate compliance"
+    },
+    {
+      "eid": "E17",
+      "src": "R14",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 83(2) fine criteria applied to determine aggravating and mitigating factors"
+    },
+    {
+      "eid": "E18",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 28(1) processor guarantee requirement applied to agent relationship"
+    },
+    {
+      "eid": "E19",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Five-month delay clearly violates 72-hour notification requirement"
+    },
+    {
+      "eid": "E20",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Five-month delay violates without undue delay data subject notification"
+    },
+    {
+      "eid": "E21",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No Art. 34(3) exception applies to excuse the failure"
+    },
+    {
+      "eid": "E22",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Absence of encryption and verification violates Art. 32(1)"
+    },
+    {
+      "eid": "E23",
+      "src": "A9",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Failure to ensure processor guarantees violates Art. 28(1)"
+    },
+    {
+      "eid": "E24",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Unauthorized disclosure due to absent measures violates Art. 5(1)(f)"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Failure to demonstrate compliance violates Art. 5(2)"
+    },
+    {
+      "eid": "E26",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Multiple aggravating factors support overall non-compliance finding and fine"
+    },
+    {
+      "eid": "E27",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 33(1) requires ongoing obligation to notify breaches within 72 hours"
+    },
+    {
+      "eid": "E28",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 34(1) requires ongoing obligation to notify data subjects of high-risk breaches"
+    },
+    {
+      "eid": "E29",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 32(1)(a) specifically mentions encryption as appropriate measure"
+    },
+    {
+      "eid": "E30",
+      "src": "R7",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 32(1) requires appropriate measures including verification procedures"
+    },
+    {
+      "eid": "E31",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 28(1) requires ensuring processor implements appropriate measures"
+    },
+    {
+      "eid": "E32",
+      "src": "R2",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Timely risk assessment needed to meet 72-hour notification deadline"
+    },
+    {
+      "eid": "E33",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Training is part of appropriate organisational measures under Art. 32(1)"
+    },
+    {
+      "eid": "E34",
+      "src": "R17",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Polish Act Art. 105 sets payment deadline for administrative fine"
+    },
+    {
+      "eid": "E35",
+      "src": "R9",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Art. 5(2) accountability requires demonstrable compliance documentation"
+    },
+    {
+      "eid": "E36",
+      "src": "R7",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Art. 32(1)(d) requires regular testing and evaluation of security measures"
+    },
+    {
+      "eid": "E37",
+      "src": "F1",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Establishment in Poland confirms GDPR applicability and UODO competence"
+    },
+    {
+      "eid": "E38",
+      "src": "F16",
+      "dst": "I2",
+      "type": "supports",
+      "justification": "PESEL as national identifier supports high risk finding for data subject notification"
+    },
+    {
+      "eid": "E39",
+      "src": "F5",
+      "dst": "I3",
+      "type": "supports",
+      "justification": "Mass scale processing heightens security obligation under Art. 32(1)"
+    },
+    {
+      "eid": "E40",
+      "src": "R15",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Polish Act Art. 101 confirms GDPR fine regime applies to this private company"
+    },
+    {
+      "eid": "E41",
+      "src": "C1",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Art. 33(1) violation contributes to overall non-compliance determination"
+    },
+    {
+      "eid": "E42",
+      "src": "C2",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Art. 34(1) violation contributes to overall non-compliance determination"
+    },
+    {
+      "eid": "E43",
+      "src": "C3",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Art. 32(1) violation contributes to overall non-compliance determination"
+    },
+    {
+      "eid": "E44",
+      "src": "C4",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Art. 5(1)(f) violation contributes to overall non-compliance determination"
+    },
+    {
+      "eid": "E45",
+      "src": "C5",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Art. 5(2) violation contributes to overall non-compliance determination"
+    }
+  ]
+}

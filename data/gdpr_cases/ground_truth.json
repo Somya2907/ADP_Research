@@ -1,0 +1,973 @@
+[
+  {
+    "case_id": "GE1",
+    "file": "GE1_anwara_sp_z_o_o.md",
+    "tier": "easy",
+    "etid": 583,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-583",
+    "original_sources": [
+      "https://uodo.gov.pl/decyzje/DKE.561.16.2020"
+    ],
+    "country": "Poland",
+    "authority": "Polish National Personal Data Protection Office (UODO)",
+    "decision_date": "2021-01-15",
+    "controller": "Anwara Sp. z.o.o.",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 4600,
+    "violation_type": "Insufficient cooperation with supervisory authority",
+    "quoted_articles": "Art. 31 GDPR, Art. 58 (1) a) GDPR",
+    "gdpr_articles": [
+      31,
+      58
+    ],
+    "substantive_articles": [
+      31
+    ],
+    "tracker_summary": "The Polish DPA (UODO) fined the company Anwara Sp. z.o.o. EUR 4,600. The controller had not cooperated with the DPA and had not provided it with all the information necessary for an investigation. The controller twice ignored written requests for explanations regarding a procedure to investigate a complaint filed by an individual. Although the letters were properly sent, the company did not provide reasons for its failure to do so.",
+    "decision_text": "raw/decisions/ETid-583.txt",
+    "fact_sheet": "raw/factsheets/ETid-583.json"
+  },
+  {
+    "case_id": "GE2",
+    "file": "GE2_b_b_b.md",
+    "tier": "easy",
+    "etid": 547,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-547",
+    "original_sources": [
+      "https://www.aepd.es/es/documento/ps-00253-2020.pdf"
+    ],
+    "country": "Spain",
+    "authority": "Spanish Data Protection Authority (aepd)",
+    "decision_date": "2021-02-08",
+    "controller": "Private Person",
+    "sector": "Individuals and Private Associations",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 5000,
+    "violation_type": "Non-compliance with general data processing principles",
+    "quoted_articles": "Art. 5 (1) c) GDPR",
+    "gdpr_articles": [
+      5
+    ],
+    "substantive_articles": [
+      5
+    ],
+    "tracker_summary": "The Spanish DPA (AEPD) fined a private individual EUR 5,000 for illegal camera surveillance. The data subject had rented two rooms in the apartment of the controller. The controller had installed a video camera in the apartment and stated that it was installed exclusively for security purposes and also only monitored the area of the entrance door. However, it turned out that the camera was oriented in such a way that it also recorded other parts of the apartment, such as the living room. The Spanish DPA states that this constitutes an unjustified invasion of the privacy of the data subject.",
+    "decision_text": "raw/decisions/ETid-547.txt",
+    "fact_sheet": "raw/factsheets/ETid-547.json"
+  },
+  {
+    "case_id": "GE4",
+    "file": "GE4_company_owner_b_b_b.md",
+    "tier": "easy",
+    "etid": 815,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-815",
+    "original_sources": [
+      "https://www.aepd.es/es/documento/ps-00237-2021.pdf"
+    ],
+    "country": "Spain",
+    "authority": "Spanish Data Protection Authority (aepd)",
+    "decision_date": "2021-08-23",
+    "controller": "Company owner",
+    "sector": "Industry and Commerce",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 2000,
+    "violation_type": "Insufficient fulfilment of information obligations",
+    "quoted_articles": "Art. 13 GDPR",
+    "gdpr_articles": [
+      13
+    ],
+    "substantive_articles": [
+      13
+    ],
+    "tracker_summary": "The Spanish DPA (AEPD) has imposed a fine of EUR 2,000 on a company owner. A person had applied for a job at the controller's company and sent the controller his CV via WhatsApp. Thereby, he was neither informed about the processing of his personal data nor about his data subject rights. The AEPD considered this to be a violation of Art. 13 of the GDPR.",
+    "decision_text": "raw/decisions/ETid-815.txt",
+    "fact_sheet": "raw/factsheets/ETid-815.json"
+  },
+  {
+    "case_id": "GE5",
+    "file": "GE5_company.md",
+    "tier": "easy",
+    "etid": 1398,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1398",
+    "original_sources": [
+      "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/pressemitteilungen/2022/20220920-BlnBDI-PM-Bussgeld-DSB.pdf"
+    ],
+    "country": "Germany",
+    "authority": "Data Protection Authority of Berlin",
+    "decision_date": "2022-09-20",
+    "controller": "Company",
+    "sector": "Industry and Commerce",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 525000,
+    "violation_type": "Insufficient involvement of data protection officer",
+    "quoted_articles": "Art. 38 (6) GDPR",
+    "gdpr_articles": [
+      38
+    ],
+    "substantive_articles": [
+      38
+    ],
+    "tracker_summary": "The DPA of Berlin has imposed a fine of EUR 525,000 on the subsidiary of a Berlin-based e-commerce group. The company had appointed a data protection officer, who however was also the managing director of two service companies that processed personal data on behalf of the very same company for which they acted as data protection officer. These service companies are also part of the group to which the e-commerce company belongs. The DPA considered this to be a conflict of interest and found a violation of Art. 38 (6) GDPR. The DPA had already issued a warning to the company in 2021 due to the conflict of interest. When a new inspection this year revealed that no new data protection officer had been appointed, the DPA imposed the fine.",
+    "decision_text": "raw/decisions/ETid-1398.txt",
+    "fact_sheet": "raw/factsheets/ETid-1398.json"
+  },
+  {
+    "case_id": "GE6",
+    "file": "GE6_suministrador_ib_rico_de_energ_a.md",
+    "tier": "easy",
+    "etid": 1561,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1561",
+    "original_sources": [
+      "https://www.aepd.es/es/documento/ps-00286-2022.pdf"
+    ],
+    "country": "Spain",
+    "authority": "Spanish Data Protection Authority (aepd)",
+    "decision_date": "2022-12-29",
+    "controller": "SUMINISTRADOR IBÉRICO DE ENERGÍA, S.L.",
+    "sector": "Transportation and Energy",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 24000,
+    "violation_type": "Insufficient legal basis for data processing",
+    "quoted_articles": "Art. 6 (1) GDPR",
+    "gdpr_articles": [
+      6
+    ],
+    "substantive_articles": [
+      6
+    ],
+    "tracker_summary": "The Spanish DPA has imposed a fine on SUMINISTRADOR IBÉRICO DE ENERGÍA, S.L.. A customer had filed a complaint with the DPA due to the fact that the controller carried out a change of their electricity and gas supply company without obtaining their consent beforehand. The original fine of EUR 30,000 was reduced to EUR 24,000 due to voluntary payment.",
+    "decision_text": "raw/decisions/ETid-1561.txt",
+    "fact_sheet": "raw/factsheets/ETid-1561.json"
+  },
+  {
+    "case_id": "GE7",
+    "file": "GE7_dent_estet_clinic_sa.md",
+    "tier": "easy",
+    "etid": 1600,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1600",
+    "original_sources": [
+      "https://www.dataprotection.ro/?page=Comunicat_Presa_31_01_2023_1&lang=ro"
+    ],
+    "country": "Romania",
+    "authority": "Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP)",
+    "decision_date": "2023-01-31",
+    "controller": "Dent Estet Clinic SA",
+    "sector": "Health Care",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 1000,
+    "violation_type": "Insufficient fulfilment of data breach notification obligations",
+    "quoted_articles": "Art. 33 GDPR",
+    "gdpr_articles": [
+      33
+    ],
+    "substantive_articles": [
+      33
+    ],
+    "tracker_summary": "The Romanian DPA has fined Dent Estet Clinic SA (dental practice) EUR 1,000. An employed dentist at the practice had published medical information of a patient, such as photos and X-rays, in an article on a medical blog. However, the dentist failed to obtain the patient's consent before publishing the medical data. Although the patient had informed the clinic, it failed to notify the DPA of the data breach in a timely manner.",
+    "decision_text": "raw/decisions/ETid-1600.txt",
+    "fact_sheet": "raw/factsheets/ETid-1600.json"
+  },
+  {
+    "case_id": "GE8",
+    "file": "GE8_legal_person.md",
+    "tier": "easy",
+    "etid": 2833,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-2833",
+    "original_sources": [
+      "https://uoou.gov.cz/media/poskytnute-informace/2024/2592024/135-cj-uoou-0145722-23-dokument-c-135.pdf"
+    ],
+    "country": "Czech Republic",
+    "authority": "Czech Data Protection Auhtority (UOOU)",
+    "decision_date": "2023-06-20",
+    "controller": "Legal Person",
+    "sector": "Not assigned",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 1560,
+    "violation_type": "Insufficient fulfilment of data subjects rights",
+    "quoted_articles": "Art. 12 (3) GDPR",
+    "gdpr_articles": [
+      12
+    ],
+    "substantive_articles": [
+      12
+    ],
+    "tracker_summary": "The Czech DPA has imposed a fine of EUR 1,560 on a legal person. The accused missed the deadline for the required information on action taken to the data subject when it did not respond to their request for the deletion of the CCTV footage taken during the visit to the brick-and-mortar branch of the accused. The data subject visited the brick-and-mortar branch to deliver documents related to the termination of their employment with the accused.",
+    "decision_text": "raw/decisions/ETid-2833.txt",
+    "fact_sheet": "raw/factsheets/ETid-2833.json"
+  },
+  {
+    "case_id": "GE10",
+    "file": "GE10_ministero_delle_imprese_e_del_made_in_it.md",
+    "tier": "easy",
+    "etid": 3119,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-3119",
+    "original_sources": [
+      "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10234213"
+    ],
+    "country": "Italy",
+    "authority": "Italian Data Protection Authority (Garante)",
+    "decision_date": "2026-02-26",
+    "controller": "Ministero delle Imprese e del Made in Italy",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 15000,
+    "violation_type": "Insufficient data processing agreement",
+    "quoted_articles": "Art. 28 (3) GDPR",
+    "gdpr_articles": [
+      28
+    ],
+    "substantive_articles": [
+      28
+    ],
+    "tracker_summary": "The Italian DPA has imposed a fine of EUR 15,000 on the Ministero delle Imprese e del Made in Italy. The controller started a \"Open competition, based on qualifications and examinations, to fill a total of two hundred and twenty-five full-time, permanent non-managerial posts (...)\" The controller used a data processor to publish the the ranking list, but the processor failed to act in accordance to the GDPR. There had not been a sufficient data processing agreement and the controller failed to adequatly controll the data processor.",
+    "decision_text": "raw/decisions/ETid-3119.txt",
+    "fact_sheet": "raw/factsheets/ETid-3119.json"
+  },
+  {
+    "case_id": "GM1",
+    "file": "GM1_tuir_warta_s_a.md",
+    "tier": "medium",
+    "etid": 501,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-501",
+    "original_sources": [
+      "https://uodo.gov.pl/decyzje/DKN.5131.5.2020"
+    ],
+    "country": "Poland",
+    "authority": "Polish National Personal Data Protection Office (UODO)",
+    "decision_date": "2020-12-28",
+    "controller": "Towarzystwo Ubezpieczeń i Reasekuracji WARTA S.A.",
+    "sector": "Finance, Insurance and Consulting",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 18930,
+    "violation_type": "Insufficient fulfilment of data breach notification obligations",
+    "quoted_articles": "Art. 33 (1) GDPR, Art. 34 (1) GDPR",
+    "gdpr_articles": [
+      33,
+      34
+    ],
+    "substantive_articles": [
+      33,
+      34
+    ],
+    "tracker_summary": "The Polish DPA (UODO) fined Towarzystwo Ubezpieczeń i Reasekuracji WARTA S.A. EUR 18,930 for a breach of Art. 33 (1) GDPR and Art. 34 (1) GDPR. In May 2020, the DPA received a notification from a third party about a personal data breach involving an insurance agent acting as a processing agent for Towarzystwo Ubezpieczeń i Reasekuracji WARTA S.A. who sent an insurance policy to an unauthorized addressee by email. The document contained personal data concerning, among others, surnames, first names, residential addresses and information on the subject of the insurance policy. As a result, the supervisory authority asked the controller to clarify whether, regarding the sending of the electronic correspondence to an unauthorized addressee, a risk analysis on the data security of natural persons had been carried out, which is necessary to evaluate whether a data breach had occurred. Such a breach requires notification to the DPA and the individuals affected by the breach. In the letter, the supervisory authority advised the controller how to notify the breach and asked for explanations. Despite the letter requesting explanations, the controller did not report the data breach nor did it inform the data subjects about the incident. The DPA therefore initiated administrative proceedings. Only as a result of the initiation of the procedure did the controller report the personal data breach and inform two individuals affected by the breach.",
+    "decision_text": "raw/decisions/ETid-501.txt",
+    "fact_sheet": "raw/factsheets/ETid-501.json"
+  },
+  {
+    "case_id": "GM2",
+    "file": "GM2_regione_lazio.md",
+    "tier": "medium",
+    "etid": 600,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-600",
+    "original_sources": [
+      "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9542113"
+    ],
+    "country": "Italy",
+    "authority": "Italian Data Protection Authority (Garante)",
+    "decision_date": "2021-01-14",
+    "controller": "Regione Lazio",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 75000,
+    "violation_type": "Insufficient data processing agreement",
+    "quoted_articles": "Art. 5 (2) GDPR, Art. 28 GDPR",
+    "gdpr_articles": [
+      5,
+      28
+    ],
+    "substantive_articles": [
+      5,
+      28
+    ],
+    "tracker_summary": "The Italian DPA (Garante) has fined Regione Lazio (Lazio Region) EUR 75,000 for failing to designate Capodarco, the company it entrusted with the management of reservations for healthcare services in 1999, as a data processor. The controller had not entered into a contract with Capodarco that would have governed its role as data processor in accordance with the requirements of data protection law. Thus, a proper contract for commissioned processing had not been concluded until 2019, which meant that data had been processed unlawfully for a period of about 20 years.",
+    "decision_text": "raw/decisions/ETid-600.txt",
+    "fact_sheet": "raw/factsheets/ETid-600.json"
+  },
+  {
+    "case_id": "GM3",
+    "file": "GM3_filigrana_comunicaci_n_s_l_u.md",
+    "tier": "medium",
+    "etid": 588,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-588",
+    "original_sources": [
+      "https://www.aepd.es/es/documento/ps-00136-2020.pdf"
+    ],
+    "country": "Spain",
+    "authority": "Spanish Data Protection Authority (aepd)",
+    "decision_date": "2021-03-10",
+    "controller": "Filigrana Comunicación S.L.U.",
+    "sector": "Media, Telecoms and Broadcasting",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 8000,
+    "violation_type": "Insufficient fulfilment of information obligations",
+    "quoted_articles": "Art. 6 (1) GDPR, Art. 13 GPDR, Art. 14 GDPR",
+    "gdpr_articles": [
+      6,
+      13,
+      14
+    ],
+    "substantive_articles": [
+      6,
+      13,
+      14
+    ],
+    "tracker_summary": "The Spanish DPA (AEPD) fined Filigrana Comunicación S.L.U. EUR 8,000. The controller operates a website that provides information on internships offered by the Spanish Ministry of Education and Sports. In addition, the results of various competitions held by the Ministry are published on the site. The controller had compiled and published the data of the participants from publicly available sources without first obtaining the consent of the data subjects. Likewise, the controller had not fulfilled its information obligations to them in accordance with Art. 13 GDPR and Art. 14 GDPR.",
+    "decision_text": "raw/decisions/ETid-588.txt",
+    "fact_sheet": "raw/factsheets/ETid-588.json"
+  },
+  {
+    "case_id": "GM4",
+    "file": "GM4_podemos_partido_pol_tico.md",
+    "tier": "medium",
+    "etid": 783,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-783",
+    "original_sources": [
+      "https://www.aepd.es/es/documento/ps-00277-2021.pdf"
+    ],
+    "country": "Spain",
+    "authority": "Spanish Data Protection Authority (aepd)",
+    "decision_date": "2021-07-27",
+    "controller": "PODEMOS PARTIDO POLÍTICO",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 2400,
+    "violation_type": "Non-compliance with general data processing principles",
+    "quoted_articles": "Art. 5 (1) c) GDPR, Art. 13 GDPR",
+    "gdpr_articles": [
+      5,
+      13
+    ],
+    "substantive_articles": [
+      5,
+      13
+    ],
+    "tracker_summary": "The Spanish DPA (AEPD) has imposed a fine on the political party PODEMOS PARTIDO POLÍTICO. The controller had installed video surveillance cameras which, among other things, also covered the public space. The DPA considered this to be a violation of the principle of data minimization. In addition, the controller had not properly informed the data subjects about the processing of the data by the video surveillance and thus violated its duty to inform. Due to voluntary payment and acknowledgement of guilt, the original fine in the amount of EUR 4,000 was reduced to EUR 2,400.",
+    "decision_text": "raw/decisions/ETid-783.txt",
+    "fact_sheet": "raw/factsheets/ETid-783.json"
+  },
+  {
+    "case_id": "GM5",
+    "file": "GM5_vattenfall_europe_sales_gmbh.md",
+    "tier": "medium",
+    "etid": 846,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-846",
+    "original_sources": [
+      "https://www.heise.de/news/DSGVO-Vattenfall-muss-900-000-Euro-nach-Bonushopper-Auslese-zahlen-6200668.html"
+    ],
+    "country": "Germany",
+    "authority": "Data Protection Authority of Hamburg",
+    "decision_date": "2021-09-24",
+    "controller": "Vattenfall Europe Sales GmbH",
+    "sector": "Transportation and Energy",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 900000,
+    "violation_type": "Insufficient data processing agreement",
+    "quoted_articles": "Art. 12 GDPR, Art. 13 GDPR",
+    "gdpr_articles": [
+      12,
+      13
+    ],
+    "substantive_articles": [
+      12,
+      13
+    ],
+    "tracker_summary": "The DPA from Hamburg has imposed a fine of EUR 900,000 on Vattenfall Europe Sales GmbH. The fine is related to data matching, which the controller had carried out in the period from August 2018 to December 2019 in the course of contract inquiries for special contracts. The special contracts served to attract new customers and were accompanied by bonus payments for the customers. The controller compared personal data of prospective customers who had submitted an inquiry for a special contract with contracts concluded by existing customers. If this revealed that an applicant had already signed a contract with the controller, then switched to another supplier and now wanted to sign a contract again, the controller could reject the application for the special contract if necessary. This was intended to prevent \"bonus shopping\", which is not lucrative for the companies. However, the controller had not properly informed the customers that such comparisons would be made. The DPA considered this to be a violation of the company's transparency and information obligations. Around 500,000 people were affected.",
+    "decision_text": "raw/decisions/ETid-846.txt",
+    "fact_sheet": "raw/factsheets/ETid-846.json"
+  },
+  {
+    "case_id": "GM6",
+    "file": "GM6_soci_t_a.md",
+    "tier": "medium",
+    "etid": 1747,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1747",
+    "original_sources": [
+      "https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2021/Decision-41FR-2021-sous-forme-anonymisee.pdf"
+    ],
+    "country": "Luxembourg",
+    "authority": "National Commission for Data Protection (CNPD)",
+    "decision_date": "2021-10-27",
+    "controller": "Company",
+    "sector": "Not assigned",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 18700,
+    "violation_type": "Insufficient involvement of data protection officer",
+    "quoted_articles": "Art. 37 (7) GDPR, Art. 38 (1), (3) GDPR, Art. 39 (1) b) GDPR",
+    "gdpr_articles": [
+      37,
+      38,
+      39
+    ],
+    "substantive_articles": [
+      37,
+      38,
+      39
+    ],
+    "tracker_summary": "The DPA of Luxembourg has imposed a fine of EUR 18,700 on a company. During its investigation, the DPA first found that the controller's public website did not include direct contact details for the DPO. Furthermore, the DPO was not sufficiently involved in all data protection matters. For example, they only participated in internal meetings by invitation. Moreover, there were several hierarchical intermediaries between the DPO and the highest management level of the controller, not granting them sufficient autonomy. Also, in the absence of formalized procedures, the DPO was not able to sufficiently monitor the consistency of data processing practices.",
+    "decision_text": "raw/decisions/ETid-1747.txt",
+    "fact_sheet": "raw/factsheets/ETid-1747.json"
+  },
+  {
+    "case_id": "GM7",
+    "file": "GM7_region_of_tuscany.md",
+    "tier": "medium",
+    "etid": 1100,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1100",
+    "original_sources": [
+      "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9751498"
+    ],
+    "country": "Italy",
+    "authority": "Italian Data Protection Authority (Garante)",
+    "decision_date": "2022-02-10",
+    "controller": "Region of Tuscany",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 10000,
+    "violation_type": "Insufficient legal basis for data processing",
+    "quoted_articles": "Art. 5 GDPR, Art. 6 GDPR, Art. 2-ter Codice della privacy",
+    "gdpr_articles": [
+      5,
+      6
+    ],
+    "substantive_articles": [
+      5,
+      6
+    ],
+    "tracker_summary": "The Italian DPA has imposed a fine of EUR 10,000 on the Region of Tuscany. The region had notified the DPA of a data breach pursuant to Art. 33 GDPR. The region stated that it had inadvertently published personal data of 3,548 applicants for administrative assistant positions. The data concerned information that the applicants had shared as part of a pre-selection test for the application. The region had mistakenly published a URL through which personal data and the results of the test could be viewed.",
+    "decision_text": "raw/decisions/ETid-1100.txt",
+    "fact_sheet": "raw/factsheets/ETid-1100.json"
+  },
+  {
+    "case_id": "GM8",
+    "file": "GM8_kaufland_rom_nia_scs.md",
+    "tier": "medium",
+    "etid": 1540,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1540",
+    "original_sources": [
+      "https://www.dataprotection.ro/?page=Comunicat_Presa_27_12_2022&lang=ro"
+    ],
+    "country": "Romania",
+    "authority": "Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP)",
+    "decision_date": "2022-12-27",
+    "controller": "Kaufland Romania SCS",
+    "sector": "Industry and Commerce",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 3000,
+    "violation_type": "Insufficient technical and organisational measures to ensure information security",
+    "quoted_articles": "Art. 29 GDPR, Art. 32 (1) b) GDPR, Art. 32 (2), (4) GDPR",
+    "gdpr_articles": [
+      29,
+      32
+    ],
+    "substantive_articles": [
+      29,
+      32
+    ],
+    "tracker_summary": "The Romanian DPA has imposed a fine of EUR 3,000 on Kaufland Romania SCS. The controller had reported a data breach to the DPA according to Art. 33 GDPR. An employee had taken pictures of the CCTV recordings with their cell phone and transmitted them to a third party. The third party then published the images on which two people and a license plate could be identified on the website of a local newspaper. The DPA found that the controller had failed to implement adequate technical and organizational measures to protect personal data.",
+    "decision_text": "raw/decisions/ETid-1540.txt",
+    "fact_sheet": "raw/factsheets/ETid-1540.json"
+  },
+  {
+    "case_id": "GM9",
+    "file": "GM9_court_bailiff_in_b.md",
+    "tier": "medium",
+    "etid": 3310,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-3310",
+    "original_sources": [
+      "https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2025:dkn_5131_24/content"
+    ],
+    "country": "Poland",
+    "authority": "Polish National Personal Data Protection Office (UODO)",
+    "decision_date": "2026-07-29",
+    "controller": "Court bailiff at a district court",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 3580,
+    "violation_type": "Lack of appointment of data protection officer",
+    "quoted_articles": "Art. 37 (7) GDPR, Art. 38 (6) GDPR, Art. 83 (4) a) GDPR",
+    "gdpr_articles": [
+      37,
+      38,
+      83
+    ],
+    "substantive_articles": [
+      37,
+      38
+    ],
+    "tracker_summary": "The Polish DPA has imposed a fine of EUR 3,580 on a court bailiff. The court bailif had reported a breach of data security in 2023, the data breach had occurd, because a debtor letter about a abnk account seizure had been sent to the fals debtor. The report named the court bailiff themselfes as DPO, in the following investigation, the authority did not find a DPO in its register, the bailiff then stated, that no DPO had formally been appointed, becouse none would be required. From the bginning of their swearing in as court bailiff on 30 January 2020 onwards, the bailiff had presented themsefes as the DPO to data subjects. The UODO found that as a part of the public-finance sector, a DPO is required, that the court baiuliff had therfore failed to appoint a DPO and had acted in a conflict of interst in acting as DPO for themselfes. UODO fined the court bailiff for the afformentioned reasons, not the data breach reported in 2023.",
+    "decision_text": "raw/decisions/ETid-3310.txt",
+    "fact_sheet": "raw/factsheets/ETid-3310.json"
+  },
+  {
+    "case_id": "GM10",
+    "file": "GM10_bees_s_r_l.md",
+    "tier": "medium",
+    "etid": 3397,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-3397",
+    "original_sources": [
+      "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10301671"
+    ],
+    "country": "Italy",
+    "authority": "Italian Data Protection Authority (Garante)",
+    "decision_date": "2026-09-03",
+    "controller": "Bees S.r.l.",
+    "sector": "Industry and Commerce",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 2000,
+    "violation_type": "Insufficient fulfilment of data subjects rights",
+    "quoted_articles": "Art. 5 (2) GDPR, Art. 17 GDPR, Art. 21 GDPR",
+    "gdpr_articles": [
+      5,
+      17,
+      21
+    ],
+    "substantive_articles": [
+      5,
+      17,
+      21
+    ],
+    "tracker_summary": "The Italian DPA has imposed a fine of EUR 2,000 on Bees S.r.l. A data subject had filed a request to object to the processing of their personal data and to have it deleted. The controller confirmed the request. The data subject subsequently received a further 33 marketing emails. It was found that, although the controller had deleted the data subject's personal data from their own database, they had not removed it from their CRM software due to human error. The authority found the request management procedure to be inadequate and stated that the 33 emails did not have a legal basis.",
+    "decision_text": "raw/decisions/ETid-3397.txt",
+    "fact_sheet": "raw/factsheets/ETid-3397.json"
+  },
+  {
+    "case_id": "GM11",
+    "file": "GM11_mermaids.md",
+    "tier": "medium",
+    "etid": 752,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-752",
+    "original_sources": [
+      "https://ico.org.uk/media/action-weve-taken/mpns/2620171/mermaids-mpn-20210705.pdf"
+    ],
+    "country": "United Kingdom",
+    "authority": "Information Commissioner (ICO)",
+    "decision_date": "2021-07-05",
+    "controller": "Mermaids",
+    "sector": "Individuals and Private Associations",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 29000,
+    "violation_type": "Insufficient technical and organisational measures to ensure information security",
+    "quoted_articles": "Art. 5 (1) f) GDPR, Art. 32 (1), (2) GDPR",
+    "gdpr_articles": [
+      5,
+      32
+    ],
+    "substantive_articles": [
+      5,
+      32
+    ],
+    "tracker_summary": "The ICO has fined transgender charity Mermaids EUR 29,000 for failing to protect the personal data of its users, in breach of Art. 5 (1) f) UK GPDR and Art. 32 (1), (2) UK GDPR. The ICO conducted an investigation after it received a report of a data breach relating to an internal email group. During the investigation, the ICO found that the group was created with insufficiently secure settings, resulting in approximately 780 pages of confidential emails being viewable online for nearly three years. This resulted in personal information, such as names and email addresses, of 550 people being online. The ICO concludes that Mermaids should have restricted access to its email group and could have considered pseudonymization or encryption to provide additional protection for the personal data. Organizations responsible for personal data must ensure that they take the appropriate technical and organizational measures to ensure the security of personal data.",
+    "decision_text": "raw/decisions/ETid-752.txt",
+    "fact_sheet": "raw/factsheets/ETid-752.json",
+    "previous_case_id": "GE3"
+  },
+  {
+    "case_id": "GH1",
+    "file": "GH1_secondary_education_board_in_skellefte.md",
+    "tier": "hard",
+    "etid": 67,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-67",
+    "original_sources": [
+      "https://www.datainspektionen.se/globalassets/dokument/beslut/facial-recognition-used-to-monitor-the-attendance-of-students.pdf"
+    ],
+    "country": "Sweden",
+    "authority": "Data Protection Authority of Sweden",
+    "decision_date": "2019-08-20",
+    "controller": "School in Skellefteå",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 18630,
+    "violation_type": "Insufficient legal basis for data processing",
+    "quoted_articles": "Art. 5 (1) c) GDPR, Art. 9 GDPR, Art. 35 GDPR, Art. 36 GDPR",
+    "gdpr_articles": [
+      5,
+      9,
+      35,
+      36
+    ],
+    "substantive_articles": [
+      5,
+      9,
+      35,
+      36
+    ],
+    "tracker_summary": "A school in Skellefteå made a trial to use facial recognition technology. The fine was imposed against the school which had used facial recognition technology to monitor the attendance of students. Even though, in general, data processing for the purpose of monitoring attendance is possible doing so with facial recognition is disproportioned to the goal to monitor attendance. The supervisory authority is of the opinion that biometric data of students was processed which is why Art. 9 GDPR is applicable. Additionally, the authority argued that consent can not be applied since students and their guardians cannot freely decide if they/their children want to be monitored for attendance purposes. When examining if the school board can rely on any of the exemptions listed in Art. 9 (2), the supervisory authority found that this was not the case. The supervisory authority also found that there was a case of a processing activity with high risks since new technology was used to process sensitive personal data concerning children who are in a dependency position to the high school board and due to camera surveillance being used in the students everyday environment. In the view of the authority, the school board was not able to demonstrate compliance with Art. 35 GDPR and that the school board was required to consult the authority in accordance with Art. 36 (1) GDPR.",
+    "decision_text": "raw/decisions/ETid-67.txt",
+    "fact_sheet": "raw/factsheets/ETid-67.json"
+  },
+  {
+    "case_id": "GH2",
+    "file": "GH2_google_belgium_sa.md",
+    "tier": "hard",
+    "etid": 344,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-344",
+    "original_sources": [
+      "https://www.autoriteprotectiondonnees.be/publications/decision-quant-au-fond-n-37-2020.pdf"
+    ],
+    "country": "Belgium",
+    "authority": "Belgian Data Protection Authority (APD)",
+    "decision_date": "2020-07-14",
+    "controller": "Google Belgium SA",
+    "sector": "Media, Telecoms and Broadcasting",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 600000,
+    "violation_type": "Insufficient fulfilment of data subjects rights",
+    "quoted_articles": "Art. 5 GDPR, Art. 6 GDPR, Art. 17 (1) a) GDPR, Art. 12 GDPR",
+    "gdpr_articles": [
+      5,
+      6,
+      12,
+      17
+    ],
+    "substantive_articles": [
+      5,
+      6,
+      12,
+      17
+    ],
+    "tracker_summary": "The Belgian data protection authority has fined Google Belgium SA, a subsidiary of Google, 600,000 euros. The reasons for the fine were the rejection of an application by a data subject for dereferencing outdated articles that the data subject had considered to be damaging to its reputation, and lack of transparency in Google's form for dereferencing applications. The Belgian data protection authority found that articles relating to unfounded harassment complaints could have serious consequences for the data subjects, and natural persons were therefore entitled to have articles deleted/dereferenced. This also applies to persons who hold political office, even though these offices are generally less worthy of protection due to their public status and articles relating to political persons may therefore be stored for a longer period of time. Google's rejection of the application was therefore in breach of Article 17 of the GDPR (fine for this breach: €500,000). In addition, a further €100,000 was imposed for breach of the principle of transparency, as Google's rejection of the request for deletion was not sufficiently justified",
+    "decision_text": "raw/decisions/ETid-344.txt",
+    "fact_sheet": "raw/factsheets/ETid-344.json"
+  },
+  {
+    "case_id": "GH3",
+    "file": "GH3_xx_oy.md",
+    "tier": "hard",
+    "etid": 744,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-744",
+    "original_sources": [
+      "https://finlex.fi/fi/viranomaiset/tsv/2021/20210863"
+    ],
+    "country": "Finland",
+    "authority": "Deputy Data Protection Ombudsman",
+    "decision_date": "2021-06-24",
+    "controller": "Magazine publisher",
+    "sector": "Media, Telecoms and Broadcasting",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 8500,
+    "violation_type": "Insufficient legal basis for data processing",
+    "quoted_articles": "Art. 5 (1) a) GDPR, Art. 7 (2), (4) GDPR, Art. 12 (2) GDPR, Art. 21 (2) GDPR, Art. 24 (1) GDPR, Art. 28 (1), (3) GDPR",
+    "gdpr_articles": [
+      5,
+      7,
+      12,
+      21,
+      24,
+      28
+    ],
+    "substantive_articles": [
+      5,
+      7,
+      12,
+      21,
+      24,
+      28
+    ],
+    "tracker_summary": "The Finnish DPA has imposed a fine of EUR 8,500 on a magazine publisher. The DPA received four complaints against the magazine publisher for unsolicited telephone advertising.The controller had carried out direct marketing using an automated calling system, without valid consent from the recipients of the calls. Specifically, the controller had obtained the apparent consent for direct marketing when a customer subscribed to a magazine on its website, for example. The subscriber to the magazine was required to accept the terms of the subscription and contract, which included consent to direct marketing. If the consent to direct marketing was not given, the magazine could not be subscribed. The DPA states that the consent and the way it was obtained did not comply with the GDPR. Indeed, the consent was not specifically requested for direct marketing and the consent collected together with the subscription and contract terms did not constitute voluntary consent for the purpose of direct marketing. In addition, it was not possible for data subjects to exercise their right to object due to the fact that the direct marketing calls were made using automated calling systems and the voice bots could not understand specific questions from data subjects about their data. Furthermore, the magazine publisher had commissioned a call center to carry out the advertising campaign and had not regulated its processing activities in a contract on commissioned processing.",
+    "decision_text": "raw/decisions/ETid-744.txt",
+    "fact_sheet": "raw/factsheets/ETid-744.json"
+  },
+  {
+    "case_id": "GH4",
+    "file": "GH4_furnishyourspace_s_l.md",
+    "tier": "hard",
+    "etid": 821,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-821",
+    "original_sources": [
+      "https://www.aepd.es/es/documento/ps-00462-2019.pdf"
+    ],
+    "country": "Spain",
+    "authority": "Spanish Data Protection Authority (aepd)",
+    "decision_date": "2021-08-30",
+    "controller": "Furnishyourspace S.L.",
+    "sector": "Industry and Commerce",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 6000,
+    "violation_type": "Insufficient fulfilment of information obligations",
+    "quoted_articles": "Art. 5 (1) a) GDPR, Art. 6 GDPR, Art. 12 GDPR, Art. 13 GDPR, Art. 21 (4) GDPR",
+    "gdpr_articles": [
+      5,
+      6,
+      12,
+      13,
+      21
+    ],
+    "substantive_articles": [
+      5,
+      6,
+      12,
+      13,
+      21
+    ],
+    "tracker_summary": "The Spanish DPA (AEPD) imposed a fine of EUR 6,000 on FurnishYourSpace S.L.. The AEPD had received a complaint from the Berlin DPA via the EU Internal Market Information System about the inadequate design of the controller's privacy notice. Namely, the identity and contact details of the controller were provided in the privacy notice, but under a misleading heading that gave the impression that they were provided for a business purpose. In addition, the purposes of the processing were not clearly stated. No information was provided regarding the legal basis, the retention period of the personal data and the data subjects' right to object. Also, the privacy notice was confusing and the wording contained grammatical errors and used terms that are not part of common usage. In addition, the privacy notice required a tax identification number in order to issue a simplified invoice, i.e., an invoice not exceeding the amount of EUR 3,000. The AEPD found this to be a violation of the principle of legality. The fine is composed as follows: EUR 3,000 for a breach of Art. 12 GDPR and Art. 13 GDPR; EUR 1,000 for a breach of Art. 21 (4) GDPR; and EUR 2,000 for a breach of Art. 5 (1) a) GDPR and Art. 6 GDPR.",
+    "decision_text": "raw/decisions/ETid-821.txt",
+    "fact_sheet": "raw/factsheets/ETid-821.json"
+  },
+  {
+    "case_id": "GH5",
+    "file": "GH5_municipality_of_taranto.md",
+    "tier": "hard",
+    "etid": 1668,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1668",
+    "original_sources": [
+      "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9777974"
+    ],
+    "country": "Italy",
+    "authority": "Italian Data Protection Authority (Garante)",
+    "decision_date": "2022-04-28",
+    "controller": "Tarento municipality",
+    "sector": "Public Sector and Education",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 150000,
+    "violation_type": "Insufficient fulfilment of information obligations",
+    "quoted_articles": "Art. 5 GDPR, Art. 12 GDPR, Art. 13 GDPR, Art. 14 GDPR, Art. 28 GDPR, Art. 35 GDPR",
+    "gdpr_articles": [
+      5,
+      12,
+      13,
+      14,
+      28,
+      35
+    ],
+    "substantive_articles": [
+      5,
+      12,
+      13,
+      14,
+      28,
+      35
+    ],
+    "tracker_summary": "The Italian DPA has imposed a fine of EUR 150,000 on Tarento municipality. The company Amiu S.p.A had operated the local waste collection service on behalf of the municipality. The company had installed several video surveillance cameras with the permission of the municipality to monitor illegal waste disposal. The DPA found that Amiu had posted some images from the cameras on Facebook, showing individuals sufficiently visible making it possible to identify them. During its investigation, the DPA also found that the municipality had not properly regulated the processing with Amiu S.p.A. In addition, the DPA found that the municipality had not provided sufficient information about the video surveillance cameras. The municipality also failed to conduct a data protection impact assessment regarding the installation of the cameras, which would have been necessary for such a large-scale systematic surveillance.",
+    "decision_text": "raw/decisions/ETid-1668.txt",
+    "fact_sheet": "raw/factsheets/ETid-1668.json"
+  },
+  {
+    "case_id": "GH6",
+    "file": "GH6_kg_com.md",
+    "tier": "hard",
+    "etid": 1891,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-1891",
+    "original_sources": [
+      "https://www.cnil.fr/fr/voyance-en-ligne-la-societe-kg-com-sanctionnee-par-une-amende-de-150-000-euros",
+      "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000047682157?init=true&page=1&query=kg%20com&searchField=ALL&tab_selection=all"
+    ],
+    "country": "France",
+    "authority": "French Data Protection Authority (CNIL)",
+    "decision_date": "2023-06-08",
+    "controller": "KG COM",
+    "sector": "Finance, Insurance and Consulting",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 150000,
+    "violation_type": "Non-compliance with general data processing principles",
+    "quoted_articles": "Art. 5 (1) c), e) GDPR, Art. 6 GDPR, Art. 9 GDPR, Art. 12 GDPR, Art. 13 GDPR, Art. 28 GDPR, Art. 32 GDPR, Art. 33 GDPR, Art. 82 Loi informatique et libertés",
+    "gdpr_articles": [
+      5,
+      6,
+      9,
+      12,
+      13,
+      28,
+      32,
+      33
+    ],
+    "substantive_articles": [
+      5,
+      6,
+      9,
+      12,
+      13,
+      28,
+      32,
+      33
+    ],
+    "tracker_summary": "The French DPA has imposed a fine of EUR 150,000 on the company KG COM. The company operates several websites and offers fortune-telling consultations to customers via chat or telephone. After the company suffered a data breach, the DPA conducted three investigations. During its investigation, the DPA found that the controller systematically recorded conversations with customers as well as potential customers without properly justifying why such extensive recording was necessary. In addition, the controller stored banking information of its customers for the purposes of conducting transactions and combating fraud, as well as to facilitate customers' purchase of further fortune-telling consultations. The DPA found that a legitimate interest of the controller could be affirmed for the storage of bank data for the purpose of fraud prevention, but not for the storage regarding further purchases. The DPA also found that the controller processed data on the health status as well as the sexual orientation of its customers without their explicit consent; implied consent through use of the consultations was not considered sufficient. In addition, the DPA found that the controller had failed to implement appropriate technical and organizational measures to protect personal data. The controller did not, for example, provide sufficiently robust passwords for the user accounts, which exposed the data to the risk of computer attacks. Finally, the DPA found that the controller failed to report a data leak to the DPA.",
+    "decision_text": "raw/decisions/ETid-1891.txt",
+    "fact_sheet": "raw/factsheets/ETid-1891.json"
+  },
+  {
+    "case_id": "GH7",
+    "file": "GH7_compara_facile_s_r_l.md",
+    "tier": "hard",
+    "etid": 2113,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-2113",
+    "original_sources": [
+      "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9927212",
+      "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9921112"
+    ],
+    "country": "Italy",
+    "authority": "Italian Data Protection Authority (Garante)",
+    "decision_date": "2023-07-18",
+    "controller": "Compara Facile S.r.l.",
+    "sector": "Industry and Commerce",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 40000,
+    "violation_type": "Non-compliance with general data processing principles",
+    "quoted_articles": "Art. 5 (1) a) GDPR, Art. 5 (2) GDPR, Art. 6 GDPR, Art. 7 GDPR, Art. 12 GDPR, Art. 13 GDPR, Art. 15 GDPR, Art. 17 GDPR, Art. 21 (2) GDPR, Art. 24 (1), (2) GDPR, Art. 25 (1) GDPR, Art. 130 Codice della privacy",
+    "gdpr_articles": [
+      5,
+      6,
+      7,
+      12,
+      13,
+      15,
+      17,
+      21,
+      24,
+      25
+    ],
+    "substantive_articles": [
+      5,
+      6,
+      7,
+      12,
+      13,
+      15,
+      17,
+      21,
+      24,
+      25
+    ],
+    "tracker_summary": "The Italian DPA has imposed a fine of EUR 40,000 on Compara Facile S.r.l.. The controller had made unsolicited marketing calls, in some cases to individuals who were registered in opt-out registers, had not given their consent or had requested the deletion of their data. The DPA found that the controller had failed to implement appropriate technical and organizational measures to ensure that the processing of the data subjects' personal data was lawfu In addition, the controller failed to provide the data subject with sufficient information on the processing of their personal data.",
+    "decision_text": "raw/decisions/ETid-2113.txt",
+    "fact_sheet": "raw/factsheets/ETid-2113.json"
+  },
+  {
+    "case_id": "GH8",
+    "file": "GH8_hora_credit_ifn_sa.md",
+    "tier": "hard",
+    "etid": 2148,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-2148",
+    "original_sources": [
+      "https://www.dataprotection.ro/?page=Comunicat_Presa_07_12_2023&lang=ro"
+    ],
+    "country": "Romania",
+    "authority": "Romanian National Supervisory Authority for Personal Data Processing (ANSPDCP)",
+    "decision_date": "2023-12-07",
+    "controller": "Hora Credit IFN SA",
+    "sector": "Finance, Insurance and Consulting",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 24000,
+    "violation_type": "Insufficient technical and organisational measures to ensure information security",
+    "quoted_articles": "Art. 12 (3) GDPR, Art. 15 GDPR, Art. 32 GDPR, Art. 33 (1) GDPR",
+    "gdpr_articles": [
+      12,
+      15,
+      32,
+      33
+    ],
+    "substantive_articles": [
+      12,
+      15,
+      32,
+      33
+    ],
+    "tracker_summary": "The Romanian DPA imposed a fine of EUR 24,000 on Hora Credit IFN SA. The controller had accidentally sent documents containing the personal data of another person to a customer by e-mail. Although the customer reported the error to the controller, messages continued to be sent to the wrong e-mail address. The controller also failed to respond to the data subject's request for access to their data in a timely manner. During its investigation, the DPA found that the controller failed to implement sufficient technical and organizational measures to protect personal data. The controller also failed to report the incident to the DPA in a timely manner.",
+    "decision_text": "raw/decisions/ETid-2148.txt",
+    "fact_sheet": "raw/factsheets/ETid-2148.json"
+  },
+  {
+    "case_id": "GH9",
+    "file": "GH9_hospital.md",
+    "tier": "hard",
+    "etid": 2521,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-2521",
+    "original_sources": [
+      "https://www.gegevensbeschermingsautoriteit.be/publications/beslissing-ten-gronde-nr.-166-2024.pdf"
+    ],
+    "country": "Belgium",
+    "authority": "Belgian Data Protection Authority (APD)",
+    "decision_date": "2024-12-17",
+    "controller": "Hospital",
+    "sector": "Health Care",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 200000,
+    "violation_type": "Insufficient technical and organisational measures to ensure information security",
+    "quoted_articles": "Art. 5 (1) f) GDPR, Art. 24 GDPR, Art. 32 GDPR, Art. 35 (3) GDPR",
+    "gdpr_articles": [
+      5,
+      24,
+      32,
+      35
+    ],
+    "substantive_articles": [
+      5,
+      24,
+      32,
+      35
+    ],
+    "tracker_summary": "The Belgian DPA has fined a hospital EUR 200,000. The hospital had suffered a ransomware attack through a vulnerability in the server, which paralyzed parts of the computer system and affected about 300,000 individuals. During its investigation, the DPA found that the hospital had failed to carry out a data protection impact assessment. In addition, the DPA found that it did not have an adequate information security policy in place and failed to implement appropriate technical and organizational measures to protect personal data in order to prevent such an incident, such as employee training and the implementation of a process for security updates of IT equipment.",
+    "decision_text": "raw/decisions/ETid-2521.txt",
+    "fact_sheet": "raw/factsheets/ETid-2521.json"
+  },
+  {
+    "case_id": "GH10",
+    "file": "GH10_banco_bilbao_vizcaya_argentaria_s_a.md",
+    "tier": "hard",
+    "etid": 3267,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-3267",
+    "original_sources": [
+      "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/10291895"
+    ],
+    "country": "Italy",
+    "authority": "Italian Data Protection Authority (Garante)",
+    "decision_date": "2026-09-03",
+    "controller": "Banco Bilbao Vizcaya Argentaria S.A.",
+    "sector": "Finance, Insurance and Consulting",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 5508000,
+    "violation_type": "Insufficient fulfilment of data subjects rights",
+    "quoted_articles": "Art. 5 (1) a) GDPR, Art. 12 GDPR, Art. 21 GDPR, Art. 24 GDPR",
+    "gdpr_articles": [
+      5,
+      12,
+      21,
+      24
+    ],
+    "substantive_articles": [
+      5,
+      12,
+      21,
+      24
+    ],
+    "tracker_summary": "The Italian DPA has imposed a fine of EUR 5,508,000 on Banco Bilbao Vizcaya Argentaria S.A. In a complaint, the data subject stated that despite having objected to receiving commercial communications through the controller's app, they had received such material. It was found that, although the data subject's objection had been implemented, it had not been synchronised with the controller's CRM. Following the authorities' inquiry, the user's account was corrected. The controller did not comply with the data subject's objection within a reasonable timeframe, nor did they implement adequate technical and organisational measures to ensure the transparency and fairness of the processing. Although the data subject had used the correct method to inform the controller of their objection, they were informed by customer services that only communications via email could be changed whilst app notifications would remain unaffected.",
+    "decision_text": "raw/decisions/ETid-3267.txt",
+    "fact_sheet": "raw/factsheets/ETid-3267.json"
+  },
+  {
+    "case_id": "GH11",
+    "file": "GH11_dpd_polska.md",
+    "tier": "hard",
+    "etid": 3063,
+    "tracker_url": "https://www.enforcementtracker.com/ETid-3063",
+    "original_sources": [
+      "https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2023:dkn_5112_1/content?query=",
+      "https://uodo.gov.pl/pl/138/4075"
+    ],
+    "country": "Poland",
+    "authority": "Polish National Personal Data Protection Office (UODO)",
+    "decision_date": "2026-02-05",
+    "controller": "DPD Polska sp. z o.o.",
+    "sector": "Transportation and Energy",
+    "outcome": "violation found; fine imposed",
+    "fine_eur": 2682000,
+    "violation_type": "Insufficient data processing agreement",
+    "quoted_articles": "Art. 5 (1) a), f), (2) GDPR, Art. 24 (1), (2) GDPR, Art. 29 GDPR, Art. 32 (1), (4) GDPR",
+    "gdpr_articles": [
+      5,
+      24,
+      29,
+      32
+    ],
+    "substantive_articles": [
+      5,
+      24,
+      29,
+      32
+    ],
+    "tracker_summary": "The Polish DPA has imposed a fine of EUR 2,682,000 on DPD Polska sp. z.o.o. The controller offers postal services and uses subcontractors for certain transport services. As they are processing data to fulfil their obligations, the subcontractors are therefore processors. However, the controller failed to enter into a data processing agreement with the subcontractors. The controller also failed to ensure that the processors only processed the data according to their instructions.",
+    "decision_text": "raw/decisions/ETid-3063.txt",
+    "fact_sheet": "raw/factsheets/ETid-3063.json",
+    "previous_case_id": "GE9"
+  }
+]

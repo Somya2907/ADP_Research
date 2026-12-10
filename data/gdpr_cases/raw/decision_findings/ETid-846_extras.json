@@ -1,0 +1,32 @@
+{
+ "case_id": "GM5",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 14",
+  "GDPR Art. 21",
+  "GDPR Art. 25"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 14",
+   "status": "violated",
+   "quote": "Vattenfall hat die potenziellen Kunden aber nicht hinreichend über den im Hintergrund durchgeführten Abgleich informiert und laut der Datenschutzbehörde damit gegen die Transparenzanforderungen aus der Datenschutz-Grundverordnung (DSGVO) verstoßen.",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 21",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 25",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

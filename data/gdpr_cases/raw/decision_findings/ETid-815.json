@@ -1,0 +1,93 @@
+{
+ "case_id": "GE4",
+ "etid": 815,
+ "chars": 24735,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "violated",
+   "quote": "se considera que los hechos expuestos constituyen, por parte del reclamado, una infracción a lo dispuesto en el artículo 13 del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "tipificada en el artículo 83.5 del RGPD, una multa de 2000 euros (dos mil euros)"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "En virtud de los poderes que el artículo 58.2 del Reglamento (UE) 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "en virtud de los poderes de investigación otorgados a las autoridades de control en el artículo 57.1 del Reglamento (UE) 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "mentioned",
+   "quote": "El artículo 4 del el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016, bajo la rúbrica «Definiciones»"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "47",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47, 64.2 y 68.1 de la Ley Orgánica 3/2018"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "64",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47, 64.2 y 68.1 de la Ley Orgánica 3/2018"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "68",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47, 64.2 y 68.1 de la Ley Orgánica 3/2018"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "63",
+   "status": "mentioned",
+   "quote": "El artículo 63.2 de la LOPDGDD determina que: «Los procedimientos tramitados por la Agencia Española de Protección de Datos»"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "11",
+   "status": "mentioned",
+   "quote": "Por su parte, el artículo 11 de la LOPDGDD, dispone lo siguiente"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "74",
+   "status": "mentioned",
+   "quote": "el artículo 74.a) de la LOPDGDD, bajo la rúbrica «Infracciones consideradas leves dispone»"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "76",
+   "status": "mentioned",
+   "quote": "la LOPDGDD, artículo 76, «Sanciones y medidas correctivas», dispone"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "50",
+   "status": "mentioned",
+   "quote": "De conformidad con lo establecido en el artículo 50 de la LOPDGDD, la presente Resolución se hará pública"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "48",
+   "status": "mentioned",
+   "quote": "que pone fin a la vía administrativa conforme al art. 48.6 de la LOPDGDD"
+  }
+ ],
+ "dropped": []
+}

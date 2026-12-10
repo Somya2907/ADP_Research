@@ -1,0 +1,159 @@
+{
+ "case_id": "GE6",
+ "etid": 1561,
+ "chars": 31615,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "violated",
+   "quote": "los hechos expuestos incumplen lo establecido en el artículo 6.1. del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "por la presunta infracción del Artículo 6.1 del RGPD, tipificada en el Artículo 83.5 del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "los poderes que el artículo 58.2 del Reglamento (UE) 2016/679 otorga a cada autoridad de control"
+  },
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "mentioned",
+   "quote": "los principios básicos para el tratamiento, incluidas las condiciones para el consentimiento a tenor de los artículos 5, 6, 7 y 9"
+  },
+  {
+   "law": "GDPR",
+   "article": "7",
+   "status": "mentioned",
+   "quote": "los principios básicos para el tratamiento, incluidas las condiciones para el consentimiento a tenor de los artículos 5, 6, 7 y 9"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "mentioned",
+   "quote": "los principios básicos para el tratamiento, incluidas las condiciones para el consentimiento a tenor de los artículos 5, 6, 7 y 9"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "mentioned",
+   "quote": "los derechos de los interesados a tenor de los artículos 12 a 22"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "habida cuenta de las medidas técnicas u organizativas que hayan aplicado en virtud de los artículos 25 y 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "mentioned",
+   "quote": "habida cuenta de las medidas técnicas u organizativas que hayan aplicado en virtud de los artículos 25 y 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "40",
+   "status": "mentioned",
+   "quote": "la adhesión a códigos de conducta en virtud del artículo 40 o a mecanismos de certificación"
+  },
+  {
+   "law": "GDPR",
+   "article": "42",
+   "status": "mentioned",
+   "quote": "a mecanismos de certificación aprobados con arreglo al artículo 42"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "47",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47, 48.1, 64.2 y 68.1 de la Ley Orgánica 3/2018"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "48",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47, 48.1, 64.2 y 68.1 de la Ley Orgánica 3/2018"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "50",
+   "status": "mentioned",
+   "quote": "De conformidad con lo establecido en el artículo 50 de la LOPDGDD, la presente Resolución se hará pública"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "63",
+   "status": "mentioned",
+   "quote": "el artículo 63.2 de la LOPDGDD determina que: \"Los procedimientos tramitados por la Agencia Española de Protección de Datos"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "64",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47, 48.1, 64.2 y 68.1 de la Ley Orgánica 3/2018"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "65",
+   "status": "mentioned",
+   "quote": "De conformidad con el artículo 65.4 de la Ley Orgánica 3/2018, de 5 de diciembre"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "68",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47, 48.1, 64.2 y 68.1 de la Ley Orgánica 3/2018"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "72",
+   "status": "mentioned",
+   "quote": "la infracción señalada en el párrafo anterior se considera muy grave y prescribe a los tres años, conforme al artículo 72.1 de la LOPDGDD"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "76",
+   "status": "mentioned",
+   "quote": "Respecto al apartado k) del artículo 83.2 del RGPD, la LOPDGDD, artículo 76, \"Sanciones y medidas correctivas\""
+  },
+  {
+   "law": "LPACAP",
+   "article": "63",
+   "status": "mentioned",
+   "quote": "con arreglo a lo dispuesto en los artículos 63 y 64 de la Ley 39/2015"
+  },
+  {
+   "law": "LPACAP",
+   "article": "64",
+   "status": "mentioned",
+   "quote": "con arreglo a lo dispuesto en los artículos 63 y 64 de la Ley 39/2015"
+  },
+  {
+   "law": "LPACAP",
+   "article": "85",
+   "status": "mentioned",
+   "quote": "DECLARAR la terminación del procedimiento EXP202202898, de conformidad con lo establecido en el artículo 85 de la LPACAP"
+  },
+  {
+   "law": "LPACAP",
+   "article": "89",
+   "status": "mentioned",
+   "quote": "presentar los documentos e informaciones que considere pertinentes, de acuerdo con el artículo 89.2 de la LPACAP"
+  },
+  {
+   "law": "LPACAP",
+   "article": "114",
+   "status": "mentioned",
+   "quote": "que pone fin a la vía administrativa según lo preceptuado por el art. 114.1.c) de la Ley 39/2015"
+  }
+ ],
+ "dropped": []
+}

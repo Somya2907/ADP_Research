@@ -1,0 +1,259 @@
+{
+ "case_id": "GH2",
+ "kept": [
+  {
+   "fact": "The complainant, a Belgian resident, filed a signed complaint on 12 August 2019 against Google Belgium SA regarding the dereferencing of twelve URLs listed in the complaint.",
+   "origin": "background",
+   "quote": "Le plaignant, résident belge, a introduit une plainte signée le 12 août 2019, contre Google Belgium SA"
+  },
+  {
+   "fact": "The complaint was declared admissible on 14 August 2019 by the Front Line Service.",
+   "origin": "background",
+   "quote": "Cette plainte a été déclarée recevable le 14 août 2019 par le Service de Première Ligne"
+  },
+  {
+   "fact": "The complainant stated that a search based on his first and last name led to the indexing of content damaging to his honour and reputation in the Belgian written press.",
+   "origin": "complainant_statement",
+   "quote": "une recherche effectuée sur la base de ses nom et prénom entraîne le référencement de contenus attentatoires à son honneur et à sa réputation dans la presse écrite belge"
+  },
+  {
+   "fact": "The first category of contested content (items 1 to 8) presented the complainant as a person labelled as belonging to political party Y, a Belgian political party.",
+   "origin": "background",
+   "quote": "contenus présentant le plaignant « comme une personne étiquetée parti Y » (un parti politique belge)"
+  },
+  {
+   "fact": "The complainant argued that the political labelling constituted processing of special categories of personal data and was inaccurate.",
+   "origin": "complainant_statement",
+   "quote": "il s'agirait d'un traitement de catégories particulières de données personnelles dans le sens de l'article 9 du RGPD non couvert par les exceptions prévues dans le RGPD et en outre, inexactes"
+  },
+  {
+   "fact": "The second category of contested content (items 9 to 12) referred to information indicating the complainant had been the subject of a harassment complaint, which had been declared unfounded in 2010 by ARISTA.",
+   "origin": "background",
+   "quote": "contenus renvoyant à une information laissant apparaître que le plaignant a fait l'objet d'une plainte pour harcèlement, alors que cette plainte aurait été déclarée non fondée en 2010 par l'organisme chargé de l'examen de cette plainte, ARISTA"
+  },
+  {
+   "fact": "For content items 1, 3, 4, 5 and 8, Google responded that after balancing interests and rights including factors such as relevance to the complainant's professional life, it decided not to block them.",
+   "origin": "conduct",
+   "quote": "après examen de l'équilibre entre les intérêts et les droits associés au contenu en question, y compris des facteurs tels que la pertinence de ce dernier dans le cadre de votre vie professionnelle, Google a décidé de ne pas les bloquer"
+  },
+  {
+   "fact": "For content item 6, Google decided not to block it after balancing interests including factors such as the apparent relevance of the content.",
+   "origin": "conduct",
+   "quote": "après examen de l'équilibre entre les intérêts et les droits associés au contenu en question, y compris des facteurs tels que la pertinence apparente de ce dernier, Google a décidé de ne pas le bloquer"
+  },
+  {
+   "fact": "For content items 9 to 12 relating to the harassment complaint, Google decided not to block them after balancing interests including factors such as the complainant's role in public life.",
+   "origin": "conduct",
+   "quote": "après examen de l'équilibre entre les intérêts et les droits associés au contenu en question, y compris des facteurs tels que votre rôle dans la vie publique, Google a décidé de ne pas le bloquer"
+  },
+  {
+   "fact": "For content item 2, Google stated it could not access the content and requested a screenshot of the full page.",
+   "origin": "conduct",
+   "quote": "qu'elle ne peut accéder au contenu n° 2 (Google demande en conséquence l'envoi d'une capture d'écran du contenu complet de la page en question"
+  },
+  {
+   "fact": "For content item 7, Google stated the content had been removed or the page did not display.",
+   "origin": "conduct",
+   "quote": "que le contenu n° 7 a été supprimé ou que la page ne s'affiche pas"
+  },
+  {
+   "fact": "Google Belgium SA's conclusions were received on 30 September 2019, the complainant's reply conclusions were submitted on 21 October 2019, and Google communicated its synthesis conclusions on 12 November 2019.",
+   "origin": "background",
+   "quote": "Les conclusions de Google ont été reçues le 30 septembre 2019"
+  },
+  {
+   "fact": "A hearing was held on 6 May 2020 by videoconference due to the Covid-19 epidemic, with Google Belgium SA and the complainant's representative present.",
+   "origin": "background",
+   "quote": "Une audience a été organisée le 6 mai 2020 en présence de Google Belgium SA et du plaignant"
+  },
+  {
+   "fact": "Google LLC was invited to participate in the hearing but did not respond; Google Belgium SA explained the invitation had reached Google LLC but nothing was being signed manually in California due to Covid-19.",
+   "origin": "controller_reply",
+   "quote": "cette invitation était bien parvenue à Google LLC mais que plus rien n'était signé manuellement en Californie en raison de l'épidémie provoquée par le Coronavirus Covid-19"
+  },
+  {
+   "fact": "Google Belgium SA is a Belgian-law company, a subsidiary of Google LLC (United States), with its registered office at Chaussée d'Etterbeek 180, 1040 Brussels.",
+   "origin": "background",
+   "quote": "Google Belgium SA, Chaussée d'Etterbeek 180, 1040 Bruxelles"
+  },
+  {
+   "fact": "Google Belgium SA argued that the sole data controller for the search engine web service was Google LLC, not Google Belgium SA.",
+   "origin": "controller_statement",
+   "quote": "le seul responsable du traitement des données à caractère personnel lié au service de moteur de recherches Web offert par Google n'est pas Google Belgium SA mais bien la société américaine Google LLC"
+  },
+  {
+   "fact": "Google Belgium SA acknowledged that Google Ireland Ltd was Google's main establishment in the EU, being the place of central administration of Google LLC in the European Union.",
+   "origin": "controller_statement",
+   "quote": "Google Belgium SA a reconnu que Google Ireland Ltd était l'établissement principal de Google au sens de l'article 4, (16), du RGPD"
+  },
+  {
+   "fact": "Google Belgium SA stated that Google Ireland Ltd was the data controller for user data processing (e.g. search history adaptation) but not for the search engine's three operational phases: exploration, indexation, and selection of search results.",
+   "origin": "controller_statement",
+   "quote": "Pour le moteur de recherches Google et les traitements correspondant aux trois étapes nécessaires au fonctionnement du moteur de recherches (exploration, indexation, sélection des résultats de recherches) en cause dans la procédure, Google Ireland Ltd n'est pas le responsable du traitement"
+  },
+  {
+   "fact": "Google Belgium SA explained it only offered consultancy services related to the commercialisation of other Google entities' services on the Belgian market.",
+   "origin": "controller_statement",
+   "quote": "elle se bornait à offrir des services de consultance liés à la commercialisation des services d'autres entités de Google sur le marché belge"
+  },
+  {
+   "fact": "Dereferencing requests were directly and exclusively processed by Google LLC through online forms without any involvement of Google Belgium SA.",
+   "origin": "conduct",
+   "quote": "Les demandes de déréférencements sont, elles, directement et exclusivement traitées par Google LLC à partir des formulaires en ligne introduits par les personnes concernées sans aucune implication de Google Belgium SA"
+  },
+  {
+   "fact": "When contacted by data subjects requesting dereferencing, Google Belgium SA systematically redirected them to the online forms addressed to Google LLC.",
+   "origin": "conduct",
+   "quote": "lorsqu'elle est sollicitée par des personnes concernées demandant un déréférencement, elle les renvoie systématiquement vers les formulaires en ligne qui sont envoyés (et adressés) à Google LLC"
+  },
+  {
+   "fact": "For cases requiring deeper evaluation, an escalation process was followed, and a Belgian national based in the United States working for Google LLC (not employed by Google Belgium SA) was consulted.",
+   "origin": "conduct",
+   "quote": "c'est une personne belge établie aux Etats-Unis (qui n'est pas employée de Google Belgium SA) et travaillant pour Google LLC qui a été consultée"
+  },
+  {
+   "fact": "The French-language dereferencing request form's introduction referred simply to 'Google' rather than to Google LLC, and the checkbox statement read 'I understand that Google will not be able to process my request'.",
+   "origin": "conduct",
+   "quote": "l'introduction du formulaire fait simplement référence à « Google » tout comme la dernière phrase à cocher stipule « Je comprends que Google ne sera pas en mesure de traiter ma demande"
+  },
+  {
+   "fact": "Google Belgium SA explained at the hearing that the use of 'Google' rather than 'Google LLC' in the form introduction was intended to be less 'pompous' toward users, and that references to Google LLC were made explicit in the important legal passages.",
+   "origin": "controller_statement",
+   "quote": "l'objectif était d'être le moins « pompeux » à l'égard des utilisateurs et que les références à Google LLC étaient explicitées dans les passages juridiques importants du formulaire"
+  },
+  {
+   "fact": "Google's French-language responses to dereferencing requests referred to 'Google' and 'The Google Team' without explicitly identifying a data controller.",
+   "origin": "conduct",
+   "quote": "Les réponses en langue française de Google quant à elles font également référence à « Google » et à « L'équipe Google »"
+  },
+  {
+   "fact": "Neither the dereferencing form nor Google's responses explicitly identified a data controller.",
+   "origin": "conduct",
+   "quote": "Ni le formulaire, ni les réponses de Google (LLC) n'identifient explicitement un responsable du traitement"
+  },
+  {
+   "fact": "Google's response regarding how to contest a dereferencing decision stated only that the data subject could submit the issue to the data protection authority in their country, without further specification.",
+   "origin": "conduct",
+   "quote": "Si vous n'êtes pas d'accord avec notre décision, vous êtes en droit de soumettre votre problème à l'autorité chargée de la protection des données dans votre pays"
+  },
+  {
+   "fact": "The complainant was a senior executive of Company Z operating in Belgium and had been a senior executive of Company W (closely linked to Company Z) for several years.",
+   "origin": "background",
+   "quote": "le plaignant est cadre dirigeant de la Société Z"
+  },
+  {
+   "fact": "The complainant acknowledged having an important degree of media exposure as a senior executive of Company Z.",
+   "origin": "complainant_statement",
+   "quote": "en tant que [cadre dirigeant] de [la Société Z], [il] dispose indéniablement d'un important degré d'exposition médiatique"
+  },
+  {
+   "fact": "Over approximately twenty years, the complainant held various public functions including: member of a political cabinet of a minister from party Y, government commissioner in entity A, member of entity B, public service mandate holder, government commissioner in entity D, a very senior role in organisation E, and a senior role in public entity F.",
+   "origin": "background",
+   "quote": "une fonction de membre d'un cabinet politique d'un ministre du parti Y; commissaire du gouvernement dans l'entité A; membre de l'entité B; mandataire au sein du service public"
+  },
+  {
+   "fact": "The complainant stated he had never been a member of party Y and that presenting him as labelled party Y was inaccurate.",
+   "origin": "complainant_statement",
+   "quote": "qu'il n'a jamais été membre du parti Y, qu'estimer que la proximité entre le demandeur et le parti Y est démontrée dans le référencement n° 3 est une déduction hâtive basée sur des éléments erronés"
+  },
+  {
+   "fact": "The complainant did not contest having been professionally supported by party Y in his public career as a public mandate holder and senior civil servant.",
+   "origin": "complainant_statement",
+   "quote": "le plaignant ne conteste pas avoir été soutenu professionnellement par le parti Y dans sa vie publique"
+  },
+  {
+   "fact": "Google confirmed during the hearing that URLs 6 and 7 were no longer indexed in the search engine results at all, and the complainant did not contest this.",
+   "origin": "conduct",
+   "quote": "Elle a confirmé lors de l'audience que l'url 6 n'était plus référencée et le plaignant ne l'a pas contesté"
+  },
+  {
+   "fact": "The harassment complaint against the complainant had been declared unfounded in 2010 by ARISTA (now cohezio), an external prevention and protection at work service.",
+   "origin": "background",
+   "quote": "cette plainte aurait été déclarée non fondée en 2010 par l'organisme chargé de l'examen de cette plainte, ARISTA"
+  },
+  {
+   "fact": "The complainant requested worldwide dereferencing on the grounds that he was a director of a large company.",
+   "origin": "complainant_statement",
+   "quote": "le plaignant demande un déréférencement mondial au motif qu'il est dirigeant d'une grande entreprise"
+  },
+  {
+   "fact": "Google LLC sent a letter dated 23 June 2020 to the Irish supervisory authority stating it would no longer oppose a local supervisory authority exercising local jurisdiction over personal data processing within Google LLC's sphere of responsibility.",
+   "origin": "background",
+   "quote": "Google LLC explique qu'elle ne s'opposera plus à ce qu'une autorité de contrôle locale exerce une compétence locale en matière de traitement des données à caractère personnel"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The Litigation Chamber decided on 30 August 2019 that the complaint could be examined on the merits.",
+   "origin": "assessment",
+   "quote": "la Chambre Contentieuse a décidé en vertu de l'article 95, paragraphe 1er, 1° et de l'article 98 de la LCA que la plainte pouvait être traitée sur le fond",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "On 4 June 2020, the Litigation Chamber communicated to Google Belgium SA the envisaged fine amount and the reasons justifying it, inviting Google to present its defence regarding the fine amount.",
+   "origin": "assessment",
+   "quote": "la Chambre Contentieuse a adressé un e-mail à Google Belgium SA, lui communiquant le montant de l'amende envisagée à son encontre ainsi que les motifs",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Google Belgium SA submitted its defence regarding the fine amount by email on 24 June 2020.",
+   "origin": "controller_reply",
+   "quote": "La Chambre Contentieuse a reçu de tels moyens par e-mail du 24 juin",
+   "reason": "leak: mentions a fine"
+  },
+  {
+   "fact": "On 9 June 2020, the Litigation Chamber initiated an informal mutual assistance notification under the cooperation system, requesting reactions within two weeks.",
+   "origin": "assessment",
+   "quote": "la Chambre Contentieuse a introduit une notification informelle d'assistance mutuelle volontaire sous l'article 61 du RGPD",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Spanish, Portuguese, Hungarian, Slovak, German (Hamburg and Baden-Württemberg), French, Italian and Irish supervisory authorities submitted comments within the two-week deadline.",
+   "origin": "assessment",
+   "quote": "Les autorités espagnole, portugaise, hongroise, slovaque, allemande (Hambourg, ainsi que Bade-Wurtemberg), française, italienne ainsi qu'irlandaise ont introduit des commentaires dans ce délai",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the one-stop-shop mechanism did not apply because the data processing at issue (dereferencing) was not carried out in the context of Google Ireland Ltd's activities.",
+   "origin": "assessment",
+   "quote": "le traitement des données (c'est-à-dire le déréférencement) dans le cas d'espèce n'est pas effectué dans le cadre des activités de Google Ireland Ltd",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber concluded that Google Belgium SA should be treated in the same manner as a data controller based on the inseparable link between its activities and those of Google LLC.",
+   "origin": "assessment",
+   "quote": "Google Belgium SA devrait être traitée de la même manière qu'un responsable du traitement sur la base des éléments du dossiers et de la jurisprudence Google Spain",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber found that the dereferencing process maintained ambiguity for data subjects regarding the identity of the data controller.",
+   "origin": "assessment",
+   "quote": "le processus de déréférencement entretient ainsi une certaine ambiguïté, pour les personnes concernées, quant à l'identité du responsable du traitement",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber concluded that the complainant played and plays a role in public life based on his current and past professional functions.",
+   "origin": "assessment",
+   "quote": "la Chambre Contentieuse considère que le plaignant a joué et joue un rôle dans la vie publique",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber concluded that Google rightly maintained the indexing of content items 1 to 8 related to political labelling, as they were necessary for the exercise of freedom of expression and information.",
+   "origin": "assessment",
+   "quote": "c'est à juste titre que Google a décidé de ne pas donner suite à la demande de déréférencement du plaignant, dans la mesure où cette demande sollicite le déréférencement d'informations liées à l'étiquetage politique",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Litigation Chamber considered that a dereferencing limited to Belgium would not be effective and that dereferencing should apply throughout the EU/EEA.",
+   "origin": "assessment",
+   "quote": "un déréférencement ne peut être efficace que s'il s'applique aux recherches effectuées de l'extérieur de la Belgique",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Except for the Hamburg supervisory authority, all responding supervisory authorities supported the Litigation Chamber's intentions including EEA-wide dereferencing.",
+   "origin": "assessment",
+   "quote": "à l'exception d'une autorité de contrôle d'Allemagne (Hambourg), les autorités de contrôle qui ont réagi ont soutenu les intentions de la Chambre contentieuse",
+   "reason": "origin: assessment"
+  }
+ ]
+}

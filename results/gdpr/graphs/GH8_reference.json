@@ -1,0 +1,752 @@
+{
+  "case_id": "GH8",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Hora Credit IFN SA is a non-bank financial institution established and operating in Romania",
+      "polarity": "present",
+      "support_quote": "Hora Credit IFN SA is a non-bank financial institution (IFN) operating in Romania"
+    },
+    {
+      "fid": "F2",
+      "label": "Hora Credit IFN SA processes personal data for concluding and executing loan contracts, acting as data controller",
+      "polarity": "present",
+      "support_quote": "It processes personal data for the purpose of concluding and executing loan contracts"
+    },
+    {
+      "fid": "F3",
+      "label": "Hora Credit IFN SA sent documents containing another client's personal data to the complainant's email address",
+      "polarity": "present",
+      "support_quote": "sent documents containing the personal data of another person to the complainant's email address"
+    },
+    {
+      "fid": "F4",
+      "label": "Complainant notified Hora Credit IFN SA of the misdirected email, making the controller aware of the breach",
+      "polarity": "present",
+      "support_quote": "the complainant notified Hora Credit IFN SA about the error"
+    },
+    {
+      "fid": "F5",
+      "label": "Hora Credit IFN SA did not remedy the issue and continued sending messages to the wrong email address",
+      "polarity": "present",
+      "support_quote": "Hora Credit IFN SA did not remedy the issue. The company continued sending messages"
+    },
+    {
+      "fid": "F6",
+      "label": "Hora Credit IFN SA did not notify the supervisory authority of the breach within 72 hours",
+      "polarity": "present",
+      "support_quote": "did not notify the supervisory authority of the security incident within 72 hours"
+    },
+    {
+      "fid": "F7",
+      "label": "Complainant submitted a request for information about the source of collection of their personal data",
+      "polarity": "present",
+      "support_quote": "submitted a request asking for information about the source from which their own personal data had been collected"
+    },
+    {
+      "fid": "F8",
+      "label": "Hora Credit IFN SA did not respond to the data access request within the regulated time limits",
+      "polarity": "present",
+      "support_quote": "did not respond to this data access request within the regulated time limits"
+    },
+    {
+      "fid": "F9",
+      "label": "No evidence that Hora Credit IFN SA communicated any response to the complainant's request",
+      "polarity": "present",
+      "support_quote": "did not provide evidence that it had communicated any response"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Hora Credit IFN SA violated the integrity and confidentiality principle under Article 5(1)(f) GDPR by disclosing personal data to an unauthorized recipient",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Hora Credit IFN SA failed to implement appropriate security measures under Article 32(1) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the misdirected email constitutes a personal data breach under Article 4(12) and whether Article 33(1) GDPR breach notification obligation was violated",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Hora Credit IFN SA violated the data subject right of access under Article 15(1) GDPR by failing to respond to the complainant's request",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Hora Credit IFN SA violated Article 12(3) and 12(4) GDPR by failing to respond within one month or inform of non-action",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether continued misdirected emails after notification aggravate the violations of Articles 5(1)(f) and 32 GDPR",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Romanian Law 190/2018 imposes additional consequences for the identified GDPR violations",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle: personal data must be processed with appropriate security against unauthorised disclosure",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle: controller must be responsible for and demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 32(1)",
+      "label": "Security of processing: controller must implement appropriate technical and organisational measures ensuring security appropriate to risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 4(12)",
+      "label": "Definition of personal data breach: breach of security leading to unauthorised disclosure of personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Breach notification to supervisory authority within 72 hours of becoming aware unless unlikely to result in risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 15(1)(g)",
+      "label": "Right of access: data subject has right to obtain information about the source of personal data not collected from the data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 12(3)",
+      "label": "Controller must respond to data subject requests under Articles 15-22 within one month of receipt",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 12(4)",
+      "label": "If controller does not act on request, must inform data subject within one month of reasons and right to complain",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Lower-tier fines up to EUR 10M or 2% turnover for violations of Arts. 25-39 including security and breach notification",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 83(5)(a)-(b)",
+      "label": "Upper-tier fines up to EUR 20M or 4% turnover for violations of basic principles (Arts. 5,6,7,9) and data subject rights (Arts. 12-22)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "Romanian Law 190/2018 Art. 12(1)-(3)",
+      "label": "GDPR Art. 83(4)-(6) infringements constitute contraventions under Romanian law; Arts. 3-9 of Law 190/2018 sanctioned under Art. 83(5) conditions",
+      "authority": "binding",
+      "jurisdiction": "Romania",
+      "effective_as_of": "2018-08-31"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 33(5)",
+      "label": "Controller must document personal data breaches including facts, effects, and remedial action taken",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 34(1)",
+      "label": "When breach likely to result in high risk, controller must communicate breach to data subject without undue delay",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "Romanian Law 190/2018 Art. 13(1)",
+      "label": "For public authorities/bodies, ANSPDCP applies reprimand with remedial plan; for private entities standard GDPR fines apply",
+      "authority": "binding",
+      "jurisdiction": "Romania",
+      "effective_as_of": "2018-08-31"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Sending documents containing a client's personal data to an unauthorized third party's email address constitutes a failure to process data in a manner ensuring appropriate security against unauthorised disclosure. The continued sending after notification aggravates the violation. Article 5(1)(f) requires protection against unauthorised or unlawful processing, which was clearly not ensured."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Hora Credit IFN SA bears the burden of demonstrating compliance with Article 5(1) under the accountability principle. No evidence of corrective action or compliance demonstration has been provided. The controller failed to remedy the error even after being notified."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Article 32(1) requires appropriate technical and organisational measures to ensure security appropriate to risk, including ongoing confidentiality per Art. 32(1)(b). The misdirected email demonstrates inadequate verification procedures for recipient addresses. Continued misdirection after notification shows absence of effective corrective processes. The risk from unauthorised disclosure of financial data was not properly mitigated."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "The misdirected email meets the definition of personal data breach under Art. 4(12): it is a breach of security leading to the unauthorised disclosure of personal data transmitted or otherwise processed. The personal data of a client were disclosed to an unauthorized person."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The complainant's notification made Hora Credit IFN SA aware of the breach. Under Art. 33(1), notification to the supervisory authority was required within 72 hours unless the breach was unlikely to result in risk. Disclosure of financial/loan data to an unauthorized person is likely to result in risk to the affected individual. Hora Credit IFN SA did not notify the ANSPDCP at all, violating Art. 33(1)."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The complainant exercised the right under Art. 15(1)(g) to obtain information about the source of their personal data. Hora Credit IFN SA failed to provide any response or the requested information. The right of access was violated."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Article 12(3) requires the controller to respond to data subject requests under Art. 15 within one month. Hora Credit IFN SA did not respond within this period and provided no evidence of any communication. The time limit obligation is violated."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Even if Hora Credit IFN SA decided not to act on the request, Art. 12(4) required informing the data subject within one month of the reasons and the right to lodge a complaint. No such communication was made, violating Art. 12(4)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F6",
+        "F8"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Under Romanian Law 190/2018 Art. 12(1), infringements of GDPR Art. 83(4)-(6) provisions constitute contraventions under Romanian law. The violations of Arts. 5(1)(f), 5(2), 12(3), 12(4), 15(1), 32(1), and 33(1) GDPR all fall within the scope of Art. 83(4) and (5), making them contraventions under Romanian national law as well."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Violations of Art. 5(1)(f) (basic principle) and Arts. 12 and 15 (data subject rights) are subject to upper-tier administrative fines under Art. 83(5)(a) and (b): up to EUR 20M or 4% of total worldwide annual turnover."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Violations of Art. 32 (security) and Art. 33 (breach notification) are subject to lower-tier administrative fines under Art. 83(4)(a): up to EUR 10M or 2% of total worldwide annual turnover."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10",
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Immediately cease sending personal data of the affected client to the complainant's email address and correct email address records",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Notify ANSPDCP of the personal data breach pursuant to Art. 33(1) GDPR with reasons for delay and all information required by Art. 33(3)(a)-(d)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate (overdue)"
+    },
+    {
+      "oid": "O3",
+      "label": "Assess whether breach is likely to result in high risk and if so communicate breach to affected data subject under Art. 34(1) GDPR",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "without undue delay"
+    },
+    {
+      "oid": "O4",
+      "label": "Respond to complainant's data subject access request under Art. 15 GDPR providing information about source of data collection",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate (overdue, was due within one month of request)"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement appropriate technical and organisational measures under Art. 32(1) GDPR to prevent recurrence of misdirected communications",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Document the personal data breach including facts, effects, and remedial action taken as required by Art. 33(5) GDPR",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Review and update internal procedures for handling data subject requests to ensure compliance with one-month deadline under Art. 12(3) GDPR",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "If ANSPDCP issues a remedial plan under Romanian Law 190/2018 Art. 13, implement all remedial measures within the set deadline (up to 90 days)",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Romania",
+      "deadline": "up to 90 days from communication of remedial plan"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Misdirected email raises integrity and confidentiality issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Continued misdirection after notification aggravates the confidentiality issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Misdirected email indicates inadequate security measures"
+    },
+    {
+      "eid": "E4",
+      "src": "F3",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Misdirected email constitutes a personal data breach requiring notification"
+    },
+    {
+      "eid": "E5",
+      "src": "F4",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Notification to controller starts the 72-hour clock for breach notification"
+    },
+    {
+      "eid": "E6",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Failure to notify supervisory authority raises breach notification issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F7",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Data subject request triggers right of access obligations"
+    },
+    {
+      "eid": "E8",
+      "src": "F8",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Failure to respond raises right of access violation issue"
+    },
+    {
+      "eid": "E9",
+      "src": "F8",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Non-response raises Article 12(3) time limit issue"
+    },
+    {
+      "eid": "E10",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "No evidence of communication raises Article 12(4) non-action notification issue"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(f) applied to misdirected email facts"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applied to failure to demonstrate compliance"
+    },
+    {
+      "eid": "E13",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 32(1) security obligation applied to inadequate measures"
+    },
+    {
+      "eid": "E14",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 4(12) definition applied to classify incident as personal data breach"
+    },
+    {
+      "eid": "E15",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 33(1) notification obligation applied to failure to notify ANSPDCP"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 15(1)(g) right of access applied to unanswered source information request"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 12(3) time limit applied to non-response"
+    },
+    {
+      "eid": "E18",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 12(4) non-action notification applied to complete silence"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Violation of integrity and confidentiality principle established"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Violation of accountability principle established"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Violation of security of processing established"
+    },
+    {
+      "eid": "E22",
+      "src": "A4",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "Incident classified as personal data breach supporting notification obligation analysis"
+    },
+    {
+      "eid": "E23",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Violation of breach notification obligation established"
+    },
+    {
+      "eid": "E24",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Violation of right of access established"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Violation of response time limit established"
+    },
+    {
+      "eid": "E26",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Violation of non-action notification obligation established"
+    },
+    {
+      "eid": "E27",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Romanian national law contraventions established"
+    },
+    {
+      "eid": "E28",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Upper-tier fine exposure confirmed for principle and rights violations"
+    },
+    {
+      "eid": "E29",
+      "src": "A11",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Lower-tier fine exposure confirmed for security and notification violations"
+    },
+    {
+      "eid": "E30",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Integrity and confidentiality principle requires immediate cessation of unauthorized disclosure"
+    },
+    {
+      "eid": "E31",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Breach notification obligation requires immediate notification to ANSPDCP"
+    },
+    {
+      "eid": "E32",
+      "src": "R13",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "High risk assessment and potential data subject notification required"
+    },
+    {
+      "eid": "E33",
+      "src": "R6",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Right of access requires response to complainant's request"
+    },
+    {
+      "eid": "E34",
+      "src": "R3",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Security obligation requires implementation of preventive measures"
+    },
+    {
+      "eid": "E35",
+      "src": "R12",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Breach documentation obligation under Art. 33(5)"
+    },
+    {
+      "eid": "E36",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Response time compliance requires procedural review"
+    },
+    {
+      "eid": "E37",
+      "src": "R14",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Romanian law remedial plan compliance obligation"
+    },
+    {
+      "eid": "E38",
+      "src": "F1",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Romanian establishment triggers applicability of Law 190/2018"
+    },
+    {
+      "eid": "E39",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Romanian Law 190/2018 Art. 12 applied to classify GDPR violations as national contraventions"
+    },
+    {
+      "eid": "E40",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 83(5) fine tier applied to principle and rights violations"
+    },
+    {
+      "eid": "E41",
+      "src": "R9",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 83(4) fine tier applied to security and notification violations"
+    },
+    {
+      "eid": "E42",
+      "src": "F5",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Continued misdirection after notification raises aggravation issue"
+    }
+  ]
+}

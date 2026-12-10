@@ -1,0 +1,26 @@
+{
+ "case_id": "GM1",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 28",
+  "GDPR Art. 32"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 28",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 32",
+   "status": "not_decided",
+   "quote": "Stwierdzone naruszenie miało związek z brakiem wdrożenia lub nieprawidłowym wdrożeniem przez Spółkę środków organizacyjnych i technicznych zapewniających bezpieczeństwo danych",
+   "grounded": true
+  }
+ ]
+}

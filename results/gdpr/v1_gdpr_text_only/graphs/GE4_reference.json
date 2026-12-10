@@ -1,0 +1,742 @@
+{
+  "case_id": "GE4",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "B.B.B. is a natural person owning a company established in Spain that published a job offer on www.vsofertasserias.com",
+      "polarity": "present",
+      "support_quote": "complaint filed with the AEPD against B.B.B., the owner of a company that had published a job offer on the website"
+    },
+    {
+      "fid": "F2",
+      "label": "Complainant is a data subject located in Spain who saw the job advertisement and contacted the company",
+      "polarity": "present",
+      "support_quote": "he had seen the job advertisement on the website and contacted the company through the phone number listed"
+    },
+    {
+      "fid": "F3",
+      "label": "Complainant sent his CV via WhatsApp to the company phone number on 16 November 2019",
+      "polarity": "present",
+      "support_quote": "sent his CV via WhatsApp to the phone number provided. The WhatsApp conversation was dated 16 November 2019"
+    },
+    {
+      "fid": "F4",
+      "label": "No information about data processing was provided to the complainant at any point during or after CV collection",
+      "polarity": "present",
+      "support_quote": "at no point during or after the collection of his CV did the company owner provide him with any information about the processing of his personal data"
+    },
+    {
+      "fid": "F5",
+      "label": "Complainant was not informed about the possibility of exercising data subject rights",
+      "polarity": "present",
+      "support_quote": "the company owner did not inform him about the possibility of exercising his data subject rights"
+    },
+    {
+      "fid": "F6",
+      "label": "The company lacked a Data Protection Officer",
+      "polarity": "present",
+      "support_quote": "the company lacked a Data Protection Officer"
+    },
+    {
+      "fid": "F7",
+      "label": "ACENS TECHNOLOGIES confirmed domain registered to B.B.B. with matching phone number as of November 2019",
+      "polarity": "present",
+      "support_quote": "confirmed that the holder of the domain www.vsofertasserias.com as of November 2019 was user with phone number ***TELEFONO.1"
+    },
+    {
+      "fid": "F8",
+      "label": "XFERA MOVILES confirmed phone line assigned to B.B.B.",
+      "polarity": "present",
+      "support_quote": "XFERA MOVILES, S.A. confirmed to the AEPD that phone line ***TELEFONO.1 was assigned to B.B.B."
+    },
+    {
+      "fid": "F9",
+      "label": "AEPD sent information request to B.B.B. on 8 March 2021, delivered 12 April 2021",
+      "polarity": "present",
+      "support_quote": "the AEPD sent an information request to B.B.B. The request was delivered on 12 April 2021"
+    },
+    {
+      "fid": "F10",
+      "label": "B.B.B. did not respond to the AEPD information request and submitted no arguments or evidence",
+      "polarity": "present",
+      "support_quote": "The company owner did not respond and did not submit any arguments or evidence within the given deadline"
+    },
+    {
+      "fid": "F11",
+      "label": "Controller is established in Spain, data subject is in Spain, processing occurs in context of EU establishment",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F12",
+      "label": "Screenshots provided by complainant showing WhatsApp conversation with CV transmission and website with job offer details",
+      "polarity": "present",
+      "support_quote": "provided screenshots of the conversation showing the transmission of his CV, as well as screenshots of the website"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did B.B.B. violate the obligation to provide information to the data subject at the time of collection under Article 13 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did B.B.B. violate the transparency principle under Article 5(1)(a) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Can B.B.B. demonstrate a lawful basis for processing under Article 6(1) GDPR?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I4",
+      "label": "Was B.B.B. required to designate a DPO under Article 37(1) GDPR?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I5",
+      "label": "Did B.B.B. violate the duty to cooperate with the supervisory authority under Article 31 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did B.B.B. violate the accountability principle under Article 5(2) GDPR?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 13(1) and (2)",
+      "label": "Obligation to provide specified information to data subject when personal data are collected from the data subject, at the time of collection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Principle of lawfulness, fairness and transparency in processing of personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller must be responsible for and able to demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Lawfulness of processing - at least one of six legal bases must apply",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 12(1)",
+      "label": "Controller must provide Art. 13 and 14 information in concise, transparent, intelligible and easily accessible form",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 37(1)",
+      "label": "Mandatory DPO designation for public authorities, large-scale systematic monitoring, or large-scale special category data processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 31",
+      "label": "Controller and processor shall cooperate on request with the supervisory authority in the performance of its tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of basic principles including Art. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of data subjects rights under Art. 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for infringements of controller/processor obligations under Art. 8, 11, 25-39, 42, 43",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 3(1)",
+      "label": "Territorial scope - GDPR applies to processing in context of activities of an establishment of a controller in the Union",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 4(1)",
+      "label": "Definition of personal data - any information relating to an identified or identifiable natural person",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 4(7)",
+      "label": "Definition of controller - natural or legal person which determines purposes and means of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 24",
+      "label": "Responsibility of the controller to implement appropriate technical and organisational measures to ensure and demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "Spain LOPDGDD Art. 11",
+      "label": "Spanish national law on transparency and information obligations supplementing GDPR Art. 13",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R16",
+      "citation": "Spain LOPDGDD Art. 34",
+      "label": "Spanish national law expanding mandatory DPO designation to additional categories of controllers",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F1",
+        "F11"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "B.B.B. is established in Spain, an EU Member State. The processing of the complainant CV occurs in the context of the activities of this establishment. GDPR applies pursuant to Art. 3(1)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F1",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "B.B.B. published the job offer, provided the phone number for CV submission, and determined the purposes and means of processing. B.B.B. is the controller under Art. 4(7). Domain registration and phone line assignment confirmed by third parties."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "A CV contains information relating to an identified natural person (name, contact details, work history, etc.) and constitutes personal data under Art. 4(1)."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5",
+        "F10",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Personal data were collected directly from the data subject (CV sent via WhatsApp on 16 Nov 2019). Art. 13(1) requires the controller to provide at the time of collection: identity and contact details (Art. 13(1)(a)), purposes and legal basis (Art. 13(1)(c)), recipients (Art. 13(1)(e)), and Art. 13(2) requires: retention period (Art. 13(2)(a)), data subject rights (Art. 13(2)(b)), right to complain (Art. 13(2)(d)). The complainant states none of this was provided. B.B.B. did not respond to the AEPD to contest this. Screenshots support the complainant account. Every element of Art. 13 information obligation was breached."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 12(1) requires the controller to take appropriate measures to provide Art. 13 information in a concise, transparent, intelligible and easily accessible form. No measures whatsoever were taken. Complete failure to comply."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The transparency element of Art. 5(1)(a) requires that data subjects be informed about how their data is processed. The total absence of any privacy information constitutes a violation of the transparency principle. The controller provided zero information about data processing to the data subject."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F10"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to be able to demonstrate compliance with Art. 5(1) principles. B.B.B. has provided no evidence of any compliance measures - no privacy notice, no documented legal basis, no response to the supervisory authority. The complete absence of demonstrable compliance measures constitutes a violation of accountability."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F10"
+      ],
+      "issue_ref": "I3",
+      "result": "requires-fact",
+      "reasoning": "Processing a CV received in response to a job advertisement could be lawful under Art. 6(1)(b) as pre-contractual steps at the data subject request. However, the controller has not identified, documented, or communicated any legal basis. Under the accountability principle, the burden is on the controller to demonstrate lawfulness. B.B.B. failed to respond to the AEPD, so no legal basis has been demonstrated. A lawful basis may exist in principle but has not been established by the controller."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F1",
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "Art. 37(1) requires a DPO only where: (a) processing by public authority, (b) core activities require regular and systematic monitoring on a large scale, or (c) core activities involve large-scale special category data processing. B.B.B. is a private company owner, not a public authority. A small company publishing a job offer does not meet the large-scale thresholds. No evidence the company falls into LOPDGDD Art. 34 expanded categories. The DPO requirement does not appear to apply."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 31 requires the controller to cooperate on request with the supervisory authority. The AEPD sent an information request delivered on 12 April 2021. B.B.B. did not respond and submitted no arguments or evidence. This is a clear and unambiguous breach of the duty to cooperate."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F10"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 24 requires the controller to implement appropriate technical and organisational measures to ensure and demonstrate GDPR compliance. No such measures are evidenced. The controller failed to implement any visible compliance measures and failed to respond to the supervisory authority investigation."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Provide Article 13 privacy notice to all data subjects at the time personal data are collected, covering all items in Art. 13(1) and (2)",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Provide retroactive Article 13 information to the complainant to the extent his data is still being processed",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "without undue delay"
+    },
+    {
+      "oid": "O3",
+      "label": "Identify, document, and communicate the legal basis for processing under Article 6(1) for each processing activity",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O4",
+      "label": "Implement appropriate technical and organisational measures to demonstrate GDPR compliance under accountability principle",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O5",
+      "label": "Respond to the AEPD information request and cooperate fully with the supervisory authority investigation",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": "immediate - already overdue"
+    },
+    {
+      "oid": "O6",
+      "label": "Establish and document retention periods for CVs and personal data collected in recruitment, and erase data no longer necessary",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Implement a privacy notice on the website www.vsofertasserias.com and in all recruitment communications channels including WhatsApp",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "B.B.B. as controller collecting personal data triggers Art. 13 information obligations"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "CV sent via WhatsApp constitutes collection of personal data from the data subject"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of any information provision is the core factual basis for the Art. 13 violation"
+    },
+    {
+      "eid": "E4",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "No information provided to data subject triggers transparency principle issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Failure to respond to AEPD request triggers cooperation obligation issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F10",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Failure to respond or provide evidence triggers accountability principle issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F6",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Absence of DPO raises question whether one was required"
+    },
+    {
+      "eid": "E8",
+      "src": "R11",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 3(1) establishes GDPR territorial applicability to this case"
+    },
+    {
+      "eid": "E9",
+      "src": "R13",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 4(7) definition determines B.B.B. is the controller"
+    },
+    {
+      "eid": "E10",
+      "src": "R12",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 4(1) definition confirms CV contents are personal data"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 13 information obligations apply to this data collection scenario"
+    },
+    {
+      "eid": "E12",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 12(1) transparency modalities apply to how Art. 13 information should be provided"
+    },
+    {
+      "eid": "E13",
+      "src": "R2",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) transparency principle applies to all processing"
+    },
+    {
+      "eid": "E14",
+      "src": "R3",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability principle applies to the controller"
+    },
+    {
+      "eid": "E15",
+      "src": "R4",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 6(1) lawful basis requirement applies to the CV processing"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 37(1) DPO requirement assessed against the facts of this controller"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 31 cooperation duty applies to the AEPD information request"
+    },
+    {
+      "eid": "E18",
+      "src": "R14",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 24 controller responsibility applies to B.B.B."
+    },
+    {
+      "eid": "E19",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Complete failure to provide any Art. 13 information establishes non-compliance"
+    },
+    {
+      "eid": "E20",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to comply with Art. 12(1) modalities supports non-compliance finding"
+    },
+    {
+      "eid": "E21",
+      "src": "A6",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Violation of transparency principle under Art. 5(1)(a) established"
+    },
+    {
+      "eid": "E22",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Violation of accountability principle under Art. 5(2) established"
+    },
+    {
+      "eid": "E23",
+      "src": "A11",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Violation of Art. 24 controller responsibility supports accountability finding"
+    },
+    {
+      "eid": "E24",
+      "src": "A10",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Violation of Art. 31 cooperation duty clearly established"
+    },
+    {
+      "eid": "E25",
+      "src": "A8",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Lawful basis not demonstrated though may exist in principle"
+    },
+    {
+      "eid": "E26",
+      "src": "A9",
+      "dst": "C6",
+      "type": "satisfies-element",
+      "justification": "DPO requirement thresholds not met on available facts"
+    },
+    {
+      "eid": "E27",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 13 violation requires implementation of privacy notice"
+    },
+    {
+      "eid": "E28",
+      "src": "R1",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 13 violation requires retroactive information to complainant"
+    },
+    {
+      "eid": "E29",
+      "src": "R4",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 6(1) requires identification and documentation of legal basis"
+    },
+    {
+      "eid": "E30",
+      "src": "R3",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 5(2) accountability requires demonstrable compliance measures"
+    },
+    {
+      "eid": "E31",
+      "src": "R7",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 31 violation requires immediate cooperation with AEPD"
+    },
+    {
+      "eid": "E32",
+      "src": "R2",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Storage limitation aspect of Art. 5(1)(e) requires defined retention periods"
+    },
+    {
+      "eid": "E33",
+      "src": "R5",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 12(1) requires accessible privacy information across all channels"
+    },
+    {
+      "eid": "E34",
+      "src": "R8",
+      "dst": "C2",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(a) fine tier applies to Art. 5 principle violations"
+    },
+    {
+      "eid": "E35",
+      "src": "R9",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(b) fine tier applies to Art. 12-22 data subject rights violations"
+    },
+    {
+      "eid": "E36",
+      "src": "R10",
+      "dst": "C4",
+      "type": "applies-to",
+      "justification": "Art. 83(4)(a) fine tier applies to Art. 31 cooperation obligation violation"
+    },
+    {
+      "eid": "E37",
+      "src": "F12",
+      "dst": "A4",
+      "type": "supports",
+      "justification": "Screenshots corroborate the complainant account of data collection without information provision"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+ "case_id": "GM10",
+ "kept": [
+  {
+   "fact": "A data subject filed a complaint on 13 December 2025, received by the authority on 16 December 2025.",
+   "origin": "background",
+   "quote": "reclamo (nota del 13 dicembre 2025, acquisita agli atti il 16 dicembre 2025, prot. n. 174753)"
+  },
+  {
+   "fact": "The data subject exercised rights of opposition and erasure against Bees S.r.l. on 2 December 2025.",
+   "origin": "conduct",
+   "quote": "ha rappresentato di avere esercitato, in data 2 dicembre 2025, i diritti di opposizione e cancellazione"
+  },
+  {
+   "fact": "Bees S.r.l. is a company with registered office in Milano, Piazza Eleonora Duse 2.",
+   "origin": "background",
+   "quote": "Bees s.r.l. con sede legale in Milano, Piazza Eleonora Duse 2"
+  },
+  {
+   "fact": "The data subject received confirmation the following day that the request had been accepted.",
+   "origin": "conduct",
+   "quote": "di avere ricevuto il giorno successivo una conferma di accoglimento della sua istanza"
+  },
+  {
+   "fact": "After receiving the confirmation, the data subject received 33 further commercial emails from Bees S.r.l.",
+   "origin": "conduct",
+   "quote": "di essere stato tuttavia successivamente destinatario di 33 ulteriori comunicazioni commerciali via email"
+  },
+  {
+   "fact": "Bees S.r.l. replied on 6 February 2026, stating it had deleted the complainant's data from its own database but not from its CRM (Customer Relationship Management) system.",
+   "origin": "controller_reply",
+   "quote": "ha rappresentato di avere regolarmente gestito le richieste del reclamante, provvedendo alla cancellazione dei suoi dati dal proprio database ma non anche dal proprio CRM"
+  },
+  {
+   "fact": "Bees S.r.l. attributed the failure to delete data from the CRM to a human error caused by the simultaneous receipt of another email from the same data subject asking about a shipment.",
+   "origin": "controller_statement",
+   "quote": "a causa di un mero errore umano, dovuto alla contestuale ricezione di un'ulteriore email con la quale il medesimo interessato chiedeva informazioni in merito ad una spedizione in corso"
+  },
+  {
+   "fact": "Bees S.r.l. confirmed on 22 April 2026 and 30 April 2026 that it had subsequently deleted the complainant's data from the CRM as well.",
+   "origin": "controller_reply",
+   "quote": "la Società ha inoltre dato esplicita conferma della successiva avvenuta cancellazione dei dati del reclamante anche dal proprio CRM"
+  },
+  {
+   "fact": "The complainant submitted counter-arguments on 24 April 2026, reaffirming the complaint and contesting the lawfulness of the company's conduct.",
+   "origin": "complainant_statement",
+   "quote": "il reclamante ha fatto pervenire le proprie controdeduzioni rispetto alle dichiarazioni del titolare nelle quali ha ribadito le proprie ragioni"
+  },
+  {
+   "fact": "At the time of the incident, Bees S.r.l. used an entirely manual procedure for handling opposition and erasure requests, requiring an operator to manually intervene on two separate systems: HubSpot CRM and Sylius backend database.",
+   "origin": "conduct",
+   "quote": "la Società disponeva di una procedura interamente manuale, definita in atti dalla stessa Società \"non sufficientemente robusta\""
+  },
+  {
+   "fact": "The manual procedure required the operator to: 1) access HubSpot and delete the user profile from the CRM; 2) access the Sylius backend and delete the user from the database.",
+   "origin": "conduct",
+   "quote": "1. accesso al HubSpot ed eliminazione del profilo dell'utente dal CRM; 2. accesso al backend Sylius e cancellazione dell'utente dal nostro database"
+  },
+  {
+   "fact": "Bees S.r.l. stated it had undertaken deep and structural corrective action, re-engineering the entire erasure request management process.",
+   "origin": "controller_statement",
+   "quote": "dichiarato di avere intrapreso \"un'azione correttiva profonda e strutturale\", reingegnerizzando l'intero processo di gestione delle istanze di cancellazione"
+  },
+  {
+   "fact": "Bees S.r.l. transitioned from a manual to an automated process: deleting a user from the Sylius backend now triggers automatic synchronisation with HubSpot CRM and sends an automatic confirmation email to the data subject.",
+   "origin": "controller_statement",
+   "quote": "passaggio da un processo manuale a uno automatizzato, attraverso lo sviluppo di una procedura centralizzata"
+  },
+  {
+   "fact": "Bees S.r.l. implemented an emergency procedure for manual data deletion in case of backend system malfunction.",
+   "origin": "controller_statement",
+   "quote": "È stata poi prevista una procedura di emergenza per la cancellazione manuale dei dati anche in caso di malfunzionamento del sistema di backend"
+  },
+  {
+   "fact": "Bees S.r.l. initiated internal training for employees and introduced specific privacy policies for handling data protection requests.",
+   "origin": "controller_statement",
+   "quote": "è stata avviata un'attività di formazione interna per i dipendenti e introdotte specifiche ed omogenee privacy policy"
+  },
+  {
+   "fact": "Bees S.r.l. started as a start-up in 2017 and describes itself as a leader in the ready-to-eat meal box market.",
+   "origin": "background",
+   "quote": "delle dimensioni della società che, partita nel 2017 come start-up, si definisce ora come leader nel mercato ready-to-eat meal box"
+  },
+  {
+   "fact": "The data subject's opposition request specifically concerned the sending of advertising material, direct sales, market research, or commercial communications.",
+   "origin": "conduct",
+   "quote": "opposizione da parte di quest'ultimo al trattamento dei dati suoi dati personali per finalità di \"invio di materiale pubblicitario o di vendita diretta\""
+  },
+  {
+   "fact": "No evidence emerged of prior consent by the data subject to receive commercial communications or of any existing contractual relationship with the company.",
+   "origin": "conduct",
+   "quote": "pur non emergendo la presenza di un eventuale precedente consenso dell'interessato all'invio di comunicazioni di carattere commerciale o di eventuali rapporti contrattuali"
+  },
+  {
+   "fact": "The decision was adopted on 3 September 2026.",
+   "origin": "background",
+   "quote": "Provvedimento del 3 settembre 2026"
+  },
+  {
+   "fact": "Bees S.r.l. submitted its defence memorandum on 16 July 2026.",
+   "origin": "controller_reply",
+   "quote": "Con memoria del 16 luglio 2026, acquisita agli atti in pari data (prot. n. 109425)"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The authority opened a preliminary investigation and requested information from Bees S.r.l. on 28 January 2026.",
+   "origin": "authority_request",
+   "quote": "l'Ufficio ha avviato un'istruttoria preliminare chiedendo, ai sensi dell'art. 157 del Codice, informazioni alla predetta Società con nota del 28 gennaio 2026",
+   "reason": "leak: describes the authority's reasoning or procedure"
+  },
+  {
+   "fact": "The authority initiated formal proceedings against Bees S.r.l. on 23 June 2026.",
+   "origin": "assessment",
+   "quote": "con nota del 23 giugno 2026 (prot. n. 97390), notificata ai sensi dell'art. 166, comma 5 del Codice, l'Ufficio ha avviato il procedimento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Bees S.r.l. itself described its manual procedure as 'not sufficiently robust'.",
+   "origin": "controller_statement",
+   "quote": "definita in atti dalla stessa Società \"non sufficientemente robusta\"",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "Bees S.r.l. did not contest the violations attributed to it by the authority.",
+   "origin": "controller_statement",
+   "quote": "senza contestare nel merito le violazioni addebitategli dall'Ufficio",
+   "reason": "leak: says violation"
+  },
+  {
+   "fact": "Bees S.r.l. reported a turnover of nearly 2,000,000 euros.",
+   "origin": "background",
+   "quote": "vanta un fatturato di quasi €2.000.000 (due milioni di euro)",
+   "reason": "leak: mentions an amount, mentions the sanction stage"
+  },
+  {
+   "fact": "The violation involved ordinary (non-sensitive) personal data relating to a single data subject.",
+   "origin": "conduct",
+   "quote": "ha in concreto riguardato dati comuni relativi ad un solo interessato",
+   "reason": "leak: says violation"
+  },
+  {
+   "fact": "The authority assessed the procedures for handling erasure requests as rudimentary.",
+   "origin": "assessment",
+   "quote": "le procedure per la gestione delle istanze di cancellazione degli interessati implementate dal titolare sono apparse rudimentali",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found an anachronistic absence of technical measures for managing erasure requests and no safeguards to make the manual procedure effective.",
+   "origin": "assessment",
+   "quote": "è emersa non solo un'anacronistica assenza di misure tecniche per la gestione delle istanze di cancellazione ma anche di eventuali accorgimenti",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority confirmed the accountability principle was violated because the controller was unable to ensure effective application of the data protection rights exercised by the data subject.",
+   "origin": "assessment",
+   "quote": "essendosi dimostrata incapace di garantire l'effettiva applicazione dei diritti di protezione dei dati esercitati dall'interessato",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority confirmed the violation of the data subject's rights of erasure and opposition.",
+   "origin": "assessment",
+   "quote": "Si ritiene quindi accertata la violazione da parte del titolare del trattamento dei diritti di cancellazione e opposizione",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority confirmed that 33 commercial communications were sent without a valid legal basis for processing.",
+   "origin": "assessment",
+   "quote": "abbia inviato all'interessato comunicazioni di carattere commerciale (e segnatamente, secondo la documentazione in atti, 33 comunicazioni), in assenza di un'idonea condizione di liceità",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority determined the violations resulted from a single course of conduct.",
+   "origin": "assessment",
+   "quote": "la violazione delle predette disposizioni ha avuto luogo in conseguenza di un'unica condotta",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority assessed the gravity level of the violation as low.",
+   "origin": "assessment",
+   "quote": "il livello di gravità della violazione commessa dal titolare del trattamento sia basso",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The conduct was attributed to slight negligence rather than intentional wrongdoing.",
+   "origin": "assessment",
+   "quote": "la condotta è da imputarsi alla colpa lieve, sub specie di negligenza, e non al dolo del titolare",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The controller had no prior relevant violations.",
+   "origin": "sanction",
+   "quote": "l'assenza di precedenti violazioni pertinenti commesse dal medesimo titolare",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority noted a high degree of cooperation by the controller during the investigation.",
+   "origin": "sanction",
+   "quote": "l'elevato grado di cooperazione con l'Autorità durante l'attività istruttoria svolta",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The controller promptly took concrete actions to remedy the violation and prevent similar events in the future.",
+   "origin": "sanction",
+   "quote": "la società ha prontamente posto in essere non solo azioni concrete per rimediare alla violazione occorsa",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority imposed a fine of 2,000 euros on Bees S.r.l.",
+   "origin": "sanction",
+   "quote": "si ritiene di determinare l'ammontare della sanzione pecuniaria nella misura di euro 2.000 (duemila/00)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered publication of the decision on the Garante's website as an accessory sanction.",
+   "origin": "sanction",
+   "quote": "si debba applicare la sanzione accessoria della pubblicazione del presente capo del provvedimento contenente l'ordinanza-ingiunzione sul sito internet del Garante",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The controller may settle the matter by paying half the fine amount within the prescribed deadline.",
+   "origin": "sanction",
+   "quote": "resta salva la facoltà per il trasgressore di definire la controversia mediante il pagamento – sempre secondo le modalità indicate in allegato – di un importo pari alla metà della sanzione irrogata",
+   "reason": "origin: sanction"
+  }
+ ]
+}

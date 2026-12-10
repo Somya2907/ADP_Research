@@ -1,0 +1,136 @@
+{
+ "case_id": "GM5",
+ "kept": [
+  {
+   "fact": "Vattenfall Europe Sales GmbH is an energy company (electricity and gas supplier) based in Hamburg, Germany, with approximately 2.8 million customers in Germany.",
+   "origin": "background",
+   "quote": "Insgesamt hat der Konzern hierzulande etwa 2,8 Millionen Kunden"
+  },
+  {
+   "fact": "Between August 2018 and December 2019, Vattenfall routinely checked prospective new customers for 'switching-conspicuous behaviour' to identify those primarily interested in collecting bonus payments.",
+   "origin": "conduct",
+   "quote": "zwischen August 2018 und Dezember 2019 routinemäßig mögliche Neukunden daraufhin überprüft, ob sie \"wechselauffälliges Verhalten\" an den Tag legten"
+  },
+  {
+   "fact": "Vattenfall compared personal data of prospective customers who had submitted inquiries for special contracts with data of existing and former customers' concluded contracts.",
+   "origin": "conduct",
+   "quote": "personenbezogene Daten von Interessenten, die eine Anfrage für einen Sondervertrag gestellt hatten, mit Abschlüssen der Altkunden ab"
+  },
+  {
+   "fact": "The special contracts were designed to attract new customers and included bonus payments.",
+   "origin": "background",
+   "quote": "es so offenbar hauptsächlich auf gezahlte Bonusbeträge abgesehen hatten"
+  },
+  {
+   "fact": "If the data matching revealed that an applicant had previously been a Vattenfall customer, had switched to another supplier, and now wanted to sign a contract again, Vattenfall could reject the application for the special contract.",
+   "origin": "conduct",
+   "quote": "schon einmal bei Vattenfall war, dann zu einem anderen Lieferanten gewechselt war und nun wieder einen Vertrag bekommen wollte"
+  },
+  {
+   "fact": "The purpose of the data matching was to prevent 'bonus shopping', which is generally not profitable for energy companies.",
+   "origin": "conduct",
+   "quote": "So wollte der Konzern \"Bonushopping\" verhindern, das für Energiefirmen in der Regel nicht lukrativ ist"
+  },
+  {
+   "fact": "Approximately 500,000 people in Germany were potentially affected by the data matching practice.",
+   "origin": "conduct",
+   "quote": "Potenziell habe die rechtswidrige Aktion rund 500.000 Bundesbürger betroffen"
+  },
+  {
+   "fact": "Vattenfall described the practice as a 'data matching of customer data to prevent abusive exploitation of bonus-relevant contracts'.",
+   "origin": "controller_statement",
+   "quote": "Datenabgleich von Kundendaten zur Verhinderung einer missbräuchlichen Ausnutzung bonus-relevanter Verträge"
+  },
+  {
+   "fact": "Vattenfall stated that the data processing and matching were in principle lawful, and that the supervisory authority had finally confirmed this.",
+   "origin": "controller_statement",
+   "quote": "die erfolgte Datenverarbeitung und der Abgleich prinzipiell rechtmäßig gewesen seien. Dies habe die Aufsicht \"nunmehr final bestätigt\""
+  },
+  {
+   "fact": "Vattenfall stated that achieving this 'binding clarification' was an important goal for the company.",
+   "origin": "controller_statement",
+   "quote": "Mit dieser \"verbindlichen Klärung\" sei für Vattenfall \"ein wichtiges Ziel erreicht\""
+  },
+  {
+   "fact": "Vattenfall stated it was optimising the necessary information in coordination with the data protection authority to ensure the required transparency in the future.",
+   "origin": "controller_statement",
+   "quote": "die notwendigen Angaben derzeit \"optimiert\", sodass die geforderte Transparenz gemäß DSGVO \"künftig bestmöglich gewährleistet ist\""
+  },
+  {
+   "fact": "Vattenfall stopped the non-transparent data matching immediately after the authority first intervened.",
+   "origin": "conduct",
+   "quote": "den \"intransparenten Datenabgleich unmittelbar nach dem ersten Tätigwerden\" der Behörde gestoppt habe"
+  },
+  {
+   "fact": "Going forward, consumers were to be asked in advance whether their data could be used for the matching, but refusing consent would mean no bonus.",
+   "origin": "controller_statement",
+   "quote": "Verbraucher sollen dann vorab auch gefragt werden, ob ihre Daten für den Abgleich genutzt werden dürfen. Verweigern sie ihre Einwilligung, gäbe es für sie aber keinen Bonus"
+  },
+  {
+   "fact": "The decision was dated 24 September 2021.",
+   "origin": "background",
+   "quote": "Vattenfall muss 900.000 Euro nach Bonushopper-Auslese zahlen"
+  },
+  {
+   "fact": "The investigation was initiated following research by NDR and Süddeutsche Zeitung.",
+   "origin": "background",
+   "quote": "Nach Recherchen von NDR und \"Süddeutscher Zeitung\""
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "Vattenfall did not sufficiently inform prospective customers about the data matching carried out in the background.",
+   "origin": "conduct",
+   "quote": "die potenziellen Kunden aber nicht hinreichend über den im Hintergrund durchgeführten Abgleich informiert",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "Vattenfall accepted the sanction imposed by the Hamburg Data Protection Authority.",
+   "origin": "controller_statement",
+   "quote": "Vattenfall hat die Sanktion akzeptiert",
+   "reason": "leak: mentions a sanction"
+  },
+  {
+   "fact": "Vattenfall acknowledged that the authority had pointed to a failure to provide sufficient information obligations towards new customers.",
+   "origin": "controller_statement",
+   "quote": "auf ein Versäumnis ausreichender Informationspflichten gegenüber den Neukunden",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "Vattenfall cooperated extensively with the Hamburg Data Protection Authority during the proceedings.",
+   "origin": "conduct",
+   "quote": "Vattenfall umfassend kooperiert",
+   "reason": "leak: describes the authority's reasoning or procedure"
+  },
+  {
+   "fact": "The acting Hamburg Data Protection Commissioner Ulrich Kühn confirmed the fine amounted to 901,388 euros.",
+   "origin": "sanction",
+   "quote": "das Bußgeld 901.388 Euro beträgt",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority took into account as mitigating factors that Vattenfall cooperated extensively and stopped the non-transparent data matching immediately after the authority's first action.",
+   "origin": "sanction",
+   "quote": "zu berücksichtigen gewesen, dass Vattenfall umfassend kooperiert und den \"intransparenten Datenabgleich unmittelbar nach dem ersten Tätigwerden\" der Behörde gestoppt habe",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Hamburg Data Protection Authority found that Vattenfall violated transparency and information requirements by not informing customers about the data matching.",
+   "origin": "assessment",
+   "quote": "gegen die Transparenzanforderungen aus der Datenschutz-Grundverordnung (DSGVO) verstoßen",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority stated that the fine did not address the broader question of whether such a data matching is permissible at all, noting this is not explicitly regulated.",
+   "origin": "assessment",
+   "quote": "Die Strafe berühre nicht die \"weitergehende Frage, ob ein solcher Abgleich überhaupt zulässig ist\"",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority agreed with Vattenfall on a consent procedure that takes into account the interests of all parties involved.",
+   "origin": "assessment",
+   "quote": "Man habe mit dem Konzern daher ein Einwilligungsverfahren abgestimmt, das die Belange aller Beteiligten berücksichtige",
+   "reason": "origin: assessment"
+  }
+ ]
+}

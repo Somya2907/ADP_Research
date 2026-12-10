@@ -1,0 +1,1112 @@
+{
+  "case_id": "GH3",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "XX Oy is a Finnish magazine publishing company established in Finland",
+      "polarity": "present",
+      "support_quote": "XX Oy was a magazine publishing company in Finland that published a sports magazine"
+    },
+    {
+      "fid": "F2",
+      "label": "Company declared bankrupt in June 2021 with no successor entity",
+      "polarity": "present",
+      "support_quote": "The company was declared bankrupt in June 2021, and no other entity continued its magazine publishing business"
+    },
+    {
+      "fid": "F3",
+      "label": "Four complaints filed with Finnish DPA between Sept 2018 and June 2019 about unsolicited automated marketing calls",
+      "polarity": "present",
+      "support_quote": "Between 4 September 2018 and 3 June 2019, four complaints were filed with the Finnish Data Protection Authority"
+    },
+    {
+      "fid": "F4",
+      "label": "Approximately 100 additional complaints filed with Finnish Competition and Consumer Authority",
+      "polarity": "present",
+      "support_quote": "Approximately one hundred additional complaints about the same direct marketing were filed"
+    },
+    {
+      "fid": "F5",
+      "label": "Direct marketing outsourced to subcontractor using automated calling systems with pre-recorded sales pitches",
+      "polarity": "present",
+      "support_quote": "The company outsourced its direct marketing to a subcontractor, which carried out the marketing using automated calling systems"
+    },
+    {
+      "fid": "F6",
+      "label": "Automated system did not respond to questions, interruptions, or refusals from data subjects",
+      "polarity": "present",
+      "support_quote": "the caller did not respond to their questions or interruptions"
+    },
+    {
+      "fid": "F7",
+      "label": "Complainants stated they had not given consent to automated calling system marketing",
+      "polarity": "present",
+      "support_quote": "Complainants stated they had not given consent to direct marketing via automated calling systems"
+    },
+    {
+      "fid": "F8",
+      "label": "Data subjects unable to object to marketing or stop calls as system ignored refusals",
+      "polarity": "present",
+      "support_quote": "They reported being unable to object to the marketing or stop the calls"
+    },
+    {
+      "fid": "F9",
+      "label": "System did not respond when data subjects asked about source of personal data",
+      "polarity": "present",
+      "support_quote": "When complainants tried during the calls to ask where their personal data had been obtained, the system did not respond"
+    },
+    {
+      "fid": "F10",
+      "label": "YY owned 80% of XX Oy and 100% of subcontractor; same person chaired both boards",
+      "polarity": "present",
+      "support_quote": "YY also owned 100% of the subcontractor company, and the same person served as chairman of the board of both"
+    },
+    {
+      "fid": "F11",
+      "label": "Only contract between XX Oy and subcontractor was a sales agreement valid 23 April to 31 August 2019 with brief data processing clause",
+      "polarity": "present",
+      "support_quote": "The only contract between XX Oy and the subcontractor was a sales agreement valid from 23 April 2019 to 31 August 2019"
+    },
+    {
+      "fid": "F12",
+      "label": "Subcontractor gave inconsistent statements about existence of data processing agreement",
+      "polarity": "present",
+      "support_quote": "The subcontractor's statements about the existence of a data processing agreement were inconsistent"
+    },
+    {
+      "fid": "F13",
+      "label": "Consent collected by requiring subscribers to tick box accepting subscription terms bundled with direct marketing consent",
+      "polarity": "present",
+      "support_quote": "requiring subscribers to tick a box accepting subscription and contract terms, which included consent to direct marketing"
+    },
+    {
+      "fid": "F14",
+      "label": "Subscribing was impossible without ticking the bundled consent box",
+      "polarity": "present",
+      "support_quote": "Subscribing to the magazine was not possible without ticking this box"
+    },
+    {
+      "fid": "F15",
+      "label": "Consent for direct marketing not requested separately from subscription terms",
+      "polarity": "present",
+      "support_quote": "consent for direct marketing was not requested separately from the acceptance of subscription and contract terms"
+    },
+    {
+      "fid": "F16",
+      "label": "Subscription terms authorized marketing in all possible forms without specifying automated calling",
+      "polarity": "present",
+      "support_quote": "used for direct marketing by XX Oy and its partners, including via electronic means in all possible forms"
+    },
+    {
+      "fid": "F17",
+      "label": "XX Oy claimed additional consent channels but provided no evidence despite being asked",
+      "polarity": "present",
+      "support_quote": "did not provide examples of how consent was collected through those channels despite being asked"
+    },
+    {
+      "fid": "F18",
+      "label": "Automated calling practice lasted approximately 1.5 years from late 2017 to 25 June 2019",
+      "polarity": "present",
+      "support_quote": "automated speech recognition technology-based sales began in late 2017 and continued until 25 June 2019"
+    },
+    {
+      "fid": "F19",
+      "label": "New owners stopped automated calling after May 2019 acquisition and switched to human telemarketing",
+      "polarity": "present",
+      "support_quote": "the new owners stopped the automated calling system-based marketing and switched to traditional human-operated telemarketing"
+    },
+    {
+      "fid": "F20",
+      "label": "As of 10 May 2021 consent collection method and marketing information practices had not been changed",
+      "polarity": "present",
+      "support_quote": "As of 10 May 2021, the company's method of collecting consent and its direct marketing information practices had not been changed"
+    },
+    {
+      "fid": "F21",
+      "label": "Data subjects are located in Finland receiving calls on Finnish phone numbers",
+      "polarity": "present",
+      "support_quote": "all four phone numbers used for the marketing calls between July 2018 and September 2019 were registered in the subcontractor's name"
+    },
+    {
+      "fid": "F22",
+      "label": "XX Oy argued technology was new and regulatory framework subject to interpretation",
+      "polarity": "present",
+      "support_quote": "the use of this technology was very new in Finland at the time and that the regulatory framework was subject to interpretation"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether XX Oy had valid consent as legal basis for processing personal data for automated direct marketing calls under GDPR Art. 6(1)(a) and Art. 7",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether XX Oy complied with transparency and information obligations under GDPR Arts. 13 and 14",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether XX Oy violated data subjects right to object to direct marketing under GDPR Art. 21(2)-(4)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether XX Oy facilitated exercise of data subject rights under GDPR Art. 12(2) and Art. 15",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether XX Oy complied with processor agreement requirements under GDPR Art. 28",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether XX Oy complied with accountability principle under GDPR Art. 5(2)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether XX Oy complied with data protection by design and by default under GDPR Art. 25",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 6(1)(a)",
+      "label": "Lawfulness of processing based on consent for one or more specific purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 4(11)",
+      "label": "Definition of consent: freely given, specific, informed, unambiguous indication by statement or clear affirmative action",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 7(1)",
+      "label": "Controller must be able to demonstrate that data subject has consented",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 7(2)",
+      "label": "Consent request must be clearly distinguishable from other matters, intelligible, easily accessible, clear and plain language",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 7(3)",
+      "label": "Right to withdraw consent at any time; must be as easy to withdraw as to give",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 7(4)",
+      "label": "Consent not freely given if contract performance conditional on consent to unnecessary processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Personal data must be processed lawfully, fairly and in a transparent manner",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller responsible for and must demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 13(1)(c)-(d) and 13(2)(b)-(c)",
+      "label": "Information to be provided at time of data collection including purposes, legal basis, rights to object and withdraw consent",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 14(1)-(2)",
+      "label": "Information to be provided where data not obtained from data subject including source of data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 21(2)",
+      "label": "Data subject has right to object at any time to processing for direct marketing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 21(3)",
+      "label": "Where data subject objects to direct marketing, data shall no longer be processed for such purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 21(4)",
+      "label": "Right to object must be explicitly brought to attention at first communication, clearly and separately",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 12(1)-(2)",
+      "label": "Controller must facilitate exercise of data subject rights and provide transparent information",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 15(1)(g)",
+      "label": "Right of access includes information about source of data where not collected from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 28(1)",
+      "label": "Controller shall use only processors providing sufficient guarantees",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 28(3)",
+      "label": "Processing by processor governed by contract specifying subject-matter, duration, nature, purpose, data types, categories, and obligations per points (a)-(h)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 25(1)-(2)",
+      "label": "Data protection by design and by default: implement appropriate technical and organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R19",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of Arts. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R20",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of data subject rights Arts. 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R21",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for infringements of controller/processor obligations Arts. 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R22",
+      "citation": "Finnish DPA Section 24",
+      "label": "Administrative fine imposed by collegial body; cannot be imposed on public authorities but applicable to private companies",
+      "authority": "binding",
+      "jurisdiction": "Finland",
+      "effective_as_of": "2019-01-01"
+    },
+    {
+      "rid": "R23",
+      "citation": "Finnish DPA Section 5",
+      "label": "Age limit for information society services consent set at 13 years in Finland",
+      "authority": "binding",
+      "jurisdiction": "Finland",
+      "effective_as_of": "2019-01-01"
+    },
+    {
+      "rid": "R24",
+      "citation": "GDPR Art. 28(9)",
+      "label": "Contract or legal act between controller and processor shall be in writing including electronic form",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F13",
+        "F14",
+        "F15"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Consent was not freely given because subscribing to the magazine was conditional on ticking a box that bundled acceptance of subscription terms with consent to direct marketing. Under Art. 7(4), consent is not freely given when contract performance is conditional on consent to processing not necessary for the contract. Direct marketing via automated calling is not necessary for a magazine subscription."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F16",
+        "F13"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Consent was not specific as required by Art. 4(11). The subscription terms authorized marketing in all possible forms without specifying automated calling systems. Consent must be specific to the particular type of processing. A blanket authorization for all possible forms of marketing fails the specificity requirement."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F13",
+        "F15",
+        "F16"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Under Art. 7(2), the consent request must be clearly distinguishable from other matters. XX Oy bundled consent for direct marketing with acceptance of subscription and contract terms in a single checkbox. The consent was not presented in a manner clearly distinguishable from the subscription agreement."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F6",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Under Art. 7(3), it must be as easy to withdraw consent as to give it. The automated calling system ignored data subjects attempts to refuse or stop calls. Withdrawal of consent was effectively impossible during the automated calls, making withdrawal far harder than giving consent."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F17",
+        "F7"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Under Art. 7(1), the controller must demonstrate that the data subject consented. XX Oy claimed additional consent channels (competitions, lotteries, etc.) but provided no evidence despite being asked. Complainants stated they had not given consent. The controller failed to discharge its burden of demonstrating consent."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F7",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Processing lacked a valid legal basis under Art. 6(1)(a) because consent was invalid on multiple grounds: not freely given (bundled with contract), not specific (all possible forms), not informed (automated calling not specified), and not demonstrable. No other legal basis under Art. 6(1) was invoked or applicable."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F16",
+        "F13",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Under Art. 13(1)(c), the controller must inform data subjects of purposes and legal basis at time of collection. The subscription terms were vague about marketing methods. Under Art. 13(2)(b)-(c), data subjects must be informed of right to object and right to withdraw consent. The bundled consent form did not clearly communicate these rights. The automated system provided no information during calls."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F9",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Under Art. 14(2)(f), where data were not obtained from the data subject, the controller must inform about the source. When data subjects asked during automated calls about the source of their data, the system did not respond. No evidence that Art. 14 information was provided through other means."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F8",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 21(2) provides an absolute right to object at any time to processing for direct marketing. Data subjects attempted to object during automated calls but the system ignored their refusals and repeated the sales pitch. The right to object was rendered completely ineffective."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F8",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 21(3) requires that once a data subject objects to direct marketing, data shall no longer be processed for that purpose. The automated system continued the marketing call despite data subjects attempts to object, directly violating this provision."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F6",
+        "F5"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 21(4) requires the right to object to be explicitly brought to the data subjects attention at the time of first communication, clearly and separately. The automated calling system delivered only a pre-recorded sales pitch and did not inform data subjects of their right to object."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F6",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 12(2) requires the controller to facilitate exercise of data subject rights. The automated calling system made it impossible for data subjects to exercise any rights: they could not object, could not withdraw consent, could not obtain information about data sources, and could not identify whom to contact. This is a systematic failure to facilitate rights."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F11",
+        "F12",
+        "F18"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 28(3) requires a binding contract with specific stipulations per points (a)-(h). The only contract was a sales agreement valid from 23 April 2019 to 31 August 2019 with a brief clause. For the period from at least September 2018 to April 2019, no agreement existed at all. The brief clause did not meet the detailed requirements of Art. 28(3)(a)-(h) regarding documented instructions, confidentiality, security, sub-processing, data subject rights assistance, deletion, audits, and notification obligations."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F10",
+        "F11",
+        "F12",
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 28(1) requires the controller to use only processors providing sufficient guarantees. Despite the close corporate relationship (same owner, same chairman), there were no proper contractual safeguards. The processor operated a system that prevented data subjects from exercising rights, demonstrating insufficient guarantees for GDPR-compliant processing."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F17",
+        "F20",
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to demonstrate compliance with Art. 5(1). XX Oy could not demonstrate valid consent, could not produce evidence of consent from alternative channels, had inadequate processor agreements, and its consent collection method remained unchanged as of May 2021. The controller failed the accountability requirement."
+    },
+    {
+      "aid": "A16",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F16"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(a) requires lawful, fair, and transparent processing. Processing was unlawful (no valid consent), unfair (data subjects could not exercise rights during calls), and not transparent (vague consent terms, no information during calls). All three elements of Art. 5(1)(a) were violated."
+    },
+    {
+      "aid": "A17",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 25(1) requires implementation of appropriate technical and organisational measures to implement data protection principles effectively. The automated calling system was designed without any mechanism for data subjects to object, withdraw consent, or obtain information. Art. 25(2) requires measures ensuring data protection by default. The system design fundamentally failed to integrate data protection safeguards."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A12"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A13",
+        "A14"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A15",
+        "A16"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A17"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Cease all processing of personal data for direct marketing via automated calling systems without valid GDPR-compliant consent",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Implement consent mechanism that is freely given, specific, informed, and unambiguous, separate from contract acceptance, specifying automated calling as a distinct processing method",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Ensure data subjects can effectively exercise right to object to direct marketing during any communication including automated calls per Art. 21(2)-(4)",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Enter into GDPR-compliant data processing agreement with any processor meeting all requirements of Art. 28(3)(a)-(h) including documented instructions, confidentiality, security, sub-processing, rights assistance, deletion, and audit provisions",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Implement data protection by design measures ensuring automated communication systems allow data subjects to exercise their rights including objection and consent withdrawal",
+      "required_by": "R18",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Provide complete Art. 13 and Art. 14 information to data subjects including purposes, legal basis, source of data, and right to object, at time of data collection and at first communication",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Ensure ability to demonstrate compliance with all GDPR principles including maintaining records of consent and processing activities per Art. 5(2) accountability",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Administrative fine may be imposed by Finnish DPA collegial body under Art. 83(5) GDPR and Finnish DPA Section 24 for violations of Arts. 5, 6, 7, 12-22 (up to EUR 20M or 4% turnover) and under Art. 83(4) for violations of Arts. 25, 28 (up to EUR 10M or 2% turnover)",
+      "required_by": "R19",
+      "status": "mandatory",
+      "jurisdiction": "Finland",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Ensure processor deletes or returns all personal data after end of processing relationship and deletes existing copies per Art. 28(3)(g)",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F13",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Bundled consent mechanism raises question of validity under GDPR"
+    },
+    {
+      "eid": "E2",
+      "src": "F14",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Mandatory checkbox for subscription raises freely given consent issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Complainants denial of consent triggers legal basis inquiry"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "System ignoring objections triggers right to object analysis"
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Inability to stop calls triggers Art. 21 analysis"
+    },
+    {
+      "eid": "E6",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "System not responding to data source queries triggers Art. 15 and Art. 12 analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "F11",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Inadequate processor contract triggers Art. 28 analysis"
+    },
+    {
+      "eid": "E8",
+      "src": "F12",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Inconsistent statements about DPA existence supports Art. 28 violation"
+    },
+    {
+      "eid": "E9",
+      "src": "F5",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Automated calling system design triggers Art. 25 analysis"
+    },
+    {
+      "eid": "E10",
+      "src": "F17",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Failure to provide evidence of consent triggers accountability analysis"
+    },
+    {
+      "eid": "E11",
+      "src": "R6",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 7(4) applied to bundled consent mechanism"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 4(11) specificity requirement applied to vague consent terms"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 7(2) distinguishability requirement applied to bundled checkbox"
+    },
+    {
+      "eid": "E14",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 7(3) withdrawal requirement applied to automated system"
+    },
+    {
+      "eid": "E15",
+      "src": "R3",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 7(1) demonstrability requirement applied to missing evidence"
+    },
+    {
+      "eid": "E16",
+      "src": "R1",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 6(1)(a) lawfulness requirement applied to overall consent validity"
+    },
+    {
+      "eid": "E17",
+      "src": "R9",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 13 information obligations applied to vague subscription terms"
+    },
+    {
+      "eid": "E18",
+      "src": "R10",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 14 source information obligation applied to unresponsive system"
+    },
+    {
+      "eid": "E19",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 21(2) right to object applied to ignored refusals"
+    },
+    {
+      "eid": "E20",
+      "src": "R12",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 21(3) cessation obligation applied to continued marketing despite objection"
+    },
+    {
+      "eid": "E21",
+      "src": "R13",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 21(4) notification obligation applied to automated system lacking rights information"
+    },
+    {
+      "eid": "E22",
+      "src": "R14",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Art. 12(2) facilitation duty applied to system preventing rights exercise"
+    },
+    {
+      "eid": "E23",
+      "src": "R17",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Art. 28(3) contract requirements applied to inadequate sales agreement"
+    },
+    {
+      "eid": "E24",
+      "src": "R16",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Art. 28(1) sufficient guarantees applied to processor relationship"
+    },
+    {
+      "eid": "E25",
+      "src": "R8",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applied to failure to demonstrate compliance"
+    },
+    {
+      "eid": "E26",
+      "src": "R7",
+      "dst": "A16",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) lawfulness fairness transparency applied to overall processing"
+    },
+    {
+      "eid": "E27",
+      "src": "R18",
+      "dst": "A17",
+      "type": "applies-to",
+      "justification": "Art. 25 data protection by design applied to automated system design"
+    },
+    {
+      "eid": "E28",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consent not freely given under Art. 7(4)"
+    },
+    {
+      "eid": "E29",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consent not specific under Art. 4(11)"
+    },
+    {
+      "eid": "E30",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consent not distinguishable under Art. 7(2)"
+    },
+    {
+      "eid": "E31",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consent withdrawal impossible under Art. 7(3)"
+    },
+    {
+      "eid": "E32",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consent not demonstrable under Art. 7(1)"
+    },
+    {
+      "eid": "E33",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No valid legal basis under Art. 6(1)(a)"
+    },
+    {
+      "eid": "E34",
+      "src": "A7",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Art. 13 information obligations violated"
+    },
+    {
+      "eid": "E35",
+      "src": "A8",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Art. 14 source information obligation violated"
+    },
+    {
+      "eid": "E36",
+      "src": "A9",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 21(2) right to object violated"
+    },
+    {
+      "eid": "E37",
+      "src": "A10",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 21(3) cessation obligation violated"
+    },
+    {
+      "eid": "E38",
+      "src": "A11",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 21(4) notification obligation violated"
+    },
+    {
+      "eid": "E39",
+      "src": "A12",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Art. 12(2) facilitation of rights violated"
+    },
+    {
+      "eid": "E40",
+      "src": "A13",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Art. 28(3) processor contract requirements violated"
+    },
+    {
+      "eid": "E41",
+      "src": "A14",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Art. 28(1) sufficient guarantees requirement violated"
+    },
+    {
+      "eid": "E42",
+      "src": "A15",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Art. 5(2) accountability violated"
+    },
+    {
+      "eid": "E43",
+      "src": "A16",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Art. 5(1)(a) lawfulness fairness transparency violated"
+    },
+    {
+      "eid": "E44",
+      "src": "A17",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "Art. 25 data protection by design violated"
+    },
+    {
+      "eid": "E45",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Invalid consent requires cessation of processing"
+    },
+    {
+      "eid": "E46",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 7(2) requires compliant consent mechanism"
+    },
+    {
+      "eid": "E47",
+      "src": "R11",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 21(2) requires effective objection mechanism"
+    },
+    {
+      "eid": "E48",
+      "src": "R17",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 28(3) requires compliant processor agreement"
+    },
+    {
+      "eid": "E49",
+      "src": "R18",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 25 requires privacy by design measures"
+    },
+    {
+      "eid": "E50",
+      "src": "R9",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 13 requires complete information provision"
+    },
+    {
+      "eid": "E51",
+      "src": "R8",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 5(2) requires demonstrable compliance"
+    },
+    {
+      "eid": "E52",
+      "src": "R19",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 83(5) authorizes administrative fines for core violations"
+    },
+    {
+      "eid": "E53",
+      "src": "R17",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Art. 28(3)(g) requires data deletion or return after processing ends"
+    },
+    {
+      "eid": "E54",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Finnish establishment confirms GDPR and Finnish DPA applicability"
+    },
+    {
+      "eid": "E55",
+      "src": "F16",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Vague consent terms trigger transparency analysis"
+    },
+    {
+      "eid": "E56",
+      "src": "F20",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Unchanged practices as of May 2021 confirm ongoing non-compliance"
+    }
+  ]
+}

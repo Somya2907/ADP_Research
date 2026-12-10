@@ -1,0 +1,20 @@
+{
+ "case_id": "GH7",
+ "asked": [
+  "GDPR Art. 14",
+  "GDPR Art. 28"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 14",
+   "status": "violated",
+   "quote": "Il primo contatto telefonico avveniva quindi senza aver verificato il consenso degli interessati e senza aver fornito loro alcuna informativa, la cui visione era subordinata all'accesso alla landing page",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 28",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

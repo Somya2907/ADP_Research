@@ -1,0 +1,655 @@
+{
+  "case_id": "GM4",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Podemos is a political party established in Spain, an EU Member State",
+      "polarity": "present",
+      "support_quote": "PODEMOS PARTIDO POLITICO (NIF G86976941)"
+    },
+    {
+      "fid": "F2",
+      "label": "Video surveillance system with real cameras installed at party premises in Cartagena",
+      "polarity": "present",
+      "support_quote": "the party replied, confirming that the cameras were real"
+    },
+    {
+      "fid": "F3",
+      "label": "Cameras captured images of public space including public road and car licence plates",
+      "polarity": "present",
+      "support_quote": "video surveillance cameras were shown capturing exterior images, including car licence plates on the public road"
+    },
+    {
+      "fid": "F4",
+      "label": "Cameras installed by Securitas Direct, which views images when necessary via app",
+      "polarity": "present",
+      "support_quote": "installed by the company Securitas Direct, which was responsible for viewing the images when necessary"
+    },
+    {
+      "fid": "F5",
+      "label": "Information sign at premises identified only Securitas Direct, not Podemos as controller",
+      "polarity": "present",
+      "support_quote": "information sign placed at the premises did not identify PODEMOS PARTIDO POLITICO as the data controller"
+    },
+    {
+      "fid": "F6",
+      "label": "Information sign did not inform data subjects about how to exercise their rights",
+      "polarity": "present",
+      "support_quote": "did not inform data subjects about how to exercise their rights"
+    },
+    {
+      "fid": "F7",
+      "label": "Complaint filed with AEPD on 13 April 2021",
+      "polarity": "present",
+      "support_quote": "On 13 April 2021, a complainant filed a complaint with the Spanish Data Protection Agency"
+    },
+    {
+      "fid": "F8",
+      "label": "No monitors on premises; images reviewed only via app in event of incident",
+      "polarity": "present",
+      "support_quote": "there were no monitors on the premises and that images were only reviewed via an app in the event of an incident"
+    },
+    {
+      "fid": "F9",
+      "label": "Podemos determines the purposes and means of the video surveillance processing",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the video surveillance system excessively captures public space in violation of data minimisation",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the information sign fails to identify Podemos as data controller in violation of transparency obligations",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the information sign fails to inform data subjects about their rights",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Podemos can demonstrate compliance with data protection principles (accountability)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether there is a valid lawful basis for the excessive capture of public space",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Data minimisation: personal data must be adequate, relevant and limited to what is necessary",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Lawfulness, fairness and transparency principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller must demonstrate compliance with principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 12(1)",
+      "label": "Controller must provide information in concise, transparent, intelligible and accessible form",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 13(1)(a)",
+      "label": "Controller must provide identity and contact details of the controller at time of data collection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 13(2)(b)",
+      "label": "Controller must inform data subjects of rights to access, rectification, erasure, restriction, objection, portability",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 13(2)(d)",
+      "label": "Controller must inform data subjects of right to lodge complaint with supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 6(1)(f)",
+      "label": "Legitimate interests as lawful basis, subject to balancing test against data subject rights",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of basic principles (Arts. 5, 6, 7, 9)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of data subject rights (Arts. 12-22)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures for GDPR compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "Spanish LOPDGDD Art. 22",
+      "label": "Video surveillance permitted for security; information sign must identify controller and reference rights exercise",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-06"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 4(7)",
+      "label": "Controller is the entity that determines purposes and means of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 28(3)",
+      "label": "Processing by processor must be governed by contract setting out subject-matter, duration, obligations",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The video surveillance captures public road areas and car licence plates beyond the party premises. The purpose of the system is security of the premises. Capturing the public road and licence plates of passing vehicles is not necessary for this purpose and exceeds what is adequate, relevant and limited to what is necessary under Art. 5(1)(c)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F5",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Podemos is the data controller as it determines the purposes and means of the video surveillance. Art. 13(1)(a) requires the controller to provide its identity at the time of data collection. The information sign identifies only Securitas Direct (the processor/installer), not Podemos. Data subjects are not informed who the controller is."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The transparency principle under Art. 5(1)(a) requires processing to be transparent to data subjects. The deficient information sign that misidentifies the controller and omits rights information fails the transparency requirement."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 13(2)(b) requires the controller to inform data subjects of their rights to access, rectification, erasure, restriction, objection, and portability. The information sign contains no such information. Even under the layered approach permitted by LOPDGDD Art. 22, the sign must at minimum reference the possibility of exercising rights."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 13(2)(d) requires the controller to inform data subjects of the right to lodge a complaint with a supervisory authority. The information sign does not contain this information."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Under Art. 5(2), the controller must demonstrate compliance with data protection principles. Podemos has not demonstrated compliance with data minimisation (excessive public space capture) or transparency (deficient sign). Its response to the AEPD confirmed the factual situation without evidence of compliance measures."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F2",
+        "F3"
+      ],
+      "issue_ref": "I5",
+      "result": "partial",
+      "reasoning": "While Podemos may rely on Art. 6(1)(f) for video surveillance of its own premises, the excessive capture of public space including licence plates fails the proportionality/balancing test. The privacy intrusion on passers-by is disproportionate to the security interest for the portion of processing that captures public road areas."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "LOPDGDD Art. 22 requires the information sign to identify the controller and reference the possibility of exercising data subject rights. The sign identifies only Securitas Direct and omits rights information, violating this national provision."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 12(1) requires the controller to provide information under Art. 13 in a concise, transparent, intelligible and accessible form. The information sign fails to provide the required information, violating this obligation."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3",
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A7"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Reconfigure cameras to limit capture to party premises and strictly necessary adjacent area; eliminate capture of public road and licence plates",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Update information sign to identify PODEMOS PARTIDO POLITICO as data controller with contact details",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Update information sign to inform data subjects of their rights and how to exercise them",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Update information sign to inform data subjects of right to lodge complaint with AEPD",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Make full Art. 13 information available through layered approach (e.g., document on request or website reference on sign)",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Document the video surveillance processing in records of processing activities under Art. 30 GDPR",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Ensure compliant data processing agreement with Securitas Direct meeting Art. 28(3) requirements",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Comply with LOPDGDD Art. 22 requirements for video surveillance information sign content",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Excessive capture of public space raises data minimisation issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Sign failing to identify controller raises transparency issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Sign failing to inform about rights raises information obligation issue"
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Data minimisation principle applied to excessive camera coverage"
+    },
+    {
+      "eid": "E5",
+      "src": "R5",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Controller identification obligation applied to deficient sign"
+    },
+    {
+      "eid": "E6",
+      "src": "R2",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Transparency principle applied to deficient information provision"
+    },
+    {
+      "eid": "E7",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Rights information obligation applied to missing rights notice"
+    },
+    {
+      "eid": "E8",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Complaint right information obligation applied to missing notice"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Accountability principle applied to failure to demonstrate compliance"
+    },
+    {
+      "eid": "E10",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Legitimate interests balancing test applied to excessive public space capture"
+    },
+    {
+      "eid": "E11",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Excessive capture fails data minimisation requirement"
+    },
+    {
+      "eid": "E12",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Missing controller identity fails Art. 13(1)(a)"
+    },
+    {
+      "eid": "E13",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Deficient sign fails transparency principle"
+    },
+    {
+      "eid": "E14",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Missing rights information fails Art. 13(2)(b)"
+    },
+    {
+      "eid": "E15",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Missing complaint right information fails Art. 13(2)(d)"
+    },
+    {
+      "eid": "E16",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Failure to demonstrate compliance fails accountability"
+    },
+    {
+      "eid": "E17",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Disproportionate capture partially fails legitimate interests balancing"
+    },
+    {
+      "eid": "E18",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Data minimisation violation requires camera reconfiguration"
+    },
+    {
+      "eid": "E19",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Controller identification violation requires sign update"
+    },
+    {
+      "eid": "E20",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Rights information violation requires sign update"
+    },
+    {
+      "eid": "E21",
+      "src": "R7",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Complaint right violation requires sign update"
+    },
+    {
+      "eid": "E22",
+      "src": "R4",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Transparency obligation requires full layered information"
+    },
+    {
+      "eid": "E23",
+      "src": "R3",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Accountability requires documented records of processing"
+    },
+    {
+      "eid": "E24",
+      "src": "R14",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Processor obligations require compliant agreement with Securitas Direct"
+    },
+    {
+      "eid": "E25",
+      "src": "R12",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "National law requires compliant video surveillance sign"
+    },
+    {
+      "eid": "E26",
+      "src": "R12",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 22 applied to deficient information sign"
+    },
+    {
+      "eid": "E27",
+      "src": "A8",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Sign fails national law requirements for video surveillance"
+    },
+    {
+      "eid": "E28",
+      "src": "R4",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 12(1) transparency modalities applied to deficient sign"
+    },
+    {
+      "eid": "E29",
+      "src": "A9",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Information provision fails Art. 12(1) requirements"
+    },
+    {
+      "eid": "E30",
+      "src": "F9",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Podemos being the controller makes its omission from the sign a violation"
+    },
+    {
+      "eid": "E31",
+      "src": "R9",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Higher tier fines applicable to Art. 5 violations"
+    },
+    {
+      "eid": "E32",
+      "src": "R10",
+      "dst": "C3",
+      "type": "applies-to",
+      "justification": "Higher tier fines applicable to Arts. 12-22 violations"
+    },
+    {
+      "eid": "E33",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Operational video surveillance system is the basis for data minimisation assessment"
+    },
+    {
+      "eid": "E34",
+      "src": "R13",
+      "dst": "A2",
+      "type": "supports",
+      "justification": "Art. 4(7) definition confirms Podemos is the controller, not Securitas Direct"
+    }
+  ]
+}

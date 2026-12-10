@@ -1,0 +1,19 @@
+{
+ "case_id": "GH8",
+ "asked": [
+  "GDPR Art. 5",
+  "Law 190/2018 Art. 12"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "Law 190/2018 Art. 12",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

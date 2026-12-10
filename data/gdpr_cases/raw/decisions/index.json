@@ -1,0 +1,226 @@
+{
+ "583": {
+  "case_id": "GE1",
+  "source": "https://uodo.gov.pl/decyzje/DKE.561.16.2020",
+  "fetched_from": "http://web.archive.org/web/20260208080832id_/https://uodo.gov.pl/decyzje/DKE.561.16.2020",
+  "file": "ETid-583.html",
+  "chars": 22907
+ },
+ "547": {
+  "case_id": "GE2",
+  "source": "https://www.aepd.es/es/documento/ps-00253-2020.pdf",
+  "fetched_from": "http://web.archive.org/web/20230809113903id_/https://www.aepd.es/es/documento/ps-00253-2020.pdf",
+  "file": "ETid-547.pdf",
+  "chars": 18568
+ },
+ "752": {
+  "case_id": "GE3",
+  "source": "https://ico.org.uk/media/action-weve-taken/mpns/2620171/mermaids-mpn-20210705.pdf",
+  "fetched_from": "http://web.archive.org/web/20241208200734id_/https://ico.org.uk/media/action-weve-taken/mpns/2620171/mermaids-mpn-20210705.pdf",
+  "file": "ETid-752.pdf",
+  "chars": 44773
+ },
+ "815": {
+  "case_id": "GE4",
+  "source": "https://www.aepd.es/es/documento/ps-00237-2021.pdf",
+  "fetched_from": "http://web.archive.org/web/20230809113641id_/https://www.aepd.es/es/documento/ps-00237-2021.pdf",
+  "file": "ETid-815.pdf",
+  "chars": 24735
+ },
+ "1398": {
+  "case_id": "GE5",
+  "source": "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/pressemitteilungen/2022/20220920-BlnBDI-PM-Bussgeld-DSB.pdf",
+  "fetched_from": "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/pressemitteilungen/2022/20220920-BlnBDI-PM-Bussgeld-DSB.pdf",
+  "file": "ETid-1398.pdf",
+  "chars": 4238
+ },
+ "1561": {
+  "case_id": "GE6",
+  "source": "https://www.aepd.es/es/documento/ps-00286-2022.pdf",
+  "fetched_from": "http://web.archive.org/web/20230809113331id_/https://www.aepd.es/es/documento/ps-00286-2022.pdf",
+  "file": "ETid-1561.pdf",
+  "chars": 31615
+ },
+ "1600": {
+  "case_id": "GE7",
+  "source": "https://www.dataprotection.ro/?page=Comunicat_Presa_31_01_2023_1&lang=ro",
+  "fetched_from": "https://www.dataprotection.ro/?page=Comunicat_Presa_31_01_2023_1&lang=ro",
+  "file": "ETid-1600.html",
+  "chars": 5942
+ },
+ "2833": {
+  "case_id": "GE8",
+  "source": "https://uoou.gov.cz/media/poskytnute-informace/2024/2592024/135-cj-uoou-0145722-23-dokument-c-135.pdf",
+  "fetched_from": "https://uoou.gov.cz/media/poskytnute-informace/2024/2592024/135-cj-uoou-0145722-23-dokument-c-135.pdf",
+  "file": "ETid-2833.pdf",
+  "chars": 17751
+ },
+ "3063": {
+  "case_id": "GE9",
+  "source": "https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2023:dkn_5112_1/content?query=",
+  "fetched_from": "http://web.archive.org/web/20261031100132id_/https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2023:dkn_5112_1/content?query=",
+  "file": "ETid-3063.html",
+  "chars": 100000
+ },
+ "3119": {
+  "case_id": "GE10",
+  "source": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10234213",
+  "fetched_from": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10234213",
+  "file": "ETid-3119.html",
+  "chars": 45126
+ },
+ "272": {
+  "case_id": "GM1",
+  "source": "https://www.gegevensbeschermingsautoriteit.be/publications/beslissing-ten-gronde-nr.-18-2020.pdf",
+  "fetched_from": "https://www.gegevensbeschermingsautoriteit.be/publications/beslissing-ten-gronde-nr.-18-2020.pdf",
+  "file": "ETid-272.pdf",
+  "chars": 55715
+ },
+ "501": {
+  "case_id": "GM1",
+  "source": "https://uodo.gov.pl/decyzje/DKN.5131.5.2020",
+  "fetched_from": "http://web.archive.org/web/20260216144612id_/https://uodo.gov.pl/decyzje/DKN.5131.5.2020",
+  "file": "ETid-501.html",
+  "chars": 34888
+ },
+ "600": {
+  "case_id": "GM2",
+  "source": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9542113",
+  "fetched_from": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9542113",
+  "file": "ETid-600.html",
+  "chars": 28883
+ },
+ "783": {
+  "case_id": "GM4",
+  "source": "https://www.aepd.es/es/documento/ps-00277-2021.pdf",
+  "fetched_from": "http://web.archive.org/web/20230809125436id_/https://www.aepd.es/es/documento/ps-00277-2021.pdf",
+  "file": "ETid-783.pdf",
+  "chars": 17747
+ },
+ "846": {
+  "case_id": "GM5",
+  "source": "https://www.heise.de/news/DSGVO-Vattenfall-muss-900-000-Euro-nach-Bonushopper-Auslese-zahlen-6200668.html",
+  "fetched_from": "https://www.heise.de/news/DSGVO-Vattenfall-muss-900-000-Euro-nach-Bonushopper-Auslese-zahlen-6200668.html",
+  "file": "ETid-846.html",
+  "chars": 5661
+ },
+ "1100": {
+  "case_id": "GM7",
+  "source": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9751498",
+  "fetched_from": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9751498",
+  "file": "ETid-1100.html",
+  "chars": 32825
+ },
+ "1706": {
+  "case_id": "GM7",
+  "source": "https://cnpd.public.lu/fr/actualites/national/2023/03/decisions-transparence.html",
+  "fetched_from": "https://cnpd.public.lu/fr/actualites/national/2023/03/decisions-transparence.html",
+  "file": "ETid-1706.html",
+  "chars": 1539
+ },
+ "1540": {
+  "case_id": "GM8",
+  "source": "https://www.dataprotection.ro/?page=Comunicat_Presa_27_12_2022&lang=ro",
+  "fetched_from": "https://www.dataprotection.ro/?page=Comunicat_Presa_27_12_2022&lang=ro",
+  "file": "ETid-1540.html",
+  "chars": 4633
+ },
+ "3310": {
+  "case_id": "GM9",
+  "source": "https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2025:dkn_5131_24/content",
+  "fetched_from": "http://web.archive.org/web/20261014080010id_/https://orzeczenia.uodo.gov.pl/document/urn:ndoc:gov:pl:uodo:2025:dkn_5131_24/content",
+  "file": "ETid-3310.html",
+  "chars": 100000
+ },
+ "3397": {
+  "case_id": "GM10",
+  "source": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10301671",
+  "fetched_from": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10301671",
+  "file": "ETid-3397.html",
+  "chars": 22449
+ },
+ "67": {
+  "case_id": "GH1",
+  "source": "https://www.datainspektionen.se/globalassets/dokument/beslut/facial-recognition-used-to-monitor-the-attendance-of-students.pdf",
+  "fetched_from": "http://web.archive.org/web/20210708172848id_/https://www.datainspektionen.se/globalassets/dokument/beslut/facial-recognition-used-to-monitor-the-attendance-of-students.pdf",
+  "file": "ETid-67.pdf",
+  "chars": 46690
+ },
+ "344": {
+  "case_id": "GH2",
+  "source": "https://www.autoriteprotectiondonnees.be/publications/decision-quant-au-fond-n-37-2020.pdf",
+  "fetched_from": "https://www.autoriteprotectiondonnees.be/publications/decision-quant-au-fond-n-37-2020.pdf",
+  "file": "ETid-344.pdf",
+  "chars": 100000
+ },
+ "744": {
+  "case_id": "GH3",
+  "source": "https://finlex.fi/fi/viranomaiset/tsv/2021/20210863",
+  "fetched_from": "http://web.archive.org/web/20210706155121id_/https://finlex.fi/fi/viranomaiset/tsv/2021/20210863",
+  "file": "ETid-744.html",
+  "chars": 94789
+ },
+ "821": {
+  "case_id": "GH4",
+  "source": "https://www.aepd.es/es/documento/ps-00462-2019.pdf",
+  "fetched_from": "http://web.archive.org/web/20230809132142id_/https://www.aepd.es/es/documento/ps-00462-2019.pdf",
+  "file": "ETid-821.pdf",
+  "chars": 73597
+ },
+ "1668": {
+  "case_id": "GH5",
+  "source": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9777974",
+  "fetched_from": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9777974",
+  "file": "ETid-1668.html",
+  "chars": 28316
+ },
+ "1891": {
+  "case_id": "GH6",
+  "source": "https://www.cnil.fr/fr/voyance-en-ligne-la-societe-kg-com-sanctionnee-par-une-amende-de-150-000-euros",
+  "fetched_from": "http://web.archive.org/web/20230622073900id_/https://www.cnil.fr/fr/voyance-en-ligne-la-societe-kg-com-sanctionnee-par-une-amende-de-150-000-euros",
+  "file": "ETid-1891.html",
+  "chars": 10882
+ },
+ "2113": {
+  "case_id": "GH7",
+  "source": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9927212",
+  "fetched_from": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/9927212",
+  "file": "ETid-2113.html",
+  "chars": 14456
+ },
+ "2148": {
+  "case_id": "GH8",
+  "source": "https://www.dataprotection.ro/?page=Comunicat_Presa_07_12_2023&lang=ro",
+  "fetched_from": "https://www.dataprotection.ro/?page=Comunicat_Presa_07_12_2023&lang=ro",
+  "file": "ETid-2148.html",
+  "chars": 6591
+ },
+ "2521": {
+  "case_id": "GH9",
+  "source": "https://www.gegevensbeschermingsautoriteit.be/publications/beslissing-ten-gronde-nr.-166-2024.pdf",
+  "fetched_from": "https://www.gegevensbeschermingsautoriteit.be/publications/beslissing-ten-gronde-nr.-166-2024.pdf",
+  "file": "ETid-2521.pdf",
+  "chars": 100000
+ },
+ "3267": {
+  "case_id": "GH10",
+  "source": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/10291895",
+  "fetched_from": "https://www.gpdp.it/web/guest/home/docweb/-/docweb-display/docweb/10291895",
+  "file": "ETid-3267.html",
+  "chars": 27703
+ },
+ "588": {
+  "case_id": "GM3",
+  "source": "https://www.aepd.es/es/documento/ps-00136-2020.pdf",
+  "fetched_from": "http://web.archive.org/web/20230809132512id_/https://www.aepd.es/es/documento/ps-00136-2020.pdf",
+  "file": "ETid-588.pdf",
+  "chars": 76393
+ },
+ "1747": {
+  "case_id": "GM6",
+  "source": "https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2021/Decision-41FR-2021-sous-forme-anonymisee.pdf",
+  "fetched_from": "https://cnpd.public.lu/content/dam/cnpd/fr/decisions-fr/2021/Decision-41FR-2021-sous-forme-anonymisee.pdf",
+  "file": "ETid-1747.pdf",
+  "chars": 48965
+ }
+}

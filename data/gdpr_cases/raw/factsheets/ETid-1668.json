@@ -1,0 +1,229 @@
+{
+ "case_id": "GH5",
+ "kept": [
+  {
+   "fact": "A complaint was received by the Italian Data Protection Authority regarding video surveillance cameras used for waste management in Taranto.",
+   "origin": "background",
+   "quote": "Da una segnalazione pervenuta all'Autorità nel mese di XX è emerso che"
+  },
+  {
+   "fact": "Amiu S.p.A. was the company managing the urban waste collection service for the Municipality of Taranto.",
+   "origin": "background",
+   "quote": "la società Amiu s.p.a. (di seguito, la società), gestore del servizio di raccolta dei rifiuti urbani per il Comune di Taranto"
+  },
+  {
+   "fact": "Amiu S.p.A. published videos and images collected through the video surveillance systems on its official Facebook profile, from which some individuals were identifiable.",
+   "origin": "conduct",
+   "quote": "la società avrebbe diffuso, attraverso la pubblicazione nel proprio profilo Facebook, alcuni video e alcune immagini"
+  },
+  {
+   "fact": "By Mayoral Ordinance No. 22 of 28 March 2012, the Municipality conferred on Amiu S.p.A. staff the functions of verifying and immediately contesting administrative offences related to waste disposal regulations.",
+   "origin": "conduct",
+   "quote": "Con Ordinanza Sindacale n. 22 del 28/03/2012 è stato disposto […] il conferimento al personale"
+  },
+  {
+   "fact": "The Municipality of Taranto and Amiu S.p.A. shared the decision to install video surveillance systems and photo-traps at the most sensitive sites where illegal waste dumping recurred.",
+   "origin": "conduct",
+   "quote": "hanno condiviso la volontà di installare nei siti più sensibili, dove gli abbandoni si ripetono, dei sistemi di videosorveglianza/fototrappole"
+  },
+  {
+   "fact": "The Municipality issued a Mayoral Decree conferring the role of environmental auxiliaries on Amiu S.p.A. employees.",
+   "origin": "conduct",
+   "quote": "il Comune […] con Decreto Sindacale Prot. […] del XX, ha conferito l'incarico di ausiliari ecologici a dei Dipendenti"
+  },
+  {
+   "fact": "Administrative offence reports were drafted on co-headed stationery of Amiu S.p.A. and the Municipal Police, explicitly referencing that the offence was detected through images recorded by mobile video surveillance cameras.",
+   "origin": "conduct",
+   "quote": "l'accertamento è stato rilevato mediante immagini registrate da apposita telecamera di videosorveglianza mobile"
+  },
+  {
+   "fact": "The informational sign provided by Amiu S.p.A. indicating the presence of a camera did not specify how data subjects could receive a complete second-level privacy notice.",
+   "origin": "conduct",
+   "quote": "il cartello informativo che rileverebbe la presenza di una telecamera (all. 6) non indica le modalità"
+  },
+  {
+   "fact": "The Municipality did not prepare a complete privacy notice or make one available to data subjects, for example by publishing it on its institutional website.",
+   "origin": "conduct",
+   "quote": "Né è emerso, dagli atti, che il Comune, abbia provveduto a redigere tale informativa e portarla a conoscenza degli interessati"
+  },
+  {
+   "fact": "Images published on Amiu S.p.A.'s Facebook profile showed that in some areas under video surveillance there was no signage containing privacy information at all.",
+   "origin": "conduct",
+   "quote": "risulta accertata la mancata presenza di cartellonistica contenente l'informativa in alcune aree sottoposte a videosorveglianza"
+  },
+  {
+   "fact": "The Municipality stated that no formal agreement or act existed between it and Amiu S.p.A. for the processing of personal data in relation to environmental surveillance via video surveillance systems.",
+   "origin": "controller_reply",
+   "quote": "non sussiste alcun accordo e/o atto formale per il trattamento dei dati personali fra questo comune e l'AMIU SPA"
+  },
+  {
+   "fact": "The Municipality stated that no formal instructions, agreements, or delegations existed between it and Amiu S.p.A. regarding the processing of personal data from the video surveillance systems, except for the disciplinary rules for environmental inspectors.",
+   "origin": "controller_reply",
+   "quote": "non sussistono formali istruzioni o accordi o deleghe tra Comune e Amiu SPA in merito al trattamento dei dati personali"
+  },
+  {
+   "fact": "Amiu S.p.A. transmitted a data processing agreement signed with the Municipality on 14 January 2022.",
+   "origin": "controller_reply",
+   "quote": "l'\"accordo ai sensi dell'art. 28 del REG UE 2016/679\", sottoscritto con il Comune in data 14 gennaio 2022"
+  },
+  {
+   "fact": "From 28 March 2012 until 14 January 2022, Amiu S.p.A. participated in the processing of personal data without its role being formally defined by the Municipality.",
+   "origin": "conduct",
+   "quote": "a partire dal 28 marzo 2012 e fino al 14 gennaio 2022, senza che il suo ruolo, sotto il profilo della protezione dei dati personali fosse stato correttamente definito"
+  },
+  {
+   "fact": "No data protection impact assessment was carried out for the video surveillance system, including the use of so-called intelligent photo-traps.",
+   "origin": "conduct",
+   "quote": "dagli atti, non risulta sia stata svolta la valutazione di impatto sulla protezione dei dati"
+  },
+  {
+   "fact": "In its defence, the Municipality submitted the data processing agreement signed on 14 January 2022 with Amiu S.p.A.",
+   "origin": "controller_statement",
+   "quote": "limitandosi, in sostanza, ad allegare, l'\"accordo per la protezione dei dati personali e nomina a responsabile esterno del trattamento\""
+  },
+  {
+   "fact": "The Municipality sent a formal warning to Amiu S.p.A. not to disseminate video surveillance images on any channel including websites and social networks.",
+   "origin": "controller_statement",
+   "quote": "una diffida alla società di \"diffondere le immagini oggetto di videoripresa su qualsiasi canale (sito web, social network o altro)\""
+  },
+  {
+   "fact": "Amiu S.p.A. responded that it had initiated the purchase of signage to be installed in surveilled areas but had not yet installed it.",
+   "origin": "controller_reply",
+   "quote": "si è dato corso all'acquisto della cartellonistica da installare nelle aree sorvegliate secondo quanto indicato"
+  },
+  {
+   "fact": "There was no proof that the signage containing privacy information had actually been installed at the time of the decision.",
+   "origin": "conduct",
+   "quote": "Non vi è prova, pertanto, dell'effettiva apposizione della cartellonistica sopra citata contenente idonea informativa"
+  },
+  {
+   "fact": "The Municipality had not carried out the data protection impact assessment at the time of the decision despite having requested information from Amiu S.p.A. about installed cameras.",
+   "origin": "conduct",
+   "quote": "non risulta essere stata effettuata la valutazione di impatto sul trattamento in esame"
+  },
+  {
+   "fact": "The management of urban solid waste is among the institutional activities assigned to local authorities in Italy.",
+   "origin": "background",
+   "quote": "La gestione dei rifiuti solidi urbani rientra tra le attività istituzionali affidate agli enti locali"
+  },
+  {
+   "fact": "The video surveillance system supply contract was signed with the company ITS S.r.l.",
+   "origin": "background",
+   "quote": "è stato sottoscritto il contratto di fornitura del sistema di videosorveglianza con la società ITS s.r.l"
+  },
+  {
+   "fact": "The processing potentially involved the data of all citizens involved in the urban solid waste management service.",
+   "origin": "conduct",
+   "quote": "ha avuto a oggetto i dati, potenzialmente, di tutti i cittadini coinvolti nella gestione del servizio dei rifiuti solidi urbani"
+  },
+  {
+   "fact": "The processing started in March 2012 and was still ongoing at the time of the decision.",
+   "origin": "conduct",
+   "quote": "il trattamento iniziato dal mese di marzo 2012 ed è ancora in corso"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "Amiu S.p.A. installed video cameras to identify and sanction illegal waste disposal behaviour.",
+   "origin": "conduct",
+   "quote": "ha installato alcune videocamere allo scopo di individuare e sanzionare comportamenti illegali",
+   "reason": "leak: mentions a sanction"
+  },
+  {
+   "fact": "A disciplinary regulation for the establishment and definition of the duties of the Environmental Inspector was adopted by Municipal Council Resolution No. 241 of 25 June 2021, which at Article 12 addressed privacy obligations for environmental inspectors.",
+   "origin": "controller_reply",
+   "quote": "il disciplinare per l'istituzione e definizione dei compiti dell'Ispettore Ambientale di cui alla DGC n. 241 del 25-06-2021",
+   "reason": "leak: cites an article"
+  },
+  {
+   "fact": "The video surveillance involved systematic large-scale monitoring of publicly accessible areas and the use of new technologies including intelligent photo-traps.",
+   "origin": "conduct",
+   "quote": "sorveglianza sistematica su larga scala di una zona accessibile al pubblico e qualora vengano utilizzate nuove tecnologie",
+   "reason": "leak: uses the regulator's legal standard"
+  },
+  {
+   "fact": "The Authority notified the Municipality of the initiation of proceedings and invited it to submit written defences or request a hearing.",
+   "origin": "assessment",
+   "quote": "l'Ufficio, sulla base degli elementi acquisiti, ha notificato al Comune, ai sensi dell'art. 166, comma 5, del Codice, l'avvio del procedimento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Municipality sent a communication to Amiu S.p.A. requesting it to install signage containing privacy information in areas under video surveillance and to provide a comprehensive list of installed cameras and technical and organisational measures adopted.",
+   "origin": "controller_statement",
+   "quote": "una comunicazione alla società riguardante il rispetto di alcuni obblighi, tra cui quello di apporre, nelle zone sottoposte a videosorveglianza, la cartellonistica",
+   "reason": "leak: uses the regulator's legal standard"
+  },
+  {
+   "fact": "The Authority determined that the Municipality's defence submissions did not overcome the objections raised and were insufficient to close the proceedings.",
+   "origin": "assessment",
+   "quote": "non consentono di superare i rilievi notificati dall'Ufficio con l'atto di avvio del procedimento e risultano insufficienti",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Authority found that the publication of images on Facebook was attributable solely to Amiu S.p.A. and would be addressed in a separate proceeding against the company.",
+   "origin": "assessment",
+   "quote": "si ritiene che la stessa sia da ricondurre alla sola ed esclusiva responsabilità della società",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Authority considered the conduct to be non-intentional.",
+   "origin": "sanction",
+   "quote": "si evidenzia il comportamento non doloso della violazione",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Municipality had no prior data protection violations on record.",
+   "origin": "sanction",
+   "quote": "l'assenza di precedenti violazioni a carico del Comune",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The violation was brought to the Authority's attention through a complaint, not by the Municipality itself.",
+   "origin": "sanction",
+   "quote": "Tale violazione è stata portata a conoscenza dall'Autorità mediante una segnalazione",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Municipality had not adopted all measures to mitigate the possible risks for data subjects by the time of the decision.",
+   "origin": "sanction",
+   "quote": "il Comune, ad oggi, non ha adottato tutte le misure per attenuare i rischi possibili per gli interessati",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority imposed an administrative fine of EUR 20,000 on the Municipality of Taranto.",
+   "origin": "sanction",
+   "quote": "si ritiene di dover determinare … l'ammontare della sanzione pecuniaria … nella misura di euro 20.000",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority ordered the Municipality to ensure that adequate privacy information was provided to data subjects, including installation of signage in surveilled areas, within 30 days.",
+   "origin": "sanction",
+   "quote": "assicurare che sia fornita idonea informativa agli interessati, anche mediante l'avvenuta installazione di cartellonistica",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority ordered the Municipality to carry out a data protection impact assessment within 30 days.",
+   "origin": "sanction",
+   "quote": "eseguire la valutazione di impatto sulla protezione dei dati",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Authority ordered publication of the decision on the Garante's website as an accessory sanction.",
+   "origin": "sanction",
+   "quote": "debba applicarsi la sanzione accessoria della pubblicazione sul sito web del Garante del presente provvedimento",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The illicit conduct was considered permanent in nature and lasted at least until 14 January 2022, after the GDPR became fully applicable on 25 May 2018.",
+   "origin": "assessment",
+   "quote": "considerando la natura permanente della condotta contestata — deve essere individuato nel momento di cessazione della condotta illecita",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Amiu S.p.A. was wholly owned by the Municipality of Taranto.",
+   "origin": "background",
+   "quote": "totalmente partecipata",
+   "reason": "quote not found in the decision"
+  }
+ ]
+}

@@ -1,0 +1,814 @@
+{
+  "case_id": "GH1",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Controller is the Secondary Education Board of Skelleftea municipality, a Swedish public authority established in Sweden",
+      "polarity": "present",
+      "support_quote": "The Secondary Education Board in Skelleftea municipality was the controller"
+    },
+    {
+      "fid": "F2",
+      "label": "Data subjects are 22 secondary school students who are children",
+      "polarity": "present",
+      "support_quote": "involved 22 secondary school students, all of whom were children"
+    },
+    {
+      "fid": "F3",
+      "label": "Processing involved facial recognition technology to register attendance using biometric data",
+      "polarity": "present",
+      "support_quote": "a camera filmed them and compared the captured images against pre-registered facial images"
+    },
+    {
+      "fid": "F4",
+      "label": "Data recorded consisted of biometric data (facial images) plus student names",
+      "polarity": "present",
+      "support_quote": "biometric data in the form of facial images, together with each student's first name and surname"
+    },
+    {
+      "fid": "F5",
+      "label": "Trial ran for three weeks with 22 students",
+      "polarity": "present",
+      "support_quote": "trial ran over a period of three weeks and involved 22 secondary school students"
+    },
+    {
+      "fid": "F6",
+      "label": "Purpose was to register attendance more efficiently, claiming 17,280 hours saved per year",
+      "polarity": "present",
+      "support_quote": "purpose of the project was to register attendance at lessons in an easier and more effective manner"
+    },
+    {
+      "fid": "F7",
+      "label": "Data stored on local computer with no internet connection in locked cupboard",
+      "polarity": "present",
+      "support_quote": "stored on a local computer with no internet connection, kept in a locked cupboard"
+    },
+    {
+      "fid": "F8",
+      "label": "Board obtained explicit consent from guardians of students",
+      "polarity": "present",
+      "support_quote": "obtained explicit consent from the guardians of the students"
+    },
+    {
+      "fid": "F9",
+      "label": "Board stated students could opt out and withdraw consent at any time",
+      "polarity": "present",
+      "support_quote": "students did not have to take part and that they could withdraw consent at any time"
+    },
+    {
+      "fid": "F10",
+      "label": "Board conducted a risk assessment rather than a full DPIA",
+      "polarity": "present",
+      "support_quote": "conducted a risk assessment rather than a full impact assessment"
+    },
+    {
+      "fid": "F11",
+      "label": "Risk assessment concluded no specific risk assessment was required for special category data",
+      "polarity": "present",
+      "support_quote": "risk assessment concluded that no specific risk assessment was required"
+    },
+    {
+      "fid": "F12",
+      "label": "Risk assessment did not include assessment of risks to rights and freedoms or proportionality",
+      "polarity": "present",
+      "support_quote": "did not include an assessment of risks to the rights and freedoms of data subjects or an account of the proportionality"
+    },
+    {
+      "fid": "F13",
+      "label": "Board did not submit prior consultation to the Swedish DPA",
+      "polarity": "present",
+      "support_quote": "did not submit a prior consultation to the Swedish Data Protection Authority"
+    },
+    {
+      "fid": "F14",
+      "label": "Board is a public authority performing tasks in exercise of official authority",
+      "polarity": "present",
+      "support_quote": "Secondary Education Board in Skelleftea municipality"
+    },
+    {
+      "fid": "F15",
+      "label": "Camera surveillance took place in a classroom, not a publicly accessible area",
+      "polarity": "present",
+      "support_quote": "camera surveillance took place in a classroom, which is not considered a place to which the public has access"
+    },
+    {
+      "fid": "F16",
+      "label": "Board indicated it was considering using facial recognition again in the future",
+      "polarity": "present",
+      "support_quote": "considering using facial recognition for attendance monitoring again in the future"
+    },
+    {
+      "fid": "F17",
+      "label": "Swedish DPA became aware through media reports and initiated case on 19 February 2019",
+      "polarity": "present",
+      "support_quote": "became aware of the project through information in the media"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Was consent a valid legal basis under Article 6(1)(a) given the power imbalance between a public authority school board and child students?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did the processing of biometric data via facial recognition violate Article 9(1) GDPR, and was there a valid exception under Article 9(2)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Was a DPIA required under Article 35 GDPR, and did the Board's risk assessment satisfy that requirement?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Was prior consultation with the supervisory authority required under Article 36 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did the processing comply with the data minimisation principle under Article 5(1)(c) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did the processing comply with the lawfulness principle under Article 5(1)(a) GDPR?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 6(1)(a)",
+      "label": "Consent as legal basis for processing - must be freely given per Art. 4(11)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 6(1) last subparagraph",
+      "label": "Legitimate interests basis (point f) does not apply to public authorities performing their tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 7(4)",
+      "label": "When assessing whether consent is freely given, utmost account shall be taken of whether service is conditional on consent to unnecessary processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 9(1)",
+      "label": "Prohibition on processing biometric data for the purpose of uniquely identifying a natural person",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 9(2)(a)",
+      "label": "Exception to Art. 9(1) prohibition where data subject has given explicit consent",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 9(2)(g)",
+      "label": "Exception for substantial public interest on basis of Union or Member State law with proportionate safeguards",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Principle of lawfulness, fairness and transparency",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Data minimisation - data must be adequate, relevant and limited to what is necessary",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 35(1) and 35(3)",
+      "label": "DPIA required where processing likely to result in high risk, especially with new technologies, special category data, or systematic monitoring",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 35(7)",
+      "label": "Minimum content of DPIA including necessity, proportionality, risk assessment, and mitigation measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 36(1)",
+      "label": "Prior consultation required where DPIA indicates high risk absent mitigation measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 4(11)",
+      "label": "Consent defined as freely given, specific, informed and unambiguous indication of wishes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 4(14)",
+      "label": "Biometric data defined as data from specific technical processing of physical characteristics allowing unique identification",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of basic principles including Arts. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of controller obligations including Arts. 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "Swedish Supplementary Act Ch. 6 s. 2",
+      "label": "Supervisory authority may fine public authorities up to SEK 5M for Art. 83(4) violations and SEK 10M for Art. 83(5)-(6) violations",
+      "authority": "binding",
+      "jurisdiction": "Sweden",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "Swedish Supplementary Act Ch. 3 s. 3",
+      "label": "Sensitive data may be processed by authority for substantial public interest if no improper violation of privacy",
+      "authority": "binding",
+      "jurisdiction": "Sweden",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability - controller must be responsible for and able to demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R19",
+      "citation": "GDPR Art. 17(1)(d)",
+      "label": "Right to erasure where personal data have been unlawfully processed",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F2",
+        "F8",
+        "F9",
+        "F14"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The Board relied on consent under Art. 6(1)(a). However, the Board is a public authority (school board) and the data subjects are children in its care. There is a clear and significant imbalance of power between the controller and data subjects. Students and guardians may feel compelled to consent due to the authority relationship and fear of negative consequences for the child's education. Consent cannot be considered freely given within the meaning of Art. 4(11). The Board should have relied on Art. 6(1)(e) if any basis were available, but facial recognition is not necessary for attendance monitoring."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F2",
+        "F8",
+        "F14"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 4(11) requires consent to be freely given. In the school context, students are dependent on the school authority for their education. Guardians may feel pressure to consent to avoid disadvantaging their children. The power imbalance means consent is not freely given."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Facial images processed through facial recognition for uniquely identifying students constitute biometric data under Art. 4(14). Processing biometric data for the purpose of uniquely identifying natural persons is prohibited under Art. 9(1). The processing falls squarely within this prohibition."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F8",
+        "F14",
+        "F2"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The explicit consent exception under Art. 9(2)(a) requires valid explicit consent. As established in A1 and A2, consent was not freely given due to the power imbalance between the public authority and child data subjects. Therefore Art. 9(2)(a) is not validly engaged."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6",
+        "F14"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 9(2)(g) requires processing to be necessary for reasons of substantial public interest based on Member State law. Attendance monitoring is a routine administrative function, not a matter of substantial public interest justifying biometric processing. Swedish Supplementary Act Ch. 3 s. 3 additionally requires no improper violation of privacy, which facial recognition of children fails to satisfy given less intrusive alternatives exist."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(c) requires data to be limited to what is necessary. The purpose is attendance monitoring. Traditional methods (roll call, sign-in sheets, card systems) achieve this purpose without processing biometric data. Facial recognition collects special category data that is not necessary for the purpose. Efficiency gains do not satisfy the necessity requirement of data minimisation."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F3",
+        "F2",
+        "F4",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The processing involves new technology (facial recognition), biometric data (Art. 9(1) special category), children (vulnerable data subjects), and systematic automated monitoring. Multiple high-risk indicators are present. Art. 35(1) clearly requires a DPIA. The Board conducted only a risk assessment that incorrectly concluded no further assessment was needed. The risk assessment lacked the minimum content required by Art. 35(7): no necessity/proportionality assessment, no risk assessment for rights and freedoms, no mitigation measures. This is a clear violation of Art. 35."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 35(7) requires a DPIA to contain at minimum: systematic description of processing and purposes, assessment of necessity and proportionality, assessment of risks to rights and freedoms, and measures to address risks. The Board's risk assessment contained none of these elements. It concluded no risk assessment was required, which is manifestly incorrect given the nature of the processing."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F13",
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 36(1) requires prior consultation where a DPIA indicates high risk absent mitigation. The Board failed to conduct a proper DPIA. Had it done so, the high risk from processing biometric data of children via facial recognition would have been apparent, triggering the prior consultation obligation. The Board did not consult the Swedish DPA. Art. 36 is violated."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(a) requires processing to be lawful. Since no valid legal basis exists under Art. 6(1) (consent not freely given) and no valid exception under Art. 9(2) applies (explicit consent invalid, no substantial public interest basis), the processing is unlawful. The lawfulness principle is violated."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Cease all processing of biometric data via facial recognition for attendance monitoring immediately",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Erase all biometric data (facial images) collected during the trial project pursuant to Art. 17(1)(d) as unlawfully processed data",
+      "required_by": "R19",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Conduct a full DPIA complying with Art. 35(7) before any future use of facial recognition or similar high-risk processing",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "prior to any future processing"
+    },
+    {
+      "oid": "O4",
+      "label": "Submit prior consultation to Swedish DPA under Art. 36(1) if future DPIA indicates high residual risk",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "prior to any future processing"
+    },
+    {
+      "oid": "O5",
+      "label": "Identify a valid legal basis under both Art. 6(1) and Art. 9(2) before any future processing of biometric data; consent is unlikely valid for a public authority",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "prior to any future processing"
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure any future attendance monitoring system complies with data minimisation by using least intrusive means available",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Pay administrative fine imposed by supervisory authority up to SEK 10,000,000 for Art. 83(5) violations and SEK 5,000,000 for Art. 83(4) violations as a public authority",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "Sweden",
+      "deadline": "30 days after decision becomes final per Swedish Supplementary Act Ch. 6 s. 6"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Public authority status raises question of validity of consent as legal basis"
+    },
+    {
+      "eid": "E2",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Child data subjects in school setting intensify power imbalance concern"
+    },
+    {
+      "eid": "E3",
+      "src": "F8",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Reliance on consent as legal basis raises validity question"
+    },
+    {
+      "eid": "E4",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Facial recognition processing triggers Art. 9(1) biometric data prohibition"
+    },
+    {
+      "eid": "E5",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Facial images are biometric data under Art. 4(14)"
+    },
+    {
+      "eid": "E6",
+      "src": "F10",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Risk assessment instead of DPIA raises compliance question"
+    },
+    {
+      "eid": "E7",
+      "src": "F13",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Absence of prior consultation raises Art. 36 compliance question"
+    },
+    {
+      "eid": "E8",
+      "src": "F3",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Use of facial recognition for attendance raises data minimisation question"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 6(1)(a) consent basis applied to facts of public authority processing children's data"
+    },
+    {
+      "eid": "E10",
+      "src": "R12",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 4(11) freely given requirement applied to power imbalance facts"
+    },
+    {
+      "eid": "E11",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 9(1) prohibition applied to facial recognition biometric processing"
+    },
+    {
+      "eid": "E12",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 9(2)(a) explicit consent exception tested against invalid consent"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 9(2)(g) substantial public interest exception tested against attendance monitoring purpose"
+    },
+    {
+      "eid": "E14",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(c) data minimisation applied to facial recognition for attendance"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 35 DPIA requirement applied to high-risk processing facts"
+    },
+    {
+      "eid": "E16",
+      "src": "R10",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 35(7) minimum DPIA content requirements applied to Board's risk assessment"
+    },
+    {
+      "eid": "E17",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 36(1) prior consultation requirement applied to absence of consultation"
+    },
+    {
+      "eid": "E18",
+      "src": "R7",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) lawfulness principle applied to processing without valid legal basis"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consent not freely given - Art. 6(1)(a) violated"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Art. 4(11) freely given requirement not met"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Art. 9(1) prohibition triggered, no valid exception"
+    },
+    {
+      "eid": "E22",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Art. 9(2)(a) exception fails due to invalid consent"
+    },
+    {
+      "eid": "E23",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Art. 9(2)(g) exception fails - not substantial public interest"
+    },
+    {
+      "eid": "E24",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "DPIA required but not conducted"
+    },
+    {
+      "eid": "E25",
+      "src": "A8",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Risk assessment lacked Art. 35(7) minimum content"
+    },
+    {
+      "eid": "E26",
+      "src": "A9",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Prior consultation not conducted despite high risk"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Facial recognition not necessary for attendance - data minimisation violated"
+    },
+    {
+      "eid": "E28",
+      "src": "A10",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "No valid legal basis - lawfulness principle violated"
+    },
+    {
+      "eid": "E29",
+      "src": "R14",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 83(5) violations of Arts. 5, 6, 7, 9 trigger fine liability"
+    },
+    {
+      "eid": "E30",
+      "src": "R15",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 83(4) violations of Arts. 35-36 trigger fine liability"
+    },
+    {
+      "eid": "E31",
+      "src": "R16",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Swedish law caps public authority fines at SEK 10M for Art. 83(5) violations"
+    },
+    {
+      "eid": "E32",
+      "src": "C1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Non-compliance with legal basis requirements mandates cessation of processing"
+    },
+    {
+      "eid": "E33",
+      "src": "C2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Unlawful processing of special category data mandates erasure"
+    },
+    {
+      "eid": "E34",
+      "src": "C3",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "DPIA failure mandates conducting proper DPIA before future processing"
+    },
+    {
+      "eid": "E35",
+      "src": "C4",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Prior consultation failure mandates future compliance with Art. 36"
+    },
+    {
+      "eid": "E36",
+      "src": "A1",
+      "dst": "A10",
+      "type": "supports",
+      "justification": "Invalid consent under Art. 6(1)(a) means no valid legal basis exists, supporting Art. 5(1)(a) violation"
+    },
+    {
+      "eid": "E37",
+      "src": "A3",
+      "dst": "A10",
+      "type": "supports",
+      "justification": "Art. 9(1) violation reinforces finding of unlawfulness under Art. 5(1)(a)"
+    },
+    {
+      "eid": "E38",
+      "src": "F14",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Public authority status is central to assessment of whether consent can be freely given"
+    },
+    {
+      "eid": "E39",
+      "src": "F16",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Future use contemplated makes DPIA obligation prospectively relevant"
+    },
+    {
+      "eid": "E40",
+      "src": "R17",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Swedish Supplementary Act Ch. 3 s. 3 tested as potential basis for Art. 9(2)(g) exception"
+    }
+  ]
+}

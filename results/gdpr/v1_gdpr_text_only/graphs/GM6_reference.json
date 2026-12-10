@@ -1,0 +1,693 @@
+{
+  "case_id": "GM6",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Societe A is registered in Luxembourg as a credit institution, established in the EU",
+      "polarity": "present",
+      "support_quote": "registered in the Luxembourg trade and companies register"
+    },
+    {
+      "fid": "F2",
+      "label": "Societe A has significant number of employees and clients, processes significant volume of personal data",
+      "polarity": "present",
+      "support_quote": "significant number of employees and clients and processed a significant volume of personal data"
+    },
+    {
+      "fid": "F3",
+      "label": "CNPD launched thematic audit on DPO function in 2018, opened investigation into Societe A on 14 September 2018",
+      "polarity": "present",
+      "support_quote": "On 14 September 2018 the CNPD decided to open an audit investigation into Societe A"
+    },
+    {
+      "fid": "F4",
+      "label": "Website did not display DPO direct contact details; form routed to generic email, hotline, or secure messaging",
+      "polarity": "present",
+      "support_quote": "website did not display the DPOs direct contact details, instead providing a form routed to a generic email address"
+    },
+    {
+      "fid": "F5",
+      "label": "External data subjects could not contact the DPO without going through another department",
+      "polarity": "present",
+      "support_quote": "External data subjects could not contact the DPO without going through another department"
+    },
+    {
+      "fid": "F6",
+      "label": "By June 2021, dedicated email created and DPO contact details published on website",
+      "polarity": "present",
+      "support_quote": "By email of 4 June 2021 the company confirmed the DPOs details had been added"
+    },
+    {
+      "fid": "F7",
+      "label": "DPO participated in meetings only on invitation or ad hoc with no defined rule or frequency",
+      "polarity": "present",
+      "support_quote": "DPO participated in internal meetings and committees only on invitation or ad hoc, with no defined rule or frequency"
+    },
+    {
+      "fid": "F8",
+      "label": "DPO attended only two Internal Control Committee meetings and one Management Board meeting pre-GDPR",
+      "polarity": "present",
+      "support_quote": "attended two Internal Control Committee meetings (August 2018 and January 2019), one Management Board meeting in November 2017"
+    },
+    {
+      "fid": "F9",
+      "label": "By September 2020, DPO listed as permanent member of six committees",
+      "polarity": "present",
+      "support_quote": "company listed six committees where the DPO was a permanent member"
+    },
+    {
+      "fid": "F10",
+      "label": "DPO reported through two intermediate persons to the CCO, not directly to highest management",
+      "polarity": "present",
+      "support_quote": "DPO reported through two intermediate persons to the Chief Compliance Officer"
+    },
+    {
+      "fid": "F11",
+      "label": "DPO could intervene at Executive Committee and Internal Control Committee only upon request",
+      "polarity": "present",
+      "support_quote": "DPO could intervene at the Executive Committee and Internal Control Committee upon request"
+    },
+    {
+      "fid": "F12",
+      "label": "As of January 2020, DPO attached to Group CCO who reports to CEO and Chairman; quarterly report to part of ExCom",
+      "polarity": "present",
+      "support_quote": "DPO function was attached to the Groups CCO, who was a permanent invitee of the Executive Committee"
+    },
+    {
+      "fid": "F13",
+      "label": "No data protection control plan existed and DPO was not performing monitoring missions at time of investigation",
+      "polarity": "present",
+      "support_quote": "company did not have a data protection control plan and the DPO was not performing monitoring missions"
+    },
+    {
+      "fid": "F14",
+      "label": "Control plan finalised in December 2019 and applied in 2020",
+      "polarity": "present",
+      "support_quote": "control plan, finalised in December 2019 and applied in 2020"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Societe A complied with obligation to publish DPO contact details and ensure data subject accessibility",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Societe A ensured proper and timely involvement of the DPO in all data protection issues",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the DPO directly reported to the highest management level",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the DPO performed the monitoring task and whether the controller provided necessary resources",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether remedial measures taken by Societe A achieved compliance by 27 October 2021",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 37(7)",
+      "label": "Controller shall publish DPO contact details and communicate them to supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 13(1)(b)",
+      "label": "Controller shall provide DPO contact details where data collected from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 14(1)(b)",
+      "label": "Controller shall provide DPO contact details where data not obtained from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 38(4)",
+      "label": "Data subjects may contact the DPO with regard to all issues related to processing and exercise of rights",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 38(1)",
+      "label": "Controller shall ensure DPO is involved properly and in a timely manner in all data protection issues",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 38(3)",
+      "label": "DPO shall directly report to the highest management level of the controller",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 39(1)(b)",
+      "label": "DPO shall monitor compliance with GDPR including audits, training, and assignment of responsibilities",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 38(2)",
+      "label": "Controller shall support DPO by providing resources necessary to carry out tasks and maintain expert knowledge",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Infringements of Arts 25-39 subject to fines up to EUR 10M or 2% worldwide annual turnover",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 31",
+      "label": "Controller and processor shall cooperate on request with the supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "EDPB Guidelines on DPOs (WP 243 rev.01)",
+      "label": "DPO contact details should be easily accessible; directly reporting means access to board or equivalent body",
+      "authority": "advisory",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 37(7) requires publication of DPO contact details. The website did not display direct DPO contact details but routed through generic channels. This fails the publication requirement. Remediated by June 2021 but infringement persisted from May 2018 to approximately June 2021."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 13(1)(b) requires providing DPO contact details when collecting data from data subjects. The absence of published DPO contact details means this transparency obligation was not met during the period of non-compliance."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 14(1)(b) requires providing DPO contact details when data not obtained from data subject. Same failure as Art. 13(1)(b) - DPO contact details were not properly provided."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 38(4) gives data subjects the right to contact the DPO on all processing issues. Routing through another department with no direct DPO contact details effectively prevented data subjects from exercising this right."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 38(1) requires proper and timely involvement in ALL data protection issues. Ad hoc, invitation-only participation with no defined frequency fails this standard. A credit institution has pervasive data protection issues requiring systematic DPO involvement. Partial remediation by September 2020 with six committee memberships, but historical violation is clear."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 38(3) requires the DPO to directly report to the highest management level. Two intermediaries between DPO and CCO clearly violates this. Post-January 2020 restructuring still interposes the CCO between DPO and CEO/Board. Quarterly reports to only part of ExCom and weekly CCO meetings do not constitute direct reporting to the highest management level."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F13",
+        "F14"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 39(1)(b) assigns the DPO the task of monitoring compliance including audits. No control plan existed and no monitoring missions were performed. This is a complete failure of the monitoring function. Control plan implemented in 2020 remediates going forward but the infringement from May 2018 to December 2019 is established."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 38(2) requires the controller to provide resources for DPO tasks. The absence of a control plan and monitoring missions indicates the controller failed to provide necessary resources for the DPO to perform the monitoring function under Art. 39(1)(b)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F4",
+        "F7",
+        "F10",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 83(4)(a) provides that infringements of Arts 25-39 are subject to administrative fines up to EUR 10M or 2% of worldwide annual turnover. Multiple violations of Arts 37(7), 38(1), 38(2), 38(3), and 39(1)(b) have been established, triggering potential fine liability."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F4",
+        "F10",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "EDPB Guidelines clarify that DPO contact details must be easily accessible and that direct reporting means access to the board or equivalent. The generic form routing and intermediary reporting structure fail these standards."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A1",
+        "A5",
+        "A6",
+        "A7"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Maintain published DPO direct contact details on website and in all privacy notices under Arts 13 and 14; communicate to CNPD",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Establish and maintain formal procedures ensuring DPO is systematically involved in all data protection issues, not only through scheduled committee meetings but also as issues arise",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Restructure DPO reporting line to ensure direct reporting to highest management level (board or CEO) without intermediaries such as the CCO",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Maintain and execute comprehensive data protection control plan enabling systematic monitoring, audits, and staff training assessments; provide adequate resources",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Cooperate fully with CNPD including providing evidence of remediation measures and their effectiveness",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "Luxembourg",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure DPO can be contacted directly by data subjects without routing through other departments",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Establishment in Luxembourg triggers GDPR obligations including DPO requirements"
+    },
+    {
+      "eid": "E2",
+      "src": "F2",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Significant processing volume heightens importance of DPO involvement"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of published DPO contact details raises compliance question"
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Inability to contact DPO directly raises accessibility issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Ad hoc DPO involvement raises question of proper and timely involvement"
+    },
+    {
+      "eid": "E6",
+      "src": "F10",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Two intermediaries between DPO and management raises direct reporting issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F13",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Absence of control plan and monitoring missions raises monitoring task issue"
+    },
+    {
+      "eid": "E8",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 37(7) applied to assess DPO contact detail publication"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 13(1)(b) applied to assess transparency obligation"
+    },
+    {
+      "eid": "E10",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 14(1)(b) applied to assess transparency obligation for indirect collection"
+    },
+    {
+      "eid": "E11",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 38(4) applied to assess data subject right to contact DPO"
+    },
+    {
+      "eid": "E12",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 38(1) applied to assess DPO involvement"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 38(3) applied to assess reporting lines"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 39(1)(b) applied to assess monitoring function"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 38(2) applied to assess resource provision"
+    },
+    {
+      "eid": "E16",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 83(4)(a) applied to assess fine exposure"
+    },
+    {
+      "eid": "E17",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to publish DPO contact details establishes non-compliance"
+    },
+    {
+      "eid": "E18",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to provide DPO details under Art. 13 establishes non-compliance"
+    },
+    {
+      "eid": "E19",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to provide DPO details under Art. 14 establishes non-compliance"
+    },
+    {
+      "eid": "E20",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Obstruction of data subject right to contact DPO establishes non-compliance"
+    },
+    {
+      "eid": "E21",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Ad hoc involvement fails proper and timely standard"
+    },
+    {
+      "eid": "E22",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Intermediary reporting structure fails direct reporting requirement"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Absence of monitoring function fails Art. 39(1)(b)"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Failure to provide resources fails Art. 38(2)"
+    },
+    {
+      "eid": "E25",
+      "src": "F6",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "Publication of DPO details by June 2021 partially remediates contact detail issue"
+    },
+    {
+      "eid": "E26",
+      "src": "F9",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "Permanent committee membership partially remediates involvement issue"
+    },
+    {
+      "eid": "E27",
+      "src": "F14",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "Control plan implementation partially remediates monitoring issue"
+    },
+    {
+      "eid": "E28",
+      "src": "F12",
+      "dst": "C5",
+      "type": "satisfies-element",
+      "justification": "Restructured reporting partially remediates but CCO intermediary remains"
+    },
+    {
+      "eid": "E29",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 37(7) obligation requires ongoing publication of DPO contact details"
+    },
+    {
+      "eid": "E30",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 38(1) obligation requires systematic DPO involvement procedures"
+    },
+    {
+      "eid": "E31",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 38(3) obligation requires direct reporting restructuring"
+    },
+    {
+      "eid": "E32",
+      "src": "R7",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 39(1)(b) obligation requires maintained control plan and monitoring"
+    },
+    {
+      "eid": "E33",
+      "src": "R10",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 31 obligation requires cooperation with CNPD"
+    },
+    {
+      "eid": "E34",
+      "src": "R4",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 38(4) obligation requires direct DPO accessibility for data subjects"
+    },
+    {
+      "eid": "E35",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "EDPB Guidelines applied as persuasive authority on DPO accessibility and reporting"
+    },
+    {
+      "eid": "E36",
+      "src": "A10",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "EDPB guidance reinforces finding of non-compliance on contact details"
+    },
+    {
+      "eid": "E37",
+      "src": "A10",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "EDPB guidance reinforces finding of non-compliance on reporting lines"
+    },
+    {
+      "eid": "E38",
+      "src": "A9",
+      "dst": "C5",
+      "type": "supports",
+      "justification": "Fine exposure assessment supports overall non-compliance determination"
+    }
+  ]
+}

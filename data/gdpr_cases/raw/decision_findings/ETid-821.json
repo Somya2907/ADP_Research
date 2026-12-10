@@ -1,0 +1,123 @@
+{
+ "case_id": "GH4",
+ "etid": 821,
+ "chars": 73597,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "la solicitud de un número de identificación fiscal realizada carece de base legitimadora, lo que supone una infracción del artículo 6.1 y, en consecuencia, del principio establecido en el artículo 5.1.a) del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "violated",
+   "quote": "la solicitud de un número de identificación fiscal realizada carece de base legitimadora, lo que supone una infracción del artículo 6.1"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "violated",
+   "quote": "la política de privacidad vulnera el artículo 12.1 del RGPD respecto al deber de proporcionar la información de forma concisa, transparente, inteligible y de fácil acceso"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "violated",
+   "quote": "los hechos conocidos son constitutivos de una infracción, imputable a la reclamada, por vulneración del artículo 13 del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "14",
+   "status": "discussed",
+   "quote": "una infracción del artículo 13.1.a), c), e), f) y 2.a) del RGPD (si los datos se han obtenido del interesado) o del 14.1.a), c), e), f) y 2.a) del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "21",
+   "status": "violated",
+   "quote": "Los hechos señalados son constitutivos de una infracción, imputable a la reclamada, por vulneración del artículo 21 del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "26",
+   "status": "discussed",
+   "quote": "Furnishicon también ha incumplido la segunda frase del artículo 26 (2) RGPD, y el artículo 44 RGPD (que será investigado por la LSA)"
+  },
+  {
+   "law": "GDPR",
+   "article": "44",
+   "status": "discussed",
+   "quote": "Furnishicon también ha incumplido la segunda frase del artículo 26 (2) RGPD, y el artículo 44 RGPD (que será investigado por la LSA)"
+  },
+  {
+   "law": "GDPR",
+   "article": "56",
+   "status": "mentioned",
+   "quote": "de conformidad con lo establecido en el artículo 56 del Reglamento (UE) 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "al amparo de los poderes de investigación otorgados a las autoridades de control en el artículo 57.1 del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "Las facultades correctoras de que dispone la Agencia Española de Protección de Datos, como autoridad de control, se establecen en el artículo 58(2) del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "60",
+   "status": "mentioned",
+   "quote": "de conformidad con el artículo 60, apartado 3, del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "Las infracciones de las disposiciones siguientes se sancionarán de acuerdo con el apartado 2, con multas administrativas de 20.000.000 de Eur como máximo"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "47",
+   "status": "mentioned",
+   "quote": "según lo establecido en los arts. 47 y 48.1 de la LOPDGDD, la Directora de la Agencia Española de Protección de Datos es competente"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "48",
+   "status": "mentioned",
+   "quote": "según lo establecido en los arts. 47 y 48.1 de la LOPDGDD, la Directora de la Agencia Española de Protección de Datos es competente"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "50",
+   "status": "mentioned",
+   "quote": "De conformidad con lo establecido en el artículo 50 de la LOPDGDD, la presente Resolución se hará pública"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "64",
+   "status": "mentioned",
+   "quote": "de acuerdo con el artículo 64, apartado 2, de la Ley Orgánica 3/2018, de 5 de diciembre"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "72",
+   "status": "mentioned",
+   "quote": "el artículo 72.1.h) de la LOPDGDD califica de muy grave La omisión del deber de informar al afectado"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "76",
+   "status": "mentioned",
+   "quote": "el artículo 76 Sanciones y medidas correctivas de la LOPDGDD dispone"
+  }
+ ],
+ "dropped": []
+}

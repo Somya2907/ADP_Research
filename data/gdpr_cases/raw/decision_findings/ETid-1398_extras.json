@@ -1,0 +1,32 @@
+{
+ "case_id": "GE5",
+ "asked": [
+  "GDPR Art. 24",
+  "GDPR Art. 39",
+  "BDSG Art. 6",
+  "BDSG Art. 38"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 24",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 39",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "BDSG Art. 6",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "BDSG Art. 38",
+   "status": "violated",
+   "quote": "Diese Funktion dürfen gemäß Art. 38 Abs. 6 Satz 2 Datenschutz-Grundverordnung (DS-GVO) ausschließlich Personen ausüben, die keinen Interessenkonflikten durch andere Aufgaben unterliegen.",
+   "grounded": true
+  }
+ ]
+}

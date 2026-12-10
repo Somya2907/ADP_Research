@@ -1,0 +1,33 @@
+{
+ "case_id": "GH8",
+ "etid": 2148,
+ "chars": 6591,
+ "document": "summary",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "violated",
+   "quote": "Hora Credit IFN SA nu a adoptat suficiente măsuri de securitate a datelor personale, potrivit art. 32 din Regulamentul (UE) 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "violated",
+   "quote": "operatorul nu a notificat Autorității de supraveghere incidentul de securitate ce i-a fost adus la cunoștință, potrivit art. 33 alin. (1) din Regulamentul (UE) 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "15",
+   "status": "violated",
+   "quote": "nu a prezentat dovezi cu privire la comunicarea unui răspuns către petent la cererea sa prin care solicita informații privind sursa de colectare a datelor sale personale, conform art. 15 alin. (1)"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "violated",
+   "quote": "în cadrul termenelor reglementate de art. 12 alin. (3) și (4) din același Regulament"
+  }
+ ],
+ "dropped": []
+}

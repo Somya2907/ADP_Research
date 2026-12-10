@@ -1,0 +1,147 @@
+{
+ "case_id": "GH5",
+ "etid": 1668,
+ "chars": 28316,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "in violazione del principio di \"liceità, correttezza e trasparenza\", di cui all'art. 5, par. 1, lett. a) del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "violated",
+   "quote": "in assenza di idonea informativa, che deve essere conferita \"nel momento in cui i dati personali sono ottenuti\", con conseguente violazione"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "violated",
+   "quote": "il trattamento risulta essere effettuato in violazione dell'obbligo che impone al titolare del trattamento di rendere agli interessati una preventiva informativa, secondo quanto previsto dagli artt. 12, 13 e 14 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "14",
+   "status": "violated",
+   "quote": "secondo quanto previsto dagli artt. 12, 13 e 14 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "28",
+   "status": "violated",
+   "quote": "senza che il suo ruolo fosse opportunamente definito dal titolare, in violazione dell'art. 28 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "35",
+   "status": "violated",
+   "quote": "Risulta pertanto accertata la violazione dell'art. 35 del Regolamento che obbliga i titolari a svolgere la valutazione di impatto prima di dare inizio al trattamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "discussed",
+   "quote": "è lecito solo se necessario \"per adempiere un obbligo legale al quale è soggetto il titolare del trattamento\" oppure \"per l'esecuzione di un compito di interesse pubblico"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "discussed",
+   "quote": "In base all'art. 24 del Regolamento, tenuto conto della natura, dell'ambito di applicazione, del contesto e delle finalità del trattamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "discussed",
+   "quote": "occorre identificare con precisione i soggetti che, a diverso titolo, possono trattare i dati personali e definire chiaramente le rispettive attribuzioni"
+  },
+  {
+   "law": "GDPR",
+   "article": "29",
+   "status": "mentioned",
+   "quote": "anche quando questi siano effettuati da altri soggetti \"per suo conto\" (cons. 81, artt. 4, punto 8) e 28 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "rende applicabile la sanzione amministrativa ai sensi degli artt. 58, par. 2, lett. i), e 83, parr. 4 e 5, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "l'avvio del procedimento per l'adozione dei provvedimenti di cui all'art. 58, par. 2, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 57, par. 1, lett. a) del Regolamento e dell'art. 144 del Codice, rileva l'illiceità"
+  },
+  {
+   "law": "GDPR",
+   "article": "78",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 78 del Regolamento, degli artt. 152 del Codice e 10 del d.lgs. n. 150/2011"
+  },
+  {
+   "law": "GDPR",
+   "article": "30",
+   "status": "mentioned",
+   "quote": "gli obblighi e le altre forme di cooperazione cui è tenuto il responsabile del trattamento quando agisce per conto del titolare"
+  },
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "mentioned",
+   "quote": "l'ambito delle rispettive responsabilità (v. artt. 30, 33, par. 2 e 82 del Regolamento)"
+  },
+  {
+   "law": "GDPR",
+   "article": "82",
+   "status": "mentioned",
+   "quote": "l'ambito delle rispettive responsabilità (v. artt. 30, 33, par. 2 e 82 del Regolamento)"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "166",
+   "status": "mentioned",
+   "quote": "l'Ufficio ha notificato al Comune, ai sensi dell'art. 166, comma 5, del Codice, l'avvio del procedimento"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "168",
+   "status": "mentioned",
+   "quote": "della cui veridicità si può essere chiamati a rispondere ai sensi dell'art. 168 del Codice"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "157",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 157 del Codice, il Comune dovrà provvedere a comunicare a questa Autorità quali iniziative"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "144",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 57, par. 1, lett. a) del Regolamento e dell'art. 144 del Codice"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "152",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 78 del Regolamento, degli artt. 152 del Codice e 10 del d.lgs. n. 150/2011"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "29",
+   "status": "mentioned",
+   "quote": "in violazione dell'art. 28 del Regolamento (già art. 29 del Codice previgente)"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,728 @@
+{
+  "case_id": "GM9",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Controller is court bailiff H.K. operating a bailiff office in B., Poland, attached to a district court",
+      "polarity": "present",
+      "support_quote": "The controller was a court bailiff (H. K.) operating a bailiff office in B., attached to a district court in B."
+    },
+    {
+      "fid": "F2",
+      "label": "Office had only one employee besides the bailiff himself",
+      "polarity": "present",
+      "support_quote": "The office had only one employee besides the bailiff himself"
+    },
+    {
+      "fid": "F3",
+      "label": "Personal data breach reported on 6 April 2023 involving misdirected bank seizure letter",
+      "polarity": "present",
+      "support_quote": "On 6 April 2023, the controller reported a personal data breach to the supervisory authority"
+    },
+    {
+      "fid": "F4",
+      "label": "Controller listed H.K. as DPO in breach notification form, breach notice to data subject, and on website",
+      "polarity": "present",
+      "support_quote": "the controller listed H. K.'s own details as the DPO"
+    },
+    {
+      "fid": "F5",
+      "label": "H.K. performed DPO role from 30 January 2020 to 29 September 2025",
+      "polarity": "present",
+      "support_quote": "H. K. performed the role of DPO from 30 January 2020 until 29 September 2025"
+    },
+    {
+      "fid": "F6",
+      "label": "No formal appointment act was ever issued for the DPO designation",
+      "polarity": "present",
+      "support_quote": "no formal appointment act, such as an order or commission, was ever issued for the DPO"
+    },
+    {
+      "fid": "F7",
+      "label": "Controller assumed there was no obligation to appoint a DPO",
+      "polarity": "present",
+      "support_quote": "based on the assumption that there was no obligation to appoint a DPO"
+    },
+    {
+      "fid": "F8",
+      "label": "Controller had no proof of notifying supervisory authority about DPO appointment",
+      "polarity": "present",
+      "support_quote": "it had no proof of having notified the supervisory authority about the DPO appointment"
+    },
+    {
+      "fid": "F9",
+      "label": "H.K. as DPO held managerial functions - was simultaneously controller and DPO",
+      "polarity": "present",
+      "support_quote": "H. K. as DPO held managerial functions in the controller's organisation"
+    },
+    {
+      "fid": "F10",
+      "label": "No procedure for handling conflicts of interest was implemented",
+      "polarity": "present",
+      "support_quote": "The controller did not implement any procedure for handling conflicts of interest"
+    },
+    {
+      "fid": "F11",
+      "label": "Conflict-of-interest analysis was signed by H.K. himself who was both controller and subject of analysis",
+      "polarity": "present",
+      "support_quote": "A conflict-of-interest analysis document was approved and signed by H. K. himself"
+    },
+    {
+      "fid": "F12",
+      "label": "Controller argued external DPO would not increase independence because contract concluded by H.K.",
+      "polarity": "present",
+      "support_quote": "appointing an external DPO would not increase the DPO's independence"
+    },
+    {
+      "fid": "F13",
+      "label": "External DPO T.W. appointed 29 September 2025, supervisory authority notified 3 October 2025",
+      "polarity": "present",
+      "support_quote": "On 29 September 2025, the controller concluded a contract with an external DPO (T. W.)"
+    },
+    {
+      "fid": "F14",
+      "label": "Court bailiff exercises official authority performing enforcement activities under state authority",
+      "polarity": "present",
+      "support_quote": "The bailiff's status and activities were regulated by the Act of 22 March 2018 on court bailiffs"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Was the controller obligated to designate a DPO under Art. 37(1)(a) GDPR and Art. 9 Polish DPA?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did designating H.K. as both controller and DPO violate Art. 38(6) GDPR conflict of interest prohibition?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did the controller violate Art. 37(7) GDPR and Art. 10 Polish DPA by failing to notify supervisory authority of DPO?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did the controller violate Art. 38(3) GDPR by failing to ensure DPO independence?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did the controller violate accountability obligations under Arts. 5(2) and 24(1) GDPR regarding DPO designation?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Has the appointment of external DPO on 29 September 2025 remediated the violations?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 37(1)(a)",
+      "label": "Mandatory DPO designation when processing carried out by public authority or body",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "Polish DPA Art. 9",
+      "label": "Defines public authorities obligated to designate DPO: public finance sector units, research institutes, NBP",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 37(5)",
+      "label": "DPO designated on basis of professional qualities and expert knowledge of data protection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 37(6)",
+      "label": "DPO may be staff member or fulfil tasks on basis of service contract",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 37(7)",
+      "label": "Controller shall publish DPO contact details and communicate them to supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "Polish DPA Art. 10(1) and (6)",
+      "label": "Notification of DPO designation to Prezes UODO within 14 days, in electronic form with qualified signature",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 38(3)",
+      "label": "DPO shall not receive instructions regarding exercise of tasks, shall report to highest management level",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 38(6)",
+      "label": "Controller shall ensure DPO other tasks and duties do not result in conflict of interests",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 39(1)(b)",
+      "label": "DPO tasks include monitoring compliance with GDPR and controller policies",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller shall implement appropriate measures to demonstrate processing complies with Regulation",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller responsible for and able to demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for infringements of Arts. 37-39 GDPR",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "Polish DPA Art. 11",
+      "label": "Entity shall publish DPO data on website without delay after designation",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 38(1)",
+      "label": "Controller shall ensure DPO is involved properly and in timely manner in all data protection issues",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "Polish DPA Art. 10(4)",
+      "label": "Controller shall notify Prezes UODO of any change in DPO data or DPO dismissal within 14 days",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F1",
+        "F14",
+        "F5",
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "A court bailiff exercises official authority under state law, falling within the GDPR autonomous concept of public authority or body under Art. 37(1)(a). Even if Art. 9 Polish DPA list is arguably exhaustive, the controller de facto designated a DPO and held H.K. out as DPO publicly and to the supervisory authority, thereby triggering all Arts. 37-39 obligations. The controller cannot claim no obligation exists while simultaneously presenting someone as DPO."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "H.K. was simultaneously the controller (determining purposes and means of all processing) and the DPO (tasked with monitoring the controller's compliance). This creates an inherent structural conflict of interest. The DPO cannot independently monitor decisions he himself made as controller. No conflict-of-interest procedure was implemented, and the self-signed analysis document is meaningless as a safeguard. The argument that an external DPO would not be more independent is unpersuasive."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F9",
+        "F2"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 38(3) requires the DPO not to receive instructions and to report to highest management level. When H.K. is both controller and DPO, the DPO effectively instructs himself and reports to himself. There is no meaningful independence or reporting structure. The requirement that the DPO shall not be dismissed or penalised is also meaningless when the DPO and controller are the same person."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F8",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 37(7) GDPR requires communication of DPO contact details to the supervisory authority. The controller admitted having no proof of notification and claimed no obligation existed. This is a clear violation for the entire period from 30 January 2020 to 29 September 2025."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F8",
+        "F5"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 10(1) Polish DPA requires notification to Prezes UODO within 14 days of DPO designation, in electronic form per Art. 10(6). No notification was made for H.K.'s designation from 30 January 2020. The first proper notification was on 3 October 2025 for the new external DPO T.W."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The accountability principle under Art. 5(2) requires the controller to demonstrate compliance. The absence of any formal DPO appointment document, the lack of notification proof, and the controller's incorrect assumption about obligations all demonstrate failure to meet accountability requirements regarding DPO-related obligations."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F6",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 24(1) requires appropriate technical and organisational measures to demonstrate compliance. No formal designation act, no conflict-of-interest procedures, and no notification documentation constitute failure to implement appropriate organisational measures for DPO governance."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 39(1)(b) tasks include monitoring compliance with GDPR and controller policies. When the DPO is the same person as the controller, the DPO cannot meaningfully monitor his own compliance, rendering the monitoring function ineffective."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "Art. 37(6) permits the DPO to fulfil tasks on basis of a service contract. The appointment of external DPO T.W. through F. Sp. z o.o. on 29 September 2025 satisfies this provision prospectively."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F5",
+        "F9",
+        "F8"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The violations of Arts. 37-39 GDPR identified in A1-A8 fall within the scope of Art. 83(4)(a), exposing the controller to administrative fines up to EUR 10M or 2% of annual turnover. The violations persisted for approximately 5 years and 8 months."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A9"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Maintain external DPO without conflicts of interest in compliance with Arts. 37-39 GDPR",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Notify Prezes UODO of any DPO changes or replacement within 14 days per Art. 10(4) Polish DPA",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "PL",
+      "deadline": "14 days from each change"
+    },
+    {
+      "oid": "O3",
+      "label": "Implement and document conflict-of-interest policy for DPO function per Art. 38(6) GDPR",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Maintain records demonstrating formal basis for DPO designation per accountability principle",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Ensure DPO is involved properly and timely in all data protection issues per Art. 38(1) GDPR",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure DPO has access to necessary resources, personal data, and processing operations per Art. 38(2) GDPR",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Publish current DPO contact details on website per Art. 37(7) GDPR and Art. 11 Polish DPA",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "PL",
+      "deadline": "without delay after designation"
+    },
+    {
+      "oid": "O8",
+      "label": "Cooperate with supervisory authority regarding potential fine proceedings under Art. 83(4)(a) GDPR",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Bailiff status raises question of public authority DPO obligation"
+    },
+    {
+      "eid": "E2",
+      "src": "F14",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Exercise of official authority relevant to Art. 37(1)(a) assessment"
+    },
+    {
+      "eid": "E3",
+      "src": "F9",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Dual role as controller and DPO raises conflict of interest issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Lack of notification proof raises Art. 37(7) and Art. 10 compliance issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Same person as controller and DPO raises independence issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F6",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "No formal appointment act raises accountability issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F13",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "External DPO appointment raises remediation assessment"
+    },
+    {
+      "eid": "E8",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 37(1)(a) applied to determine DPO obligation for public authority"
+    },
+    {
+      "eid": "E9",
+      "src": "R8",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 38(6) applied to assess conflict of interest"
+    },
+    {
+      "eid": "E10",
+      "src": "R7",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 38(3) applied to assess DPO independence"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 37(7) applied to assess notification obligation"
+    },
+    {
+      "eid": "E12",
+      "src": "R6",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 10 Polish DPA applied to assess national notification requirement"
+    },
+    {
+      "eid": "E13",
+      "src": "R11",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 5(2) applied to assess accountability for DPO governance"
+    },
+    {
+      "eid": "E14",
+      "src": "R10",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 24(1) applied to assess organisational measures for DPO"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 39(1)(b) applied to assess effectiveness of DPO monitoring function"
+    },
+    {
+      "eid": "E16",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Conflict of interest violation established"
+    },
+    {
+      "eid": "E17",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Independence violation established"
+    },
+    {
+      "eid": "E18",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "GDPR notification violation established"
+    },
+    {
+      "eid": "E19",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Polish DPA notification violation established"
+    },
+    {
+      "eid": "E20",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Accountability violation established"
+    },
+    {
+      "eid": "E21",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Organisational measures violation established"
+    },
+    {
+      "eid": "E22",
+      "src": "A9",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "External DPO appointment satisfies Art. 37(6) prospectively"
+    },
+    {
+      "eid": "E23",
+      "src": "R8",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Ongoing obligation to maintain conflict-free DPO"
+    },
+    {
+      "eid": "E24",
+      "src": "R15",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Ongoing notification obligation for DPO changes"
+    },
+    {
+      "eid": "E25",
+      "src": "R8",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Obligation to implement conflict-of-interest policy"
+    },
+    {
+      "eid": "E26",
+      "src": "R11",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Accountability requires documented DPO designation"
+    },
+    {
+      "eid": "E27",
+      "src": "R14",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Obligation to involve DPO in all data protection matters"
+    },
+    {
+      "eid": "E28",
+      "src": "R13",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Obligation to publish DPO details on website"
+    },
+    {
+      "eid": "E29",
+      "src": "R12",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Potential fine proceedings require cooperation"
+    },
+    {
+      "eid": "E30",
+      "src": "C1",
+      "dst": "C5",
+      "type": "supports",
+      "justification": "Conflict of interest finding supports overall non-compliance"
+    },
+    {
+      "eid": "E31",
+      "src": "C2",
+      "dst": "C5",
+      "type": "supports",
+      "justification": "Notification failure supports overall non-compliance"
+    },
+    {
+      "eid": "E32",
+      "src": "C3",
+      "dst": "C5",
+      "type": "supports",
+      "justification": "Accountability failure supports overall non-compliance"
+    },
+    {
+      "eid": "E33",
+      "src": "F10",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Absence of conflict-of-interest procedures confirms structural issue"
+    },
+    {
+      "eid": "E34",
+      "src": "R4",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 37(6) applied to assess external DPO service contract"
+    },
+    {
+      "eid": "E35",
+      "src": "R12",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 83(4)(a) applied to assess fine exposure for Arts. 37-39 violations"
+    }
+  ]
+}

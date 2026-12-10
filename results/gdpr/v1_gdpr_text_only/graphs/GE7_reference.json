@@ -1,0 +1,907 @@
+{
+  "case_id": "GE7",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Dent Estet Clinic SA is a dental practice operating as a data controller established in Romania",
+      "polarity": "present",
+      "support_quote": "Dent Estet Clinic SA is a dental practice operating as a data controller"
+    },
+    {
+      "fid": "F2",
+      "label": "A collaborating dentist worked with Dent Estet and was also considered a separate data controller",
+      "polarity": "present",
+      "support_quote": "A dentist worked as a collaborator and was also considered a separate data controller"
+    },
+    {
+      "fid": "F3",
+      "label": "Data subject was a patient who received orthodontic treatment at Dent Estet Clinic SA",
+      "polarity": "present",
+      "support_quote": "medical information about the complainant's orthodontic treatment"
+    },
+    {
+      "fid": "F4",
+      "label": "Collaborating dentist published an article on a medical blog with photographs and X-rays correlatable with the patient's name",
+      "polarity": "present",
+      "support_quote": "published an article on a specialist medical blog containing medical information... photographs and X-rays that could be correlated with the patient's name"
+    },
+    {
+      "fid": "F5",
+      "label": "The medical information was published for both scientific and commercial purposes",
+      "polarity": "present",
+      "support_quote": "The medical information was published for both scientific and commercial purposes"
+    },
+    {
+      "fid": "F6",
+      "label": "The published data constitutes health data under Article 4(15) GDPR",
+      "polarity": "present",
+      "support_quote": "medical information about the complainant's orthodontic treatment"
+    },
+    {
+      "fid": "F7",
+      "label": "No evidence of explicit consent from the patient was presented before publishing health data",
+      "polarity": "present",
+      "support_quote": "did not present evidence of having obtained the explicit consent of the patient"
+    },
+    {
+      "fid": "F8",
+      "label": "No prior information was provided to the data subject about the processing of their personal data",
+      "polarity": "present",
+      "support_quote": "did not provide prior information to the data subject about the processing"
+    },
+    {
+      "fid": "F9",
+      "label": "Dent Estet Clinic SA did not notify the supervisory authority within 72 hours of becoming aware of the breach",
+      "polarity": "present",
+      "support_quote": "did not notify the National Supervisory Authority within 72 hours of becoming aware of the security breach"
+    },
+    {
+      "fid": "F10",
+      "label": "Complaint was filed by the data subject with the Romanian supervisory authority (ANSPDCP)",
+      "polarity": "present",
+      "support_quote": "case was initiated following a complaint from a data subject"
+    },
+    {
+      "fid": "F11",
+      "label": "Processing took place in the context of activities of an establishment in Romania; data subject is in Romania",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the processing of health data complied with Article 9 GDPR requirements for special categories of personal data",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether there was a valid legal basis under Article 6(1) GDPR for the online publication of the patient's personal data",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether Dent Estet Clinic SA fulfilled its transparency and information obligations under Article 13 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Dent Estet Clinic SA complied with the 72-hour breach notification obligation under Article 33 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Dent Estet Clinic SA complied with the obligation to communicate the breach to the data subject under Article 34 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether Dent Estet Clinic SA and the collaborating dentist are joint controllers under Article 26 GDPR",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Dent Estet Clinic SA implemented appropriate technical and organisational measures under Articles 24 and 25 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether the data minimisation principle under Article 5(1)(c) was violated by publishing identifiable data",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Whether the accountability principle under Article 5(2) was violated",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 9(1) and 9(2)(a)",
+      "label": "Prohibition on processing health data unless explicit consent or another exception applies",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Lawfulness of processing requires at least one of six legal bases",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Principle of lawfulness, fairness and transparency",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Principle of data minimisation",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller must demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 7",
+      "label": "Conditions for consent - controller must demonstrate data subject consented",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 13(1) and 13(2)",
+      "label": "Information to be provided where personal data are collected from the data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Notification of personal data breach to supervisory authority within 72 hours",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 34(1)",
+      "label": "Communication of personal data breach to data subject when high risk to rights and freedoms",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 4(12)",
+      "label": "Definition of personal data breach - breach of security leading to unauthorised disclosure",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure GDPR compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 25(1) and 25(2)",
+      "label": "Data protection by design and by default",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 26",
+      "label": "Joint controllers must determine respective responsibilities by transparent arrangement",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Articles 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Articles 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of Articles 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 32",
+      "label": "Security of processing - appropriate technical and organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 4(15)",
+      "label": "Definition of data concerning health",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R19",
+      "citation": "GDPR Art. 82",
+      "label": "Right to compensation for material or non-material damage from GDPR infringement",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R20",
+      "citation": "GDPR Art. 13(3)",
+      "label": "Controller must inform data subject prior to further processing for a different purpose",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R21",
+      "citation": "GDPR Art. 30",
+      "label": "Records of processing activities must be maintained by each controller",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R22",
+      "citation": "GDPR Art. 35",
+      "label": "Data protection impact assessment required for high-risk processing including large-scale health data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The published article contained health data (orthodontic treatment details, X-rays, photographs) as defined by Art. 4(15). Art. 9(1) prohibits processing health data. Art. 9(2)(a) allows an exception with explicit consent. No evidence of explicit consent was presented. No other Art. 9(2) exception applies: Art. 9(2)(h) does not cover commercial publication; Art. 9(2)(j) requires a legal basis and does not cover commercial purposes; Art. 9(2)(e) is inapplicable as the patient did not make the data public. The prohibition in Art. 9(1) was therefore violated."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "No valid legal basis under Art. 6(1) was established. Consent (Art. 6(1)(a)) was not obtained. Contract performance (Art. 6(1)(b)) does not require online publication. No legal obligation (Art. 6(1)(c)), vital interest (Art. 6(1)(d)), or public interest (Art. 6(1)(e)) applies. Legitimate interests (Art. 6(1)(f)) are overridden by the data subject's fundamental rights given the sensitivity of health data and identifiability."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Processing was unlawful (no legal basis), unfair (data subject not informed or given opportunity to object), and not transparent (no prior information provided). All three elements of Art. 5(1)(a) are violated."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "The publication included photographs and X-rays correlatable with the patient's name. Even if publication for scientific purposes were lawful, including identifiable information exceeds what is necessary. No anonymisation or pseudonymisation was applied, violating the data minimisation principle."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F8",
+        "F4"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 13(1) requires the controller to provide information about purposes, legal basis, recipients, etc. at the time data are obtained. Art. 13(3) requires information about further processing for a different purpose prior to that processing. No prior information was provided to the data subject about the intended publication. Both Art. 13(1)-(2) and Art. 13(3) were violated."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The unauthorized online disclosure of identifiable health data constitutes a personal data breach under Art. 4(12). Given health data was involved and published online to an indefinite audience, the breach was likely to result in risk to rights and freedoms, so the exception in Art. 33(1) does not apply. Dent Estet did not notify the ANSPDCP within 72 hours as required."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F9",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The breach involved online publication of identifiable health data, which is likely to result in high risk to the data subject's rights and freedoms (reputational harm, discrimination, distress). Art. 34(1) required communication to the data subject without undue delay. The data subject discovered the publication independently and filed a complaint, indicating no communication was made by the controller."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F2",
+        "F4",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Dent Estet failed to implement measures to prevent unauthorized publication of patient health data by its collaborating dentist. No policies governing secondary use of patient data, no consent management procedures, and no access controls were evidenced. This violates Art. 24(1)."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F4",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 25(1) requires data protection by design including pseudonymisation and data minimisation measures. Art. 25(2) requires that by default only necessary personal data are processed and not made accessible to an indefinite number of persons. The publication of identifiable health data online without safeguards violates both provisions."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to be responsible for and able to demonstrate compliance with data protection principles. Dent Estet has not demonstrated compliance with lawfulness, transparency, data minimisation, or breach notification obligations."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "If Dent Estet and the collaborating dentist jointly determined purposes and means of processing patient data, they are joint controllers under Art. 26. No transparent arrangement determining respective responsibilities was evidenced. Under Art. 26(3), the data subject may exercise rights against each controller regardless."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Obtain and document explicit consent under Art. 9(2)(a) from data subjects before any publication of health data for scientific or commercial purposes",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Establish and document a valid legal basis under Art. 6(1) for each processing activity, particularly secondary use of patient data beyond treatment",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Provide data subjects with all information required under Art. 13 at the time of data collection, including information about further processing for different purposes under Art. 13(3)",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Implement a personal data breach notification procedure ensuring notification to ANSPDCP within 72 hours of becoming aware of any breach",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "72 hours from awareness of breach"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement procedures to communicate personal data breaches to affected data subjects without undue delay where the breach is likely to result in high risk",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "without undue delay"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement appropriate technical and organisational measures including policies on secondary use of patient data, consent management, anonymisation protocols, access controls, and staff training",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "If joint controllership exists with the collaborating dentist, establish a transparent arrangement under Art. 26 determining respective responsibilities and make its essence available to data subjects",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Maintain comprehensive records of processing activities under Art. 30, including all categories of processing involving patient health data",
+      "required_by": "R21",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Ensure removal of the unlawfully published health data from the online blog and take reasonable steps under Art. 17(2) to inform other controllers of the erasure request",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "without undue delay"
+    },
+    {
+      "oid": "O10",
+      "label": "Conduct a data protection impact assessment under Art. 35 for any processing involving large-scale processing of health data or systematic publication of patient data",
+      "required_by": "R22",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "prior to processing"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Publication of health data online raises the question of compliance with Art. 9"
+    },
+    {
+      "eid": "E2",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "The data qualifies as health data, engaging Art. 9 special category rules"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of explicit consent is central to the Art. 9 analysis"
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Scientific and commercial purposes require a valid legal basis under Art. 6(1)"
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Failure to provide prior information raises Art. 13 compliance issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Failure to notify within 72 hours raises Art. 33 compliance issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Failure to notify also raises Art. 34 communication obligation"
+    },
+    {
+      "eid": "E8",
+      "src": "F4",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Publishing identifiable data raises data minimisation concerns"
+    },
+    {
+      "eid": "E9",
+      "src": "F2",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Dual controllership raises joint controller analysis under Art. 26"
+    },
+    {
+      "eid": "E10",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 9(1) and 9(2)(a) applied to the health data publication facts"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 6(1) applied to assess lawfulness of the publication"
+    },
+    {
+      "eid": "E12",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) applied to assess lawfulness, fairness and transparency"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(c) applied to assess data minimisation"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 13 applied to assess transparency obligations"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 33 applied to assess breach notification to supervisory authority"
+    },
+    {
+      "eid": "E16",
+      "src": "R9",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 34 applied to assess breach communication to data subject"
+    },
+    {
+      "eid": "E17",
+      "src": "R11",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 24 applied to assess organisational measures"
+    },
+    {
+      "eid": "E18",
+      "src": "R12",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 25 applied to assess data protection by design and default"
+    },
+    {
+      "eid": "E19",
+      "src": "R5",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 5(2) applied to assess accountability"
+    },
+    {
+      "eid": "E20",
+      "src": "R13",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 26 applied to assess joint controllership arrangement"
+    },
+    {
+      "eid": "E21",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No explicit consent for health data processing; Art. 9 violated"
+    },
+    {
+      "eid": "E22",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No valid legal basis under Art. 6(1)"
+    },
+    {
+      "eid": "E23",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Lawfulness, fairness and transparency all violated"
+    },
+    {
+      "eid": "E24",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Identifiable data published without minimisation measures"
+    },
+    {
+      "eid": "E25",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No prior information provided to data subject"
+    },
+    {
+      "eid": "E26",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "72-hour notification deadline missed"
+    },
+    {
+      "eid": "E27",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No communication of high-risk breach to data subject"
+    },
+    {
+      "eid": "E28",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Inadequate technical and organisational measures"
+    },
+    {
+      "eid": "E29",
+      "src": "A9",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "No data protection by design or default measures"
+    },
+    {
+      "eid": "E30",
+      "src": "A10",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "Controller cannot demonstrate compliance with principles"
+    },
+    {
+      "eid": "E31",
+      "src": "A11",
+      "dst": "C8",
+      "type": "fails-element",
+      "justification": "No joint controller arrangement evidenced"
+    },
+    {
+      "eid": "E32",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 9 violation requires implementing explicit consent procedures"
+    },
+    {
+      "eid": "E33",
+      "src": "R2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 6(1) violation requires establishing valid legal bases"
+    },
+    {
+      "eid": "E34",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 13 violation requires implementing transparency procedures"
+    },
+    {
+      "eid": "E35",
+      "src": "R8",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 33 violation requires implementing breach notification procedures"
+    },
+    {
+      "eid": "E36",
+      "src": "R9",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 34 violation requires implementing breach communication procedures"
+    },
+    {
+      "eid": "E37",
+      "src": "R11",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 24 violation requires implementing appropriate measures"
+    },
+    {
+      "eid": "E38",
+      "src": "R13",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 26 requires joint controller arrangement if applicable"
+    },
+    {
+      "eid": "E39",
+      "src": "R21",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 30 requires maintaining records of processing activities"
+    },
+    {
+      "eid": "E40",
+      "src": "R14",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "Art. 83(5)(a) provides fine exposure for Art. 5, 6, 7, 9 violations"
+    },
+    {
+      "eid": "E41",
+      "src": "R15",
+      "dst": "C3",
+      "type": "supports",
+      "justification": "Art. 83(5)(b) provides fine exposure for Art. 12-22 violations"
+    },
+    {
+      "eid": "E42",
+      "src": "R16",
+      "dst": "C4",
+      "type": "supports",
+      "justification": "Art. 83(4)(a) provides fine exposure for Art. 25-39 violations"
+    },
+    {
+      "eid": "E43",
+      "src": "R10",
+      "dst": "A6",
+      "type": "supports",
+      "justification": "Art. 4(12) definition confirms the unauthorized disclosure constitutes a personal data breach"
+    },
+    {
+      "eid": "E44",
+      "src": "R18",
+      "dst": "A1",
+      "type": "supports",
+      "justification": "Art. 4(15) definition confirms orthodontic data qualifies as health data"
+    },
+    {
+      "eid": "E45",
+      "src": "R1",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Unlawful processing requires removal of published data"
+    },
+    {
+      "eid": "E46",
+      "src": "R22",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Art. 35 requires DPIA for high-risk health data processing"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "case_id": "GM9",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 24",
+  "GDPR Art. 39"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 24",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 39",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

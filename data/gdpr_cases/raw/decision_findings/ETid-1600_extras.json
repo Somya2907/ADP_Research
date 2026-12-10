@@ -1,0 +1,56 @@
+{
+ "case_id": "GE7",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 6",
+  "GDPR Art. 9",
+  "GDPR Art. 13",
+  "GDPR Art. 26",
+  "GDPR Art. 32",
+  "GDPR Art. 34",
+  "Law 190/2018 Art. 3"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 6",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 9",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 13",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 26",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 32",
+   "status": "not_decided",
+   "quote": "punerea în aplicare a unor măsuri de securitate tehnice și organizatorice adecvate specificului prelucrării și riscurilor identificate, pe întreg ciclul de prelucrare a datelor",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 34",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "Law 190/2018 Art. 3",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

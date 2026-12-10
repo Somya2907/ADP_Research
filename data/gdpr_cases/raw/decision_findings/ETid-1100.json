@@ -1,0 +1,111 @@
+{
+ "case_id": "GM7",
+ "etid": 1100,
+ "chars": 32825,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "in violazione degli artt. 5 e 6 del Regolamento e dell'art. 2-ter del Codice"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "violated",
+   "quote": "in violazione degli artt. 5, par. 1, lett. a), e 6, par. 1, lett. c) ed e), del Regolamento"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "2-ter",
+   "status": "violated",
+   "quote": "in violazione degli artt. 5 e 6 del Regolamento e dell'art. 2-ter del Codice"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "discussed",
+   "quote": "il titolare rimane responsabile dell'attuazione delle misure tecniche e organizzative adeguate a garantire e essere in grado di dimostrare"
+  },
+  {
+   "law": "GDPR",
+   "article": "28",
+   "status": "discussed",
+   "quote": "la Regione ha nominato la Società, ai sensi dell'art. 28 del Regolamento, responsabile del trattamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "discussed",
+   "quote": "nell'ambito della predisposizione delle misure tecniche e organizzative che soddisfino i requisiti stabiliti dal Regolamento, anche sotto il profilo della sicurezza (artt. 24 e 32 del Regolamento)"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "discussed",
+   "quote": "si pensi a specifici obblighi previsti dalla normativa nazionale «per finalità di assunzione», artt. 6, par. 1, lett. c), 9, parr. 2, lett. b), e 4"
+  },
+  {
+   "law": "GDPR",
+   "article": "88",
+   "status": "discussed",
+   "quote": "artt. 6, par. 1, lett. c), 9, parr. 2, lett. b), e 4, e 88 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "mentioned",
+   "quote": "ha notificato a questa Autorità, ai sensi dell'art. 33 del Regolamento, una violazione dei dati personali"
+  },
+  {
+   "law": "GDPR",
+   "article": "34",
+   "status": "mentioned",
+   "quote": "ha prontamente informato, mediante un messaggio di posta elettronica, gli interessati coinvolti nella violazione, in conformità agli art. 33 e 34 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "l'avvio del procedimento per l'adozione dei provvedimenti di cui all'art. 58, par. 2, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "rende applicabile la sanzione amministrativa prevista dall'art. 83, par. 5, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 57, par. 1, lett. f), del Regolamento, dichiara illecita la condotta"
+  },
+  {
+   "law": "GDPR",
+   "article": "78",
+   "status": "mentioned",
+   "quote": "Ai sensi degli artt. 78 del Regolamento, 152 del Codice e 10 del d.lgs. n. 150/2011"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "166",
+   "status": "mentioned",
+   "quote": "ha notificato alla Regione Toscana, ai sensi dell'art. 166, comma 5, del Codice, l'avvio del procedimento"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "168",
+   "status": "mentioned",
+   "quote": "della cui veridicità si può essere chiamati a rispondere ai sensi dell'art. 168 del Codice"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "152",
+   "status": "mentioned",
+   "quote": "Ai sensi degli artt. 78 del Regolamento, 152 del Codice e 10 del d.lgs. n. 150/2011"
+  }
+ ],
+ "dropped": []
+}

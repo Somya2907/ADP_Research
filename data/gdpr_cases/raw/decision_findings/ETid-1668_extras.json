@@ -1,0 +1,26 @@
+{
+ "case_id": "GH5",
+ "asked": [
+  "GDPR Art. 24",
+  "GDPR Art. 26",
+  "Codice privacy Art. 2-ter"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 24",
+   "status": "violated",
+   "quote": "In base all'art. 24 del Regolamento, tenuto conto della natura, dell'ambito di applicazione, del contesto e delle finalità del trattamento, nonché dei rischi aventi probabilità e gravità diverse per i diritti e le libertà delle persone fisiche, spetta in primo luogo proprio al titolare del trattamento mettere in atto misure tecniche e organizzative adeguate",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 26",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "Codice privacy Art. 2-ter",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

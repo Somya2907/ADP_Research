@@ -1,0 +1,33 @@
+tracker list: 3446 fines, 2777 eligible
+   GE1   421w  facts 22 kept / 14 dropped  Anwara Sp. z o.o. — non-cooperation with data protection aut
+   GE2   457w  facts 24 kept /  9 dropped  B.B.B. — video surveillance in rented apartment
+   GE3   413w  facts 37 kept / 14 dropped  REVIEW Mermaids — internal email group
+   GE4   289w  facts 20 kept / 10 dropped  Company owner B.B.B. — collection of job applicant's CV via 
+   GE5   144w  facts 10 kept /  9 dropped  REVIEW Company — Data protection officer role and concurrent positi
+   GE6   356w  facts 22 kept / 11 dropped  Suministrador Ibérico de Energía — energy supply contract an
+   GE7   172w  facts  9 kept /  8 dropped  Dent Estet Clinic SA — publication of patient health data on
+   GE8   452w  facts 23 kept / 12 dropped  Legal Person — handling of CCTV data subject access request
+   GE9   440w  facts 30 kept / 17 dropped  DPD Polska — courier data processing authorisations and carr
+  GE10   432w  facts 28 kept / 18 dropped  Ministero delle Imprese e del Made in Italy — publication of
+   GM1   469w  facts 27 kept / 17 dropped  TUiR WARTA S.A. — email disclosure of insurance policy data
+   GM2   472w  facts 26 kept / 15 dropped  Regione Lazio — personal data processing through the ReCUP c
+   GM3   486w  facts 31 kept / 16 dropped  Filigrana Comunicación S.L.U. — publication of teaching staf
+   GM4   226w  facts 10 kept /  9 dropped  REVIEW PODEMOS PARTIDO POLÍTICO — video surveillance system at part
+   GM5   303w  facts 15 kept /  9 dropped  Vattenfall Europe Sales GmbH — customer data matching for bo
+  [not written] GM6 ETid-1747: too long (570 words; stay within 380 to 480 words)
+   GM7   542w  facts 30 kept / 16 dropped  Region of Tuscany — accidental publication of competition ca
+   GM8   182w  facts 11 kept /  5 dropped  Kaufland România SCS — video surveillance images shared exte
+   GM9   495w  facts 20 kept / 20 dropped  Court bailiff in B. — designation and independence of data p
+  GM10   401w  facts 20 kept / 20 dropped  Bees S.r.l. — handling of erasure and opposition requests
+   GH1   394w  facts 22 kept / 20 dropped  Secondary Education Board in Skellefteå — facial recognition
+   GH2   677w  facts 36 kept / 12 dropped  Google Belgium SA — dereferencing of search results
+   GH3   793w  facts 39 kept / 11 dropped  XX Oy — automated direct marketing calls for sports magazine
+   GH4   656w  facts 27 kept / 20 dropped  Furnishyourspace S.L. — privacy policy and cookie practices 
+   GH5   532w  facts 24 kept / 17 dropped  Municipality of Taranto — video surveillance for waste manag
+   GH6   411w  facts 24 kept / 12 dropped  KG COM — fortune-telling websites and personal data practice
+   GH7   268w  facts 12 kept /  7 dropped  Compara Facile S.r.l. — promotional telephone contacts and d
+   GH8   212w  facts 10 kept / 13 dropped  Hora Credit IFN SA — misdirected emails and data access requ
+   GH9   783w  facts 39 kept / 20 dropped  Hospital — ransomware attack and data security measures
+  GH10   655w  facts 31 kept / 16 dropped  Banco Bilbao Vizcaya Argentaria S.A. — handling of oppositio
+
+29 cases written to data/gdpr_cases/, 3 marked for review; 1 not written: ['GM6']

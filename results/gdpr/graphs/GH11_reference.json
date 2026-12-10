@@ -1,0 +1,779 @@
+{
+  "case_id": "GH11",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "DPD Polska sp. z o.o. is a controller established in Poland providing nationwide courier services",
+      "polarity": "present",
+      "support_quote": "DPD Polska sp. z o.o. provides courier parcel delivery services across Poland"
+    },
+    {
+      "fid": "F2",
+      "label": "Company processes personal data of senders and recipients including names, addresses, phone numbers, bank accounts, signatures",
+      "polarity": "present",
+      "support_quote": "processes personal data of senders and recipients including names, email addresses, phone numbers"
+    },
+    {
+      "fid": "F3",
+      "label": "Data subjects are natural persons located in Poland",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F4",
+      "label": "Automated authorisation system generated unsigned documents without employee identification",
+      "polarity": "present",
+      "support_quote": "documents were not signed electronically or in writing by any board member or other designated person"
+    },
+    {
+      "fid": "F5",
+      "label": "System could not show who granted authorisation or which employee received it",
+      "polarity": "present",
+      "support_quote": "system could not generate a document showing who granted an authorisation or which employee received it"
+    },
+    {
+      "fid": "F6",
+      "label": "Company Data Protection Policy required designation of person to grant authorisations but none was designated",
+      "polarity": "present",
+      "support_quote": "Data Protection Policy required designation of a person to grant such authorisations, yet no one had been designated"
+    },
+    {
+      "fid": "F7",
+      "label": "Training completion list used as register of authorised persons",
+      "polarity": "present",
+      "support_quote": "company treated an automatically generated list of employees who completed training as its register"
+    },
+    {
+      "fid": "F8",
+      "label": "Line carriers transported parcels between branches and collected from business clients using own vehicles",
+      "polarity": "present",
+      "support_quote": "outsourced inter-branch parcel transport and collection from large business clients to external line carriers"
+    },
+    {
+      "fid": "F9",
+      "label": "Line carriers assisted with loading and unloading parcels bearing personal data on address labels",
+      "polarity": "present",
+      "support_quote": "generally used their own vehicles and assisted with loading and unloading parcels"
+    },
+    {
+      "fid": "F10",
+      "label": "No data processing agreements existed with line carriers as of inspection date",
+      "polarity": "present",
+      "support_quote": "DPD Polska had not entered into data processing agreements with these carriers"
+    },
+    {
+      "fid": "F11",
+      "label": "Company argued line carriers did not access parcels or personal data",
+      "polarity": "disputed",
+      "support_quote": "company argued that line carriers did not access parcels or personal data"
+    },
+    {
+      "fid": "F12",
+      "label": "Company had data processing provisions in contracts with courier-carriers who delivered parcels",
+      "polarity": "present",
+      "support_quote": "company did have data processing provisions in contracts with its courier-carriers"
+    },
+    {
+      "fid": "F13",
+      "label": "No processor agreements with line carriers existed from 25 May 2018 until after 2023 inspection",
+      "polarity": "present",
+      "support_quote": "company had operated without them since 25 May 2018"
+    },
+    {
+      "fid": "F14",
+      "label": "Post-inspection: authorisation procedure modified with names and non-qualified electronic signature (Sept-Oct 2023)",
+      "polarity": "present",
+      "support_quote": "began modifying its authorisation procedure adding the names and using a non-qualified electronic signature"
+    },
+    {
+      "fid": "F15",
+      "label": "August 2025: K.T. designated to grant authorisations with powers of attorney provided",
+      "polarity": "present",
+      "support_quote": "confirmed it had designated a specific individual (K.T.) to grant authorisations"
+    },
+    {
+      "fid": "F16",
+      "label": "Post-inspection: data processing agreements concluded with line carriers",
+      "polarity": "present",
+      "support_quote": "confirmed it had entered into data processing agreements, providing three example copies"
+    },
+    {
+      "fid": "F17",
+      "label": "Company continued to assert line carrier agreements were unnecessary",
+      "polarity": "present",
+      "support_quote": "company continued to assert they were unnecessary"
+    },
+    {
+      "fid": "F18",
+      "label": "Company maintained previous automated authorisation system was correct",
+      "polarity": "present",
+      "support_quote": "company maintained that its previous automated system was correct"
+    },
+    {
+      "fid": "F19",
+      "label": "Large-scale processing given nationwide courier operations with multiple branches",
+      "polarity": "present",
+      "support_quote": "operating multiple branches and customer service points and transporting a large volume of parcels daily"
+    },
+    {
+      "fid": "F20",
+      "label": "Polish DPA (Prezes UODO) inspected the company in 2023",
+      "polarity": "present",
+      "support_quote": "Polish Data Protection Authority (Prezes UODO) inspected the company in 2023"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did DPD Polska fail to implement appropriate measures for employee data processing authorisations under Articles 24(1), 29, and 32(4) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did DPD Polska violate Article 28 GDPR by failing to enter data processing agreements with line carriers?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did DPD Polska violate the accountability principle under Article 5(2) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did DPD Polska violate the integrity and confidentiality principle under Article 5(1)(f) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Are line carriers processors within the meaning of Article 4(8) GDPR?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle requiring appropriate security measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle requiring controller to demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures and demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 28(1)",
+      "label": "Controller shall use only processors providing sufficient guarantees",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 28(3)",
+      "label": "Processing by processor must be governed by contract with specified mandatory content",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 28(9)",
+      "label": "Processor contract must be in writing including electronic form",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 29",
+      "label": "Persons under controller authority shall process data only on controller instructions",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 32(4)",
+      "label": "Controller must ensure persons with access process data only on instructions",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 4(2)",
+      "label": "Definition of processing includes storage, transmission, and any operation on personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 4(8)",
+      "label": "Processor is entity processing personal data on behalf of controller",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of Articles 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Articles 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "Polish DPA Act Art. 101",
+      "label": "Prezes UODO may impose administrative fines on non-public entities per Art. 83 GDPR",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(2)(c)",
+      "label": "Mitigating factor: actions taken to mitigate damage suffered by data subjects",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(2)(f)",
+      "label": "Mitigating factor: degree of cooperation with supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 58(2)(d)",
+      "label": "SA power to order controller to bring processing into compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 29 requires persons under controller authority to process data only on controller instructions. DPD Polska's system auto-generated authorisations without any designated person acting on behalf of the controller. The authorisation documents were unsigned and unidentifiable — no person granted the authorisation and no employee was identifiable as the recipient. This means no verifiable instruction from the controller existed."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 32(4) requires the controller to take steps to ensure persons with access to personal data process them only on instructions. The automated system with anonymous, unsigned authorisations did not constitute adequate steps. The controller could not verify who was authorised or ensure processing occurred only on its instructions."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F18"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 24(1) requires appropriate technical and organisational measures that the controller can demonstrate. The authorisation system failed both elements: it was not appropriate (anonymous, unsigned, unverifiable) and the controller could not demonstrate compliance because the system could not produce records linking authorisations to specific individuals."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "satisfied",
+      "reasoning": "Line carriers physically handled parcels bearing address labels with personal data during loading, transport, and unloading. Under Art. 4(2), this constitutes processing (at minimum storage and transmission). They performed this on behalf of DPD Polska. The company's argument that carriers did not access data is implausible — physical handling of labelled parcels necessarily involves access. The company's own practice of having processor agreements with courier-carriers confirms the analogous nature of the relationship."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F10",
+        "F13",
+        "F16",
+        "F17"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Article 28(3) mandates that processing by a processor be governed by a contract meeting specific requirements. No such agreements existed with line carriers from 25 May 2018 until after the 2023 inspection — over five years of non-compliance. While agreements were later concluded, the violation persisted for a prolonged period and the company continues to deny their necessity."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F10",
+        "F13",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Article 28(1) requires use of processors providing sufficient guarantees. Without any contractual framework, DPD Polska had no mechanism to verify or ensure line carriers implemented appropriate measures. No binding obligations existed regarding confidentiality, security, or processing restrictions."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F10",
+        "F13",
+        "F18",
+        "F17"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Article 5(2) requires the controller to demonstrate compliance with all principles. DPD Polska could not demonstrate: (a) who was authorised to process data or who granted authorisations; (b) that processor relationships with line carriers were governed by compliant agreements. The company's continued assertions that its practices were correct further undermine accountability."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F10",
+        "F13",
+        "F19"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Article 5(1)(f) requires appropriate security against unauthorised processing. The combination of unverifiable employee authorisations and absence of processor agreements with entities physically handling data-bearing parcels constitutes inadequate security. Given the large scale of operations, the risk to data subjects was significant."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F14",
+        "F15",
+        "F16"
+      ],
+      "issue_ref": "I1",
+      "result": "partial",
+      "reasoning": "DPD Polska took remedial steps: modifying authorisation procedures (2023), designating K.T. (2025), and concluding processor agreements. These are mitigating factors under Art. 83(2)(c). However, remediation was slow (over two years for authorisations) and the company continued to deny the necessity of some measures, reducing the mitigating effect."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F17",
+        "F18"
+      ],
+      "issue_ref": "I3",
+      "result": "partial",
+      "reasoning": "While DPD Polska cooperated procedurally with the inspection and provided information, its continued assertions that previous practices were correct and that line carrier agreements were unnecessary demonstrate limited substantive cooperation in acknowledging and remedying violations."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A9",
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Maintain verifiable authorisation system identifying each authorised person, the grantor, and scope of authorisation",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Designate a specific person responsible for granting data processing authorisations as required by internal policy",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Maintain written data processing agreements with all processors including line carriers per Art. 28(3) requirements",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Verify that all processors provide sufficient guarantees for appropriate technical and organisational measures",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Maintain documentation sufficient to demonstrate compliance with all data protection principles (accountability)",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure appropriate security measures against unauthorised processing for all personal data including data on parcels",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Bring all processing operations into full GDPR compliance as may be ordered by Prezes UODO",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "PL",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Ensure processor agreements contain all mandatory provisions of Art. 28(3)(a)-(h) GDPR",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Unsigned anonymous authorisations raise question of compliance with authorisation requirements"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Inability to identify authorised persons raises compliance question"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Failure to designate authorisation grantor despite internal policy requirement"
+    },
+    {
+      "eid": "E4",
+      "src": "F10",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Absence of processor agreements raises Art. 28 compliance question"
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Line carrier activities raise question of processor status"
+    },
+    {
+      "eid": "E6",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Physical handling of data-bearing parcels relevant to processor determination"
+    },
+    {
+      "eid": "E7",
+      "src": "R7",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 29 applied to authorisation system facts"
+    },
+    {
+      "eid": "E8",
+      "src": "R8",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 32(4) applied to authorisation system facts"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 24(1) applied to authorisation system facts"
+    },
+    {
+      "eid": "E10",
+      "src": "R10",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 4(8) processor definition applied to line carriers"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 28(3) applied to absence of processor agreements"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 28(1) applied to processor guarantee requirements"
+    },
+    {
+      "eid": "E13",
+      "src": "R2",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applied to both violations"
+    },
+    {
+      "eid": "E14",
+      "src": "R1",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(f) integrity and confidentiality applied to security failures"
+    },
+    {
+      "eid": "E15",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Authorisation system violated Art. 29"
+    },
+    {
+      "eid": "E16",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Authorisation system violated Art. 32(4)"
+    },
+    {
+      "eid": "E17",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Authorisation system violated Art. 24(1)"
+    },
+    {
+      "eid": "E18",
+      "src": "A4",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Line carriers confirmed as processors"
+    },
+    {
+      "eid": "E19",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Absence of processor agreements violated Art. 28(3)"
+    },
+    {
+      "eid": "E20",
+      "src": "A6",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Failure to ensure processor guarantees violated Art. 28(1)"
+    },
+    {
+      "eid": "E21",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Inability to demonstrate compliance violated Art. 5(2)"
+    },
+    {
+      "eid": "E22",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Inadequate security measures violated Art. 5(1)(f)"
+    },
+    {
+      "eid": "E23",
+      "src": "R7",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 29 requires verifiable authorisation system"
+    },
+    {
+      "eid": "E24",
+      "src": "R3",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 24(1) requires designated authorisation grantor"
+    },
+    {
+      "eid": "E25",
+      "src": "R5",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 28(3) requires written processor agreements"
+    },
+    {
+      "eid": "E26",
+      "src": "R4",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 28(1) requires processor guarantee verification"
+    },
+    {
+      "eid": "E27",
+      "src": "R2",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 5(2) requires demonstrable compliance documentation"
+    },
+    {
+      "eid": "E28",
+      "src": "R1",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 5(1)(f) requires appropriate security measures"
+    },
+    {
+      "eid": "E29",
+      "src": "F12",
+      "dst": "A4",
+      "type": "contradicts",
+      "justification": "Existence of courier-carrier agreements contradicts claim that line carrier agreements are unnecessary"
+    },
+    {
+      "eid": "E30",
+      "src": "F17",
+      "dst": "A10",
+      "type": "contradicts",
+      "justification": "Continued denial of necessity reduces mitigating effect of cooperation"
+    },
+    {
+      "eid": "E31",
+      "src": "A9",
+      "dst": "C5",
+      "type": "supports",
+      "justification": "Remedial steps partially mitigate but do not eliminate violations"
+    },
+    {
+      "eid": "E32",
+      "src": "R11",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Art. 83(4)(a) fine tier applies to Art. 24-39 violations"
+    },
+    {
+      "eid": "E33",
+      "src": "R12",
+      "dst": "C3",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(a) fine tier applies to Art. 5 violations"
+    },
+    {
+      "eid": "E34",
+      "src": "R16",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "SA power to order compliance under Art. 58(2)(d)"
+    },
+    {
+      "eid": "E35",
+      "src": "R5",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 28(3)(a)-(h) mandatory contract provisions"
+    }
+  ]
+}

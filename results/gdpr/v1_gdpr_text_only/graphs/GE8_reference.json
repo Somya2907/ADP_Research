@@ -1,0 +1,778 @@
+{
+  "case_id": "GE8",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Company is a data controller established in the Czech Republic, an EU Member State",
+      "polarity": "present",
+      "support_quote": "The company is a legal person operating as a data controller in the Czech Republic"
+    },
+    {
+      "fid": "F2",
+      "label": "Company operated a CCTV camera system recording footage of persons at its premises",
+      "polarity": "present",
+      "support_quote": "It operated a CCTV camera system at its brick-and-mortar premises, recording footage of persons present"
+    },
+    {
+      "fid": "F3",
+      "label": "CCTV recordings were retained for only 72 hours before automatic deletion",
+      "polarity": "present",
+      "support_quote": "The CCTV recordings were retained for only 72 hours before being automatically deleted"
+    },
+    {
+      "fid": "F4",
+      "label": "Data subject sent access and preservation request on 2 January 2022 via the email in the privacy policy",
+      "polarity": "present",
+      "support_quote": "On 2 January 2022, a Sunday and non-working day, the data subject sent the company a request via the email address listed in the company's privacy policy"
+    },
+    {
+      "fid": "F5",
+      "label": "Data subject requested provision and preservation of CCTV recordings for potential court proceedings",
+      "polarity": "present",
+      "support_quote": "The request asked the company to provide and preserve CCTV recordings from his visit"
+    },
+    {
+      "fid": "F6",
+      "label": "Data subject stated recordings were needed for defence in potential employment litigation",
+      "polarity": "present",
+      "support_quote": "he intended to use the CCTV footage exclusively in court proceedings if his employer filed a lawsuit"
+    },
+    {
+      "fid": "F7",
+      "label": "Recordings were automatically deleted on 3 January 2022 before the company processed the request",
+      "polarity": "present",
+      "support_quote": "The recordings were automatically deleted on Monday, 3 January 2022, before the company processed the request"
+    },
+    {
+      "fid": "F8",
+      "label": "Company took no timely steps to prevent deletion after receiving the request",
+      "polarity": "present",
+      "support_quote": "The company did not take any timely steps to prevent the deletion of the recordings after receiving the data subject's request"
+    },
+    {
+      "fid": "F9",
+      "label": "Company had not responded by 11 April 2022 when data subject filed complaint with UOOU",
+      "polarity": "present",
+      "support_quote": "the company had not responded to his request by the time he filed a complaint with the Czech Data Protection Authority on 11 April 2022"
+    },
+    {
+      "fid": "F10",
+      "label": "UOOU sent warnings on 30 June 2022 and 12 September 2022",
+      "polarity": "present",
+      "support_quote": "The authority sent the company a warning on 30 June 2022 and a second warning on 12 September 2022"
+    },
+    {
+      "fid": "F11",
+      "label": "Company responded only on 21 September 2022, over eight months after the request",
+      "polarity": "present",
+      "support_quote": "The company responded only on 21 September 2022 - more than eight months after the data subject's original request"
+    },
+    {
+      "fid": "F12",
+      "label": "Company never informed data subject of any extension of the response deadline",
+      "polarity": "present",
+      "support_quote": "The company did not inform the data subject about any extension of the response deadline at any point"
+    },
+    {
+      "fid": "F13",
+      "label": "Company had no internal procedures for handling data subject requests related to CCTV recordings",
+      "polarity": "present",
+      "support_quote": "None of these documents contained a procedure for handling data subject requests related to CCTV recordings"
+    },
+    {
+      "fid": "F14",
+      "label": "Company confirmed on 19 May 2023 it possessed no other relevant documents",
+      "polarity": "present",
+      "support_quote": "On 19 May 2023, the company confirmed that it did not possess any other documents beyond those already submitted"
+    },
+    {
+      "fid": "F15",
+      "label": "Company had no internal processes to enable timely responses to CCTV access requests",
+      "polarity": "present",
+      "support_quote": "The company had no internal processes set up to enable timely responses to data subject access requests concerning CCTV recordings"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the company violated the right of access under Article 15 GDPR by failing to provide CCTV recordings",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the company violated Article 12(3) GDPR by failing to respond within one month",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the company violated Article 12(4) GDPR by failing to inform of non-action and available remedies within one month",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the company violated Article 12(3) GDPR by failing to notify of any extension of the response deadline",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether the company violated Article 18(1)(c) GDPR by failing to restrict processing and preserve recordings needed for legal claims",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether the company violated Articles 24(1) and 25(1) GDPR by lacking organisational measures for handling CCTV data subject requests",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether the company violated Article 12(2) GDPR by failing to facilitate the exercise of data subject rights",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether the company violated Article 31 GDPR by delayed cooperation with the supervisory authority",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 15(1) and (3)",
+      "label": "Right of access - data subject has right to obtain confirmation and access to personal data and a copy thereof",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 12(3)",
+      "label": "Controller must respond to data subject requests without undue delay and within one month; may extend by two months with notice",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 12(4)",
+      "label": "If controller does not take action, must inform data subject within one month of reasons and right to complain to SA and seek judicial remedy",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 12(2)",
+      "label": "Controller shall facilitate the exercise of data subject rights under Articles 15 to 22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 18(1)(c)",
+      "label": "Right to restriction of processing where controller no longer needs data but data subject requires it for legal claims",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure and demonstrate GDPR compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 25(1)",
+      "label": "Data protection by design - controller must implement measures to implement data protection principles effectively and integrate safeguards",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 31",
+      "label": "Controller shall cooperate on request with the supervisory authority in the performance of its tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Infringements of data subject rights under Articles 12-22 subject to fines up to EUR 20M or 4% of worldwide annual turnover",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Infringements of controller obligations under Articles 25-39 subject to fines up to EUR 10M or 2% of worldwide annual turnover",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller shall be responsible for and able to demonstrate compliance with data protection principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 18(2)",
+      "label": "Where processing is restricted, data may only be stored and processed with consent or for legal claims, protection of rights, or important public interest",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F4",
+        "F5",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The data subject made a valid access request on 2 January 2022 for CCTV recordings that existed at that time. The controller was obligated under Art. 15(1) and (3) to provide confirmation and a copy of the personal data. The recordings were automatically deleted on 3 January 2022 before the company processed the request. The company took no steps to preserve the data. By the time the company responded on 21 September 2022, the data no longer existed. The right of access was rendered meaningless by the controller's inaction."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F9",
+        "F11"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 12(3) requires a response within one month of receipt. The request was received 2 January 2022; the deadline was approximately 2 February 2022. The company did not respond until 21 September 2022, over eight months later. Even with a two-month extension (which was never invoked or communicated), the maximum deadline would have been approximately 2 April 2022. The response was approximately five and a half months beyond even the extended deadline."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F7",
+        "F9",
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 12(4) requires that if the controller does not take action, it must inform the data subject within one month of the reasons and of the right to complain to a supervisory authority and seek judicial remedy. The company knew by 3 January 2022 at the latest that the recordings had been deleted and the request could not be fulfilled. It was obligated to inform the data subject by approximately 2 February 2022. No such notification was provided until 21 September 2022, and there is no evidence the notification included information about the right to complain or seek judicial remedy."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 12(3) second sentence requires that if the response period is extended, the controller must inform the data subject within one month of receipt, together with reasons for the delay. The company never informed the data subject of any extension at any point. This is a separate procedural violation of Art. 12(3)."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 18(1)(c) grants the right to restriction where the controller no longer needs the data but the data subject requires it for legal claims. All elements are met: (1) the controller no longer needed the CCTV data (72-hour retention was expiring); (2) the data subject explicitly stated he needed the recordings for potential court proceedings regarding employment termination; (3) the data subject requested preservation. The company should have suspended automatic deletion and preserved the recordings. Instead, it allowed deletion to proceed without any intervention."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F13",
+        "F14",
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 24(1) requires appropriate technical and organisational measures to ensure GDPR compliance. The company had no internal procedures for handling data subject requests related to CCTV recordings. Its internal directive, CCTV operating rules, employee authorisations, and processing records all lacked any such procedure. The company confirmed no other documents existed. This systemic absence of organisational measures made the violations of Articles 12, 15, and 18 virtually inevitable."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F3",
+        "F13",
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 25(1) requires data protection by design, including integrating safeguards into processing. The CCTV system was designed with automatic 72-hour deletion but no mechanism to pause deletion when a data subject request was received. No safeguards were integrated to protect data subject rights. This is a failure of data protection by design."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F13",
+        "F15",
+        "F8"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 12(2) requires the controller to facilitate the exercise of data subject rights. The complete absence of internal procedures for CCTV-related requests, combined with the automatic deletion system that destroyed data before requests could be processed, demonstrates a failure to facilitate rights. The data subject used the correct channel but the company had no mechanism to act."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I8",
+      "result": "partial",
+      "reasoning": "Art. 31 requires cooperation with the supervisory authority on request. The UOOU sent warnings on 30 June and 12 September 2022. The company responded only on 21 September 2022, nearly three months after the first warning and only after a second. While the company eventually cooperated and provided documents, the initial delay is concerning. However, Art. 31 does not specify a precise deadline, and the company did ultimately cooperate."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F13",
+        "F14",
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to be responsible for and able to demonstrate compliance with data protection principles. The absence of any documented procedures for handling CCTV data subject requests means the company cannot demonstrate compliance. When asked by the supervisory authority, the company could produce no relevant procedural documents."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Develop and implement written internal procedures for handling data subject requests related to CCTV recordings, including designated responsible persons, escalation mechanisms, and response workflows",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Implement a technical mechanism to pause or suspend automatic deletion of CCTV recordings when a valid data subject request or restriction request is received",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Train all relevant employees on procedures for handling data subject requests including one-month response deadline, extension notification requirements, and obligation to preserve data upon restriction requests",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Respond to all future data subject requests without undue delay and within one month per Art. 12(3); if extension needed, notify data subject within first month with reasons",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Where the controller cannot fulfill a request, inform the data subject within one month of the reasons and of the right to lodge a complaint with the UOOU and to seek a judicial remedy per Art. 12(4)",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Upon receiving a restriction request under Art. 18(1)(c), immediately suspend automatic deletion and preserve the relevant CCTV recordings",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Review and update records of processing activities for CCTV to accurately reflect procedures for handling data subject rights",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Respond promptly to supervisory authority inquiries without requiring multiple warnings",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "CCTV processing of personal data gives rise to access rights"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Data subject request triggers access right obligations"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Receipt of request starts the one-month response clock"
+    },
+    {
+      "eid": "E4",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Automatic deletion before processing request raises access right issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Request to preserve recordings for legal claims triggers Art. 18(1)(c) analysis"
+    },
+    {
+      "eid": "E6",
+      "src": "F6",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Stated need for legal proceedings satisfies legal claims element of Art. 18(1)(c)"
+    },
+    {
+      "eid": "E7",
+      "src": "F13",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Absence of internal procedures raises Art. 24 and 25 compliance issue"
+    },
+    {
+      "eid": "E8",
+      "src": "F15",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "No processes for timely responses raises Art. 12(2) facilitation issue"
+    },
+    {
+      "eid": "E9",
+      "src": "F9",
+      "dst": "I2",
+      "type": "supports",
+      "justification": "No response by complaint filing date confirms deadline breach"
+    },
+    {
+      "eid": "E10",
+      "src": "F11",
+      "dst": "I2",
+      "type": "supports",
+      "justification": "Response eight months late confirms deadline breach"
+    },
+    {
+      "eid": "E11",
+      "src": "F12",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "No extension notice triggers Art. 12(3) second sentence issue"
+    },
+    {
+      "eid": "E12",
+      "src": "F10",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "SA warnings and delayed response raise cooperation issue"
+    },
+    {
+      "eid": "E13",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 15 governs the right of access claim"
+    },
+    {
+      "eid": "E14",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 12(3) governs the response deadline"
+    },
+    {
+      "eid": "E15",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 12(4) governs the duty to inform of non-action"
+    },
+    {
+      "eid": "E16",
+      "src": "R2",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 12(3) second sentence governs extension notification"
+    },
+    {
+      "eid": "E17",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 18(1)(c) governs restriction for legal claims"
+    },
+    {
+      "eid": "E18",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 24(1) governs organisational measures obligation"
+    },
+    {
+      "eid": "E19",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 25(1) governs data protection by design"
+    },
+    {
+      "eid": "E20",
+      "src": "R4",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 12(2) governs facilitation of rights"
+    },
+    {
+      "eid": "E21",
+      "src": "R8",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 31 governs cooperation with supervisory authority"
+    },
+    {
+      "eid": "E22",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 5(2) governs accountability and demonstrability"
+    },
+    {
+      "eid": "E23",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to provide access to CCTV recordings"
+    },
+    {
+      "eid": "E24",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Response eight months late exceeds one-month deadline"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No extension notice provided"
+    },
+    {
+      "eid": "E26",
+      "src": "A3",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No notification of non-action within one month"
+    },
+    {
+      "eid": "E27",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Failed to restrict processing and preserve recordings for legal claims"
+    },
+    {
+      "eid": "E28",
+      "src": "A6",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No organisational measures for CCTV data subject requests"
+    },
+    {
+      "eid": "E29",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No data protection by design safeguards for CCTV deletion"
+    },
+    {
+      "eid": "E30",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Cannot demonstrate compliance due to absence of procedures"
+    },
+    {
+      "eid": "E31",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Failed to facilitate exercise of data subject rights"
+    },
+    {
+      "eid": "E32",
+      "src": "A9",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "Delayed cooperation with supervisory authority"
+    },
+    {
+      "eid": "E33",
+      "src": "R9",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Fine exposure under Art. 83(5)(b) reinforces mandatory nature of response deadline compliance"
+    },
+    {
+      "eid": "E34",
+      "src": "R6",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 24(1) requires implementation of organisational measures"
+    },
+    {
+      "eid": "E35",
+      "src": "R7",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 25(1) requires technical safeguards by design"
+    },
+    {
+      "eid": "E36",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 24(1) requires measures including staff training"
+    },
+    {
+      "eid": "E37",
+      "src": "R2",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 12(3) mandates one-month response deadline"
+    },
+    {
+      "eid": "E38",
+      "src": "R3",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 12(4) mandates notification of non-action with reasons and remedies"
+    },
+    {
+      "eid": "E39",
+      "src": "R5",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 18(1)(c) mandates restriction upon valid request for legal claims"
+    },
+    {
+      "eid": "E40",
+      "src": "R6",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 24(1) requires updated documentation of measures"
+    },
+    {
+      "eid": "E41",
+      "src": "R8",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 31 requires prompt cooperation with supervisory authority"
+    }
+  ]
+}

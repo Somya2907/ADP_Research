@@ -1,0 +1,138 @@
+Provvedimento del 3 settembre 2026 [10301671] - Garante Privacy
+Salta direttamente al contenuto
+Provvedimento del 3 settembre 2026 [10301671]
+g-docweb-display Portlet
+Home
+Provvedimenti
+Ordinanza ingiunzione o revoca
+Provvedimento del 3 settembre 2026 [10301671]
+Provvedimento del 3 settembre 2026 [10301671]
+Ascolta
+Menù azioni
+Stampa
+Stampa
+e-mail
+facebook
+linkedin
+twitter
+Ascolta
+Stampa
+Stampa
+Condividi
+e-mail
+facebook
+linkedin
+twitter
+[doc. web n. 10301671]
+Provvedimento del 3 settembre 2026
+Registro dei provvedimenti
+n. 617 del 3 settembre 2026
+IL GARANTE PER LA PROTEZIONE DEI DATI PERSONALI
+NELLA riunione odierna, alla quale hanno preso parte il prof. Pasquale Stanzione, presidente, la prof.ssa Ginevra Cerrina Feroni, vicepresidente, il dott. Agostino Ghiglia, componente, e il dott. Luigi Montuori, segretario generale;
+VISTO il Regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati e che abroga la direttiva 95/46/CE (Regolamento generale sulla protezione dei dati, di seguito “Regolamento”);
+VISTO il Codice in materia di protezione dei dati personali (d.lgs. 30 giugno 2003, n. 196), (di seguito “Codice”);
+VISTO il Regolamento n. 1/2019 concernente le procedure interne aventi rilevanza esterna, finalizzate allo svolgimento dei compiti e all’esercizio dei poteri demandati al Garante per la protezione dei dati personali, approvato con deliberazione n. 98 del 4 aprile 2019, pubblicato in G.U. n. 106 dell’8 maggio 2019 e in www.gpdp.it, doc. web n. 9107633 (di seguito “regolamento del Garante n. 1/2019”);
+VISTA la documentazione in atti;
+VISTE le osservazioni formulate dal segretario generale ai sensi dell’art. 15 del regolamento del Garante n. 1/2000 sull’organizzazione e il funzionamento dell’ufficio del Garante per la protezione dei dati personali, adottato con deliberazione del 28 giugno 2000 (doc. web n. 1098801);
+RELATORE la prof.ssa Ginevra Cerrina Feroni;
+1. FATTO E SVOLGIMENTO DELL’ISTRUTTORIA
+1.1. Origine dell’istruttoria preliminare
+A seguito di un reclamo (nota del 13 dicembre 2025, acquisita agli atti il 16 dicembre 2025, prot. n. 174753), con il quale un interessato (di seguito anche “reclamante”) ha rappresentato di avere esercitato, in data 2 dicembre 2025, i diritti di opposizione e cancellazione, ai sensi della disciplina in materia di protezione dei dati personali (artt. 17 e 21 del Regolamento), nei confronti della Bees Srl (di seguito anche solo “Società”), di avere ricevuto il giorno successivo una conferma di accoglimento della sua istanza ma di essere stato tuttavia successivamente destinatario di 33 ulteriori comunicazioni commerciali via email da parte della medesima Società, l’Ufficio ha avviato un’istruttoria preliminare chiedendo, ai sensi dell’art. 157 del Codice, informazioni alla predetta Società con nota del 28 gennaio 2026 (prot. n. 11827).
+In riscontro la Società, con dichiarazioni della cui veridicità risponde penalmente ai sensi dell’art. 168 del Codice, ha rappresentato di avere regolarmente gestito le richieste del reclamante, provvedendo alla cancellazione dei suoi dati dal proprio database ma non anche dal proprio CRM-Customer Relationship Management. Ciò, a causa di un mero errore umano, dovuto alla contestuale ricezione di un’ulteriore email con la quale il medesimo interessato chiedeva informazioni in merito ad una spedizione in corso (nota del 6 febbraio 2026, prot. n.17761).
+Con successive note del 22 aprile 2026 (acquisita agli atti in data 28 aprile 2026, prot. 65287) e del 30 aprile 2026 (acquisita agli atti in data 4 maggio 2026, prot. n. 67230), la Società ha inoltre dato esplicita conferma della successiva avvenuta cancellazione dei dati del reclamante anche dal proprio CRM.
+Si dà infine atto che, con nota del 24 aprile 2026, acquisita agli atti in data 27 aprile 2026 (prot. n. 64142), il reclamante ha fatto pervenire le proprie controdeduzioni rispetto alle dichiarazioni del titolare nelle quali ha ribadito le proprie ragioni, contestando la liceità della condotta e del trattamento dei suoi dati personali operati dalla Società.
+2. AVVIO DEL PROCEDIMENTO PER L’ADOZIONE DEI PROVVEDIMENTI CORRETTIVI E SANZIONATORI E DIFESE DELLA PARTE
+2.1. Avvio del procedimento (art. 166, comma 5, del Codice)
+In base agli elementi sopra descritti, con nota del 23 giugno 2026 (prot. n. 97390), notificata ai sensi dell’art. 166, comma 5 del Codice, l’Ufficio ha avviato il procedimento per l’adozione dei provvedimenti di cui all’art. 58, par. 2 del Regolamento nei confronti del titolare del trattamento, invitandolo a produrre scritti difensivi o documenti ovvero a chiedere di essere sentito dall’Autorità (art. 166, commi 6 e 7, del Codice, nonché art. 18, comma 1, della l. 24 novembre 1981, n. 689).
+La presunta violazione contestata ha riguardato le seguenti norme:
+- art. 5, par. 2 del Regolamento, violazione del principio di accountability, essendosi dimostrata incapace di garantire l’effettiva applicazione dei diritti di protezione dei dati esercitati dall’interessato;
+- artt. 17 e 21 del Regolamento per la violazione dei diritti di cancellazione e opposizione;
+- art. 130 del Codice per l’invio di email promozionali in assenza del consenso dell’interessato.
+2.2. Difese della Parte (art. 166, comma 6, del Codice)
+Con memoria del 16 luglio 2026, acquisita agli atti in pari data (prot. n. 109425), il titolare del trattamento ha fatto pervenire le proprie memorie difensive con le quali, oltre a ribadire quando già dichiarato in sede istruttoria, senza contestare nel merito le violazioni addebitategli dall’Ufficio, ha precisato, da un lato, le ragioni e circostanze che hanno portato alla commissione dell’errore umano dal quale è scaturita la vicenda in esame e, dall’altro, le misure implementate al fine di prevenire il ripetersi di eventi analoghi.
+Più nel dettaglio, sotto un primo profilo, è stato rappresentato che all’epoca dei fatti la Società disponeva di una procedura interamente manuale, definita in atti dalla stessa Società “non sufficientemente robusta”, per la gestione delle istanze di opposizione e cancellazione degli interessati, che richiedeva che un operatore intervenisse manualmente su due sistemi distinti: “1. accesso al HubSpot ed eliminazione del profilo dell’utente dal CRM; 2. accesso al backend Sylius e cancellazione dell’utente dal nostro database”.
+Partendo da tale presupposto, nel sottolineare la natura del tutto colposa della violazione, essa ha, sotto altro profilo, dichiarato di avere intrapreso “un'azione correttiva profonda e strutturale”, reingegnerizzando l’intero processo di gestione delle istanze di cancellazione.
+In particolare, è stato rappresentato il passaggio da un processo manuale a uno automatizzato, attraverso lo sviluppo di una procedura centralizzata grazie alla quale è sufficiente che l’operatore cancelli l'utente dal sistema di backend (Sylius), innescandosi una sincronizzazione automatica con il CRM (HubSpot) e l’invio automatico di una email di conferma all’interessato. È stata poi prevista una procedura di emergenza per la cancellazione manuale dei dati anche in caso di malfunzionamento del sistema di backend. Infine, è stata avviata un'attività di formazione interna per i dipendenti e introdotte specifiche ed omogenee privacy policy per la gestione delle “casistiche GDPR”.
+La Società, quindi, nel manifestare la propria intenzione di “proseguire nel percorso di aggiornamento e miglioramento costante dei nostri presidi a tutela dei nostri clienti”, ha indicato altresì ulteriori misure implementate per una più efficace e trasparente gestione delle istanze di cancellazione degli interessati.
+3. VALUTAZIONI DELL’AUTORITÀ IN ORDINE AL MANCATO RISCONTRO ALLA RICHIESTA DI INFORMAZIONI DELL’UFFICIO
+In base ai profili fattuali sopra evidenziati e alle affermazioni rese in sede di riscontro, di cui, come detto, il dichiarante risponde ai sensi dell’art. 168 Codice, si ritiene di confermare le violazioni rilevate nell’atto di contestazione.
+3.1 Sulla violazione del principio di accountability
+In base al principio di accountability, il titolare del trattamento deve conformarsi ed essere in grado di comprovare il rispetto dei principi e degli adempimenti previsti dal Regolamento e di avere quindi effettivamente tutelato i diritti di protezione dei dati personali degli interessati. È necessaria una valutazione ponderata di tutte le scelte connesse ai trattamenti di dati personali e un atteggiamento proattivo del titolare chiamato ad una costante verifica della persistenza nel tempo dell’efficacia e correttezza delle scelte effettuate e delle misure implementate.
+La ratio della previsione di cui all’art. 5, par. 2 del GDPR, impone infatti al titolare, ormai fin dal 2018, comportamenti fondati sulla consapevole adozione delle misure e delle soluzioni più adeguate al conseguimento degli obiettivi di conformità e tutela, nonché coerenti con lo stato dell’arte tecnologica.
+Nel caso di specie, le procedure per la gestione delle istanze di cancellazione degli interessati implementate dal titolare sono apparse rudimentali. Ferma restando, infatti, la neutralità del Regolamento rispetto all’adozione o meno di soluzioni tecnologiche che ne possano favorire l’effettiva applicazione, è emersa non solo un’anacronistica assenza di misure tecniche per la gestione delle istanze di cancellazione ma anche di eventuali accorgimenti volti a rendere realmente efficace la procedura manuale prevista all’epoca dei fatti, non a caso giudicata come “poco robusta” dallo stesso titolare. Ciò tenuto, altresì, conto delle dimensioni della società che, partita nel 2017 come start-up, si definisce ora come leader nel mercato ready-to-eat meal box e vanta un fatturato di quasi €2.000.000 (due milioni di euro).
+Si ritiene quindi accertata la violazione da parte del titolare del trattamento del principio di accountability di cui all’art. 5, par. 2 del Regolamento.
+3.2 Sulla violazione dei diritti di opposizione e cancellazione dei dati dell’interessato.
+Le circostanze fattuali occorse dimostrano per tabulas che, a causa dell’assenza di misure, tecniche o organizzative, policy o procedure adeguate ad una corretta gestione delle istanze di esercizio dei diritti privacy, la richiesta di opposizione al trattamento dei dati personali dell’interessato per finalità di “invio di materiale pubblicitario o di vendita diretta o per il compimento di ricerche di mercato o di comunicazione commerciale” e quella contestuale di cancellazione degli stessi non sono state adeguatamente considerate e gestite dal titolare.
+Risulta comprovato, infatti, che nonostante l’interessato abbia avuto conferma dell’accoglimento della sua istanza, abbia comunque ricevuto ulteriori comunicazioni di carattere commerciale (circa 33) in quanto i suoi dati non erano stati cancellati dal CRM della Società.
+Con riferimento a tale ultimo data base, la Società, in qualità di titolare del trattamento, ha quindi posto in essere una condotta diametralmente opposta a quella che avrebbe dovuto tenere, per effetto dell’esercizio dei richiamati diritti determinandone la violazione.
+In base all’art. 21, par. 3 del Regolamento, infatti, “qualora l'interessato si opponga al trattamento per finalità di marketing diretto, i dati personali non sono più oggetto di trattamento per tali finalità” (cfr. anche art. 130, comma 2 del Codice) e in base all’art. 17 del Regolamento “l'interessato ha il diritto di ottenere dal titolare del trattamento la cancellazione dei dati personali che lo riguardano senza ingiustificato ritardo e il titolare del trattamento ha l'obbligo di cancellare senza ingiustificato ritardo i dati personali, se […] “revoca il consenso su cui si basa il trattamento conformemente all'articolo 6, paragrafo 1, lettera a), o all'articolo 9, paragrafo 2, lettera a), e se non sussiste altro fondamento giuridico per il trattamento”.
+Si ritiene quindi accertata la violazione da parte del titolare del trattamento dei diritti di cancellazione e opposizione di cui agli artt. 17 e 21 del Regolamento.
+3.3. Sull’invio di email promozionali in assenza del consenso dell’interessato
+La doglianza pervenuta riguarda anche la ricezione di comunicazioni promozionali indesiderate via email nonostante l’opposizione esplicita dell’interessato. Omettendo di cancellare i dati del reclamante dal proprio CRM la Società ha, infatti, proseguito a trattarli per finalità di marketing, inviando comunicazioni di carattere commerciale in assenza di un’idonea condizione di liceità a fondamento del predetto trattamento di dati personali.
+Le comunicazioni di natura promozionale integrano una fattispecie che soggiace alla disciplina originata dalla direttiva 2002/58/CE e recepita nell’ordinamento italiano nel Titolo X del Codice. In particolare, si richiama quanto disposto dall’art. 130, comma 2 del Codice in base al quale l’invio di comunicazioni elettroniche per finalità commerciali tramite (tra gli altri mezzi) la posta elettronica è consentito solo con il consenso del contraente o utente, potendosi ammettere una deroga unicamente nel caso in cui l’indirizzo email - e solo l’indirizzo email - sia stato rilasciato dall’interessato nel contesto di una vendita di beni o servizi analoghi e ferma, in tale caso, la possibilità per l’interessato di opporsi in ogni momento alla ricezione di tali comunicazioni (comma 4).
+Nel caso in esame, pur non emergendo la presenza di un eventuale precedente consenso dell’interessato all’invio di comunicazioni di carattere commerciale o di eventuali rapporti contrattuali in essere con la società, è certa l’esplicita opposizione da parte di quest’ultimo al trattamento dei dati suoi dati personali per finalità di “invio di materiale pubblicitario o di vendita diretta o per il compimento di ricerche di mercato o di comunicazione commerciale” così come risulta accertato che il titolare abbia, cionondimeno, proseguito nell’invio all’interessato di tali comunicazioni.
+Si ritiene quindi accertato che il titolare abbia inviato all’interessato comunicazioni di carattere commerciale (e segnatamente, secondo la documentazione in atti, 33 comunicazioni), in assenza di un’idonea condizione di liceità, in violazione dell’art. 6, par. 1, lett. a) del Regolamento, nonché dell’art. 130 del Codice.
+4. CONCLUSIONI
+Alla luce di tali considerazioni, risultano confermati i profili oggetto di contestazione con l’atto di avvio del procedimento di cui all’art. 166 del Codice, in quanto le dichiarazioni rese nel corso dell’istruttoria e le difese addotte non sono idonee a superare i rilievi formulati dall’Ufficio e, peraltro, non ricorre alcuno dei casi previsti dall’art. 11 del regolamento n. 1/2019.
+Pertanto, l’Autorità rileva l’illiceità della condotta posta in essere dal titolare del trattamento nei termini sopra descritti in violazione degli artt. 5, par. 2, 17 e 21 del Regolamento nonché 130 del Codice.
+5. ORDINANZA-INGIUNZIONE
+Ai sensi degli artt. 58, par. 2, lett. i) del Regolamento e dell’art. 166 del Codice, il Garante ha il potere di infliggere una sanzione amministrativa pecuniaria ai sensi dell’art. 83 del Regolamento, mediante l’adozione di una ordinanza ingiunzione (v. artt. 18, l. 24 novembre 1981, n. 689 e 16, comma 1, del regolamento del Garante n. 1/2019).
+5.1. Valutazione della condotta e individuazione della sanzione applicabile
+Tenuto conto che la violazione delle predette disposizioni ha avuto luogo in conseguenza di un’unica condotta, trova applicazione l’art. 83, par. 3, del Regolamento, ai sensi del quale l’importo totale della sanzione amministrativa pecuniaria non supera l’importo specificato per la violazione più grave. Considerato che, nel caso di specie, le violazioni più gravi sono soggette alla sanzione prevista dall’art. 83, par. 5 del Regolamento, come richiamato anche dall’art. 166, comma 2, del Codice, l’importo totale della sanzione è da quantificarsi fino a euro 20.000.000.
+6.2. Quantificazione della sanzione amministrativa pecuniaria (art. 83, par. 2, del Regolamento)
+La sanzione amministrativa pecuniaria va determinata nell’ammontare, in funzione delle circostanze di ogni singolo caso, tenendo in debito conto gli elementi previsti dall’art. 83, par. 2, del Regolamento.
+Tenuto conto che:
+- sebbene sia scaturita da una mancanza responsabilizzazione nelle procedure di gestione delle istanze di esercizio dei diritti di protezione dei dati degli interessati, ha in concreto riguardato dati comuni relativi ad un solo interessato (cfr. art. 83, par. 2, lett. a) e g), del Regolamento);
+- la condotta è da imputarsi alla colpa lieve, sub specie di negligenza, e non al dolo del titolare (cfr. art. 83, par. 2, lett. b), del Regolamento);
+si ritiene che, nel caso di specie, il livello di gravità della violazione commessa dal titolare del trattamento sia basso (cfr. Comitato europeo per la protezione dei dati, “Linee guida 4/2022 sul calcolo delle sanzioni amministrative pecuniarie ai sensi del GDPR” del 24 maggio 2023, punto 60).
+Ciò premesso, nel considerare il volume di affari del titolare del trattamento, si ritiene che, ai fini della quantificazione della sanzione, debbano essere prese in considerazione le seguenti circostanze
+- la società ha prontamente posto in essere non solo azioni concrete per rimediare alla violazione occorsa, cancellando i dati dell’interessato ma anche per prevenire il verificare di eventi analoghi in futuro (cfr. art. 83, par. 2, lett. c), del Regolamento);
+- la condotta è imputabile alla colpa lieve del titolare del trattamento (cfr. art. 83, par. 2, lett. d), del Regolamento);
+- l’assenza di precedenti violazioni pertinenti commesse dal medesimo titolare (cfr. art. 83, par. 2, lett. e), del Regolamento);
+- l’elevato grado di cooperazione con l’Autorità durante l’attività istruttoria svolta (cfr. art. 83, par. 2, lett. f), del Regolamento);
+- l'ampio volume di affari della Società, la sua operatività nel settore dal 2017 (cfr. art. 83, par. 2 lett. k del Regolamento).
+In ragione dei suddetti elementi, valutati nel loro complesso, e in base ai principi di effettività, proporzionalità e dissuasività previsti dall’art. 83, par. 1, del Regolamento, si ritiene di determinare l’ammontare della sanzione pecuniaria nella misura di euro 2.000 (duemila/00) per la violazione degli artt. 5, par. 2, 17 e 21 del Regolamento nonché dell’art. 130 del Codice.
+In conclusione, si ritiene che, ai sensi dell’art. 166, comma 7, del Codice e dell’art. 16, comma 1, del regolamento del Garante n. 1/2019, si debba applicare la sanzione accessoria della pubblicazione del presente capo del provvedimento contenente l’ordinanza-ingiunzione sul sito internet del Garante, in ragione del particolare disvalore delle violazioni rilevate.
+PER QUESTI MOTIVI
+ai sensi degli artt. 57 e 83 del Regolamento, si dichiara l’illiceità della condotta e dei trattamenti posti in essere dalla società Bees s.r.l. con sede legale in Milano, Piazza Eleonora Duse 2, cf 0986721096, per la violazione degli artt. 5, par. 2, 17 e 21 del Regolamento nonché dell’art. 130 del Codice, nei termini di cui in motivazione;
+SI ORDINA
+ai sensi degli artt. 58, par. 2, lett. i) e 83 del Regolamento, nonché dell’art. 166 del Codice, al predetto titolare di pagare la somma di euro 2.000 (duemila/00) a titolo di sanzione amministrativa pecuniaria per le violazioni indicate in motivazione.
+SI INGIUNGE
+al predetto titolare, in caso di mancata definizione della controversia ai sensi dell’art. 166, comma 8, del Codice, di pagare la somma di 2.000 (duemila/00) secondo le modalità indicate in allegato, entro 30 giorni dalla notificazione del presente provvedimento, pena l’adozione dei conseguenti atti esecutivi a norma dell’art. 27 della legge n. 689/1981.
+Si rappresenta che, ai sensi dell’art. 166, comma 8, del Codice, resta salva la facoltà per il trasgressore di definire la controversia mediante il pagamento – sempre secondo le modalità indicate in allegato – di un importo pari alla metà della sanzione irrogata entro il termine di cui all’art. 10, comma 3, del d.lgs. 1° settembre 2011, n. 150 previsto per la proposizione del ricorso come di seguito indicato;
+SI DISPONE
+- ai sensi dell’art. 154-bis, comma 3, del Codice e dell’art. 37 del regolamento del Garante n. 1/2019, la pubblicazione del presente provvedimento sul sito internet del Garante;
+- ai sensi dell’art. 166, comma 7, del Codice e dell’art. 16, comma 1, del regolamento del Garante n. 1/2019, la pubblicazione dell’ordinanza ingiunzione sul sito internet del Garante;
+- ai sensi dell’art. 17 del regolamento del Garante n. 1/2019, l’annotazione delle violazioni e delle misure adottate in conformità all’art. 58, par. 2, del Regolamento nel registro interno dell’Autorità previsto dall’art. 57, par. 1, lett. u), del Regolamento.
+Ai sensi dell’art. 78 del Regolamento, nonché degli artt. 152 del Codice e 10 del d.lgs. 1° settembre 2011, n. 150, avverso il presente provvedimento è possibile proporre opposizione all’autorità giudiziaria ordinaria, con ricorso depositato presso il tribunale ordinario del luogo individuato nel medesimo art. 10, a pena di inammissibilità, entro il termine di trenta giorni dalla data di comunicazione del provvedimento ovvero entra sessanta giorni se il ricorrente risiede all’estero.
+Roma, 3 settembre 2026
+IL PRESIDENTE
+Stanzione
+IL RELATORE
+Cerrina Feroni
+IL SEGRETARIO GENERALE
+Montuori
+Scheda
+Doc-Web
+10301671
+Data
+03/09/26
+Argomenti
+Comunicazioni indesiderate
+Accountability
+Tipologie
+Ordinanza ingiunzione o revoca
+Vedi anche (10)
+Provvedimento dell'11 aprile 2024 [10008019]
+Provvedimento del 13 novembre 2024
+Provvedimento del 6 giugno 2024 [10029424]
+Ordinanza di ingiunzione nei confronti di Iren Mercato S.p.A. - 13 maggio 2021 [9670025]
+Marketing: dal Garante privacy sanzione di 27 milioni e 800 mila euro a Tim
+Provvedimento del 20 giugno 2024 [10040382]
+Provvedimento del 26 settembre 2024 [10072622]
+Newsletter del 26 giugno 2024 - FSE 2.0, Garante Privacy: al via procedimenti nei confronti di 18 Regioni e 2 Province autonome - Telemarketing, dal Garante sanzione di oltre 6 milioni di euro a Eni Plenitude - Riconoscimento facciale: Garante sanziona una concessionaria - PMI, con Olivia 15 corsi gratuiti sul Gdpr e test di controllo
+Provvedimento del 14 aprile 2023 [9893693]
+Provvedimento del 24 aprile 2024 [10025835]
+-->
+-->
+Footer

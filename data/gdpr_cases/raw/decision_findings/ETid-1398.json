@@ -1,0 +1,15 @@
+{
+ "case_id": "GE5",
+ "etid": 1398,
+ "chars": 4238,
+ "document": "summary",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "38",
+   "status": "violated",
+   "quote": "Diese Funktion dürfen gemäß Art. 38 Abs. 6 Satz 2 Datenschutz-Grundverordnung (DS-GVO) ausschließlich Personen ausüben, die keinen Interessenkonflikten durch andere Aufgaben unterliegen."
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,782 @@
+{
+  "case_id": "GM8",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Kaufland Romania SCS is a commercial retail chain established in Romania, subject to GDPR Art. 3(1)",
+      "polarity": "present",
+      "support_quote": "Kaufland Romania SCS is a commercial retail chain operating stores in Romania"
+    },
+    {
+      "fid": "F2",
+      "label": "Kaufland operates video surveillance in store parking lots capturing images of persons and vehicle license plates",
+      "polarity": "present",
+      "support_quote": "video recording containing images of that person, captured in the parking lot of one of its stores"
+    },
+    {
+      "fid": "F3",
+      "label": "Store manager allowed an employee to access the video monitoring room at the store",
+      "polarity": "present",
+      "support_quote": "the store manager allowed an employee to access the video monitoring room at the store"
+    },
+    {
+      "fid": "F4",
+      "label": "Employee used personal mobile phone to capture images of video recordings on monitoring screens",
+      "polarity": "present",
+      "support_quote": "the employee used a personal mobile phone to capture images of the video recordings playing on the monitoring screens"
+    },
+    {
+      "fid": "F5",
+      "label": "Employee transmitted captured images to a third party via WhatsApp",
+      "polarity": "present",
+      "support_quote": "The employee then transmitted the captured images to a third party via WhatsApp"
+    },
+    {
+      "fid": "F6",
+      "label": "Third party published the images through an online newspaper publication",
+      "polarity": "present",
+      "support_quote": "That third party subsequently published the images through an online publication"
+    },
+    {
+      "fid": "F7",
+      "label": "Published images revealed image of a person and a vehicle license plate number affecting two data subjects",
+      "polarity": "present",
+      "support_quote": "The published images revealed the image of a person and a vehicle license plate number. Two data subjects were affected"
+    },
+    {
+      "fid": "F8",
+      "label": "Kaufland had not taken measures to ensure persons under its authority processed data only on its instructions",
+      "polarity": "present",
+      "support_quote": "had not taken measures to ensure that individuals acting under its authority who had access to personal data processed them only on its instructions"
+    },
+    {
+      "fid": "F9",
+      "label": "Kaufland had not implemented measures to continuously protect the data",
+      "polarity": "present",
+      "support_quote": "had also not implemented measures to continuously protect the data"
+    },
+    {
+      "fid": "F10",
+      "label": "Data subject alerted Kaufland about the published images; Kaufland then submitted a data breach notification",
+      "polarity": "present",
+      "support_quote": "A data subject alerted Kaufland Romania SCS... Kaufland Romania SCS subsequently submitted a data breach notification"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Kaufland violated the integrity and confidentiality principle under GDPR Art. 5(1)(f)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Kaufland violated the security of processing obligation under GDPR Art. 32(1)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether Kaufland violated the obligation to ensure persons under its authority process data only on instructions under GDPR Art. 32(4) and Art. 29",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether a personal data breach occurred and whether Kaufland complied with notification obligations under GDPR Arts. 33-34",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Kaufland was required to conduct a DPIA under GDPR Art. 35(3)(c) for video surveillance of publicly accessible area",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether Kaufland complied with Romanian Law 190/2018 Art. 5 regarding video surveillance in the workplace",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Kaufland can demonstrate compliance under the accountability principle of GDPR Art. 5(2)",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle: personal data must be processed with appropriate security against unauthorised or unlawful processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller must be responsible for and able to demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure and demonstrate GDPR compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 29",
+      "label": "Persons under controller authority with access to personal data shall not process except on controller instructions",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 32(1)",
+      "label": "Controller must implement appropriate technical and organisational measures ensuring security appropriate to risk including ongoing confidentiality",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 32(4)",
+      "label": "Controller must take steps to ensure persons under its authority with access to personal data do not process except on controller instructions",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 4(12)",
+      "label": "Personal data breach means breach of security leading to unauthorised disclosure of or access to personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Controller must notify supervisory authority of personal data breach without undue delay and within 72 hours of becoming aware",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 34(1)",
+      "label": "Controller must communicate breach to data subject without undue delay when breach likely results in high risk to rights and freedoms",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 35(1) and 35(3)(c)",
+      "label": "DPIA required for systematic monitoring of publicly accessible area on a large scale",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "Romanian Law 190/2018 Art. 5",
+      "label": "Video surveillance in workplace requires justified legitimate interests, employee information, trade union consultation, less intrusive means assessment, and proportionate retention not exceeding 30 days",
+      "authority": "binding",
+      "jurisdiction": "Romania",
+      "effective_as_of": "2018-08-31"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Infringements of basic principles including Art. 5 subject to fines up to EUR 20M or 4% worldwide annual turnover",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Infringements of controller obligations under Arts. 25-39 subject to fines up to EUR 10M or 2% worldwide annual turnover",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "Romanian Law 190/2018 Art. 12(3)",
+      "label": "Infringement of Arts. 3-9 of Law 190/2018 constitutes contravention sanctioned under GDPR Art. 83(5)",
+      "authority": "binding",
+      "jurisdiction": "Romania",
+      "effective_as_of": "2018-08-31"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 37(1)(b)",
+      "label": "DPO designation required where core activities require regular and systematic monitoring of data subjects on a large scale",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Kaufland processed personal data via video surveillance but failed to ensure appropriate security. The employee captured and transmitted images to a third party who published them, constituting unauthorised disclosure. Kaufland had not implemented measures to continuously protect data (F9) or ensure processing only on instructions (F8), directly failing the integrity and confidentiality requirement."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Kaufland cannot demonstrate compliance with Art. 5(1) given the established absence of measures to ensure instruction-only processing and continuous data protection. The accountability principle requires demonstrable compliance, which is absent here."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 32(1) requires appropriate technical and organisational measures including ongoing confidentiality. Kaufland failed to restrict access to the monitoring room, failed to prevent use of personal recording devices, and had no measures for continuous data protection. The risk of unauthorised disclosure from video surveillance of a public area is foreseeable, yet no commensurate measures were implemented."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 32(4) requires steps to ensure persons under controller authority do not process data except on instructions. Kaufland explicitly had not taken such measures. The store manager allowed employee access to the monitoring room, and the employee processed data (captured and transmitted images) without authorisation, demonstrating the complete absence of required controls."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 29 prohibits processing by persons under controller authority except on controller instructions. The employee acted contrary to any legitimate instruction by capturing and transmitting surveillance footage. Kaufland failed to implement any framework ensuring compliance with this prohibition."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I4",
+      "result": "satisfied",
+      "reasoning": "The incident meets the definition of personal data breach under Art. 4(12): there was a breach of security (employee unauthorised capture) leading to unauthorised disclosure (publication in newspaper) of personal data (images and license plate) of two data subjects."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "Kaufland did submit a breach notification after being alerted by a data subject. However, the breach was detected by the data subject rather than Kaufland, raising concerns about whether notification occurred within 72 hours of awareness and whether Kaufland had adequate breach detection mechanisms. Partial compliance acknowledged."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "requires-fact",
+      "reasoning": "Publication of personal images in a newspaper likely constitutes high risk to rights and freedoms, triggering Art. 34(1) obligation to communicate to data subjects. The facts do not confirm whether Kaufland communicated the breach to both affected data subjects. Further fact-finding needed."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F1",
+        "F2"
+      ],
+      "issue_ref": "I5",
+      "result": "requires-fact",
+      "reasoning": "Kaufland operates video surveillance of a publicly accessible parking lot as a large retail chain, triggering Art. 35(3)(c) DPIA requirement. The absence of adequate security measures suggests no DPIA was conducted, but this requires confirmation. The overall compliance failures make it likely no adequate DPIA exists."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Romanian Law 190/2018 Art. 5 requires specific conditions for workplace video surveillance including employee information, trade union consultation, and proportionate retention. The fundamental failure to implement access controls and instruction-only processing frameworks indicates non-compliance with the safeguards required under Art. 5. The absence of basic organisational measures suggests the broader Art. 5 framework was not properly implemented."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 24(1) requires appropriate technical and organisational measures to ensure and demonstrate GDPR compliance. Kaufland failed to implement such measures regarding its video surveillance system, as evidenced by the absence of access controls and data protection measures."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4",
+        "A5",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A9"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A10"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A10",
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement technical and organisational measures to restrict physical access to video monitoring rooms to authorised personnel only (e.g., key card access, access logs)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Implement policy and technical controls prohibiting personal recording devices in video monitoring rooms",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Ensure all employees with access to personal data sign confidentiality undertakings and receive regular data protection training",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Conduct a Data Protection Impact Assessment for video surveillance systems across all stores covering systematic monitoring of publicly accessible areas",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Review and document breach notification procedures to ensure notifications within 72 hours of awareness and communication of high-risk breaches to data subjects",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Designate a Data Protection Officer given large-scale systematic monitoring of data subjects",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Comply with Romanian Law 190/2018 Art. 5 requirements: consult trade unions or employee representatives, ensure employee information, verify less intrusive means, limit retention to 30 days unless legally justified",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Romania",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Maintain records of processing activities for video surveillance under GDPR Art. 30",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Review and update data protection policies to demonstrate accountability under GDPR Art. 5(2) and Art. 24",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F8",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of measures to ensure instruction-only processing raises integrity and confidentiality issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F9",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of continuous data protection measures raises integrity and confidentiality issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Employee capturing screen images with personal phone demonstrates security failure"
+    },
+    {
+      "eid": "E4",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Explicit absence of instruction-only processing measures triggers Art. 32(4)/29 issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F6",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Publication of personal data in newspaper constitutes personal data breach"
+    },
+    {
+      "eid": "E6",
+      "src": "F2",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Video surveillance of publicly accessible parking lot triggers DPIA requirement"
+    },
+    {
+      "eid": "E7",
+      "src": "F2",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Video surveillance at workplace triggers Romanian Law 190/2018 Art. 5 requirements"
+    },
+    {
+      "eid": "E8",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(f) integrity and confidentiality principle applied to the security failures"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability principle applied to inability to demonstrate compliance"
+    },
+    {
+      "eid": "E10",
+      "src": "R5",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 32(1) security obligation applied to absence of technical and organisational measures"
+    },
+    {
+      "eid": "E11",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 32(4) instruction-only processing obligation applied to employee access failure"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 29 processing under authority obligation applied to unauthorised employee processing"
+    },
+    {
+      "eid": "E13",
+      "src": "R7",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 4(12) breach definition applied to confirm personal data breach occurred"
+    },
+    {
+      "eid": "E14",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 33(1) notification obligation applied to breach notification timing"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 34(1) communication to data subject obligation applied to high-risk breach"
+    },
+    {
+      "eid": "E16",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 35(3)(c) DPIA requirement applied to large-scale public area monitoring"
+    },
+    {
+      "eid": "E17",
+      "src": "R11",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Romanian Law 190/2018 Art. 5 applied to workplace video surveillance"
+    },
+    {
+      "eid": "E18",
+      "src": "R3",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 24(1) controller responsibility applied to absence of compliance measures"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to ensure integrity and confidentiality establishes non-compliance"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to demonstrate accountability establishes non-compliance"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Failure to implement security measures establishes non-compliance"
+    },
+    {
+      "eid": "E22",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Failure to ensure instruction-only processing establishes non-compliance"
+    },
+    {
+      "eid": "E23",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Violation of Art. 29 establishes non-compliance"
+    },
+    {
+      "eid": "E24",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Partial compliance with breach notification indicates non-compliance concerns"
+    },
+    {
+      "eid": "E25",
+      "src": "A8",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Uncertain communication to data subjects indicates potential non-compliance"
+    },
+    {
+      "eid": "E26",
+      "src": "A9",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Likely absence of DPIA indicates non-compliance"
+    },
+    {
+      "eid": "E27",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Violation of Romanian Law 190/2018 Art. 5 establishes national non-compliance"
+    },
+    {
+      "eid": "E28",
+      "src": "R1",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Integrity and confidentiality violation requires policy review"
+    },
+    {
+      "eid": "E29",
+      "src": "R5",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Security obligation requires access restriction measures"
+    },
+    {
+      "eid": "E30",
+      "src": "R5",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Security obligation requires prohibition of personal recording devices"
+    },
+    {
+      "eid": "E31",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Instruction-only processing obligation requires confidentiality undertakings and training"
+    },
+    {
+      "eid": "E32",
+      "src": "R10",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "DPIA requirement triggers obligation to conduct assessment"
+    },
+    {
+      "eid": "E33",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Breach notification obligation requires procedural review"
+    },
+    {
+      "eid": "E34",
+      "src": "R15",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Large-scale monitoring triggers DPO designation obligation"
+    },
+    {
+      "eid": "E35",
+      "src": "R11",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Romanian workplace surveillance rules trigger specific compliance obligations"
+    },
+    {
+      "eid": "E36",
+      "src": "R12",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(a) fine tier applies to Art. 5 violations"
+    },
+    {
+      "eid": "E37",
+      "src": "R13",
+      "dst": "C2",
+      "type": "applies-to",
+      "justification": "Art. 83(4)(a) fine tier applies to Arts. 25-39 violations"
+    },
+    {
+      "eid": "E38",
+      "src": "A11",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Failure under Art. 24(1) contributes to non-compliance determination"
+    },
+    {
+      "eid": "E39",
+      "src": "R14",
+      "dst": "C5",
+      "type": "applies-to",
+      "justification": "Romanian Law 190/2018 Art. 12(3) sanctions apply to Art. 5 violation of that law"
+    },
+    {
+      "eid": "E40",
+      "src": "R3",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Controller responsibility obligation requires maintaining processing records"
+    }
+  ]
+}

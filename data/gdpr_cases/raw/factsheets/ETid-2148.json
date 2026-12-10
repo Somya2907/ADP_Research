@@ -1,0 +1,135 @@
+{
+ "case_id": "GH8",
+ "kept": [
+  {
+   "fact": "Hora Credit IFN SA is a non-bank financial institution (IFN) operating in Romania.",
+   "origin": "background",
+   "quote": "operatorul Hora Credit IFN SA"
+  },
+  {
+   "fact": "The investigation was initiated following a complaint.",
+   "origin": "background",
+   "quote": "Sancțiunile au fost aplicate ca urmare a unei plângeri"
+  },
+  {
+   "fact": "The complainant reported that Hora Credit IFN SA sent documents containing the personal data of another person (a client of the operator) to the complainant's e-mail address.",
+   "origin": "complainant_statement",
+   "quote": "operatorul Hora Credit IFN SA a transmis petentului pe adresa sa de e-mail documente ce conțineau datele personale ale unei alte persoane, client al operatorului"
+  },
+  {
+   "fact": "The complainant notified Hora Credit IFN SA about the error of sending another person's data to the wrong e-mail address.",
+   "origin": "conduct",
+   "quote": "petentul a sesizat respectiva eroare operatorului"
+  },
+  {
+   "fact": "Despite being notified of the error, Hora Credit IFN SA did not remedy the issue and continued sending messages to the complainant's e-mail address.",
+   "origin": "conduct",
+   "quote": "Hora Credit IFN SA nu a remediat acest aspect, transmițând în continuare mesaje pe adresa de e-mail a acestuia"
+  },
+  {
+   "fact": "Hora Credit IFN SA did not notify the supervisory authority of the security incident within 72 hours of becoming aware of it.",
+   "origin": "conduct",
+   "quote": "operatorul nu a notificat Autorității de supraveghere incidentul de securitate ce i-a fost adus la cunoștință"
+  },
+  {
+   "fact": "Hora Credit IFN SA did not provide evidence that it communicated a response to the complainant's request for information about the source of collection of their personal data.",
+   "origin": "conduct",
+   "quote": "Hora Credit IFN SA nu a prezentat dovezi cu privire la comunicarea unui răspuns către petent la cererea sa"
+  },
+  {
+   "fact": "The complainant had submitted a request to Hora Credit IFN SA asking for information about the source from which their personal data had been collected.",
+   "origin": "complainant_statement",
+   "quote": "cererea sa prin care solicita informații privind sursa de colectare a datelor sale personale"
+  },
+  {
+   "fact": "Hora Credit IFN SA did not respond to the complainant's data access request within the regulated time limits.",
+   "origin": "conduct",
+   "quote": "în cadrul termenelor reglementate de art. 12 alin. (3) și (4) din același Regulament"
+  },
+  {
+   "fact": "Hora Credit IFN SA processes personal data for the purpose of concluding and executing loan contracts.",
+   "origin": "background",
+   "quote": "operațiunilor de prelucrare a datelor personale în scopul încheierii și executării contractelor de împrumut"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The Romanian National Supervisory Authority (ANSPDCP) completed an investigation of Hora Credit IFN SA in November 2023.",
+   "origin": "assessment",
+   "quote": "Autoritatea Națională de Supraveghere a finalizat în luna noiembrie a anului curent o investigație la operatorul Hora Credit IFN SA",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Hora Credit IFN SA did not adopt sufficient security measures to prevent the unauthorized disclosure of personal data to third parties.",
+   "origin": "assessment",
+   "quote": "Hora Credit IFN SA nu a adoptat suficiente măsuri de securitate a datelor personale",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority ordered Hora Credit IFN SA to implement adequate and effective security measures, both technical and organizational, including validation of collected e-mail addresses, password-protecting transmitted documents, and storing and monitoring logs from its database.",
+   "origin": "sanction",
+   "quote": "implementarea unor măsuri adecvate și eficiente de securitate, atât din punct de vedere tehnic, inclusiv sub aspectul validării certe a adreselor de e-mail colectate, al parolării documentelor transmise, al stocării și monitorizării log-urilor",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered Hora Credit IFN SA to train persons processing data under its authority to identify and immediately limit risks affecting data subjects and to properly manage requests and complaints received.",
+   "origin": "sanction",
+   "quote": "prin instruirea persoanelor ce prelucrează date sub autoritatea sa, în vederea identificării și limitării imediate a riscurilor",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered Hora Credit IFN SA to contact the complainant and request that they delete or destroy the personal information they had accessed as a result of receiving the erroneous messages.",
+   "origin": "sanction",
+   "quote": "contactarea petentului pentru a-i solicita să ia măsuri de ștergere, distrugere, după caz, a informațiilor personale la care a avut acces",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered Hora Credit IFN SA to implement an adequate internal policy for identifying risks, analyzing them, and notifying the authority in case of a security breach within the conditions set out by law.",
+   "origin": "sanction",
+   "quote": "implementării unei politici interne adecvate pentru identificarea riscurilor, analiza acestora și notificarea către ANSPDCP",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered Hora Credit IFN SA to inform its client about the breach of their data security through the erroneous transmission of their data to the complainant.",
+   "origin": "sanction",
+   "quote": "de a-l informa pe clientul său cu privire la încălcarea securității datelor sale prin transmiterea acestora către petent în mod eronat",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered Hora Credit IFN SA to provide the complainant with a response to their data access request.",
+   "origin": "sanction",
+   "quote": "de a comunica petentului un răspuns la cererea sa conform art. 15 alin. (1)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "Hora Credit IFN SA was fined a total of 119,296.8 lei (equivalent to 24,000 euros).",
+   "origin": "sanction",
+   "quote": "operatorul a fost sancționat cu amenzi în cuantum de 119.296,8 lei, echivalentul a 24.000 EURO",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "A fine of 99,414 lei (equivalent to 20,000 euros) was imposed for the security measures violation.",
+   "origin": "sanction",
+   "quote": "amendă în cuantum de 99.414 lei, echivalentul a 20.000 euro pentru încălcarea dispozițiilor art. 32",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "A fine of 9,941.4 lei (equivalent to 2,000 euros) was imposed for failing to notify the supervisory authority of the security incident in time.",
+   "origin": "sanction",
+   "quote": "amendă în cuantum de 9.941,4 lei, echivalentul a 2.000 euro pentru încălcarea dispozițiilor art. 33 alin. (1)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "A fine of 9,941.4 lei (equivalent to 2,000 euros) was imposed for failing to respond to the data subject's access request within the required timeframe.",
+   "origin": "sanction",
+   "quote": "amendă în cuantum de 9.941,4 lei, echivalentul a 2.000 euro pentru încălcarea dispozițiilor art. 15 alin. (1) și art. 12 alin. (3) și (4)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The decision was published on 7 December 2023.",
+   "origin": "background",
+   "quote": "07.12.2023",
+   "reason": "quote not found in the decision"
+  }
+ ]
+}

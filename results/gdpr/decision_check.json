@@ -1,0 +1,2465 @@
+[
+ {
+  "case_id": "GE1",
+  "tier": "easy",
+  "country": "Poland",
+  "source_kind": "decision",
+  "tracker_articles": [
+   31
+  ],
+  "gdpr": {
+   "authority_violated": [
+    31
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    13,
+    14,
+    31
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    31
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [
+    13,
+    14
+   ],
+   "extra_not_in_decision": [
+    5,
+    6
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 17,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 6",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 13",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 14",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GE2",
+  "tier": "easy",
+  "country": "Spain",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    13
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    6,
+    13
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "5",
+    "22",
+    "72"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "5",
+    "22",
+    "72"
+   ]
+  },
+  "findings_kept": 12,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 6",
+    "status": "not_addressed",
+    "quote": "",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 13",
+    "status": "not_addressed",
+    "quote": "",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 5",
+    "status": "not_addressed",
+    "quote": "",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 22",
+    "status": "not_addressed",
+    "quote": "",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 72",
+    "status": "not_addressed",
+    "quote": "",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GE4",
+  "tier": "easy",
+  "country": "Spain",
+  "source_kind": "decision",
+  "tracker_articles": [
+   13
+  ],
+  "gdpr": {
+   "authority_violated": [
+    13
+   ],
+   "teacher_violated": [
+    5,
+    13,
+    31
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    13
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5,
+    31
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "11",
+    "72",
+    "73"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [
+    "11"
+   ],
+   "extra_not_in_decision": [
+    "72",
+    "73"
+   ]
+  },
+  "findings_kept": 14,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 31",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 11",
+    "status": "not_violated",
+    "quote": "el responsable del tratamiento podr\u00e1 dar cumplimiento al deber de informaci\u00f3n establecido en el art\u00edculo 13 del Reglamento (UE) 2016/679 facilitando al afectado la informaci\u00f3n b\u00e1sica",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 72",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 73",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GE5",
+  "tier": "easy",
+  "country": "Germany",
+  "source_kind": "summary",
+  "tracker_articles": [
+   38
+  ],
+  "gdpr": {
+   "authority_violated": [
+    38
+   ],
+   "teacher_violated": [
+    24,
+    38,
+    39
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    38
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    24,
+    39
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "6",
+    "38"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "6",
+    "38"
+   ]
+  },
+  "findings_kept": 1,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 39",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "BDSG Art. 6",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "BDSG Art. 38",
+    "status": "violated",
+    "quote": "Diese Funktion d\u00fcrfen gem\u00e4\u00df Art. 38 Abs. 6 Satz 2 Datenschutz-Grundverordnung (DS-GVO) ausschlie\u00dflich Personen aus\u00fcben, die keinen Interessenkonflikten durch andere Aufgaben unterliegen.",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GE6",
+  "tier": "easy",
+  "country": "Spain",
+  "source_kind": "decision",
+  "tracker_articles": [
+   6
+  ],
+  "gdpr": {
+   "authority_violated": [
+    6
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    14,
+    24,
+    25,
+    28
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    6
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [
+    5,
+    25
+   ],
+   "extra_not_in_decision": [
+    14,
+    24,
+    28
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "6",
+    "28"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "6",
+    "28"
+   ]
+  },
+  "findings_kept": 25,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 14",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 28",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 6",
+    "status": "violated",
+    "quote": "se sancione a SUMINISTRADOR IB\u00c9RICO DE ENERG\u00cdA, S.L., con NIF B67421867, por una infracci\u00f3n del Art\u00edculo 6.1 del RGPD, tipificada en el Art\u00edculo 83.5 del RGPD",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 28",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GE7",
+  "tier": "easy",
+  "country": "Romania",
+  "source_kind": "summary",
+  "tracker_articles": [
+   33
+  ],
+  "gdpr": {
+   "authority_violated": [
+    33
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    9,
+    13,
+    26,
+    32,
+    33,
+    34
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    33
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5,
+    6,
+    9,
+    13,
+    26,
+    32,
+    34
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "3"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "3"
+   ]
+  },
+  "findings_kept": 1,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 6",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 9",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 13",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 26",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 32",
+    "status": "not_decided",
+    "quote": "punerea \u00een aplicare a unor m\u0103suri de securitate tehnice \u0219i organizatorice adecvate specificului prelucr\u0103rii \u0219i riscurilor identificate, pe \u00eentreg ciclul de prelucrare a datelor",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 34",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Law 190/2018 Art. 3",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GE8",
+  "tier": "easy",
+  "country": "Czech Republic",
+  "source_kind": "decision",
+  "tracker_articles": [
+   12
+  ],
+  "gdpr": {
+   "authority_violated": [
+    12
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    15,
+    18,
+    24,
+    25
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    12
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    15
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5,
+    18,
+    24,
+    25
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 3,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 15",
+    "status": "not_violated",
+    "quote": "Subjekt \u00fadaj\u016f podal svou \u017e\u00e1dost o p\u0159\u00edstup k osobn\u00edm \u00fadaj\u016fm odpov\u00eddaj\u00edc\u00ed jeho pr\u00e1vu podle \u010dl. 15 odst. 1 na\u0159\u00edzen\u00ed 2016/679 dne 2. ledna 2022",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 18",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_decided",
+    "quote": "m\u00edra odpov\u011bdnosti spr\u00e1vce \u010di zpracovatele s p\u0159ihl\u00e9dnut\u00edm k technick\u00fdm a organiza\u010dn\u00edm opat\u0159en\u00edm jimi zaveden\u00fdm podle \u010dl. 25 a 32",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GE10",
+  "tier": "easy",
+  "country": "Italy",
+  "source_kind": "decision",
+  "tracker_articles": [
+   28
+  ],
+  "gdpr": {
+   "authority_violated": [
+    28
+   ],
+   "teacher_violated": [
+    5,
+    9,
+    12,
+    17,
+    25,
+    28,
+    32
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    28
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    5,
+    9
+   ],
+   "extra_mentioned": [
+    17,
+    25,
+    32
+   ],
+   "extra_not_in_decision": [
+    12
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "2-septies",
+    "2-sexies",
+    "2-ter"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    "2-septies",
+    "2-ter"
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "2-sexies"
+   ]
+  },
+  "findings_kept": 24,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "violated",
+    "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonch\u00e9 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 9",
+    "status": "violated",
+    "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonch\u00e9 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 12",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 17",
+    "status": "not_decided",
+    "quote": "anche a fronte della richiesta di cancellazione del codice fiscale rivolta dal reclamante al Ministero ai sensi degli artt. 15-22 del Regolamento",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_decided",
+    "quote": "il titolare del trattamento deve mettere \u00abin atto misure tecniche e organizzative adeguate per garantire che siano trattati, per impostazione predefinita, solo i dati personali necessari",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 32",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Codice privacy Art. 2-septies",
+    "status": "violated",
+    "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonch\u00e9 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+    "grounded": true
+   },
+   {
+    "provision": "Codice privacy Art. 2-sexies",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Codice privacy Art. 2-ter",
+    "status": "violated",
+    "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonch\u00e9 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM1",
+  "tier": "medium",
+  "country": "Poland",
+  "source_kind": "decision",
+  "tracker_articles": [
+   33,
+   34
+  ],
+  "gdpr": {
+   "authority_violated": [
+    33,
+    34
+   ],
+   "teacher_violated": [
+    5,
+    28,
+    32,
+    33,
+    34
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    33,
+    34
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    32
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5,
+    28
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 20,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 28",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 32",
+    "status": "not_decided",
+    "quote": "Stwierdzone naruszenie mia\u0142o zwi\u0105zek z brakiem wdro\u017cenia lub nieprawid\u0142owym wdro\u017ceniem przez Sp\u00f3\u0142k\u0119 \u015brodk\u00f3w organizacyjnych i technicznych zapewniaj\u0105cych bezpiecze\u0144stwo danych",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM2",
+  "tier": "medium",
+  "country": "Italy",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   28
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    28
+   ],
+   "teacher_violated": [
+    5,
+    9,
+    24,
+    28,
+    29
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    28
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    24,
+    29
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    9
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "2-quaterdecies",
+    "2-septies"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "2-quaterdecies",
+    "2-septies"
+   ]
+  },
+  "findings_kept": 20,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 9",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_violated",
+    "quote": "una \"responsabilit\u00e0 generale\" sui trattamenti posti in essere (v. art. 5, par. 2 c.d. \"accountability\" e 24 del Regolamento)",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 29",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Codice privacy Art. 2-quaterdecies",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Codice privacy Art. 2-septies",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM3",
+  "tier": "medium",
+  "country": "Spain",
+  "source_kind": "decision",
+  "tracker_articles": [
+   6,
+   13,
+   14
+  ],
+  "gdpr": {
+   "authority_violated": [
+    6,
+    13,
+    14
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    31
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    6,
+    13,
+    14
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    12
+   ],
+   "extra_mentioned": [
+    5,
+    7
+   ],
+   "extra_not_in_decision": [
+    31
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "6"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "6"
+   ]
+  },
+  "findings_kept": 27,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 7",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 12",
+    "status": "not_decided",
+    "quote": "resultar\u00edan aplicables las obligaciones que impone el art\u00edculo 12 del RGPD que indica que se facilite el interesado toda la informaci\u00f3n indicada en los art\u00edculos art\u00edculo 13",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 31",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 6",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM4",
+  "tier": "medium",
+  "country": "Spain",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   13
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    13
+   ],
+   "teacher_violated": [
+    5,
+    13
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    13
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "22",
+    "72"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    "22"
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "72"
+   ]
+  },
+  "findings_kept": 16,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "LOPDGDD Art. 22",
+    "status": "violated",
+    "quote": "El art. 22.4 LOPDGDD dispone lo siguiente: \"El deber de informaci\u00f3n previsto en el art\u00edculo 12 del Reglamento (UE) 2016/679 se entender\u00e1 cumplido mediante la colocaci\u00f3n de un dispositivo informativo en lugar suficientemente visible",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 72",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM5",
+  "tier": "medium",
+  "country": "Germany",
+  "source_kind": "summary",
+  "tracker_articles": [
+   12,
+   13
+  ],
+  "gdpr": {
+   "authority_violated": [
+    12,
+    13
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    13,
+    14,
+    21,
+    25
+   ],
+   "only_in_tracker": [
+    12
+   ],
+   "only_in_document": [],
+   "caught": [
+    12,
+    13
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5,
+    14,
+    21,
+    25
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 2,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 14",
+    "status": "violated",
+    "quote": "Vattenfall hat die potenziellen Kunden aber nicht hinreichend \u00fcber den im Hintergrund durchgef\u00fchrten Abgleich informiert und laut der Datenschutzbeh\u00f6rde damit gegen die Transparenzanforderungen aus der Datenschutz-Grundverordnung (DSGVO) versto\u00dfen.",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 21",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM6",
+  "tier": "medium",
+  "country": "Luxembourg",
+  "source_kind": "decision",
+  "tracker_articles": [
+   37,
+   38,
+   39
+  ],
+  "gdpr": {
+   "authority_violated": [
+    37,
+    38,
+    39
+   ],
+   "teacher_violated": [
+    24,
+    37,
+    38,
+    39
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    37,
+    38,
+    39
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    24
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 12,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM7",
+  "tier": "medium",
+  "country": "Italy",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   6
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    6
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    25,
+    28,
+    32
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5
+   ],
+   "missed": [
+    6
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    24,
+    28,
+    32
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    25
+   ]
+  },
+  "national": {
+   "authority_violated": [
+    "2-ter"
+   ],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [
+    "2-ter"
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 17,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 24",
+    "status": "violated",
+    "quote": "di cui la Regione, titolare del trattamento, deve essere comunque ritenuta responsabile ai sensi degli artt. 5, par. 2 e 24 del Regolamento",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 28",
+    "status": "not_violated",
+    "quote": "la Regione, con il contratto di affidamento del servizio, abbia regolamentato, ai sensi dell'art. 28 del Regolamento, il rapporto con la Societ\u00e0",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 32",
+    "status": "not_decided",
+    "quote": "ai fini della predisposizione delle misure tecniche e organizzative che soddisfino i requisiti stabiliti dal Regolamento, anche sotto il profilo della sicurezza (artt. 24 e 32 del Regolamento)",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM8",
+  "tier": "medium",
+  "country": "Romania",
+  "source_kind": "summary",
+  "tracker_articles": [
+   29,
+   32
+  ],
+  "gdpr": {
+   "authority_violated": [
+    29,
+    32
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    29,
+    32
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    29,
+    32
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5,
+    24
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "5"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "5"
+   ]
+  },
+  "findings_kept": 4,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Law 190/2018 Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM9",
+  "tier": "medium",
+  "country": "Poland",
+  "source_kind": "decision",
+  "tracker_articles": [
+   37,
+   38
+  ],
+  "gdpr": {
+   "authority_violated": [
+    37,
+    38
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    37,
+    38,
+    39
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    37,
+    38
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    39
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5,
+    24
+   ]
+  },
+  "national": {
+   "authority_violated": [
+    "10"
+   ],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [
+    "10"
+   ],
+   "caught": [],
+   "missed": [
+    "10"
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 27,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 39",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM10",
+  "tier": "medium",
+  "country": "Italy",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   17,
+   21
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    6,
+    17,
+    21
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    12,
+    17,
+    21,
+    24,
+    25
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [
+    6
+   ],
+   "caught": [
+    5,
+    6,
+    17,
+    21
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    12,
+    24,
+    25
+   ]
+  },
+  "national": {
+   "authority_violated": [
+    "130"
+   ],
+   "teacher_violated": [
+    "130"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [
+    "130"
+   ],
+   "caught": [
+    "130"
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 14,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 12",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 24",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GM11",
+  "tier": "medium",
+  "country": "United Kingdom",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   32
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    32
+   ],
+   "teacher_violated": [
+    5,
+    9,
+    25,
+    28,
+    30,
+    32,
+    44,
+    45,
+    46
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    32
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [
+    9,
+    25
+   ],
+   "extra_not_in_decision": [
+    28,
+    30,
+    44,
+    45,
+    46
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "10"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "10"
+   ]
+  },
+  "findings_kept": 14,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 9",
+    "status": "not_violated",
+    "quote": "Article 9 GDPR prohibits the processing of 'special categories of personal data' unless certain conditions are met.",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_decided",
+    "quote": "the degree of responsibility of the controller or processor taking into account technical and organisational measures implemented by them pursuant to Articles 25 and 32",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 28",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 30",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 44",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 45",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 46",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "DPA 2018 Art. 10",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH1",
+  "tier": "hard",
+  "country": "Sweden",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   9,
+   35,
+   36
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    9,
+    35,
+    36
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    9,
+    35,
+    36
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    9,
+    35,
+    36
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    6
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 12,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 6",
+    "status": "not_violated",
+    "quote": "The processing of personal data that is normally carried out in order to administer student attendance at the school should be deemed to be necessary due to the head's duties under Chapter 15 Section 16 of the Education Act, and therefore constitutes a task in the public interest under Article 6.1(e)",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH2",
+  "tier": "hard",
+  "country": "Belgium",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   6,
+   12,
+   17
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    6,
+    12,
+    14,
+    17
+   ],
+   "teacher_violated": [
+    5,
+    9,
+    12,
+    13,
+    14,
+    17
+   ],
+   "only_in_tracker": [
+    5
+   ],
+   "only_in_document": [
+    14
+   ],
+   "caught": [
+    5,
+    12,
+    14,
+    17
+   ],
+   "missed": [
+    6
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    9
+   ],
+   "extra_mentioned": [
+    13
+   ],
+   "extra_not_in_decision": []
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 31,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 9",
+    "status": "not_violated",
+    "quote": "la r\u00e9f\u00e9rence \u00e0 un \u00ab \u00e9tiquetage \u00bb politique d'un mandataire d'une fonction publique ou d'un haut fonctionnaire ne r\u00e9v\u00e8le pas \u00e0 lui seul et automatiquement une \u00ab opinion \u00bb politique",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 13",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH3",
+  "tier": "hard",
+  "country": "Finland",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   7,
+   12,
+   21,
+   24,
+   28
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    7,
+    12,
+    14,
+    21,
+    24,
+    28
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    21,
+    25,
+    28
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [
+    14
+   ],
+   "caught": [
+    5,
+    7,
+    12,
+    14,
+    21,
+    28
+   ],
+   "missed": [
+    24
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    25
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    6,
+    13
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 29,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 6",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 13",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_decided",
+    "quote": "rekisterinpit\u00e4j\u00e4n vastuun aste, ottaen huomioon heid\u00e4n 25 ja 32 artiklan nojalla toteuttamansa tekniset ja organisatoriset toimenpiteet",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH4",
+  "tier": "hard",
+  "country": "Spain",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   6,
+   12,
+   13,
+   21
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    6,
+    12,
+    13,
+    21
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    21,
+    31
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    6,
+    12,
+    13,
+    21
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    7,
+    31
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "6",
+    "11"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "6",
+    "11"
+   ]
+  },
+  "findings_kept": 19,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 7",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 31",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 6",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "LOPDGDD Art. 11",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH5",
+  "tier": "hard",
+  "country": "Italy",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   12,
+   13,
+   14,
+   28,
+   35
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    12,
+    13,
+    14,
+    28,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    13,
+    24,
+    26,
+    35
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    12,
+    13,
+    35
+   ],
+   "missed": [
+    14,
+    28
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [
+    24
+   ],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    26
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "2-ter"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "2-ter"
+   ]
+  },
+  "findings_kept": 23,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 24",
+    "status": "violated",
+    "quote": "In base all'art. 24 del Regolamento, tenuto conto della natura, dell'ambito di applicazione, del contesto e delle finalit\u00e0 del trattamento, nonch\u00e9 dei rischi aventi probabilit\u00e0 e gravit\u00e0 diverse per i diritti e le libert\u00e0 delle persone fisiche, spetta in primo luogo proprio al titolare del trattamento mettere in atto misure tecniche e organizzative adeguate",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 26",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Codice privacy Art. 2-ter",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH6",
+  "tier": "hard",
+  "country": "France",
+  "source_kind": "summary",
+  "tracker_articles": [
+   5,
+   6,
+   9,
+   12,
+   13,
+   28,
+   32,
+   33
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    6,
+    9,
+    12,
+    13,
+    28,
+    32,
+    33
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    9,
+    13,
+    32,
+    33
+   ],
+   "only_in_tracker": [
+    12,
+    13,
+    28
+   ],
+   "only_in_document": [],
+   "caught": [
+    5,
+    6,
+    9,
+    13,
+    32,
+    33
+   ],
+   "missed": [
+    12,
+    28
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "national": {
+   "authority_violated": [
+    "82"
+   ],
+   "teacher_violated": [
+    "6",
+    "82"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    "82"
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "6"
+   ]
+  },
+  "findings_kept": 9,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "Loi 78-17 Art. 6",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH7",
+  "tier": "hard",
+  "country": "Italy",
+  "source_kind": "summary",
+  "tracker_articles": [
+   5,
+   6,
+   7,
+   12,
+   13,
+   15,
+   17,
+   21,
+   24,
+   25
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    6,
+    7,
+    12,
+    13,
+    15,
+    17,
+    21,
+    24,
+    25
+   ],
+   "teacher_violated": [
+    5,
+    6,
+    7,
+    14,
+    17,
+    21,
+    25,
+    28
+   ],
+   "only_in_tracker": [
+    5,
+    12,
+    15,
+    17,
+    21,
+    24,
+    25
+   ],
+   "only_in_document": [],
+   "caught": [
+    5,
+    6,
+    7,
+    17,
+    21,
+    25
+   ],
+   "missed": [
+    12,
+    13,
+    15,
+    24
+   ],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    14,
+    28
+   ]
+  },
+  "national": {
+   "authority_violated": [
+    "130"
+   ],
+   "teacher_violated": [
+    "130"
+   ],
+   "only_in_tracker": [
+    "130"
+   ],
+   "only_in_document": [],
+   "caught": [
+    "130"
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 3,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 14",
+    "status": "violated",
+    "quote": "Il primo contatto telefonico avveniva quindi senza aver verificato il consenso degli interessati e senza aver fornito loro alcuna informativa, la cui visione era subordinata all'accesso alla landing page",
+    "grounded": true
+   },
+   {
+    "provision": "GDPR Art. 28",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH8",
+  "tier": "hard",
+  "country": "Romania",
+  "source_kind": "summary",
+  "tracker_articles": [
+   12,
+   15,
+   32,
+   33
+  ],
+  "gdpr": {
+   "authority_violated": [
+    12,
+    15,
+    32,
+    33
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    15,
+    32,
+    33
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    12,
+    15,
+    32,
+    33
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    5
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "12"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "12"
+   ]
+  },
+  "findings_kept": 4,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 5",
+    "status": "not_addressed",
+    "grounded": true
+   },
+   {
+    "provision": "Law 190/2018 Art. 12",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH9",
+  "tier": "hard",
+  "country": "Belgium",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   24,
+   32,
+   35
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    24,
+    32,
+    35
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    25,
+    32,
+    35
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    24,
+    32,
+    35
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    25
+   ]
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 26,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "GDPR Art. 25",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH10",
+  "tier": "hard",
+  "country": "Italy",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   12,
+   21,
+   24
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    12,
+    21,
+    24
+   ],
+   "teacher_violated": [
+    5,
+    12,
+    21,
+    24
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [
+    5,
+    12,
+    21,
+    24
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [
+    "130"
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": [
+    "130"
+   ]
+  },
+  "findings_kept": 13,
+  "findings_dropped": 0,
+  "extras_verified": [
+   {
+    "provision": "Codice privacy Art. 130",
+    "status": "not_addressed",
+    "grounded": true
+   }
+  ]
+ },
+ {
+  "case_id": "GH11",
+  "tier": "hard",
+  "country": "Poland",
+  "source_kind": "decision",
+  "tracker_articles": [
+   5,
+   24,
+   29,
+   32
+  ],
+  "gdpr": {
+   "authority_violated": [
+    5,
+    24,
+    28,
+    29,
+    32
+   ],
+   "teacher_violated": [
+    5,
+    24,
+    28,
+    29,
+    32
+   ],
+   "only_in_tracker": [],
+   "only_in_document": [
+    28
+   ],
+   "caught": [
+    5,
+    24,
+    28,
+    29,
+    32
+   ],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "national": {
+   "authority_violated": [],
+   "teacher_violated": [],
+   "only_in_tracker": [],
+   "only_in_document": [],
+   "caught": [],
+   "missed": [],
+   "extra_not_violated": [],
+   "extra_discussed": [],
+   "extra_mentioned": [],
+   "extra_not_in_decision": []
+  },
+  "findings_kept": 26,
+  "findings_dropped": 0,
+  "extras_verified": []
+ }
+]

@@ -1,0 +1,165 @@
+{
+ "case_id": "GH11",
+ "etid": 3063,
+ "chars": 115242,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "skutkujące naruszeniem zasady przetwarzania danych zgodnie z prawem uregulowanej w art. 5 ust. 1 lit. a) rozporządzenia 2016/679, a także zasady rozliczalności uregulowanej w art. 5 ust. 2"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "violated",
+   "quote": "stwierdzając naruszenie przez X. (…) sp. z o.o. przepisów art. 24 ust. 1 i 2, art. 29 oraz art. 32 ust. 1 i 4 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "28",
+   "status": "violated",
+   "quote": "stwierdzając naruszenie przez X. (…) sp. z o.o. przepisu art. 28 ust. 3 rozporządzenia 2016/679, polegające na korzystaniu przez X. (…) sp. z o.o. z usług transportowych"
+  },
+  {
+   "law": "GDPR",
+   "article": "29",
+   "status": "violated",
+   "quote": "nakłada na X. (…) sp. z o.o. – za naruszenie przepisów art. 29, art. 32 ust. 1 i 4, art. 5 ust. 1 lit. f) oraz art. 5 ust. 2 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "violated",
+   "quote": "przetwarzaniu danych osobowych bez wdrożenia środków organizacyjnych służących zapewnieniu odpowiedniego bezpieczeństwa danych, tj. środków zapewniających przetwarzanie danych osobowych"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "discussed",
+   "quote": "„podmiot przetwarzający\" oznacza osobę fizyczną lub prawną, organ publiczny, jednostkę lub inny podmiot, który przetwarza dane osobowe w imieniu administratora"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "art. 57 ust. 1 lit. a) i h), art. 58 ust. 2 lit. i), art. 83 ust. 1 i 2"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "Zgodnie z art. 58 ust. 2 lit. i) rozporządzenia 2016/679, każdemu organowi nadzorczemu przysługuje uprawnienie do zastosowania"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "administracyjnej karze pieniężnej w wysokości do 10 000 000 EUR, a w przypadku przedsiębiorstwa – w wysokości do 2% jego całkowitego rocznego światowego obrotu"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "mentioned",
+   "quote": "w decyzji z dnia (…) (sygn. (…)) naruszenie przepisu art. 6 ust. 1 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "mentioned",
+   "quote": "w decyzji z dnia (…) (sygn. (…)) naruszenie przepisu art. 12 ust. 3 w zw. z art. 15 ust. 3 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "15",
+   "status": "mentioned",
+   "quote": "naruszenie przepisu art. 12 ust. 3 w zw. z art. 15 ust. 3 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "17",
+   "status": "mentioned",
+   "quote": "naruszenie przepisu art. 12 ust. 3 i 4 w zw. z art. 17 ust. 1 lit. a rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "stopień odpowiedzialności administratora lub podmiotu przetwarzającego z uwzględnieniem środków technicznych i organizacyjnych wdrożonych przez nich na mocy art. 25 i 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "40",
+   "status": "mentioned",
+   "quote": "stosowanie zatwierdzonych kodeksów postępowania na mocy art. 40 lub zatwierdzonych mechanizmów certyfikacji na mocy art. 42"
+  },
+  {
+   "law": "GDPR",
+   "article": "42",
+   "status": "mentioned",
+   "quote": "stosowanie zatwierdzonych kodeksów postępowania na mocy art. 40 lub zatwierdzonych mechanizmów certyfikacji na mocy art. 42"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "mentioned",
+   "quote": "Legalność przetwarzania danych zgodnie z art. 6, a w stosownych przypadkach art. 9 rozporządzenia, wynika z działalności administratora danych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "7",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i 2, art. 60, art. 90, art. 101 i art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "60",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i 2, art. 60, art. 90, art. 101 i art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "78",
+   "status": "mentioned",
+   "quote": "na podstawie art. 78 ust. 1, art. 79 ust. 1 pkt 1 oraz art. 84 ust. 1 pkt 1-4 ustawy z dnia 10 maja 2018 r."
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "79",
+   "status": "mentioned",
+   "quote": "na podstawie art. 78 ust. 1, art. 79 ust. 1 pkt 1 oraz art. 84 ust. 1 pkt 1-4 ustawy z dnia 10 maja 2018 r."
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "84",
+   "status": "mentioned",
+   "quote": "na podstawie art. 78 ust. 1, art. 79 ust. 1 pkt 1 oraz art. 84 ust. 1 pkt 1-4 ustawy z dnia 10 maja 2018 r."
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "90",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i 2, art. 60, art. 90, art. 101 i art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "101",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i 2, art. 60, art. 90, art. 101 i art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "103",
+   "status": "mentioned",
+   "quote": "art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Kodeks postępowania administracyjnego",
+   "article": "104",
+   "status": "mentioned",
+   "quote": "Na podstawie art. 104 § 1 ustawy z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego"
+  }
+ ],
+ "dropped": []
+}

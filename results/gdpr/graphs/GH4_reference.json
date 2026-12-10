@@ -1,0 +1,965 @@
+{
+  "case_id": "GH4",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Furnishyourspace S.L. (CIF B67094375) is a Spanish company established in Spain, operating as data controller",
+      "polarity": "present",
+      "support_quote": "websites belonging to Furnishyourspace S.L. (CIF: B67094375)"
+    },
+    {
+      "fid": "F2",
+      "label": "Company operates websites in Spanish, German, and French targeting data subjects in multiple EU Member States",
+      "polarity": "present",
+      "support_quote": "supervisory authorities in North Rhine-Westphalia, Rhineland-Palatinate, Lower Saxony, Saarland... France, Norway, and Italy declared themselves interested"
+    },
+    {
+      "fid": "F3",
+      "label": "Websites collect personal data for account opening and online purchases via automated means",
+      "polarity": "present",
+      "support_quote": "websites offered the option to collect personal data for opening an account and making online purchases"
+    },
+    {
+      "fid": "F4",
+      "label": "Complaint filed by data subject with Berlin-Hamburg Commissioner, transmitted to AEPD via IMI on 11 September 2018",
+      "polarity": "present",
+      "support_quote": "complaint had originally been filed by a data subject with the Berlin-Hamburg Commissioner"
+    },
+    {
+      "fid": "F5",
+      "label": "Privacy policy existed and was accessible from multiple links but contained numerous substantive deficiencies",
+      "polarity": "present",
+      "support_quote": "A privacy policy was accessible from several links on the sites"
+    },
+    {
+      "fid": "F6",
+      "label": "Controller identity on German site disclosed under heading suggesting commercial purpose rather than data controller identification",
+      "polarity": "present",
+      "support_quote": "identity and contact details of the controller were provided under a heading that appeared to indicate a commercial purpose"
+    },
+    {
+      "fid": "F7",
+      "label": "Purposes of data processing not clearly stated, only derivable from other context",
+      "polarity": "present",
+      "support_quote": "purposes of data processing were not clearly stated; they could only be derived from information given in another context"
+    },
+    {
+      "fid": "F8",
+      "label": "No information provided about the legal basis for processing personal data",
+      "polarity": "present",
+      "support_quote": "No information was provided about the legal basis for the processing of personal data"
+    },
+    {
+      "fid": "F9",
+      "label": "Privacy policy omitted information about Spanish tax law obligation to retain documents containing personal data",
+      "polarity": "present",
+      "support_quote": "privacy policy did not include information about the controller's obligation under Spanish law to retain certain documents"
+    },
+    {
+      "fid": "F10",
+      "label": "Data retention period stated only for customer register (two years), not for tax retention purposes",
+      "polarity": "present",
+      "support_quote": "data retention period was stated only with respect to the customer register (two years)"
+    },
+    {
+      "fid": "F11",
+      "label": "Privacy policy did not specify whether NIF/CIF provision was a legal or contractual requirement",
+      "polarity": "present",
+      "support_quote": "privacy policy did not specify whether providing the tax identification number (NIF or CIF) was a legal or contractual requirement"
+    },
+    {
+      "fid": "F12",
+      "label": "Right to object to direct marketing processing not specifically mentioned in privacy policy",
+      "polarity": "present",
+      "support_quote": "right to object to processing for direct marketing purposes was not mentioned"
+    },
+    {
+      "fid": "F13",
+      "label": "Right to lodge complaint referenced only with respect to AEPD, not other relevant supervisory authorities",
+      "polarity": "present",
+      "support_quote": "right to lodge a complaint was referenced only with respect to the Spanish Data Protection Agency"
+    },
+    {
+      "fid": "F14",
+      "label": "Privacy policy structure confusing: cookies section mixed with social networks and rights; controller identity section contained child protection and external links",
+      "polarity": "present",
+      "support_quote": "under the heading cookies, it also addressed social networks and data subject rights"
+    },
+    {
+      "fid": "F15",
+      "label": "Privacy policy stated completing contact forms or sending emails constituted express consent for processing and advertising",
+      "polarity": "present",
+      "support_quote": "after completing contact forms or sending emails, the data subject gave express consent for the processing of personal data and for the sending of advertising messages"
+    },
+    {
+      "fid": "F16",
+      "label": "Cookie banner only allowed full website use upon clicking I accept; rejection only possible through browser settings",
+      "polarity": "present",
+      "support_quote": "cookie banner only allowed full use of the website when the user clicked I accept. The only way to reject cookies was through browser settings"
+    },
+    {
+      "fid": "F17",
+      "label": "Company did not access notification of initiation agreement and submitted no allegations in response",
+      "polarity": "present",
+      "support_quote": "notification was automatically rejected on 13 July 2021 after ten days without the company accessing its content"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether controller identity was disclosed transparently under Art. 13(1)(a) and Art. 12(1) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether purposes of processing were clearly communicated under Art. 13(1)(c) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether legal basis for processing was communicated under Art. 13(1)(c) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether complete data retention periods were communicated under Art. 13(2)(a) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether statutory or contractual nature of NIF/CIF requirement was disclosed under Art. 13(2)(e) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether right to object to direct marketing was explicitly communicated under Art. 13(2)(b) and Art. 21(2)-(4) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether right to lodge complaint with supervisory authority was adequately communicated under Art. 13(2)(d) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether privacy policy met general transparency requirements of Art. 12(1) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Whether consent for processing and direct marketing was validly obtained under Art. 6(1)(a) and Art. 7 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I10",
+      "label": "Whether valid consent was obtained for cookies under Art. 6(1)(a) and Art. 7(4) GDPR",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 12(1)",
+      "label": "Controller must provide information in concise, transparent, intelligible and easily accessible form using clear and plain language",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 13(1)(a)",
+      "label": "Controller must provide identity and contact details when collecting data from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 13(1)(c)",
+      "label": "Controller must provide purposes of processing and legal basis for processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 13(2)(a)",
+      "label": "Controller must provide data retention period or criteria for determining it",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 13(2)(b)",
+      "label": "Controller must inform data subject of right to object to processing including right to data portability",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 13(2)(d)",
+      "label": "Controller must inform data subject of right to lodge complaint with supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 13(2)(e)",
+      "label": "Controller must inform whether data provision is statutory or contractual requirement and consequences of failure to provide",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 6(1)(a) and Art. 7",
+      "label": "Consent must be freely given, specific, informed and unambiguous; contract performance cannot be conditional on unnecessary consent",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 21(2) and (4)",
+      "label": "Right to object to direct marketing must be explicitly brought to attention of data subject, presented clearly and separately",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Personal data must be processed lawfully, fairly and in a transparent manner",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "LOPDGDD Art. 11",
+      "label": "Spanish law on layered transparency: basic information must include controller identity, purpose, and possibility of exercising rights",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R12",
+      "citation": "LOPDGDD Art. 6",
+      "label": "Consent must be free, specific, informed, unambiguous; contract cannot be conditional on consent for unrelated processing",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(5)(a) and (b)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of basic principles (Art. 5-7, 9) and data subject rights (Art. 12-22)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 7(4)",
+      "label": "When assessing free consent, utmost account taken of whether service is conditional on consent to unnecessary processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 31",
+      "label": "Controller and processor shall cooperate on request with supervisory authority in performance of its tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "LOPDGDD Art. 72(1)(h)",
+      "label": "Omission of duty to inform data subject about processing per Art. 13 and 14 GDPR and Art. 12 LOPDGDD is a very serious infringement",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 13(1)(a) requires clear disclosure of controller identity. The controller identity was placed under a misleading commercial heading on the German site, failing the transparency requirement when read with Art. 12(1)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 13(1)(c) requires explicit statement of processing purposes. Purposes were not clearly stated and could only be inferred from other context, failing the explicit disclosure requirement."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 13(1)(c) requires disclosure of legal basis for processing. No information whatsoever was provided about the legal basis, constituting a complete omission of a mandatory element."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 13(2)(a) requires disclosure of retention periods for all processing purposes. Only the customer register period (2 years) was stated; tax retention period was omitted entirely."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 13(2)(e) requires disclosure of whether data provision is statutory or contractual and consequences of non-provision. The NIF/CIF requirement was not characterized at all."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F12",
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 21(4) requires the direct marketing objection right to be explicitly and separately presented. The privacy policy mentioned objection rights generally but omitted the specific direct marketing objection right, despite purporting to obtain consent for advertising."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F13",
+        "F2"
+      ],
+      "issue_ref": "I7",
+      "result": "partial",
+      "reasoning": "Art. 13(2)(d) requires informing of right to complain to a supervisory authority. The AEPD was mentioned, satisfying the literal minimum, but for a cross-border service targeting German and French data subjects, the limitation to only the AEPD may not meet Art. 12(1) transparency standards."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F14",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Art. 12(1) requires concise, transparent, intelligible, easily accessible information. The privacy policy had a confusing structure mixing unrelated topics under misleading headings, failing all four criteria."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Art. 7 requires consent to be freely given, specific, and by clear affirmative action. Treating form completion or email sending as consent to both processing and advertising bundles distinct purposes and lacks a clear affirmative action specifically directed at advertising consent. Art. 7(4) is also violated as service use is conditioned on advertising consent."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F16"
+      ],
+      "issue_ref": "I10",
+      "result": "violated",
+      "reasoning": "Art. 7(4) requires that consent not be conditioned on service provision for unnecessary processing. The cookie banner offered only accept or browser settings, providing no genuine free choice. Non-essential cookies require valid consent with ability to refuse without detriment to website access."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12",
+        "F14",
+        "F15",
+        "F16"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "The cumulative deficiencies in transparency, information provision, and consent mechanisms constitute a violation of the overarching transparency principle in Art. 5(1)(a) GDPR."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F15"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "LOPDGDD Art. 6(3) prohibits conditioning contract execution on consent to processing unrelated to the contract. Treating form completion as consent to advertising violates this provision."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "LOPDGDD Art. 11(2) requires basic information layer to include at minimum controller identity and processing purpose. Both were deficiently presented."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F17"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Art. 31 GDPR requires cooperation with supervisory authority. The company failed to access the notification and submitted no allegations, demonstrating non-cooperation."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A7"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Clearly and unambiguously identify the data controller with full contact details under a transparent heading on all website language versions",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Explicitly state all purposes for which personal data are processed including account creation, order processing, invoicing, tax compliance, and direct marketing",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Identify the specific legal basis relied upon for each stated processing purpose",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Disclose retention periods for all categories of personal data including data retained for tax compliance under Spanish law",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Inform data subjects whether NIF/CIF provision is statutory or contractual, whether obligatory, and consequences of non-provision",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Explicitly and separately present the right to object to direct marketing processing at the latest at time of first communication",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Inform data subjects of right to lodge complaint with supervisory authority including reference to authority of habitual residence for cross-border service",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Restructure privacy policy for concise, transparent, intelligible and easily accessible presentation with logical headings matching content",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Implement separate specific freely given consent mechanism for direct marketing distinct from service-related processing consent",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Implement cookie consent mechanism providing genuine free choice to accept or reject non-essential cookies without losing website access",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O11",
+      "label": "Ensure all remedial measures are implemented consistently across Spanish, German, and French website versions",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O12",
+      "label": "Cooperate with AEPD by responding to notifications and proceedings as required by Art. 31 GDPR",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Misleading heading for controller identity raises transparency issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Unclear purposes of processing raises Art. 13(1)(c) issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Missing legal basis raises Art. 13(1)(c) issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Missing tax retention info raises Art. 13(2)(a) issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Incomplete retention periods raises Art. 13(2)(a) issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F11",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Uncharacterized NIF/CIF requirement raises Art. 13(2)(e) issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F12",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Missing direct marketing objection right raises Art. 21(4) issue"
+    },
+    {
+      "eid": "E8",
+      "src": "F13",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Complaint right limited to AEPD raises Art. 13(2)(d) issue"
+    },
+    {
+      "eid": "E9",
+      "src": "F14",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Confusing structure raises Art. 12(1) transparency issue"
+    },
+    {
+      "eid": "E10",
+      "src": "F15",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "Bundled consent for processing and advertising raises Art. 7 issue"
+    },
+    {
+      "eid": "E11",
+      "src": "F16",
+      "dst": "I10",
+      "type": "triggers",
+      "justification": "Accept-only cookie banner raises Art. 7(4) consent issue"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 13(1)(a) governs controller identity disclosure"
+    },
+    {
+      "eid": "E13",
+      "src": "R3",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 13(1)(c) governs purpose disclosure"
+    },
+    {
+      "eid": "E14",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 13(1)(c) governs legal basis disclosure"
+    },
+    {
+      "eid": "E15",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 13(2)(a) governs retention period disclosure"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 13(2)(e) governs statutory/contractual requirement disclosure"
+    },
+    {
+      "eid": "E17",
+      "src": "R9",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 21(4) governs direct marketing objection right disclosure"
+    },
+    {
+      "eid": "E18",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 13(2)(d) governs complaint right disclosure"
+    },
+    {
+      "eid": "E19",
+      "src": "R1",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 12(1) governs general transparency of information"
+    },
+    {
+      "eid": "E20",
+      "src": "R8",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 7 governs validity of consent"
+    },
+    {
+      "eid": "E21",
+      "src": "R14",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 7(4) governs conditionality of consent"
+    },
+    {
+      "eid": "E22",
+      "src": "R10",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) governs overarching transparency principle"
+    },
+    {
+      "eid": "E23",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Controller identity disclosure failed transparency test"
+    },
+    {
+      "eid": "E24",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Purpose disclosure was inadequate"
+    },
+    {
+      "eid": "E25",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Legal basis completely omitted"
+    },
+    {
+      "eid": "E26",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Retention periods incomplete"
+    },
+    {
+      "eid": "E27",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Statutory/contractual nature of NIF/CIF not disclosed"
+    },
+    {
+      "eid": "E28",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Direct marketing objection right not explicitly presented"
+    },
+    {
+      "eid": "E29",
+      "src": "A7",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Complaint right disclosure partially deficient for cross-border context"
+    },
+    {
+      "eid": "E30",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Privacy policy structure fails intelligibility requirement"
+    },
+    {
+      "eid": "E31",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Consent mechanism for marketing invalid"
+    },
+    {
+      "eid": "E32",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Cookie consent mechanism lacks genuine free choice"
+    },
+    {
+      "eid": "E33",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Cumulative deficiencies violate transparency principle"
+    },
+    {
+      "eid": "E34",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Violation of Art. 13(1)(a) requires remediation of controller identity disclosure"
+    },
+    {
+      "eid": "E35",
+      "src": "R3",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Violation of Art. 13(1)(c) requires explicit purpose disclosure"
+    },
+    {
+      "eid": "E36",
+      "src": "R3",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Violation of Art. 13(1)(c) requires legal basis disclosure"
+    },
+    {
+      "eid": "E37",
+      "src": "R4",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Violation of Art. 13(2)(a) requires complete retention period disclosure"
+    },
+    {
+      "eid": "E38",
+      "src": "R7",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Violation of Art. 13(2)(e) requires NIF/CIF characterization"
+    },
+    {
+      "eid": "E39",
+      "src": "R9",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Violation of Art. 21(4) requires explicit direct marketing objection right"
+    },
+    {
+      "eid": "E40",
+      "src": "R6",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Deficiency in Art. 13(2)(d) requires improved complaint right disclosure"
+    },
+    {
+      "eid": "E41",
+      "src": "R1",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Violation of Art. 12(1) requires privacy policy restructuring"
+    },
+    {
+      "eid": "E42",
+      "src": "R8",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Violation of Art. 7 requires separate marketing consent mechanism"
+    },
+    {
+      "eid": "E43",
+      "src": "R14",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Violation of Art. 7(4) requires valid cookie consent mechanism"
+    },
+    {
+      "eid": "E44",
+      "src": "R1",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Cross-border service requires consistent remediation across all language versions"
+    },
+    {
+      "eid": "E45",
+      "src": "R15",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Non-cooperation requires future compliance with Art. 31 GDPR"
+    },
+    {
+      "eid": "E46",
+      "src": "F17",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Failure to respond to proceedings is relevant to overall compliance assessment"
+    },
+    {
+      "eid": "E47",
+      "src": "R12",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 6(3) governs conditionality of consent in Spanish law"
+    },
+    {
+      "eid": "E48",
+      "src": "A12",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Spanish consent conditionality rule also violated"
+    },
+    {
+      "eid": "E49",
+      "src": "R11",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 11 governs layered transparency in Spanish law"
+    },
+    {
+      "eid": "E50",
+      "src": "A13",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Basic information layer requirements not met under Spanish law"
+    },
+    {
+      "eid": "E51",
+      "src": "R15",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Art. 31 GDPR governs cooperation with supervisory authority"
+    },
+    {
+      "eid": "E52",
+      "src": "A14",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Non-cooperation with AEPD constitutes additional compliance failure"
+    },
+    {
+      "eid": "E53",
+      "src": "F2",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Cross-border targeting raises question of adequate complaint right disclosure"
+    },
+    {
+      "eid": "E54",
+      "src": "F15",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Advertising consent claim makes omission of direct marketing objection right more significant"
+    },
+    {
+      "eid": "E55",
+      "src": "R13",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(a)(b) establishes higher fine tier applicable to these violations"
+    }
+  ]
+}

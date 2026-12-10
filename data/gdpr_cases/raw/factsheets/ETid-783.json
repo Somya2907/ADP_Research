@@ -1,0 +1,111 @@
+{
+ "case_id": "GM4",
+ "kept": [
+  {
+   "fact": "A complainant filed a complaint on 13 April 2021 with the Spanish Data Protection Agency against PODEMOS PARTIDO POLÍTICO (NIF G86976941).",
+   "origin": "background",
+   "quote": "A.A.A. con fecha 13 de abril de 2021 interpuso reclamación ante la Agencia Española de Protección de Datos"
+  },
+  {
+   "fact": "The complaint concerned alleged irregularities in the video surveillance system, claiming that the cameras excessively captured public space without justified cause.",
+   "origin": "complainant_statement",
+   "quote": "irregularidades en el sistema de video-vigilancia al considerar que se capta de manera excesiva espacio público sin causa justificada"
+  },
+  {
+   "fact": "The complainant provided links where the images captured by the exterior cameras could allegedly be observed.",
+   "origin": "complainant_statement",
+   "quote": "aporta links en dónde presuntamente se observa lo que captan las imágenes exteriores"
+  },
+  {
+   "fact": "The complainant stated that after viewing videos published by Podemos Cartagena regarding events on 2 April, the video surveillance cameras were shown to capture exterior images including car licence plates.",
+   "origin": "complainant_statement",
+   "quote": "las cámaras de videovigilancia captan imágenes del exterior: matrículas de los coches"
+  },
+  {
+   "fact": "On 13 April 2021, the authority transferred the complaint to the respondent party for its response.",
+   "origin": "authority_request",
+   "quote": "En fecha 13/04/21 se procede al TRASLASDO a la reclamada para que en derecho manifieste lo que estime pertinente"
+  },
+  {
+   "fact": "On 23 May 2021, the respondent replied confirming that the cameras were real and had been installed by the company Securitas Direct, which was responsible for viewing the images when necessary.",
+   "origin": "controller_reply",
+   "quote": "las cámaras son reales, siendo instaladas por la compañía Seguritas Direct, encargada del visionado de las imágenes en caso de ser necesario"
+  },
+  {
+   "fact": "The respondent provided a photograph of an information sign at the access area indicating the installer of the system as Securitas Direct.",
+   "origin": "controller_reply",
+   "quote": "Aporta fotografía del cartel en la zona de acceso, en dónde se indica la empresa instaladora del sistema: Securitas Direct"
+  },
+  {
+   "fact": "The respondent stated that there were no monitors and that images were only reviewed via an app if there was an incident.",
+   "origin": "controller_statement",
+   "quote": "No existen monitores, las imágenes solo se revisan si hay alguna incidencia, por la APP"
+  },
+  {
+   "fact": "The video surveillance system captured images of public space including the public road and transit areas.",
+   "origin": "conduct",
+   "quote": "captación del espacio exterior que afecta a zona de tránsito"
+  },
+  {
+   "fact": "The information sign placed by the controller did not comply with the required standard, as it did not identify the data controller or inform data subjects about how to exercise their rights.",
+   "origin": "conduct",
+   "quote": "carecer de cartel homologado a la normativa en vigor, desconociendo los afectados ante quien poder ejercitar los derechos"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The sign at the access area only indicated the installing company (Securitas Direct) but did not identify the existence of the data processing, the identity of the controller, or the possibility of exercising data subject rights.",
+   "origin": "conduct",
+   "quote": "se indica la empresa instaladora del sistema: Securitas Direct",
+   "reason": "quote not found in the decision"
+  },
+  {
+   "fact": "On 2 July 2021, the Director of the AEPD agreed to initiate sanctioning proceedings against PODEMOS PARTIDO POLÍTICO.",
+   "origin": "assessment",
+   "quote": "la Directora de la Agencia Española de Protección de Datos acordó iniciar procedimiento sancionador a PODEMOS PARTIDO POLÍTICO",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the respondent's arguments insufficient regarding the capture of exterior space affecting transit zones.",
+   "origin": "assessment",
+   "quote": "cuyas alegaciones se estiman insuficientes en relación a la captación del espacio exterior que afecta a zona de tránsito",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority took into account as aggravating factors the nature, gravity and duration of the infringement affecting third-party rights without justified cause, and the intentionality or negligence in the infringement.",
+   "origin": "assessment",
+   "quote": "La naturaleza, gravedad y duración de la infracción, al estar afectando a derechos de terceros sin causa justificada",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority proposed a fine of 3,000 euros for the video surveillance system excessively recording the public road and 1,000 euros for lacking a compliant information sign, totalling 4,000 euros.",
+   "origin": "sanction",
+   "quote": "se propone una sanción de 3000€, mientras que por carecer el sistema de cartel homologado se propone una sanción inicial de 1000€",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority offered a 20% reduction for acknowledgement of responsibility and a further 20% reduction for voluntary payment, which were cumulative, reducing the total to 2,400 euros.",
+   "origin": "sanction",
+   "quote": "si procediera aplicar ambas reducciones, el importe de la sanción quedaría establecido en 2400€",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "On 17 July 2021, PODEMOS PARTIDO POLÍTICO paid 2,400 euros, making use of both reductions, which implied acknowledgement of responsibility.",
+   "origin": "sanction",
+   "quote": "la parte reclamada ha procedido al pago de la sanción en la cuantía de 2400 euros haciendo uso de las dos reducciones",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The payment within the period granted for submitting allegations entailed a waiver of any administrative action or appeal against the sanction.",
+   "origin": "sanction",
+   "quote": "conlleva la renuncia a cualquier acción o recurso en vía administrativa contra la sanción",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "On 27 July 2021, the Director of the AEPD declared the termination of the procedure PS/00277/2021.",
+   "origin": "sanction",
+   "quote": "DECLARAR la terminación del procedimiento PS/00277/2021",
+   "reason": "origin: sanction"
+  }
+ ]
+}

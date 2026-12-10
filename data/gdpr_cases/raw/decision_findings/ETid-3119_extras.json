@@ -1,0 +1,67 @@
+{
+ "case_id": "GE10",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 9",
+  "GDPR Art. 12",
+  "GDPR Art. 17",
+  "GDPR Art. 25",
+  "GDPR Art. 32",
+  "Codice privacy Art. 2-septies",
+  "Codice privacy Art. 2-sexies",
+  "Codice privacy Art. 2-ter"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "violated",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 9",
+   "status": "violated",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 12",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 17",
+   "status": "not_decided",
+   "quote": "anche a fronte della richiesta di cancellazione del codice fiscale rivolta dal reclamante al Ministero ai sensi degli artt. 15-22 del Regolamento",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 25",
+   "status": "not_decided",
+   "quote": "il titolare del trattamento deve mettere «in atto misure tecniche e organizzative adeguate per garantire che siano trattati, per impostazione predefinita, solo i dati personali necessari",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 32",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "Codice privacy Art. 2-septies",
+   "status": "violated",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+   "grounded": true
+  },
+  {
+   "provision": "Codice privacy Art. 2-sexies",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "Codice privacy Art. 2-ter",
+   "status": "violated",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)",
+   "grounded": true
+  }
+ ]
+}

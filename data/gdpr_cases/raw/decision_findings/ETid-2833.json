@@ -1,0 +1,27 @@
+{
+ "case_id": "GE8",
+ "etid": 2833,
+ "chars": 17751,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "violated",
+   "quote": "porušila povinnost stanovenou v čl. 12 odst. 3 nařízení (EU) 2016/679, tedy povinnost správce poskytnout subjektu údajů informace o opatřeních přijatých na žádost"
+  },
+  {
+   "law": "GDPR",
+   "article": "15",
+   "status": "discussed",
+   "quote": "Subjekt údajů podal svou žádost o přístup k osobním údajům odpovídající jeho právu podle čl. 15 odst. 1 nařízení 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "mentioned",
+   "quote": "jako správce osobních údajů (dále jen „subjekt údajů\") podle čl. 4 bodu 7 nařízení (EU) 2016/679\"}, {\"law\": \"GDPR\", \"article\": \"58\", \"status\": \"mentioned\", \"quote\": \"podle čl. 58 odst. 2 písm. d) a písm. i) nařízení Evropského parlamentu a Rady (EU) 2016/679\"}, {\"law\": \"GDPR\", \"article\": \"83\", \"status\": \"mentioned\", \"quote\": \"v souladu s čl. 83 odst. 5 písm. b) nařízení (EU) 2016/679 ukládá pokuta ve výši 39.000 Kč\"}, {\"law\": \"GDPR\", \"article\": \"25\", \"status\": \"mentioned\", \"quote\": \"míra odpovědnosti správce či zpracovatele s přihlédnutím k technickým a organizačním opatřením jimi zavedeným podle čl. 25 a 32\"}, {\"law\": \"GDPR\", \"article\": \"32\", \"status\": \"mentioned\", \"quote\": \"míra odpovědnosti správce či zpracovatele s přihlédnutím k technickým a organizačním opatřením jimi zavedeným podle čl. 25 a 32\"}, {\"law\": \"GDPR\", \"article\": \"40\", \"status\": \"mentioned\", \"quote\": \"dodržování schválených kodexů chování podle čl. 40 nebo schváleného mechanismu pro vydávání osvědčení podle čl. 42\"}, {\"law\": \"GDPR\", \"article\": \"42\", \"status\": \"mentioned\", \"quote\": \"dodržování schválených kodexů chování podle čl. 40 nebo schváleného mechanismu pro vydávání osvědčení podle čl. 42\"}, {\"law\": \"zákon č. 110/2019 Sb.\", \"article\": \"62\", \"status\": \"violated\", \"quote\": \"spáchala přestupek podle § 62 odst. 1 písm. c) zákona č. 110/2019 Sb.\"}, {\"law\": \"zákon č. 110/2019 Sb.\", \"article\": \"60\", \"status\": \"mentioned\", \"quote\": \"Podle § 60 zákona č. 110/2019 Sb. dojde-li k porušení povinnosti stanovené zákonem nebo uložené na jeho základě\"}, {\"law\": \"zákon č. 110/2019 Sb.\", \"article\": \"64\", \"status\": \"mentioned\", \"quote\": \"jako příslušný správní orgán podle § 60 a § 64 odst. 1 zákona č. 110/2019 Sb.\"}, {\"law\": \"zákon č. 250/2016 Sb.\", \"article\": \"5\", \"status\": \"mentioned\", \"quote\": \"Podle § 5 zákona č. 250/2016 Sb. je přestupkem společensky škodlivý protiprávní čin\"}, {\"law\": \"zákon č. 250/2016 Sb.\", \"article\": \"37\", \"status\": \"mentioned\", \"quote\": \"přihlédl předně k povaze a závažnosti přestupku jak stanovuje § 37 písm. a) zákona č. 250/2016 Sb.\"}, {\"law\": \"zákon č. 250/2016 Sb.\", \"article\": \"39\", \"status\": \"mentioned\", \"quote\": \"neshledal žádnou polehčující okolnost ve smyslu § 39 zákona č. 250/2016 Sb.\"}, {\"law\": \"zákon č. 250/2016 Sb.\", \"article\": \"40\", \"status\": \"mentioned\", \"quote\": \"hodnotí Úřad jako přitěžující okolnost ve smyslu § 40 zákona č. 250/2016 Sb.\"}, {\"law\": \"zákon č. 250/2016 Sb.\", \"article\": \"41\", \"status\": \"mentioned\", \"quote\": \"za což se jí podle § 41 zákona č. 250/2016 Sb. a v souladu s čl. 83 odst. 5 písm. b)\"}, {\"law\": \"zákon č. 250/2016 Sb.\", \"article\": \"90\", \"status\": \"mentioned\", \"quote\": \"§ 90 odst. 1 zákona č. 250/2016 Sb., správní orgán může o přestupku rozhodnout příkazem\"}, {\"law\": \"zákon č. 500/2004 Sb.\", \"article\": \"140\", \"status\": \"mentioned\", \"quote\": \"v souladu s § 140 a § 150 odst. 1 zákona č. 500/2004 Sb., správní řád\"}, {\"law\": \"zákon č. 500/2004 Sb.\", \"article\": \"150\", \"status\": \"mentioned\", \"quote\": \"Podle § 150 zákona č. 500/2004 Sb. může správní orgán vydat příkaz, považuje-li skutkové zjištění za dostatečné\"}, {\"law\": \"zákon č. 500/2004 Sb.\", \"article\": \"6\", \"status\": \"mentioned\", \"quote\": \"naplnění zásady rychlosti a hospodárnosti řízení ve smyslu § 6 zákona č. 500/2004 Sb.\"}"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,1038 @@
+{
+  "case_id": "GM3",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Filigrana Comunicacion S.L.U. is established in Spain with registered activity of journalism and communication",
+      "polarity": "present",
+      "support_quote": "a company whose registered activity was 'journalism and other communication professionals'"
+    },
+    {
+      "fid": "F2",
+      "label": "Website displayed personal data of teaching candidates: names, masked IDs, centres, provinces, localities, positions, pool order",
+      "polarity": "present",
+      "support_quote": "displayed lists containing personal data - names, masked national ID numbers, assigned centres, provinces, localities, positions, pool order"
+    },
+    {
+      "fid": "F3",
+      "label": "Data obtained from publicly available government lists, processed through automated system, hosted on controller's own website",
+      "polarity": "present",
+      "support_quote": "obtained from publicly available government lists, processed through an automated system, and hosted on the controller's own website"
+    },
+    {
+      "fid": "F4",
+      "label": "Subscription service collected name, surname, email, mobile phone for automated AI-based notifications",
+      "polarity": "present",
+      "support_quote": "users provided their name, surname, email, and mobile phone number to receive automated notifications - described as using artificial intelligence"
+    },
+    {
+      "fid": "F5",
+      "label": "Inconsistent controller identification: subscription area named A.A.A., privacy policy named Filigrana Comunicacion S.L.U.",
+      "polarity": "present",
+      "support_quote": "subscription area identified the data controller as a natural person (A.A.A.), while the privacy policy section identified the owner as Filigrana Comunicacion S.L.U."
+    },
+    {
+      "fid": "F6",
+      "label": "Privacy policy stated merely using the website constituted consent to processing",
+      "polarity": "present",
+      "support_quote": "The privacy policy stated that merely using the website constituted consent to processing"
+    },
+    {
+      "fid": "F7",
+      "label": "Privacy policy used vague language and stated retention only as 'not longer than necessary' without period or criteria",
+      "polarity": "present",
+      "support_quote": "'We will not store your personal data for longer than necessary' without specifying any retention period or criteria"
+    },
+    {
+      "fid": "F8",
+      "label": "Multiple broad processing purposes listed including personalised offers, demographic analysis, advertising, claiming legitimate interest",
+      "polarity": "present",
+      "support_quote": "providing services, improving user experience, sending personalised offers, analysing user behaviour, studying demographic characteristics, and showing relevant advertising"
+    },
+    {
+      "fid": "F9",
+      "label": "No address or method provided for exercising data protection rights",
+      "polarity": "present",
+      "support_quote": "Neither the subscription area nor the privacy policy indicated an address or method for exercising data protection rights"
+    },
+    {
+      "fid": "F10",
+      "label": "Controller did not inform data subjects whose data were taken from Ministry website about rights, source, or controller identity",
+      "polarity": "present",
+      "support_quote": "The controller did not inform data subjects whose data were taken from the Ministry's website about their rights, the source of the data, or the controller's identity"
+    },
+    {
+      "fid": "F11",
+      "label": "Controller failed to respond to any AEPD communications throughout entire proceedings",
+      "polarity": "present",
+      "support_quote": "The controller did not submit any allegations at any stage of the proceedings"
+    },
+    {
+      "fid": "F12",
+      "label": "Complaint filed by Junta de Andalucia on 24 May 2019 with AEPD",
+      "polarity": "present",
+      "support_quote": "On 24 May 2019 the Directorate General for Teaching Staff filed a complaint"
+    },
+    {
+      "fid": "F13",
+      "label": "Data subjects are participants in interim teaching processes in Andalucia, Spain",
+      "polarity": "present",
+      "support_quote": "lists containing personal data of participants in the interim teaching processes"
+    },
+    {
+      "fid": "F14",
+      "label": "Data were taken without prior consent from data subjects",
+      "polarity": "present",
+      "support_quote": "the data were taken without prior consent from the data subjects"
+    },
+    {
+      "fid": "F15",
+      "label": "AEPD notifications were automatically rejected or returned as unknown/incorrect address multiple times",
+      "polarity": "present",
+      "support_quote": "automatically rejected after the availability period expired. A certified letter was returned as 'unknown'"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether controller had valid lawful basis under Art. 6(1) GDPR for processing teaching candidate data from public sources",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether controller complied with Art. 13 information obligations for subscribers providing data directly",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether controller complied with Art. 14 information obligations for teaching candidates whose data were obtained indirectly",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether passive browsing constitutes valid consent under Arts. 4(11) and 7 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether controller complied with storage limitation principle under Art. 5(1)(e) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether controller complied with purpose limitation principle under Art. 5(1)(b) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether controller facilitated exercise of data subject rights under Art. 12(2) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether inconsistent controller identification violated transparency requirements",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Whether controller cooperated with AEPD as required by Art. 31 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I10",
+      "label": "Whether journalistic exemption under Art. 85 GDPR applies to the processing",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Lawfulness of processing requires at least one valid legal basis",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 4(11)",
+      "label": "Consent must be freely given, specific, informed, unambiguous indication by clear affirmative action",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 7",
+      "label": "Conditions for consent: demonstrability, distinguishability, withdrawability, freely given assessment",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 13",
+      "label": "Information to be provided where personal data are collected from the data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 14",
+      "label": "Information to be provided where personal data have not been obtained from the data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 12(1)-(2)",
+      "label": "Transparent information in clear plain language and facilitation of data subject rights",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Principle of lawfulness, fairness and transparency",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 5(1)(b)",
+      "label": "Purpose limitation: collected for specified, explicit and legitimate purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 5(1)(e)",
+      "label": "Storage limitation: kept in identifiable form no longer than necessary",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller must demonstrate compliance with principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 31",
+      "label": "Controller and processor shall cooperate on request with supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of Arts. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of Arts. 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for infringements of Arts. 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 85(1)-(2)",
+      "label": "Member States shall reconcile data protection with freedom of expression; may provide exemptions for journalistic purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 3(1)",
+      "label": "Territorial scope: applies to processing in context of establishment in the Union",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 13(1)(a)",
+      "label": "Controller must provide identity and contact details at time of collection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 13(2)(a)",
+      "label": "Controller must provide retention period or criteria at time of collection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R19",
+      "citation": "GDPR Art. 13(2)(b)",
+      "label": "Controller must inform of existence of rights including access, rectification, erasure, restriction, objection, portability",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R20",
+      "citation": "GDPR Art. 14(2)(f)",
+      "label": "Controller must inform data subject of source of personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F8",
+        "F14"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Controller processed teaching candidate data without demonstrating a valid lawful basis. Legitimate interest under Art. 6(1)(f) was claimed but no balancing test was documented. Public availability of data does not automatically provide lawful basis. Multiple broad purposes (advertising, demographics) lack individual justification."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Privacy policy stated passive website use constitutes consent. Art. 4(11) requires consent by 'clear affirmative action.' Passive browsing is not an affirmative action and cannot constitute freely given, specific, informed, unambiguous consent."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F6",
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 7(1) requires controller to demonstrate consent was given. Passive browsing cannot be demonstrated as individual consent. Art. 7(4) requires assessment of whether consent is freely given when bundled with service. Multiple purposes were bundled without granularity."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "For subscribers providing data directly, controller failed Art. 13 requirements: inconsistent controller identity (Art. 13(1)(a)), vague purposes (Art. 13(1)(c)), no specific legitimate interests (Art. 13(1)(d)), no retention period or criteria (Art. 13(2)(a)), no method to exercise rights (Art. 13(2)(b)), no complaint right mentioned (Art. 13(2)(d)), no automated decision-making info despite AI use (Art. 13(2)(f))."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F10",
+        "F13"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "For teaching candidates whose data were obtained from Ministry website, controller provided none of the Art. 14 required information: no controller identity notification, no purposes or legal basis, no categories of data, no recipients, no retention period, no rights information, no source identification in compliant manner. Art. 14(5)(b) exception requires appropriate measures including making info publicly available, but the deficient privacy policy does not satisfy this."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F7",
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 12(1) requires clear and plain language; privacy policy used vague terms like 'We may collect' and 'not longer than necessary.' Art. 12(2) requires facilitating exercise of rights; no address or method was provided, making rights exercise practically impossible."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F10"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(a) requires lawful, fair and transparent processing. Inconsistent controller identification, invalid consent mechanism, vague privacy policy, and failure to inform indirectly-sourced data subjects all breach transparency. Processing without valid lawful basis breaches lawfulness."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(b) requires purposes to be specified, explicit and legitimate. Purposes listed include providing services, personalised offers, demographic analysis, and advertising without clear delineation. Further processing of teaching data for advertising and demographics is incompatible with informational purpose."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(e) requires data kept in identifiable form no longer than necessary. Controller stated only 'not longer than necessary' without any period or criteria, failing to implement or communicate storage limitation."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F11",
+        "F14"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires controller to demonstrate compliance. Controller failed to respond to any AEPD communications, provided no evidence of compliance measures, no documented balancing test, no records of processing activities, no evidence of valid consent."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F11",
+        "F15"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Art. 31 requires cooperation with supervisory authority on request. AEPD made multiple contact attempts from August 2019 through February 2021, all rejected or returned. Controller submitted no allegations at any stage, constituting complete failure to cooperate."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F1",
+        "F3",
+        "F4",
+        "F8"
+      ],
+      "issue_ref": "I10",
+      "result": "violated",
+      "reasoning": "Art. 85 journalistic exemption does not apply to totality of processing. While company registered as journalism, the processing - automated aggregation of government lists with subscription notification service, advertising, and demographic analysis - exceeds journalistic activity. Subscription data collection and advertising purposes are not journalistic. Even partial exemption would not cover these activities."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F5"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Art. 13(1)(a) requires clear identity and contact details of controller. Subscription area named A.A.A. while privacy policy named Filigrana Comunicacion S.L.U., creating confusion about controller identity and failing the clarity requirement."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 13(2)(a) requires providing retention period or criteria for determining it. Statement 'not longer than necessary' without any period or criteria fails this requirement entirely."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R19",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 13(2)(b) requires informing data subjects of existence of rights and how to exercise them. No address or method for exercising rights was provided in subscription area or privacy policy."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A6",
+        "A13",
+        "A14",
+        "A15"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Establish and document valid lawful basis under Art. 6(1) for each processing activity, including legitimate interest assessment where Art. 6(1)(f) is relied upon",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Implement valid consent mechanism with clear affirmative action, granular per-purpose consent, and demonstrable records of consent",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O3",
+      "label": "Provide complete Art. 13 information to subscribers at time of data collection including controller identity, purposes, legal basis, retention periods, rights, and automated decision-making info",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O4",
+      "label": "Provide Art. 14 information to teaching candidates whose data were obtained indirectly, or make information publicly available with appropriate measures if disproportionate effort exception applies",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "within one month of obtaining data; for ongoing processing, immediately"
+    },
+    {
+      "oid": "O5",
+      "label": "Resolve inconsistency in controller identification and clearly identify single controller entity consistently across all communications and privacy policies",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O6",
+      "label": "Define and communicate specific retention periods or clear criteria for determining retention for each category of personal data",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O7",
+      "label": "Limit and clearly specify processing purposes that are explicit and legitimate; separately justify each purpose with appropriate lawful basis",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O8",
+      "label": "Provide accessible address and method (postal, email, or online form) for data subjects to exercise rights under Arts. 15-22 GDPR",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O9",
+      "label": "Ensure reachability by and cooperation with AEPD including maintaining accurate contact information in public registries",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate and ongoing"
+    },
+    {
+      "oid": "O10",
+      "label": "Maintain records of processing activities as required by Art. 30 GDPR",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O11",
+      "label": "Assess whether DPIA is required under Art. 35 GDPR given automated processing with AI-based notifications and large-scale data processing",
+      "required_by": "R14",
+      "status": "recommended",
+      "jurisdiction": "EU",
+      "deadline": "prior to continuing processing"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Processing of teaching candidate personal data raises lawful basis question"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Automated collection and republication from public sources requires independent lawful basis"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Passive browsing as consent raises validity question"
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Inconsistent controller identification raises transparency issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Failure to inform indirectly-sourced data subjects raises Art. 14 issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F9",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "No method for exercising rights raises Art. 12(2) issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F7",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Vague retention statement raises storage limitation issue"
+    },
+    {
+      "eid": "E8",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Broad vague purposes raise purpose limitation issue"
+    },
+    {
+      "eid": "E9",
+      "src": "F11",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "Complete non-response to AEPD raises cooperation issue"
+    },
+    {
+      "eid": "E10",
+      "src": "F1",
+      "dst": "I10",
+      "type": "triggers",
+      "justification": "Journalism registration raises potential exemption question"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 6(1) lawful basis requirement applied to teaching candidate data processing"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 4(11) consent definition applied to passive browsing mechanism"
+    },
+    {
+      "eid": "E13",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 7 consent conditions applied to bundled consent mechanism"
+    },
+    {
+      "eid": "E14",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 13 information obligations applied to subscriber data collection"
+    },
+    {
+      "eid": "E15",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 14 information obligations applied to indirectly obtained teaching candidate data"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 12 transparency and facilitation applied to privacy policy and rights exercise"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) lawfulness fairness transparency principle applied to overall processing"
+    },
+    {
+      "eid": "E18",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(b) purpose limitation applied to broad stated purposes"
+    },
+    {
+      "eid": "E19",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(e) storage limitation applied to vague retention statement"
+    },
+    {
+      "eid": "E20",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applied to complete absence of compliance evidence"
+    },
+    {
+      "eid": "E21",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 31 cooperation obligation applied to non-response to AEPD"
+    },
+    {
+      "eid": "E22",
+      "src": "R15",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Art. 85 journalistic exemption assessed against actual processing activities"
+    },
+    {
+      "eid": "E23",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No valid lawful basis demonstrated for processing"
+    },
+    {
+      "eid": "E24",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Consent mechanism invalid - passive browsing not affirmative action"
+    },
+    {
+      "eid": "E25",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Consent conditions not met - not demonstrable, not granular, not freely given"
+    },
+    {
+      "eid": "E26",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 13 information obligations comprehensively breached for subscribers"
+    },
+    {
+      "eid": "E27",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Art. 14 information obligations comprehensively breached for teaching candidates"
+    },
+    {
+      "eid": "E28",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 12 transparency and facilitation requirements breached"
+    },
+    {
+      "eid": "E29",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Lawfulness fairness transparency principle breached across multiple dimensions"
+    },
+    {
+      "eid": "E30",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Purpose limitation principle breached by vague and excessive purposes"
+    },
+    {
+      "eid": "E31",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Storage limitation principle breached by absence of retention criteria"
+    },
+    {
+      "eid": "E32",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Accountability principle breached by complete absence of compliance demonstration"
+    },
+    {
+      "eid": "E33",
+      "src": "A11",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Cooperation obligation breached by complete non-response to AEPD"
+    },
+    {
+      "eid": "E34",
+      "src": "A12",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Journalistic exemption does not cover totality of processing activities"
+    },
+    {
+      "eid": "E35",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Violation of Art. 6(1) requires establishing valid lawful basis"
+    },
+    {
+      "eid": "E36",
+      "src": "R2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Invalid consent mechanism requires implementation of compliant mechanism"
+    },
+    {
+      "eid": "E37",
+      "src": "R4",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 13 violations require providing complete information to subscribers"
+    },
+    {
+      "eid": "E38",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 14 violations require informing indirectly-sourced data subjects"
+    },
+    {
+      "eid": "E39",
+      "src": "R17",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Inconsistent controller identity requires resolution and consistent identification"
+    },
+    {
+      "eid": "E40",
+      "src": "R9",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Storage limitation breach requires defining and communicating retention periods"
+    },
+    {
+      "eid": "E41",
+      "src": "R8",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Purpose limitation breach requires specifying and limiting purposes"
+    },
+    {
+      "eid": "E42",
+      "src": "R6",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Failure to facilitate rights requires providing accessible exercise mechanism"
+    },
+    {
+      "eid": "E43",
+      "src": "R11",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Cooperation failure requires ensuring reachability and engagement with AEPD"
+    },
+    {
+      "eid": "E44",
+      "src": "R16",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 3(1) establishes GDPR applicability to controller established in Spain"
+    },
+    {
+      "eid": "E45",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Subscription service collecting data directly raises Art. 13 obligations"
+    },
+    {
+      "eid": "E46",
+      "src": "A13",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 13(1)(a) breached by inconsistent controller identification"
+    },
+    {
+      "eid": "E47",
+      "src": "A14",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 13(2)(a) breached by absence of retention period or criteria"
+    },
+    {
+      "eid": "E48",
+      "src": "A15",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Art. 13(2)(b) breached by absence of rights exercise mechanism"
+    },
+    {
+      "eid": "E49",
+      "src": "R17",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Art. 13(1)(a) controller identity requirement applied to inconsistent identification"
+    },
+    {
+      "eid": "E50",
+      "src": "R18",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Art. 13(2)(a) retention period requirement applied to vague statement"
+    },
+    {
+      "eid": "E51",
+      "src": "R19",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Art. 13(2)(b) rights information requirement applied to absent exercise mechanism"
+    },
+    {
+      "eid": "E52",
+      "src": "C1",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Principles violations support overall non-compliance determination"
+    },
+    {
+      "eid": "E53",
+      "src": "C2",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Consent violations support overall non-compliance determination"
+    },
+    {
+      "eid": "E54",
+      "src": "C3",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Art. 13 and transparency violations support overall non-compliance"
+    },
+    {
+      "eid": "E55",
+      "src": "C4",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Art. 14 violations support overall non-compliance determination"
+    },
+    {
+      "eid": "E56",
+      "src": "C5",
+      "dst": "C6",
+      "type": "supports",
+      "justification": "Cooperation failure supports overall non-compliance determination"
+    }
+  ]
+}

@@ -13,10 +13,13 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 CASES_DIR = Path("data/cases")
+# GDPR verification cases (real enforcement actions; see lex_drl.gdpr_cases).
+GDPR_CASES_DIR = Path("data/gdpr_cases")
 
 # A case file is "{ID}_{slug}.md" where ID is a tier letter plus a number
-# (E3, M10, H7). Anything else in the directory (e.g. MANIFEST.md) is ignored.
-_CASE_ID = re.compile(r"^[EMH]\d+$")
+# (E3, M10, H7), with a "G" in front for GDPR cases (GE3, GH7). Anything else
+# in the directory (e.g. MANIFEST.md) is ignored.
+_CASE_ID = re.compile(r"^G?[EMH]\d+$")
 TIERS = ("easy", "medium", "hard")
 
 
@@ -35,12 +38,12 @@ class Case:
     parties: list[str] = field(default_factory=list)
 
 
-def load_case(case_id: str) -> Case:
-    """Parse a case markdown file by case_id prefix (e.g., 'E1')."""
-    matches = list(CASES_DIR.glob(f"{case_id}_*.md"))
+def load_case(case_id: str, cases_dir: Path = CASES_DIR) -> Case:
+    """Parse a case markdown file by case_id prefix (e.g., 'E1', or 'GE1' in GDPR_CASES_DIR)."""
+    matches = list(Path(cases_dir).glob(f"{case_id}_*.md"))
     if not matches:
         raise FileNotFoundError(
-            f"No case file matching '{case_id}_*.md' in {CASES_DIR}"
+            f"No case file matching '{case_id}_*.md' in {cases_dir}"
         )
     path = matches[0]
     raw = path.read_text(encoding="utf-8")
@@ -80,14 +83,15 @@ def load_case(case_id: str) -> Case:
 
 
 def _id_key(case_id: str) -> tuple[str, int]:
-    return case_id[0], int(case_id[1:])
+    core = case_id[1:] if case_id.startswith("G") else case_id
+    return core[0], int(core[1:])
 
 
-def load_all_cases() -> list[Case]:
-    """Load all cases from the cases directory, sorted by tier letter then number."""
-    ids = {p.name.split("_")[0] for p in CASES_DIR.glob("*.md")}
+def load_all_cases(cases_dir: Path = CASES_DIR) -> list[Case]:
+    """Load all cases from a cases directory, sorted by tier letter then number."""
+    ids = {p.name.split("_")[0] for p in Path(cases_dir).glob("*.md")}
     ids = sorted((i for i in ids if _CASE_ID.match(i)), key=_id_key)
-    return [load_case(cid) for cid in ids]
+    return [load_case(cid, cases_dir) for cid in ids]
 
 
 def cases_by_role(role: str) -> list[Case]:

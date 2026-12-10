@@ -1,0 +1,276 @@
+{
+ "case_id": "GM11",
+ "kept": [
+  {
+   "fact": "Mermaids is a registered charity (number 1160575) that offers support to children, young people and their families in relation to gender non-conformity.",
+   "origin": "background",
+   "quote": "Mermaids was incorporated as a registered charity in 2015 and offers support to children, young people and their families in relation to gender non-conformity"
+  },
+  {
+   "fact": "Mermaids originated from a parents' support group formed by parents whose children were experiencing gender incongruence and was registered with the Charity Commissioner in 1999.",
+   "origin": "background",
+   "quote": "The origins of Mermaids lie in a parents' support group formed by parents whose children were experiencing gender incongruence. It was registered in 1999 with the Charity Commissioner"
+  },
+  {
+   "fact": "On 15 August 2016, the CEO was the only paid staff member at Mermaids.",
+   "origin": "background",
+   "quote": "On 15 August 2016, which is the date on which the email group of relevance to the contraventions set out in this notice was created, the Chief Executive Officer (\"the CEO\") was at that date the only paid staff member"
+  },
+  {
+   "fact": "The CEO created an internet-based email group called GeneralInfo@Groups.IO on 15 August 2016 so that emails could be shared between the CEO and the 12 trustees.",
+   "origin": "conduct",
+   "quote": "the CEO created Generallnfo@Groups.IO so that emails could be shared between the CEO and the 12 trustees"
+  },
+  {
+   "fact": "The Groups.IO email group service was overseen by a third party based in the United States of America.",
+   "origin": "background",
+   "quote": "an internet-based email group service at https://groups.io, which is overseen by a third party based in the United States of America"
+  },
+  {
+   "fact": "No records existed relating to the creation of the group and the controls that were considered at that time, making it impossible to establish exactly how the group service was set up.",
+   "origin": "conduct",
+   "quote": "An absence of records relating to the creation of the group and the controls that were considered at that time has meant that it has been impossible to establish exactly how the group service was set up"
+  },
+  {
+   "fact": "The CEO was unable to recall whether the emails were left accessible deliberately to facilitate a general discussion or whether it was an oversight not to select a more secure option.",
+   "origin": "controller_statement",
+   "quote": "The CEO is unable to recall whether the emails were left accessible deliberately to facilitate a general discussion or whether it was an oversight not to select a more secure option"
+  },
+  {
+   "fact": "The default setting for security and privacy on the Groups.IO service was 'Group listed in directory, publicly viewable messages,' which was the least secure option.",
+   "origin": "conduct",
+   "quote": "the default setting for security and privacy on the Groups.IO internet-based email service provided, \"Group listed in directory, publicly viewable messages\""
+  },
+  {
+   "fact": "Alternative settings available on Groups.IO included options to make the group not listed in the directory and/or to make messages private.",
+   "origin": "conduct",
+   "quote": "Alternative settings available to users of the email service were, \"Group not listed in directory, publicly viewable messages,\", \"Group listed in directory, private messages,\" and, \"Group not listed in directory, private messages\""
+  },
+  {
+   "fact": "The Groups.IO email group was in active use by Mermaids from 15 August 2016 to 21 July 2017, after which it became dormant but continued to hold emails.",
+   "origin": "conduct",
+   "quote": "The Groups.IO internet-based email group service was in active use by Mermaids from 15 August 2016 to 21 July 2017. After it became dormant it nevertheless continued to hold emails"
+  },
+  {
+   "fact": "The email group was listed in the Groups.IO search directory and was indexed on large search engines such as Google.",
+   "origin": "conduct",
+   "quote": "the email group was listed in the Groups.IO search directory and was indexed on large search engines such as Google"
+  },
+  {
+   "fact": "The emails included some forwarded emails from Mermaids' service users, in addition to communications between the trustees.",
+   "origin": "conduct",
+   "quote": "In addition to communications between the trustees, the emails included some forwarded emails from Mermaids' service users"
+  },
+  {
+   "fact": "Mermaids was unaware that personal data of its service users was searchable and viewable online by third parties.",
+   "origin": "conduct",
+   "quote": "Mermaids was unaware that it had failed to implement an appropriate level of security or that personal data of its service users was searchable and viewable online by third parties"
+  },
+  {
+   "fact": "The email group remained live and the emails remained publicly visible on the Groups.IO website until remedial actions were taken in June 2019.",
+   "origin": "conduct",
+   "quote": "the email group remained live and the emails remained publicly visible on the Groups.IO website until remedial actions were taken in June 2019"
+  },
+  {
+   "fact": "On 14 June 2019, a service user who was the mother of a gender non-conforming child informed the CEO that she had been called by a journalist from the Sunday Times who told her that her personal data could be viewed online.",
+   "origin": "complainant_statement",
+   "quote": "a service user of the charity, who was the mother of a gender non-conforming child, informed the CEO that she had been called by a journalist from the Sunday Times"
+  },
+  {
+   "fact": "The journalist informed the parent that by searching online he could view confidential emails including her child's current name, the child's 'dead name', date of birth, the mother's maiden and married name, her employer's address, her mobile telephone number and details of her child's mental and physical health.",
+   "origin": "complainant_statement",
+   "quote": "the journalist had informed the parent that by searching online he could view confidential emails, including her child's current name, the child's \"dead name\", the date of birth"
+  },
+  {
+   "fact": "On 14 June 2019, Mermaids received pre-publication notice from the Sunday Times that the emails were accessible online and the newspaper would be publishing an article about the incident.",
+   "origin": "conduct",
+   "quote": "Mermaids received pre-publication notice from the Sunday Times that the emails were accessible online and the newspaper would be publishing an article about the incident"
+  },
+  {
+   "fact": "Mermaids took immediate steps to block access to the email site before the newspaper report was published.",
+   "origin": "conduct",
+   "quote": "Mermaids are understood to have taken immediate steps to block access to the email site before the newspaper report of the incident was published"
+  },
+  {
+   "fact": "Mermaids contacted the Commissioner on 14 June 2019 to report the concerns.",
+   "origin": "conduct",
+   "quote": "Mermaids contacted the Commissioner later that day to report the concerns"
+  },
+  {
+   "fact": "On 17 June 2019, the CEO telephoned the Commissioner to provide an update and sent a follow-up email detailing the remedial steps taken.",
+   "origin": "conduct",
+   "quote": "On 17 June 2019, the CEO telephoned the Commissioner to update her and sent a follow-up email detailing the remedial steps which Mermaids had taken"
+  },
+  {
+   "fact": "Approximately 780 pages of confidential emails were visible online, containing personal data relating to 550 data subjects, such as name, email address, job title, or employer's name.",
+   "origin": "conduct",
+   "quote": "around 780 pages of confidential emails were visible online, which included sensitive data relating to gender incongruence and personal data relating to 550 data subjects"
+  },
+  {
+   "fact": "Twenty-four emails were identified by Mermaids as being of a higher risk, containing more sensitive details including discussions of transgender issues and how data subjects were feeling and coping with their experiences.",
+   "origin": "conduct",
+   "quote": "Twenty-four emails have been identified by Mermaids as being of a higher risk, containing more sensitive details within conversations between the CEO, stakeholders and subscribers"
+  },
+  {
+   "fact": "Fifteen of the 24 higher-risk data subjects had special category data accessible, such as details of mental or physical health and/or sex life and/or sexual orientation.",
+   "origin": "conduct",
+   "quote": "15 of the data subjects had special category data accessible"
+  },
+  {
+   "fact": "Four of the 24 higher-risk data subjects were aged 13 or under as of June 2019.",
+   "origin": "conduct",
+   "quote": "Four of those 24 data subjects were aged 13 or under in June 2019 and therefore must have been aged 12 or under"
+  },
+  {
+   "fact": "Some of the emails showed an exchange with Tavistock and Portman NHS Foundation Trust, who run a gender identity clinic, disclosing health information.",
+   "origin": "conduct",
+   "quote": "Some of the emails show an exchange with Tavistock and Portman NHS Foundation Trust, who run a gender identity clinic. These emails disclose health information"
+  },
+  {
+   "fact": "Most of the email threads contained general discussions concerning fundraising, arranging attendance at conferences and advice about anti-bullying.",
+   "origin": "conduct",
+   "quote": "Most of the email threads contained general discussions, for example, concerning fundraising, arranging attendance at conferences and advice about anti-bullying"
+  },
+  {
+   "fact": "When the use of the email group ceased, there was no clear documentation to demonstrate how it was created or decommissioned, and the email group appears to have been forgotten.",
+   "origin": "conduct",
+   "quote": "When the use of the email group ceased there was no clear documentation to demonstrate how it was created or decommissioned. The email group remained dormant but accessible and appears to have been forgotten"
+  },
+  {
+   "fact": "All Mermaids staff and volunteers received mandatory data protection training in December 2018, which was updated annually, but the ongoing issue with the insecure email system was not identified by anyone at Mermaids.",
+   "origin": "conduct",
+   "quote": "All Mermaids staff and volunteers received mandatory data protection training in December 2018, which is updated annually, however, the ongoing contraventions were not identified by anyone"
+  },
+  {
+   "fact": "The Government ran a consultation on reform of the Gender Recognition Act 2004 between July and October 2018, which generated widespread public interest in and debate about gender incongruence.",
+   "origin": "background",
+   "quote": "The Government ran a consultation on reform of the Gender Recognition Act 2004 between July and October 2018, which generated widespread public interest in and debate about gender incongruence"
+  },
+  {
+   "fact": "Two data subjects, a mother and a child, made complaints to Mermaids about the incident, and the Commissioner also received two complaints.",
+   "origin": "complainant_statement",
+   "quote": "Two data subjects, a mother and a child, made complaints to Mermaids about the contraventions. The Commissioner also received two complaints"
+  },
+  {
+   "fact": "Mermaids received four complaints from former trustees and two from service users, all of which were resolved.",
+   "origin": "conduct",
+   "quote": "Mermaids received four complaints from former trustees and two from service users. All complaints have been resolved"
+  },
+  {
+   "fact": "On 17 June 2019, Mermaids engaged a data protection consultant.",
+   "origin": "conduct",
+   "quote": "On 17 June 2019, Mermaids engaged a data protection consultant"
+  },
+  {
+   "fact": "Mermaids also instructed a specialist media law firm on 14 June 2019 and employed solicitors and a data protection consultant to review the incident and oversee remedial action.",
+   "origin": "conduct",
+   "quote": "They employed both solicitors and a data protection consultant to review the incident and to oversee any remedial action. Mermaids also instructed a specialist media law firm on 14 June 2019"
+  },
+  {
+   "fact": "On 25 July 2019, the CEO completed half a day of data protection training from an external trainer in response to the incident.",
+   "origin": "conduct",
+   "quote": "On 25 July 2019, the CEO completed half a day of data protection training from an external trainer, in response to the contraventions"
+  },
+  {
+   "fact": "A specialist data consultant completed a review of all Mermaids' data systems and policies, and Mermaids undertook to implement all recommendations; a security assessment was also undertaken by a specialist consultancy over three weeks in June to July 2019.",
+   "origin": "conduct",
+   "quote": "a security assessment was undertaken by a specialist consultancy, over a three-week period in June to July 2019, involving a review of all systems and processes at Mermaids"
+  },
+  {
+   "fact": "Mermaids' total income rose from £317,580 in the year ending 31 March 2018, to £715,330 in the year ending 31 March 2019, to £902,440 in the year ending 31 March 2020.",
+   "origin": "background",
+   "quote": "Mermaids' total income rose from £317,580 in the year ending 31 March 2018, to £715,330 in the year ending 31 March 2019, to £902,440 in the year ending 31 March 2020"
+  },
+  {
+   "fact": "Mermaids cooperated with the Commissioner and replied to enquiries promptly.",
+   "origin": "conduct",
+   "quote": "Mermaids were co-operative and replied to the enquiries promptly"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "In the period 25 May 2018 to 14 June 2019, Mermaids' data protection policies were inadequate and had not been updated following the introduction of the GDPR.",
+   "origin": "conduct",
+   "quote": "data protection policies were inadequate and there was a lack of adequate training, including a lack of face-to-face training, on data protection. Following the introduction of the GDPR, Mermaids' data protection policies had not been updated",
+   "reason": "leak: names the GDPR, judges the conduct"
+  },
+  {
+   "fact": "On 15 June 2019, the Sunday Times printed an online article stating that 1,000 pages of confidential emails by Mermaids were available on the IO platform.",
+   "origin": "background",
+   "quote": "the Sunday Times printed an online article stating that 1,000 pages of confidential emails by Mermaids were available on the IO platform",
+   "reason": "quote not found in the decision"
+  },
+  {
+   "fact": "On 15 June 2019, Mermaids informed an initial number of data subjects it regarded as 'sensitive data subjects' about the incident, published a press statement including an apology on its website, and notified the Charity Commission.",
+   "origin": "conduct",
+   "quote": "Mermaids informed an initial number of data subjects, whom it regarded as \"sensitive data subjects\", and for whom Mermaids had contact details, about the incident",
+   "reason": "quote not found in the decision"
+  },
+  {
+   "fact": "On 15 June 2019, Mermaids liaised with Groups.IO to obtain metadata about third-party access but was told by Groups.IO that they did not collect that metadata.",
+   "origin": "conduct",
+   "quote": "Mermaids liaised with Groups.IO to obtain meta data to identify when the relevant data had been accessed by third parties and Mermaids were told by Groups.IO that they did not collect that metadata",
+   "reason": "quote not found in the decision"
+  },
+  {
+   "fact": "On 16 June 2019, Mermaids notified all former trustees and major funders of the incident and took initial steps to transition its email service to a more secure platform.",
+   "origin": "conduct",
+   "quote": "Mermaids notified all former trustees and major funders of the incident; and took initial steps to transition its email service to a more secure email platform",
+   "reason": "quote not found in the decision"
+  },
+  {
+   "fact": "On 18 June 2019, Mermaids discovered that archived or cached versions of the data remained online, and its solicitors requested Google to remove them, which was done immediately.",
+   "origin": "conduct",
+   "quote": "Mermaids learnt that various archived or cached versions of the data remained online, and therefore their solicitors requested Google to remove them, and the data were immediately removed",
+   "reason": "quote not found in the decision"
+  },
+  {
+   "fact": "The Commissioner was unaware of any previous data protection infringements by Mermaids.",
+   "origin": "background",
+   "quote": "The Commissioner is unaware of any previous data protection infringements by Mermaids",
+   "reason": "leak: says infringement"
+  },
+  {
+   "fact": "The Commissioner issued Mermaids with a Notice of Intent on 19 March 2021, and Mermaids provided written representations on 20 April 2021.",
+   "origin": "assessment",
+   "quote": "On 19 March 2021, in accordance with s. 155(5) and paragraphs 2 and 3 of Schedule 16 DPA 2018, the Commissioner issued Mermaids with a Notice of Intent",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "On 17 May 2021, the Commissioner held a representations meeting to consider the representations provided by Mermaids.",
+   "origin": "assessment",
+   "quote": "On 17 May 2021 the Commissioner held a 'representations meeting' to thoroughly consider the representations provided by Mermaids",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Commissioner considered the contraventions to have been negligent rather than deliberate.",
+   "origin": "assessment",
+   "quote": "The Commissioner considers that the contraventions were not deliberate, although there is an element of negligence as the CEO created the email group with the least secure settings in error",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Commissioner concluded that the nature and gravity of the contraventions were unaffected by whether the journalist and third party stumbled across the data by accident or deliberately searched for it.",
+   "origin": "assessment",
+   "quote": "the nature and gravity of the contraventions are unaffected by the unanswered question as to whether the journalist and third party stumbled across the data by accident",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Commissioner imposed a penalty of £25,000 on Mermaids.",
+   "origin": "sanction",
+   "quote": "the Commissioner has decided to impose a penalty on Mermaids of £25,000 (twenty-five thousand pounds)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Commissioner considered that regulatory action against Mermaids would serve as an important deterrent to other entities not complying with their data protection duties.",
+   "origin": "sanction",
+   "quote": "Regulatory action against Mermaids will serve as an important deterrent to other entities or persons who are not complying or who are risking not complying with their duties",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The Commissioner balanced the fine against ensuring the charity could maintain effective provisions for service users and not take away public donations.",
+   "origin": "sanction",
+   "quote": "it was important to balance this against ensuring the charity is able to maintain effective provisions for service users nor taking away donations made by the public",
+   "reason": "origin: sanction"
+  }
+ ]
+}

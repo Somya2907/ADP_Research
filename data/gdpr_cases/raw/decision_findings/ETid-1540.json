@@ -1,0 +1,33 @@
+{
+ "case_id": "GM8",
+ "etid": 1540,
+ "chars": 4633,
+ "document": "summary",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "29",
+   "status": "violated",
+   "quote": "a constatat încălcarea dispozițiilor art. 29 și art. 32 alin. (1) lit. b) și alin. (2) și alin. (4) din Regulamentul (UE) nr. 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "violated",
+   "quote": "a constatat încălcarea dispozițiilor art. 29 și art. 32 alin. (1) lit. b) și alin. (2) și alin. (4) din Regulamentul (UE) nr. 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "mentioned",
+   "quote": "a unei notificări de încălcare a securității datelor care a fost transmisă de operator în baza dispozițiilor art. 33 din Regulamentul (UE) 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "în temeiul dispozițiilor art. 58 alin. (2) din Regulamentul (UE) 2016/679, s-a dispus operatorului și măsura corectivă"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,986 @@
+{
+  "case_id": "GH9",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Hospital is a private-law vzw established in Belgium processing patient data in Belgium",
+      "polarity": "present",
+      "support_quote": "The hospital is a private-law non-profit association (vzw) established in Belgium"
+    },
+    {
+      "fid": "F2",
+      "label": "Hospital processes special categories of data including health data for up to 300,000 data subjects",
+      "polarity": "present",
+      "support_quote": "up to 300,000 data subjects were affected... health data and electronic communications data"
+    },
+    {
+      "fid": "F3",
+      "label": "Ransomware attack in 2021 exploiting critical Microsoft Exchange vulnerability",
+      "polarity": "present",
+      "support_quote": "exploited a vulnerability on the hospital's Microsoft Exchange email server - a vulnerability considered critical"
+    },
+    {
+      "fid": "F4",
+      "label": "Hacker removed antivirus, installed malware, created admin account, activated BitLocker, exported 5GB of data",
+      "polarity": "present",
+      "support_quote": "removed the antivirus program, installed malware, created an account with administrator access"
+    },
+    {
+      "fid": "F5",
+      "label": "Second ransomware breach in two and a half years; first occurred in 2019",
+      "polarity": "present",
+      "support_quote": "the second ransomware breach the hospital had suffered in two and a half years; the first occurred in 2019"
+    },
+    {
+      "fid": "F6",
+      "label": "Hospital notified Belgian DPA and published press release about the breach",
+      "polarity": "present",
+      "support_quote": "notified the Belgian DPA of the breach and submitted a supplementary notification... published a press release"
+    },
+    {
+      "fid": "F7",
+      "label": "Hospital confirmed it had not carried out a DPIA",
+      "polarity": "present",
+      "support_quote": "confirmed to the Inspection Service that it had not carried out a data protection impact assessment"
+    },
+    {
+      "fid": "F8",
+      "label": "Consolidated information security policy first created 3 March 2022, after the breach",
+      "polarity": "present",
+      "support_quote": "first version of the hospital's consolidated information security policy document dated from 3 March 2022 - after the breach"
+    },
+    {
+      "fid": "F9",
+      "label": "Hospital admitted clear and transparent security policy had not been implemented before breach",
+      "polarity": "present",
+      "support_quote": "the clear and transparent information security policy it was supposed to implement had not been implemented"
+    },
+    {
+      "fid": "F10",
+      "label": "No defined software update policy; relied on monthly consultancy checks",
+      "polarity": "present",
+      "support_quote": "its update policy consisted of consultancy contracts ensuring monthly checks"
+    },
+    {
+      "fid": "F11",
+      "label": "WAF installed only in March 2022 after the breach",
+      "polarity": "present",
+      "support_quote": "A Web Application Firewall was installed only in March 2022"
+    },
+    {
+      "fid": "F12",
+      "label": "Password policy required only 6-8 characters for patient record access",
+      "polarity": "present",
+      "support_quote": "password for access to the electronic patient record system required between six and eight characters"
+    },
+    {
+      "fid": "F13",
+      "label": "Log files deleted or encrypted by attacker; no separate secure backup of logs existed",
+      "polarity": "present",
+      "support_quote": "log files were either deleted or encrypted... had no system to preserve log files separately"
+    },
+    {
+      "fid": "F14",
+      "label": "No security audit conducted before the breach",
+      "polarity": "present",
+      "support_quote": "No audit of the quality of personal data security had been carried out before the breach"
+    },
+    {
+      "fid": "F15",
+      "label": "No structured continuous systematic training programme for all staff on data protection",
+      "polarity": "present",
+      "support_quote": "did not have a structured, continuous, and systematic training programme on data protection for all staff"
+    },
+    {
+      "fid": "F16",
+      "label": "Emergency department closed for three days; patient records 95% operational after three days; email restored after twelve days",
+      "polarity": "present",
+      "support_quote": "emergency department was closed for three days... 95 per cent operational... twelve days after the breach, staff email services were restored"
+    },
+    {
+      "fid": "F17",
+      "label": "Most security documents submitted were created after the second breach",
+      "polarity": "present",
+      "support_quote": "Most documents submitted to demonstrate security measures were created after the second breach"
+    },
+    {
+      "fid": "F18",
+      "label": "Hospital argued entitlement to three-year EDPB grace period for DPIAs",
+      "polarity": "present",
+      "support_quote": "entitled to a three-year grace period granted by the EDPB for DPIAs on existing processing operations"
+    },
+    {
+      "fid": "F19",
+      "label": "Hospital depended on software supplier for password criteria",
+      "polarity": "present",
+      "support_quote": "stated it depended on its medical records software supplier for setting password criteria"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the hospital implemented appropriate technical and organisational security measures under Art. 32 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the hospital conducted a required DPIA under Art. 35 GDPR and Art. 23 Belgian DPA Act",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether the hospital complied with the accountability principle under Art. 5(2) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the hospital complied with the integrity and confidentiality principle under Art. 5(1)(f) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether the hospital implemented data protection by design under Art. 25 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether the hospital complied with controller responsibility obligations under Art. 24 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether the hospital complied with breach notification obligations under Arts. 33-34 GDPR",
+      "status": "collateral"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether the hospital complied with additional safeguards for health data under Art. 9 Belgian DPA Act",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 32(1)(a)-(d)",
+      "label": "Obligation to implement appropriate technical and organisational security measures including encryption, confidentiality, availability restoration, and regular testing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 32(2)",
+      "label": "Risk assessment for security must account for risks from unauthorised access, destruction, loss, alteration, or disclosure",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 32(4)",
+      "label": "Controller must ensure persons with access to personal data process only on instructions",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle - appropriate security against unauthorised processing and accidental loss",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability - controller must be responsible for and able to demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 24(1)-(2)",
+      "label": "Controller must implement appropriate measures and data protection policies proportionate to processing activities",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 25(1)",
+      "label": "Data protection by design - implement measures to integrate safeguards at time of determining means and at time of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 35(1) and 35(3)(b)",
+      "label": "DPIA required prior to processing likely to result in high risk, particularly large-scale processing of Art. 9(1) special categories",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "Belgian DPA Act Art. 23",
+      "label": "Specific DPIA required prior to processing even if general impact assessment already carried out in context of legal basis adoption",
+      "authority": "binding",
+      "jurisdiction": "BE",
+      "effective_as_of": "2018-09-05"
+    },
+    {
+      "rid": "R10",
+      "citation": "Belgian DPA Act Art. 9",
+      "label": "Additional measures for health data: designate categories of persons with access, keep list for supervisory authority, ensure confidentiality obligations",
+      "authority": "binding",
+      "jurisdiction": "BE",
+      "effective_as_of": "2018-09-05"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Notify supervisory authority of personal data breach without undue delay and where feasible within 72 hours",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 34(1)",
+      "label": "Communicate breach to data subject without undue delay when likely to result in high risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of Arts. 25, 32, 35 obligations",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Art. 5 basic principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Hospital processes large-scale health data (300,000 subjects) but had no WAF, no patch management procedure, 6-8 character passwords for patient records, no secure log backup, and no defined update policy. Critical Exchange vulnerability was unpatched. These failures are aggravated by the prior 2019 breach putting hospital on notice. Security measures were manifestly inappropriate to the high risk level required for health data processing."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Hospital failed to properly assess risks from unauthorised access despite being on specific notice from 2019 ransomware attack. Critical Exchange vulnerability was known and easily exploitable but unpatched. Monthly consultancy checks were insufficient risk-based security assessment for a hospital processing health data at scale."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F15",
+        "F12",
+        "F19"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Hospital lacked structured continuous training programme. Staff could access patient records with 6-character passwords. Hospital delegated password policy to software supplier rather than ensuring adequate access controls. These failures mean the hospital did not adequately ensure persons with data access processed only on proper instructions."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F2",
+        "F12",
+        "F10",
+        "F11",
+        "F13"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "5GB of health data exported by attacker. Antivirus removable, admin account creatable, all servers encryptable by attacker. 6-8 character passwords, no WAF, no patch management, no log protection. Data was not processed in manner ensuring appropriate security against unauthorised processing. The integrity and confidentiality principle was violated."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F17",
+        "F14"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Consolidated security policy created only after breach in March 2022. Hospital admitted required policy was not implemented. Most security documents created post-breach. No prior security audit. Hospital cannot demonstrate compliance with Art. 5(1)(f) as required by accountability principle."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F2"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Hospital processes large-scale health data making data protection policies clearly proportionate under Art. 24(2). Hospital admitted its baseline information security policy had not been implemented. Consolidated policy created only after breach. Controller failed to implement appropriate measures and policies proportionate to the high-risk processing."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F12",
+        "F10",
+        "F11",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Hospital failed to integrate security safeguards into processing design: 6-character password policy, no WAF, no patch management procedure, no secure log backup. These are fundamental design-level failures showing data protection principles were not effectively implemented at the time of determining processing means."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F7",
+        "F2",
+        "F18"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Hospital processes health data (Art. 9(1) special category) on large scale (300,000 subjects), triggering mandatory DPIA under Art. 35(3)(b). Hospital confirmed no DPIA was conducted. The three-year grace period argument fails: even accepting the EDPB position, the grace period expired by May 2021, and the breach occurred in 2021. The DPIA should have been completed."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Belgian DPA Act Art. 23 requires a specific DPIA prior to processing even if a general impact assessment was carried out. Hospital conducted no DPIA at all, violating both the GDPR and the stricter Belgian national requirement."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F12",
+        "F19",
+        "F2"
+      ],
+      "issue_ref": "I8",
+      "result": "partial",
+      "reasoning": "Hospital processes health data requiring additional safeguards under Belgian DPA Act Art. 9. While some confidentiality obligations existed (IT charter, hiring obligations), the weak password policy and delegation of access controls to software supplier suggest inadequate implementation of the designation and access control requirements for categories of persons accessing health data."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I7",
+      "result": "satisfied",
+      "reasoning": "Hospital notified Belgian DPA of the breach and submitted supplementary notification. Based on available facts, supervisory authority notification obligation appears to have been met."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F6",
+        "F2"
+      ],
+      "issue_ref": "I7",
+      "result": "partial",
+      "reasoning": "Hospital published press release about the breach. With 300,000 affected subjects and high risk confirmed, Art. 34(3)(c) exception for disproportionate effort may justify public communication. However, it is unclear whether the press release contained all required information under Art. 34(2) and Art. 33(3)(b)-(d). Compliance is partial pending verification."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F14",
+        "F16"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Under Art. 32(1)(d), hospital must have process for regularly testing and evaluating security measures. No security audit was conducted before the breach. Under Art. 32(1)(c), hospital must be able to restore availability in timely manner. Emergency department closed three days and email took twelve days to restore, indicating inadequate resilience for a healthcare institution."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A11",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Conduct comprehensive DPIA for all large-scale health data processing operations",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediately"
+    },
+    {
+      "oid": "O2",
+      "label": "Conduct specific DPIA as required by Belgian DPA Act Art. 23 for each processing operation",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "BE",
+      "deadline": "immediately"
+    },
+    {
+      "oid": "O3",
+      "label": "Implement robust patch management with defined timelines for critical vulnerabilities",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Implement strong password policy with minimum 12 characters, complexity requirements, and multi-factor authentication for patient records and admin systems",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Implement secure separate encrypted backup of log files that cannot be deleted or encrypted by attackers",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Maintain and deploy WAF and adequate perimeter defenses including endpoint detection and response",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Establish process for regular security audits, penetration testing, and vulnerability assessments",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Maintain consolidated information security policy that is clear, transparent, and regularly updated",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Implement structured continuous systematic data protection and cybersecurity training programme for all staff with documented attendance",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Maintain comprehensive documentation demonstrating compliance with all GDPR principles including security measures, DPIAs, training records, and audit results",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O11",
+      "label": "Maintain list of categories of persons with access to health data with description of their capacity, at disposal of supervisory authority",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "BE",
+      "deadline": null
+    },
+    {
+      "oid": "O12",
+      "label": "Review and update incident response and business continuity plan with defined recovery time objectives appropriate for healthcare",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O13",
+      "label": "Implement network segmentation to limit lateral movement in case of breach",
+      "required_by": "R7",
+      "status": "recommended",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Large-scale health data processing raises the required security standard"
+    },
+    {
+      "eid": "E2",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Ransomware attack reveals security failures"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Second breach in 2.5 years demonstrates persistent security inadequacy"
+    },
+    {
+      "eid": "E4",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Confirmed absence of DPIA raises compliance question"
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Post-breach policy creation raises accountability question"
+    },
+    {
+      "eid": "E6",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Absence of security policy raises controller responsibility question"
+    },
+    {
+      "eid": "E7",
+      "src": "F12",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Weak password policy raises data protection by design question"
+    },
+    {
+      "eid": "E8",
+      "src": "F6",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Breach notification actions raise compliance question"
+    },
+    {
+      "eid": "E9",
+      "src": "F2",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Health data processing triggers Belgian DPA Act Art. 9 requirements"
+    },
+    {
+      "eid": "E10",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 32(1) security requirements applied to hospital security measures"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 32(2) risk assessment applied to hospital risk management"
+    },
+    {
+      "eid": "E12",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 32(4) staff instruction obligation applied to training programme"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(f) integrity and confidentiality applied to breach circumstances"
+    },
+    {
+      "eid": "E14",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applied to documentation failures"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 24 controller responsibility applied to policy implementation"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 25(1) data protection by design applied to system design failures"
+    },
+    {
+      "eid": "E17",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 35 DPIA requirement applied to large-scale health data processing"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Belgian DPA Act Art. 23 specific DPIA requirement applied"
+    },
+    {
+      "eid": "E19",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Belgian DPA Act Art. 9 additional health data safeguards applied"
+    },
+    {
+      "eid": "E20",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 33 supervisory authority notification applied to breach notification"
+    },
+    {
+      "eid": "E21",
+      "src": "R12",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Art. 34 data subject notification applied to press release communication"
+    },
+    {
+      "eid": "E22",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Multiple security measure failures establish Art. 32 violation"
+    },
+    {
+      "eid": "E23",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Inadequate risk assessment compounds Art. 32 violation"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Staff training failures compound Art. 32 violation"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Security failures establish Art. 5(1)(f) violation"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Documentation failures establish Art. 5(2) violation"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Policy implementation failure establishes Art. 24 violation"
+    },
+    {
+      "eid": "E28",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Design-level failures establish Art. 25 violation"
+    },
+    {
+      "eid": "E29",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Absence of DPIA establishes Art. 35 violation"
+    },
+    {
+      "eid": "E30",
+      "src": "A9",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Absence of specific DPIA establishes Belgian DPA Act Art. 23 violation"
+    },
+    {
+      "eid": "E31",
+      "src": "A11",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "Supervisory authority notification appears compliant"
+    },
+    {
+      "eid": "E32",
+      "src": "A12",
+      "dst": "C7",
+      "type": "satisfies-element",
+      "justification": "Data subject notification via press release conditionally compliant"
+    },
+    {
+      "eid": "E33",
+      "src": "A10",
+      "dst": "C8",
+      "type": "fails-element",
+      "justification": "Inadequate access controls partially violate Belgian DPA Act Art. 9"
+    },
+    {
+      "eid": "E34",
+      "src": "R1",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 32(1) requires patch management as appropriate security measure"
+    },
+    {
+      "eid": "E35",
+      "src": "R1",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 32(1) requires strong access controls for health data systems"
+    },
+    {
+      "eid": "E36",
+      "src": "R1",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 32(1) requires secure log preservation for incident analysis"
+    },
+    {
+      "eid": "E37",
+      "src": "R1",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 32(1) requires appropriate perimeter and endpoint defenses"
+    },
+    {
+      "eid": "E38",
+      "src": "R1",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 32(1)(d) requires regular testing and evaluation process"
+    },
+    {
+      "eid": "E39",
+      "src": "R6",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 24(2) requires data protection policies proportionate to processing"
+    },
+    {
+      "eid": "E40",
+      "src": "R3",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Art. 32(4) requires ensuring staff process data only on instructions"
+    },
+    {
+      "eid": "E41",
+      "src": "R5",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Art. 5(2) requires demonstrable compliance documentation"
+    },
+    {
+      "eid": "E42",
+      "src": "R10",
+      "dst": "O11",
+      "type": "triggers",
+      "justification": "Belgian DPA Act Art. 9 requires access designation list for health data"
+    },
+    {
+      "eid": "E43",
+      "src": "R8",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 35 requires DPIA for large-scale health data processing"
+    },
+    {
+      "eid": "E44",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Belgian DPA Act Art. 23 requires specific DPIA"
+    },
+    {
+      "eid": "E45",
+      "src": "R1",
+      "dst": "O12",
+      "type": "triggers",
+      "justification": "Art. 32(1)(c) requires ability to restore availability in timely manner"
+    },
+    {
+      "eid": "E46",
+      "src": "R7",
+      "dst": "O13",
+      "type": "triggers",
+      "justification": "Art. 25(1) requires safeguards integrated into processing design"
+    },
+    {
+      "eid": "E47",
+      "src": "A13",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No security audits and inadequate restoration capability compound Art. 32 violation"
+    },
+    {
+      "eid": "E48",
+      "src": "R1",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Art. 32(1)(c)-(d) applied to audit and restoration capabilities"
+    },
+    {
+      "eid": "E49",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Belgian establishment triggers GDPR and Belgian DPA Act applicability"
+    },
+    {
+      "eid": "E50",
+      "src": "R13",
+      "dst": "C1",
+      "type": "triggers",
+      "justification": "Art. 83(4)(a) fines applicable to Art. 32 violations"
+    },
+    {
+      "eid": "E51",
+      "src": "R14",
+      "dst": "C2",
+      "type": "triggers",
+      "justification": "Art. 83(5)(a) fines applicable to Art. 5 violations"
+    },
+    {
+      "eid": "E52",
+      "src": "F4",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Data exfiltration and system compromise demonstrate integrity and confidentiality failure"
+    }
+  ]
+}

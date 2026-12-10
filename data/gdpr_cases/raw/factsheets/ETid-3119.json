@@ -1,0 +1,255 @@
+{
+ "case_id": "GE10",
+ "kept": [
+  {
+   "fact": "Two individuals filed complaints against the Ministero delle Imprese e del Made in Italy (MIMIT) regarding the publication of a ranking list from a public competition.",
+   "origin": "background",
+   "quote": "con reclamo del XX come successivamente integrato l'XX, e con reclamo del XX, presentati nei confronti del Ministero delle Imprese e del Made in Italy"
+  },
+  {
+   "fact": "The complainants had participated in an open competition for 225 permanent non-managerial posts at the Ministry of Economic Development, specifically for the statistical officer profile.",
+   "origin": "background",
+   "quote": "Concorso pubblico, per titoli ed esami, per la copertura di complessivi duecentoventicinque posti di personale non dirigenziale di area terza"
+  },
+  {
+   "fact": "The competition notice was published in the Official Gazette on 31 December 2021.",
+   "origin": "background",
+   "quote": "bando pubblicato in G.U. – 4a Serie speciale «Concorsi ed esami» del 31 dicembre 2021, n. 104"
+  },
+  {
+   "fact": "Both complainants were found eligible (idonei) at the conclusion of the competition procedure.",
+   "origin": "background",
+   "quote": "di essere poi risultati idonei all'esito di tale procedura concorsuale"
+  },
+  {
+   "fact": "Formez PA acted as data processor on behalf of MIMIT under a specific convention and a contract.",
+   "origin": "background",
+   "quote": "Formez PA, operando in base ad una specifica convenzione come responsabile del trattamento ai sensi dell'art. 28 del Regolamento nell'interesse e per conto del MIMIT"
+  },
+  {
+   "fact": "Formez PA is a public entity whose institutional tasks include preparing and organizing competitive recruitment procedures for public administrations.",
+   "origin": "background",
+   "quote": "predisporre e organizzare, su richiesta delle amministrazioni, procedure concorsuali e di reclutamento nel pubblico impiego"
+  },
+  {
+   "fact": "The complainants alleged that the ranking list published on Formez PA's website contained excessive personal data, including the fiscal code of participants.",
+   "origin": "complainant_statement",
+   "quote": "hanno lamentato una presunta violazione della normativa in materia di protezione dei dati personali con riferimento alla pubblicazione online"
+  },
+  {
+   "fact": "The authority verified that the ranking list was still accessible online via one of the web links indicated by the complainants.",
+   "origin": "conduct",
+   "quote": "la predetta graduatoria risultava ancora effettivamente raggiungibile selezionando uno tra i collegamenti web indicati dal reclamanti"
+  },
+  {
+   "fact": "The published ranking list contained data of both winners (10) and eligible candidates (123), totalling 133 participants.",
+   "origin": "conduct",
+   "quote": "dati personali riferiti ad oltre un centinaio di persone (133 partecipanti alla predetta procedura, di cui 10 vincitori e 123 idonei)"
+  },
+  {
+   "fact": "The ranking list included each participant's position, first name, last name, fiscal code, total score, written test score, qualification evaluation score, and an indication of whether preference/precedence grounds existed.",
+   "origin": "conduct",
+   "quote": "il posizionamento, del nome, del cognome e del codice fiscale del vincitore o dell'idoneo nonché del punteggio totale dallo stesso conseguito, anche il dettaglio del punteggio conseguito nella prova scritta e nella valutazione dei titoli nonché il riferimento alla eventuale sussistenza di cause di \"preferenza/precedenza\""
+  },
+  {
+   "fact": "One complainant submitted a deletion request to MIMIT regarding the fiscal code data.",
+   "origin": "complainant_statement",
+   "quote": "a fronte di una specifica richiesta di cancellazione ai sensi dell'art. 17 del Regolamento rivolta dal reclamante al MIMIT"
+  },
+  {
+   "fact": "Following the deletion request, Formez PA removed the original ranking list and published a second version without fiscal codes but still containing all other data elements including preference/precedence information.",
+   "origin": "conduct",
+   "quote": "ha rimosso in data XX la predetta graduatoria, provvedendo contestualmente a pubblicarne una seconda versione priva dei riferimenti ai codici fiscali degli idonei e dei vincitori"
+  },
+  {
+   "fact": "The first version of the ranking list, including fiscal codes, was also made available by a third-party entity on a different website unrelated to either Formez PA or MIMIT.",
+   "origin": "conduct",
+   "quote": "era stata resa disponibile da parte di enti terzi anche su un diverso sito web, del tutto estraneo tanto a Formez PA quanto al MIMIT"
+  },
+  {
+   "fact": "Formez PA requested the third-party entity to immediately remove the link to the ranking list and any other links to competition documents from its database.",
+   "origin": "conduct",
+   "quote": "l'Istituto si è attivato per richiedere al citato ente [… terzo] la rimozione dal proprio database, con effetto immediato, del citato link alla graduatoria"
+  },
+  {
+   "fact": "MIMIT designated Formez PA as external data processor with a nomination act.",
+   "origin": "conduct",
+   "quote": "il Ministero dello Sviluppo economico ha investito Formez PA del ruolo di Responsabile esterno del trattamento dei dati personali con atto di nomina del XX"
+  },
+  {
+   "fact": "The convention between MIMIT and Formez PA generically provided for the 'online publication of all competition documents' by Formez PA.",
+   "origin": "conduct",
+   "quote": "la convenzione stipulata con il MIMIT in data XX – che prevedeva in via generica, tra le altre cose, in capo a Formez PA, la \"pubblicazione online di tutti gli atti concorsuali\""
+  },
+  {
+   "fact": "The data processing agreement between MIMIT and Formez PA instructed that personal data use should be reduced to a minimum, excluding processing when purposes could be achieved with anonymous data.",
+   "origin": "conduct",
+   "quote": "l'utilizzazione di Dati Personali e di dati identificativi dovrà essere ridotta al minimo, in modo da escludere il Trattamento quando le finalità perseguite nei singoli casi possono essere realizzate mediante dati anonimi"
+  },
+  {
+   "fact": "The data processing agreement required that personal data be relevant, complete and not excessive in relation to the purposes for which they were collected and processed.",
+   "origin": "conduct",
+   "quote": "dovranno essere pertinenti, completi e non eccedenti rispetto alle finalità per le quali sono raccolti e successivamente trattati"
+  },
+  {
+   "fact": "The data processing agreement instructed that data must be processed lawfully and fairly, for specified, explicit and legitimate purposes.",
+   "origin": "conduct",
+   "quote": "i dati devono essere trattati in modo lecito e secondo correttezza, per scopi determinati, espliciti e legittimi"
+  },
+  {
+   "fact": "Formez PA argued that the generic indication 'YES' for preference/precedence titles was not capable of revealing personal information or health data, since the actual title held by the candidate was not disclosed.",
+   "origin": "controller_statement",
+   "quote": "la stessa non è idonea a rivelare informazioni di carattere personale, tanto meno dei dati concernenti lo stato di salute, dal momento che non si palesa in alcun modo l'effettivo titolo posseduto dal candidato"
+  },
+  {
+   "fact": "Formez PA stated it had never acted in conflict with the instructions of the data controller.",
+   "origin": "controller_statement",
+   "quote": "Formez PA non ha mai agito in contrasto con le indicazioni del Titolare del trattamento"
+  },
+  {
+   "fact": "Formez PA argued that the timing and the fact that the controller was aware of the publications showed that Formez PA had complied with the Ministry's instructions.",
+   "origin": "controller_statement",
+   "quote": "la circostanza che il Titolare del trattamento fosse a conoscenza delle pubblicazioni effettuate […] denota che l'Istituto si è attenuto al rispetto delle istruzioni fornite dal Ministero"
+  },
+  {
+   "fact": "Formez PA stated that all publications from 2023 onwards contain only 'name, surname and final score'.",
+   "origin": "controller_statement",
+   "quote": "tutte le pubblicazioni poste in atto a decorrere dal 2023 contengono \"nome, cognome e punteggio finale\""
+  },
+  {
+   "fact": "Formez PA stated it was preparing a standard document for future clients specifying that it would follow ANAC's standard publication schemas.",
+   "origin": "controller_statement",
+   "quote": "Formez PA sta predisponendo un documento standard da condividere con i prossimi committenti, in cui verrà comunicato"
+  },
+  {
+   "fact": "MIMIT declared that, to avoid dissemination of unnecessary personal data in public competitions it managed directly, it had regularly published ranking lists containing only name, surname and final score.",
+   "origin": "controller_statement",
+   "quote": "lo stesso ha di regola proceduto alla pubblicazione di graduatorie finali recanti \"esclusivamente nome, cognome e punteggio finale\""
+  },
+  {
+   "fact": "The Ministry only requested modification of the published ranking lists after the authority sent a request for information.",
+   "origin": "conduct",
+   "quote": "soltanto il XX [… XX] il Titolare ha richiesto la modifica delle pubblicazioni delle graduatorie finali di merito così come precedentemente pubblicate al solo fine di uniformarle a quanto indicato dal Garante nella richiesta di informazioni del XX"
+  },
+  {
+   "fact": "Formez PA did not request to be heard by the authority.",
+   "origin": "controller_reply",
+   "quote": "Formez PA, che non ha richiesto di essere audito, ha presentato una memoria difensiva"
+  },
+  {
+   "fact": "The preference/precedence categories listed in law include conditions such as belonging to disability categories, being a disabled or invalid civilian, being an orphan of fallen service members, and being a child of healthcare workers who died from SARS-CoV-2.",
+   "origin": "background",
+   "quote": "di appartenere «alla categoria di cui alla legge n. 68 del 1999», di essere «mutilato o invalido civile o per servizio»"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The second version of the ranking list (without fiscal codes) was removed by Formez PA on instruction from the Ministry after the authority began its preliminary investigation.",
+   "origin": "conduct",
+   "quote": "Tale seconda versione della graduatoria è stata successivamente rimossa da Formez PA, su indicazione del Ministero, il XX, a fronte dell'avvio da parte dell'Autorità dell'istruttoria preliminare",
+   "reason": "leak: describes the authority's reasoning or procedure"
+  },
+  {
+   "fact": "Formez PA stated that the publication of the ranking list with detailed scores was not in conflict with transparency obligations under Article 19 of Legislative Decree 33/2013.",
+   "origin": "controller_statement",
+   "quote": "la pubblicazione della graduatoria finale del concorso con l'indicazione anche del punteggio conseguito nella prova scritta e nella valutazione dei titoli, anziché del solo punteggio totale conseguito dai candidati, non appare in contrasto",
+   "reason": "leak: cites an article"
+  },
+  {
+   "fact": "Formez PA pointed out that Article 5(4) of Presidential Decree 487/1994 lists 14 different heterogeneous categories of preference titles applicable at equal merit.",
+   "origin": "controller_statement",
+   "quote": "L'art. 5, comma 4, del DPR n.487/1994, contempla attualmente ben n.14 differenti categorie di titoli, estremamente eterogenee",
+   "reason": "leak: cites an article"
+  },
+  {
+   "fact": "Formez PA acknowledged in its defence that the situation was at most negligent, as it had assumed the controller had already examined the data protection implications.",
+   "origin": "controller_statement",
+   "quote": "la situazione che si è venuta a creare ha una connotazione eventualmente colposa, in quanto Formez PA, basandosi sulle istruzioni del Titolare del trattamento, ha presunto (errando)",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "Formez PA stated that the categories of data affected by the violation were limited to fiscal codes, intermediate test scores, and possible indirect references to preferences/precedences.",
+   "origin": "controller_statement",
+   "quote": "si può asserire che si riducano al codice fiscale del soggetto (dato identificativo), voti delle prove intermedie (dato personale) dei vincitori ed idonei",
+   "reason": "leak: says violation"
+  },
+  {
+   "fact": "The authority sent a request for information to the parties under Article 157 of the Code regarding the facts complained about.",
+   "origin": "authority_request",
+   "quote": "a seguito dell'invio di una richiesta di informazioni ai sensi dell'art. 157 del Codice in merito ai fatti lamentati dal reclamante",
+   "reason": "leak: cites an article"
+  },
+  {
+   "fact": "The authority notified Formez PA of the initiation of proceedings for adopting corrective measures for having processed data in violation of Article 28(3) of the Regulation.",
+   "origin": "assessment",
+   "quote": "ha notificato, ai sensi dell'art. 166, comma 5, del Codice, a Formez PA, in qualità di responsabile del trattamento, l'avvio del procedimento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The indication of preference/precedence next to a candidate's name associated that person with one or more subjective conditions enumerated by law, including potentially sensitive ones.",
+   "origin": "assessment",
+   "quote": "tale indicazione produce comunque l'effetto di associare a una persona fisica una o più condizioni soggettive tra quelle enumerate dalla legge",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that some preference/precedence conditions are particularly sensitive and could reveal health-related information about the candidate or their family members.",
+   "origin": "assessment",
+   "quote": "può comportare altresì la possibilità di ricavare informazioni relative anche allo stato di salute di una persona (candidato o suoi familiari",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that Formez PA should have informed the Ministry that the processing was not compliant with data protection rules, given its institutional role and the qualified level of diligence expected.",
+   "origin": "assessment",
+   "quote": "lo stesso avrebbe piuttosto dovuto assumere ogni necessaria iniziativa per informare il Ministero del fatto che il trattamento posto in essere non fosse conforme alla disciplina di protezione dei dati",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the alleged inaction by the Ministry could not be sufficient to exclude Formez PA's responsibility as data processor.",
+   "origin": "assessment",
+   "quote": "L'asserita inerzia da parte del Ministero non può, infatti, essere ritenuta sufficiente ad escludere ogni responsabilità in capo a Formez PA",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that MIMIT's designation of Formez PA as processor created a reasonable expectation of high standards of diligence in handling transparency obligations, including data protection.",
+   "origin": "assessment",
+   "quote": "ciò ha ingenerato nel MIMIT un ragionevole affidamento circa l'osservanza di elevati standard di diligenza nello svolgimento degli adempimenti",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority declared the processing by Formez PA unlawful for violation of Article 28(3) of the Regulation.",
+   "origin": "assessment",
+   "quote": "dichiara, ai sensi dell'art. 57, par. 1, lett. f), del Regolamento, l'illiceità del trattamento effettuato da Formez PA per violazione dell'art. 28, par. 3, del Regolamento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority noted that the conduct had exhausted its effects since the currently available ranking list online only shows name, surname and total score of winners.",
+   "origin": "assessment",
+   "quote": "la condotta ha esaurito i suoi effetti - atteso che la graduatoria della procedura concorsuale che allo stato risulta reperibile online",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority did not adopt further corrective measures beyond the declaration of unlawfulness, as the effects of the conduct had ceased.",
+   "origin": "sanction",
+   "quote": "non ricorrono i presupposti per l'adozione di ulteriori misure correttive di cui all'art. 58, par. 2, del Regolamento",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority opened a separate and autonomous proceeding against MIMIT as data controller for the aspects attributable to its responsibility.",
+   "origin": "assessment",
+   "quote": "nei cui confronti è stato avviato autonomo e separato procedimento per i profili riconducibili alla responsabilità del medesimo",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority reserved the right to take further action against the third-party entity that republished the first version of the ranking list on its own website.",
+   "origin": "assessment",
+   "quote": "Restano, altresì, impregiudicate le valutazioni e le iniziative, anche sul piano istruttorio, che l'Autorità si riserva di assumere nei confronti dell'ente terzo",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority ordered publication of the decision on its website and annotation of the violations in its internal register.",
+   "origin": "sanction",
+   "quote": "la pubblicazione del presente provvedimento sul sito internet dell'Autorità",
+   "reason": "origin: sanction"
+  }
+ ]
+}

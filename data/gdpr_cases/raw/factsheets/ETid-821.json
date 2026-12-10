@@ -1,0 +1,262 @@
+{
+ "case_id": "GH4",
+ "kept": [
+  {
+   "fact": "On 11 September 2018, the AEPD received a complaint via the EU Internal Market Information System (IMI) that had been filed by a data subject with the Berlin-Hamburg Commissioner for Data Protection and Freedom of Information.",
+   "origin": "background",
+   "quote": "se recibió en esta Agencia Española de Protección de Datos (AEPD), el día 11/09/18, una reclamación formulada por un interesado ante el Comisario de Protección de Datos y Libertad de Información de Berlín"
+  },
+  {
+   "fact": "The complaint was directed against the website ***URL.1 for lack of a privacy policy and cookie policy.",
+   "origin": "complainant_statement",
+   "quote": "La citada reclamación se formula contra la página web ***URL.1 por falta de política de privacidad y política de cookies"
+  },
+  {
+   "fact": "The complainant also stated that the company refused to issue an invoice unless the customer provided a tax identification number.",
+   "origin": "complainant_statement",
+   "quote": "la entidad se niega a emitir una factura a menos que aporte un número de identificación fiscal"
+  },
+  {
+   "fact": "The complainant suspected that invoices were issued only on demand and that the company was trying to evade taxes.",
+   "origin": "complainant_statement",
+   "quote": "Sospecho que las facturas se emiten solo bajo demanda y que la empresa está tratando de evadir impuestos"
+  },
+  {
+   "fact": "The complainant did not provide any additional documentation or evidence of the reported facts.",
+   "origin": "complainant_statement",
+   "quote": "El reclamante no aporta ninguna documentación adicional ni pruebas de los hechos denunciados"
+  },
+  {
+   "fact": "The Berlin supervisory authority initially identified the controller as Furnishicon S.L.U. with registered office in Spain, and noted that the websites ***URL.2 and ***URL.3 also depended on Furnishconcept S.L.U.",
+   "origin": "background",
+   "quote": "La autoridad de control de Berlín identifica como responsable a la entidad FURNISHICON S.L.U. con sede social en España"
+  },
+  {
+   "fact": "The data processing affected data subjects in several EU Member States, and supervisory authorities of North Rhine-Westphalia, Rhineland-Palatinate, Lower Saxony, Saarland, Mecklenburg-Western Pomerania, France, Norway and Italy declared themselves interested in the procedure.",
+   "origin": "background",
+   "quote": "Los tratamientos de datos que se llevan a cabo afectan a interesados en varios Estados miembros"
+  },
+  {
+   "fact": "On 4 August 2019, the AEPD's Subdirectorate General of Data Inspection accessed the websites belonging to Furnishyourspace S.L. (CIF: B67094375) and found that a privacy policy was accessible from several links.",
+   "origin": "conduct",
+   "quote": "con fecha 04/08/19, se accedió a las páginas web que pertenecen a FURNISHYOURSPACE, S.L. (CIF: B67094375)"
+  },
+  {
+   "fact": "The websites offered the option to collect personal data for opening an account and making online purchases.",
+   "origin": "conduct",
+   "quote": "las webs denunciadas tienen la opción de recopilar datos personales para abrir una cuenta y realizar compras on-line"
+  },
+  {
+   "fact": "The privacy policy on the Spanish website ***URL.2 was accessible from links labelled 'Términos y Condiciones', 'Política de Privacidad y Cookies', and 'Información Legal' at the bottom of the page.",
+   "origin": "conduct",
+   "quote": "A la política de privacidad de la página web en castellano, ***URL.2 , se accede desde los links: \"Términos y Condiciones\"; \"Política de Privacidad y Cookies\" e \"Información Legal\""
+  },
+  {
+   "fact": "The privacy policy on the German website ***URL.1 was accessible from five links: 'Geschäftsbedingungen', 'Datenschutzerklärung', 'Versandinformationen', 'Widerrufsrecht', and 'Reklamation' at the bottom of the page.",
+   "origin": "conduct",
+   "quote": "A la política de privacidad de la página web en alemán, ***URL.1 , se accede desde los links: \"Geschäftsbedingungen\"; \"Datenschutzerklärung\"; \"Versandinformationen\" \"Widerrufsrecht\" y \"Reklamation\""
+  },
+  {
+   "fact": "The privacy policy content was the same across the Spanish, German, and French versions of the website.",
+   "origin": "conduct",
+   "quote": "La información que contiene la página que informa sobre la \"Política de Privacidad\", tanto en la página web española, como en la página web alemana y como en la página web francesa, es la misma"
+  },
+  {
+   "fact": "On the German website ***URL.1, the identity and contact details of the controller were provided under a heading ('***TÍTULO.1') that appeared to indicate a commercial purpose rather than identifying the data controller.",
+   "origin": "conduct",
+   "quote": "la identidad y los datos de contacto del responsable se proporcionan bajo un título engañoso (\"***TÍTULO.1\", que parece significar un propósito comercial)"
+  },
+  {
+   "fact": "The purposes of data processing were not clearly stated in the privacy policy; they could only be derived from information given in another context.",
+   "origin": "conduct",
+   "quote": "Los fines del tratamiento no están claramente establecidos, sino que solo pueden derivarse de la información dada en otro contexto"
+  },
+  {
+   "fact": "The privacy policy did not include information about the obligation under Spanish law for the controller to retain certain documents containing customers' personal data for tax purposes.",
+   "origin": "conduct",
+   "quote": "la ley española requiere que el responsable conserve algunos documentos que contienen datos personales de los clientes con fines fiscales, y no se incluye esta información"
+  },
+  {
+   "fact": "The privacy policy did not provide information about the legal basis for the processing of personal data.",
+   "origin": "conduct",
+   "quote": "No se proporciona información sobre la base jurídica del tratamiento de los datos personales"
+  },
+  {
+   "fact": "The data retention period was only stated with respect to the 'customer register' and not for the retention of personal data for tax purposes.",
+   "origin": "conduct",
+   "quote": "El período durante el cual se almacenarán los datos personales solo se proporciona con respecto al \"registro de clientes\""
+  },
+  {
+   "fact": "The privacy policy mentioned the right to object to data processing under certain circumstances but did not mention the right to object to processing for direct marketing purposes.",
+   "origin": "conduct",
+   "quote": "Se menciona el derecho de los interesados a oponerse al tratamiento de datos en virtud del artículo 21 , apartado 1, del RGPD, pero no se hace referencia al derecho del interesado en virtud del artículo 21 , apartado 2"
+  },
+  {
+   "fact": "The privacy policy only referred to the right to lodge a complaint with the Spanish Data Protection Agency, even though users could be citizens or residents in German or French territory.",
+   "origin": "conduct",
+   "quote": "Se proporciona información sobre el derecho a presentar una reclamación ante la Agencia Española de Protección de Datos, incluso si los usuarios son ciudadanos o particulares en territorio alemán o francés"
+  },
+  {
+   "fact": "The privacy policy did not specify whether providing the tax identification number (NIF or CIF) was a legal or contractual requirement.",
+   "origin": "conduct",
+   "quote": "no se especifica si el facilitar esos datos personales (en este caso NIF o CIF) es un requisito legal o contractual"
+  },
+  {
+   "fact": "The structure of the privacy policy was confusing: under the heading 'cookies', it also addressed social networks and data subject rights.",
+   "origin": "conduct",
+   "quote": "bajo el epígrafe de cookies también se hace referencia a redes sociales y derechos de los interesados"
+  },
+  {
+   "fact": "Outside the privacy policy section, there was a section titled 'Identity of the controller' that actually contained subsections on child protection policy and links to other websites.",
+   "origin": "conduct",
+   "quote": "se encuentra un apartado de \"Identidad del responsable\" que lo que contiene son dos subsecciones referidas a política de protección infantil y enlaces a otras webs"
+  },
+  {
+   "fact": "The privacy policy stated that after completing contact forms or sending emails, the data subject gave express consent for the processing of personal data and for the sending of advertising messages.",
+   "origin": "conduct",
+   "quote": "el interesado da su consentimiento expreso para el tratamiento de datos personales y para el envío de mensajes publicitarios"
+  },
+  {
+   "fact": "The privacy policy stated that personal data would be stored in the customer register for two years.",
+   "origin": "conduct",
+   "quote": "Sus datos personales serán almacenados en nuestro registro de clientes durante dos años"
+  },
+  {
+   "fact": "The website's cookie banner only allowed full use of the website when the user clicked 'I accept' ('Ich akzeptiere'), and the only way to reject cookies was through browser settings.",
+   "origin": "conduct",
+   "quote": "La única forma de rechazar la instalación de cookies es a través de la configuración del navegador"
+  },
+  {
+   "fact": "The initiation agreement was notified electronically to Furnishyourspace S.L. on 2 July 2021; the notification was automatically rejected on 13 July 2021 after ten days without the company accessing its content.",
+   "origin": "controller_reply",
+   "quote": "siendo la fecha de puesta a disposición en la sede electrónica del organismo el 02/07/2021 y la fecha de rechazo automático el 13/07/2021"
+  },
+  {
+   "fact": "Furnishyourspace S.L. did not submit any allegations in response to the initiation agreement within the prescribed period.",
+   "origin": "controller_reply",
+   "quote": "en caso de no efectuar alegaciones en el plazo previsto sobre el contenido del acuerdo de iniciación éste podrá ser considerado propuesta de resolución"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "In the 'D-FACTURATION' section of the Terms and Conditions, the controller stated that a simplified invoice would be generated for orders not exceeding EUR 3,000 and that orders exceeding that amount could not be processed without providing a national ID or tax identification number.",
+   "origin": "conduct",
+   "quote": "se generará una factura simplificada para el pedido una vez que el pago haya sido aceptado y recibido siempre que el pedido total no supere los 3.000 euros",
+   "reason": "leak: mentions an amount"
+  },
+  {
+   "fact": "The privacy policy on the German website ***URL.1 contained a large number of grammatical and spelling errors and used terms that did not correspond to everyday German language, German law, or the GDPR, making them completely unintelligible.",
+   "origin": "conduct",
+   "quote": "Contiene una gran cantidad de errores gramaticales y ortográficos y utiliza términos que no se corresponden con vocablos utilizados en el idioma alemán cotidiano",
+   "reason": "leak: names the GDPR"
+  },
+  {
+   "fact": "The controller required a tax identification number for issuing simplified invoices, even though for orders under EUR 3,000 there was no legal obligation to collect that number.",
+   "origin": "conduct",
+   "quote": "Furnishicon exige el DNI (obviamente como sinónimo del número de identificación fiscal que Furnishicon exige al demandante) incluso para facturas simplificadas sobre las que no existe una base legal para ello",
+   "reason": "leak: mentions an amount"
+  },
+  {
+   "fact": "On 7 June 2019, the AEPD issued a draft decision proposing to close the procedure, considering the privacy policy complied with the GDPR.",
+   "origin": "assessment",
+   "quote": "la AEPD emite un proyecto de decisión donde propone un archivo del procedimiento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "On 2 July 2019, the Berlin supervisory authority objected that the draft decision was incomplete, noting the privacy policy did not inform about the legal basis for processing, that cookie information was inadequate, and that the complaint about the tax identification number had not been addressed.",
+   "origin": "assessment",
+   "quote": "la autoridad de control de Berlín remite un escrito en el que afirmaba que el proyecto de decisión estaba incompleto",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "On 17 October 2019, the AEPD issued a first revised draft decision still proposing to close the case.",
+   "origin": "assessment",
+   "quote": "la AEPD emite un primer proyecto de decisión revisado",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "On 1 November 2019, the Berlin supervisory authority filed formal objections to the revised draft decision, identifying multiple deficiencies in the privacy policy.",
+   "origin": "assessment",
+   "quote": "la autoridad de control de Berlín formula objeciones al proyecto de decisión revisado",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Berlin authority noted that a list of third parties loaded content on the website, resulting in disclosure of IP addresses to those third parties, some located outside the European Economic Area, but the privacy policy only mentioned the transport company as a data recipient.",
+   "origin": "conduct",
+   "quote": "una lista de terceros carga contenido en la página web, lo que supone una comunicación de la dirección IP a esos terceros",
+   "reason": "leak: describes the authority's reasoning or procedure"
+  },
+  {
+   "fact": "On 8 July 2020, the Berlin supervisory authority raised further objections to the second revised draft decision, including issues about third-party content, joint controllership, data transfers to third countries, and the inadequacy of a mere warning as a sanction.",
+   "origin": "assessment",
+   "quote": "la autoridad de control de Berlín presenta una serie de objeciones a este proyecto de decisión revisado",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Berlin authority argued that Furnishicon had not substantially changed its illegal behaviour and that a warning was not an acceptable measure.",
+   "origin": "assessment",
+   "quote": "Dado que Furnishicon no ha cambiado sustancialmente su comportamiento ilegal, una amonestación no es una medida aceptable",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "On 1 July 2021, the Director of the AEPD agreed to initiate a sanctioning procedure against Furnishyourspace S.L.",
+   "origin": "assessment",
+   "quote": "la Directora de la Agencia Española de Protección de Datos acordó iniciar procedimiento sancionador al reclamado",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The initiation agreement was treated as the proposed resolution because it contained a precise statement of the attributed responsibility and the company did not file allegations.",
+   "origin": "assessment",
+   "quote": "el acuerdo de inicio del PS/00462/2019 es considerado Propuesta de Resolución",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD found that the confusing and erroneous information about the right to object to processing effectively prevented data subjects from exercising their right to object to processing for direct marketing purposes.",
+   "origin": "assessment",
+   "quote": "dificultar a los interesados su ejercicio del derecho a oponerse a tratamientos de datos con fines de mercadotecnia directa",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD concluded that requesting a tax identification number for simplified invoices on orders under EUR 3,000 lacked a legitimising basis, since the complainant's order had been processed without needing that number.",
+   "origin": "assessment",
+   "quote": "la solicitud de un número de identificación fiscal realizada carece de base legitimadora",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Furnishyourspace S.L. was classified as a small enterprise.",
+   "origin": "sanction",
+   "quote": "como circunstancia atenuante de todas las infracciones, hemos de considerar que se trata de una pequeña empresa",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "As aggravating factors for the information transparency infringement, the AEPD considered the continuous nature of the infringement and the high number of affected data subjects across several EU countries.",
+   "origin": "sanction",
+   "quote": "El carácter continuo de la infracción. . Elevado número de interesados, ya que se ven afectados todos aquellos que acceden a las páginas",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The AEPD imposed a fine of EUR 3,000 on Furnishyourspace S.L. for the infringement related to the privacy policy's transparency and information obligations.",
+   "origin": "sanction",
+   "quote": "Sancionar a la entidad FURNISHYOURSPACE, S.L., con CIF B67094375, por una infracción de los artículos 12 y 13 del RGPD... con una multa por importe de 3.000 euros",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The AEPD imposed a fine of EUR 1,000 on Furnishyourspace S.L. for the infringement related to the failure to inform about the right to object to direct marketing.",
+   "origin": "sanction",
+   "quote": "por una infracción del artículo 21.4 del RGPD... con una multa por importe de 1.000 euros",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The AEPD imposed a fine of EUR 2,000 on Furnishyourspace S.L. for the infringement related to requesting a tax identification number without a legitimising basis.",
+   "origin": "sanction",
+   "quote": "por una infracción del artículo 5.1.a) y 6 del RGPD... con una multa por importe de 2.000 euros",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The AEPD ordered Furnishyourspace S.L. to bring its processing operations and privacy information into compliance within three months of the publication of the resolution, including in all EEA countries where it operates.",
+   "origin": "sanction",
+   "quote": "Dar un plazo de tres meses a partir de la fecha de la publicación de la resolución para cumplir las medidas anteriores",
+   "reason": "origin: sanction"
+  }
+ ]
+}

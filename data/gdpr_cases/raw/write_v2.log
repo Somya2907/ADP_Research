@@ -1,0 +1,33 @@
+tracker list: 3446 fines, 2777 eligible
+  [leak] GE1 ETid-583: mentions a fine, mentions the sanction stage — not written
+   GE2   401w  REVIEW Private individual (B.B.B.) — video camera in rented apartment
+  [leak] GE3 ETid-752: too long (521 words; stay within 300 to 400 words) — not written
+   GE4   303w  B.B.B. — job application data collection via WhatsApp
+   GE5   218w  REVIEW Subsidiary of a Berlin e-commerce group — data protection officer conf
+   GE6   393w  Suministrador Ibérico de Energía, S.L. — electricity and gas supply sw
+   GE7   194w  REVIEW Dent Estet Clinic SA — publication of patient medical data on blog
+   GE8   351w  REVIEW Legal person — response to CCTV footage access request
+   GE9   417w  REVIEW DPD Polska — courier transport subcontractors and employee data-proces
+  [leak] GE10 ETid-3119: judges the conduct — not written
+  [leak] GM1 ETid-501: too long (596 words; stay within 380 to 480 words) — not written
+  [leak] GM2 ETid-600: describes the authority's reasoning or procedure — not written
+   GM3   501w  REVIEW Filigrana Comunicación S.L.U. — publication of internship participant 
+   GM4   270w  REVIEW Podemos Partido Político — video surveillance of public space
+   GM5   329w  REVIEW Vattenfall Europe Sales GmbH — customer data matching for special cont
+  [leak] GM6 ETid-1747: too long (556 words; stay within 380 to 480 words) — not written
+  [leak] GM7 ETid-1100: too long (576 words; stay within 380 to 480 words) — not written
+  [leak] GM8 ETid-1540: describes the authority's reasoning or procedure — not written
+  [leak] GM9 ETid-3310: mentions the sanction stage — not written
+  [leak] GM10 ETid-3397: judges the conduct — not written
+  [leak] GH1 ETid-67: judges the conduct, uses the regulator's legal standard — not written
+   GH2   731w  REVIEW Google Belgium SA — delisting requests and transparency of responses
+   GH3   674w  REVIEW XX Oy — automated direct marketing calls and processor agreement
+  [leak] GH4 ETid-821: mentions a sanction, describes the authority's reasoning or procedure — not written
+   GH5   683w  REVIEW Comune di Taranto — video surveillance for waste management
+   GH6   472w  KG COM — online fortune-telling data practices and data breach
+   GH7   251w  Compara Facile S.r.l. — telemarketing calls and data acquisition pract
+   GH8   162w  REVIEW Hora Credit IFN SA — misdirected e-mail and data subject request handl
+  [leak] GH9 ETid-2521: too long (848 words; stay within 550 to 700 words) — not written
+  GH10   587w  Banco Bilbao Vizcaya Argentaria S.A. — commercial notifications via mo
+
+17 cases written to data/gdpr_cases/, 12 marked for review; 13 not written (leaks): ['GE1', 'GE3', 'GE10', 'GM1', 'GM2', 'GM6', 'GM7', 'GM8', 'GM9', 'GM10', 'GH1', 'GH4', 'GH9']

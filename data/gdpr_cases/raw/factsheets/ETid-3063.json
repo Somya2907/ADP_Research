@@ -1,0 +1,260 @@
+{
+ "case_id": "GH11",
+ "kept": [
+  {
+   "fact": "The company was established and has been providing courier parcel delivery services, including transporting, preparing, packaging, and warehousing parcels, operating across Poland.",
+   "origin": "background",
+   "quote": "Spółka została utworzona w (…) r. i od tego roku przedmiotem jej działalności jest świadczenie usług w zakresie dostarczania, w tym transportowania, przygotowywania, pakowania i magazynowania przesyłek kurierskich"
+  },
+  {
+   "fact": "The company operated multiple branches and customer service points across Poland and employed couriers, transporting on average a large number of parcels daily.",
+   "origin": "background",
+   "quote": "Spółka dysponowała w dniu kontroli na ww. terenie: (…) oraz (…) punktami obsługi klienta. Spółka, na dzień kontroli, zatrudniała (…) kurierów i przewoziła średnio ok. (…) dziennie"
+  },
+  {
+   "fact": "The company processed personal data of senders and recipients of courier parcels both in IT systems (electronic form) and on paper address labels serving as consignment notes.",
+   "origin": "background",
+   "quote": "Dane osobowe klientów Spółki, tj. nadawców i adresatów przesyłek kurierskich będących osobami fizycznymi, są przetwarzane w systemach informatycznych Spółki (w formie elektronicznej) oraz w formie papierowej, tj. na etykietach adresowych"
+  },
+  {
+   "fact": "The personal data processed in connection with courier delivery services included first name, surname, email address, phone number, dispatch address, delivery address, redirect address, bank account number, business name, parcel number, and handwritten signatures of senders and recipients.",
+   "origin": "background",
+   "quote": "Spółka przetwarza następujące dane: imię, nazwisko, adres poczty elektronicznej, numer telefonu, adres nadania, adres doręczenia, adres przekierowania przesyłki, numer konta bankowego"
+  },
+  {
+   "fact": "The Polish Data Protection Authority (Prezes UODO) conducted an inspection of the company on dates in 2023, examining how the company processed personal data in connection with courier parcel delivery services.",
+   "origin": "background",
+   "quote": "Prezes UODO przeprowadził czynności kontrolne w dniach (…) r. Zakresem kontroli objęto przetwarzanie przez Spółkę danych osobowych w związku ze świadczeniem usługi w zakresie doręczania przesyłek kurierskich"
+  },
+  {
+   "fact": "The company implemented an electronic training platform on data protection principles and used it to grant data processing authorisations to employees.",
+   "origin": "conduct",
+   "quote": "Spółka wdrożyła elektroniczną platformę szkoleniową dotyczącą zasad ochrony danych osobowych. Jak Spółka wyjaśniła w toku kontroli, za pośrednictwem ww. platformy i systemu informatycznego udzielała swoim pracownikom upoważnień do przetwarzania danych"
+  },
+  {
+   "fact": "The authorisation process worked by automatically sending a file containing the authorisation text to an employee's computer hard drive after the employee passed a knowledge test and confirmed in the IT system that they had read the data protection rules.",
+   "origin": "conduct",
+   "quote": "przy okazji zaliczenia testu sprawdzającego wiedzę nowo zatrudnionego pracownika w zakresie zasad przetwarzania danych oraz poświadczenia przez niego w systemie informatycznym Spółki faktu zapoznania się z zasadami ochrony danych, ww. system generował automatyczne przesłanie na dysk twardy komputera konkretnego pracownika pliku z treścią"
+  },
+  {
+   "fact": "The authorisation documents were not signed in any way, either electronically or in writing, by board members or other authorised employees of the company.",
+   "origin": "conduct",
+   "quote": "Treść ww. upoważnienia nie była w żaden sposób, czy to elektronicznie czy to w formie pisemnej, podpisana przez członków zarządu albo innych upoważnionych pracowników Spółki"
+  },
+  {
+   "fact": "As of the date of the inspection, the company had not designated any person to grant data processing authorisations, despite its own Data Protection Policy containing a provision requiring such designation.",
+   "origin": "conduct",
+   "quote": "na dzień kontroli w Spółce nie wyznaczono osoby do nadawania upoważnień do przetwarzania danych"
+  },
+  {
+   "fact": "It was not possible to generate from the company's system a document showing who authorised the granting of an authorisation or which specific employee received it, as the authorisation text contained no personal data of the employee.",
+   "origin": "conduct",
+   "quote": "nie było zatem także możliwości wygenerowania z systemu Spółki dokumentu, z którego treści wynikałoby, kto podpisał (autoryzował) oświadczenie o nadaniu pracownikowi upoważnienia oraz któremu (imiennie) pracownikowi upoważnienie zostało nadane"
+  },
+  {
+   "fact": "The company's IT system automatically added employee data to an electronic list recording completion of training and acknowledgement of data protection rules, which the company treated as a register of persons authorised to process data.",
+   "origin": "conduct",
+   "quote": "System informatyczny Spółki (…) powodował automatyczne dodanie danych pracownika do elektronicznej listy ewidencjonującej fakt przejścia przez pracownika ww. szkolenia i złożenia oświadczenia o zapoznaniu się z zasadami ochrony danych"
+  },
+  {
+   "fact": "The company outsourced transport of courier parcels between its branches and from large business clients to its branches to external carriers referred to as line carriers.",
+   "origin": "conduct",
+   "quote": "Spółka zleca podmiotom zewnętrznym (tzw. przewoźnikom (…)) wykonywanie usługi transportu, między innymi, przesyłek kurierskich"
+  },
+  {
+   "fact": "As of the date of the inspection, the company had not entered into data processing agreements with the external line carriers.",
+   "origin": "conduct",
+   "quote": "Na dzień kontroli Spółka nie zawarła z ww. podmiotami umów powierzenia przetwarzania danych"
+  },
+  {
+   "fact": "According to the transport service contracts, the line carriers generally used their own vehicles to which they held legal title, not the company, except in cases where the company provided its own trailers.",
+   "origin": "conduct",
+   "quote": "podmioty świadczące przewozy (…) czynią to, co do zasady, przy pomocy środków transportu, do których posiadania mają tytuł prawny, nie ma go natomiast Spółka, poza wyjątkami wskazanymi w (…) ww. umów, gdy udostępnia ona do transportu (…) przewoźnikom własne naczepy"
+  },
+  {
+   "fact": "The transport service contracts contained provisions obligating the line carriers to assist with loading and unloading of parcels.",
+   "origin": "conduct",
+   "quote": "Z postanowień umów o świadczenie transportu (…) wynika ponadto (…), że przewoźnicy (…) obowiązani są do pomocy przy załadunku (wyładunku) przesyłek"
+  },
+  {
+   "fact": "The company argued that line carriers did not have access to parcels and did not process personal data, as they only drove transport vehicles and did not deliver parcels.",
+   "origin": "controller_statement",
+   "quote": "według niej, tzw. przewoźnicy (…) nie mają dostępu do przesyłek ani ich nie doręczają, wykonują wyłącznie czynność przewozu przesyłek, prowadzą jedynie pojazdy transportowe i w związku z powyższym nie przetwarzają danych osobowych"
+  },
+  {
+   "fact": "The company stated that at no stage of the service did the carrier gain access to personal data, which was ensured by technical and organisational security measures.",
+   "origin": "controller_statement",
+   "quote": "na żadnym etapie usługi przewoźnik nie uzyskuje dostępu do danych osobowych, co zapewnianie jest przez (…) techniczne i organizacyjne środki bezpieczeństwa"
+  },
+  {
+   "fact": "Despite maintaining its position that data processing agreements with line carriers were unnecessary, the company declared it would nonetheless enter into such agreements.",
+   "origin": "controller_statement",
+   "quote": "pomimo treści swoich wyjaśnień oraz jej przekonania o niewystępowaniu pomiędzy nią a przewoźnikami (…) stosunku powierzenia danych do przetwarzania, zawrze jednak z nimi umowy powierzenia przetwarzania danych"
+  },
+  {
+   "fact": "In its letter of 18 September 2023, the company informed the authority that it had begun modifying its authorisation procedure, including adding the name of the authorised person and the person granting the authorisation, and using a non-qualified electronic signature.",
+   "origin": "controller_reply",
+   "quote": "Spółka wyjaśniła, że zaczęła modyfikować procedurę udzielania upoważnień, wskazując, iż treść wzoru upoważnienia została zmodyfikowana w ten sposób, że wskazuje ona imiennie osobę, której upoważnienie jest udzielane"
+  },
+  {
+   "fact": "The company stated that the new authorisation procedure would include designation by board resolution of a person authorised to grant data processing authorisations.",
+   "origin": "controller_reply",
+   "quote": "nowa procedura udzielania upoważnień ma uwzględniać także wyznaczenie w drodze uchwały zarządu Spółki osoby uprawnionej do udzielania ww. upoważnień osobom fizycznym przetwarzającym dane osobowe"
+  },
+  {
+   "fact": "The company informed the authority that it had started the process of amending contracts with line carriers to include data processing agreements and declared these would be completed by a specified date.",
+   "origin": "controller_reply",
+   "quote": "Spółka rozpoczęła proces aneksowania umów z przewoźnikami, zmierzający do zawarcia z nimi umów powierzenia przetwarzania. Spółka zadeklarowała, że ww. umowy zostaną aneksowane do (…) r."
+  },
+  {
+   "fact": "In its letter of 11 October 2023, the company explained it had introduced changes to procedures relating to IT access management, including a procedure for granting and revoking administrative access to IT systems.",
+   "origin": "controller_reply",
+   "quote": "wprowadziła zmiany w procedurach obowiązujących w (…) odnoszących się do kwestii stosowania technicznych środków służących bezpieczeństwu danych osobowych, w tym, między innymi, procedurę zarządzania dostępem do systemów IT"
+  },
+  {
+   "fact": "On 5 August 2025, the Prezes UODO wrote to the company requesting additional explanations and expanded the scope of the proceedings.",
+   "origin": "authority_request",
+   "quote": "Prezes UODO zwrócił się do Spółki pismem z 5 sierpnia 2025 r., celem uzyskania od niej dodatkowych wyjaśnień"
+  },
+  {
+   "fact": "In its letter of 28 August 2025, the company confirmed it had designated a person (K.T.) authorised to grant data processing authorisations on behalf of the company, providing powers of attorney as evidence.",
+   "origin": "controller_reply",
+   "quote": "wyznaczyła osobę uprawnioną do nadawania upoważnień do przetwarzania danych w imieniu i na wyłączne polecenie Spółki, dostarczając na potwierdzenie powyższego w załączeniu dowody w postaci pełnomocnictw udzielonych Pani K. T."
+  },
+  {
+   "fact": "The company provided printouts of electronic authorisation documents granted to three selected employees as evidence that it had begun properly granting authorisations.",
+   "origin": "controller_reply",
+   "quote": "udzieliła swoim pracownikom (współpracownikom) upoważnień do przetwarzania danych, na potwierdzenie czego dołączyła do akt sprawy wydruki dokumentów elektronicznych udzielonych trzem wybranym pracownikom upoważnień"
+  },
+  {
+   "fact": "The company argued that the previous automated system of granting authorisations through the training platform was correct and compliant, as the regulation does not specify a required form or minimum formal elements for authorisations.",
+   "origin": "controller_statement",
+   "quote": "w treści art. 29 oraz art. 32 ust. 4 rozporządzenia 2016/679 nie określono wymogów udzielenia upoważnienia przez administratora w określony sposób lub w określonej formie"
+  },
+  {
+   "fact": "The company confirmed it had entered into data processing agreements with line carriers and provided copies of three example agreements.",
+   "origin": "controller_reply",
+   "quote": "Spółka wyjaśniła w piśmie z 28 sierpnia 2025 r., że zawarła z tzw. przewoźnikami (…) umowy powierzenia przetwarzania danych. Spółka dołączyła do ww. pisma kopie trzech przykładowych umów powierzenia przetwarzania"
+  },
+  {
+   "fact": "The data processing agreements with line carriers were concluded only on a specific date after the inspection, meaning the company operated without such agreements from 25 May 2018 until that date.",
+   "origin": "conduct",
+   "quote": "Spółka zawarła umowy powierzenia przetwarzania z tzw. przewoźnikami (…) dopiero w dniu (…) r."
+  },
+  {
+   "fact": "The company had courier-carriers with whom it did have formal data processing provisions in their contracts, creating an inconsistency with the lack of such provisions in contracts with line carriers.",
+   "origin": "conduct",
+   "quote": "formalne powierzenie przetwarzania danych jest przewidziane postanowieniami umów zawieranych z przewoźnikami-kurierami, zaś umowy z przewoźnikami świadczącymi usługi transportowe (…) takich postanowień nie zawierają"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The company stated it had implemented security measures for parcels during transport: parcels were loaded into trailers, trailers were secured with electronic seals, and any unauthorised opening or destruction of seals was monitored.",
+   "origin": "controller_statement",
+   "quote": "przesyłki przewożone są w naczepie, naczepa zabezpieczona jest elektroniczną plombą, której ewentualne nieuprawnione otwarcie czy zniszczenie jest monitorowane. Naczepa jest załadowywana przesyłkami i następnie plombowana samodzielnie przez Spółkę w magazynie",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "The Prezes UODO initiated ex officio administrative proceedings against the company by letter of 7 September 2023.",
+   "origin": "assessment",
+   "quote": "Prezes UODO pismem z 7 września 2023 r. skierowanym do Spółki (…), wszczął z urzędu postępowanie administracyjne",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The company began properly granting data processing authorisations to employees only from a specific date when it first authorised K.T. to grant such authorisations, meaning the period of non-compliance ran from 25 May 2018 until that date.",
+   "origin": "conduct",
+   "quote": "ww. upoważnienia zaczęły być prawidłowo udzielane od (…) r. z tego względu, że dopiero od tego dnia Spółka, zgodnie z (…) Polityki ochrony danych, upoważniła po raz pierwszy właściwą osobę, Panią K. T.",
+   "reason": "leak: draws a legal conclusion"
+  },
+  {
+   "fact": "The authority had previously issued ten administrative decisions finding the company in violation of data protection regulations, including multiple violations related to processing without a legal basis and violations of data subject rights.",
+   "origin": "background",
+   "quote": "Organ nadzorczy stwierdził już we wcześniej wydawanych decyzjach administracyjnych naruszenie przez Spółkę przepisów o ochronie danych osobowych",
+   "reason": "leak: says violation"
+  },
+  {
+   "fact": "The most recent prior decision against the company, in which a corrective measure was applied, was issued in 2024.",
+   "origin": "background",
+   "quote": "ostatnia decyzja za naruszenie przepisów rozporządzenia 2016/679 w stosunku do Spółki, w której to organ nadzorczy zastosował względem niej środek naprawczy (…) została wydana w 2024 r.",
+   "reason": "leak: mentions the sanction stage"
+  },
+  {
+   "fact": "The authority assessed the failure to enter into data processing agreements with line carriers as an intentional violation, because the company consciously decided not to conclude such agreements based on its incorrect assumption that carriers did not access personal data, despite contractual provisions requiring carriers to assist with loading parcels.",
+   "origin": "assessment",
+   "quote": "Spółka świadomie nie zawarła umów powierzenia przetwarzania danych z tzw. przewoźnikami (…), (naruszenie art. 28 ust. 3 rozporządzenia 2016/679). Motywacją takiego działania było błędne i niezgodne ze stanem faktycznym przyjęcie, że przewoźnicy nie mają dostępu do danych",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the line carriers had exclusive physical control over the parcels and the personal data on address labels during transport, and were contractually obligated to assist with loading, giving them direct access to personal data.",
+   "origin": "assessment",
+   "quote": "podmioty świadczące przewozy mają fizyczne, i zarazem wyłączne, faktyczne władztwo (kontrolę) nad powierzonymi im przez Spółkę przesyłkami oraz danymi osobowymi zawartymi na etykietach adresowych",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that the line carriers acted as processors within the meaning of the GDPR because they processed data on behalf of the controller and did not independently determine the purposes or means of processing.",
+   "origin": "assessment",
+   "quote": "przewoźnicy (…), wbrew jej twierdzeniom, pełnią funkcję podmiotów przetwarzających, o których mowa w art. 4 pkt 8 rozporządzenia 2016/679, przetwarzających dane osobowe w imieniu administratora",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found the company's explanation that it did not enforce the contractual provisions requiring carriers to use their own vehicles and assist with loading to be unconvincing and contrary to logic and common experience.",
+   "origin": "assessment",
+   "quote": "Powyższe tłumaczenie Spółki jest nieprzekonywające, a przede wszystkim sprzeczne z zasadami logicznego myślenia oraz wiedzą wynikającą z doświadczenia życiowego",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the automated system of sending authorisation files to employees' computers effectively meant employees were granting authorisations to themselves, which is not permissible.",
+   "origin": "assessment",
+   "quote": "osoba, której ma być udzielone upoważnienie, chociaż pod pewnymi warunkami (obowiązek zaliczenia szkolenia z zasad ochrony danych w Spółce), ale jednak udziela upoważnienia sama sobie, co w świetle treści wyżej powołanych przepisów prawa, jest niemożliwe",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority identified two separate violations: one concerning the external relationship with line carriers (failure to conclude data processing agreements) and one concerning internal organisational measures (failure to properly grant data processing authorisations to employees).",
+   "origin": "assessment",
+   "quote": "Analiza ta pozwoliła zidentyfikować dwa odrębne niezależne od siebie zachowania Administratora naruszające różne przepisy tego aktu prawnego",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority treated the company's cooperation in eventually concluding data processing agreements with line carriers as a significant mitigating factor.",
+   "origin": "sanction",
+   "quote": "Administrator doprowadził do usunięcia stanu naruszenia, co miało wpływ dla określenia wymiaru kary i zostało ocenione jako istotna okoliczność łagodząca jej wymiar",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority treated the company's ten prior violations as an aggravating factor.",
+   "origin": "sanction",
+   "quote": "zastosowane uprzednio wobec Spółki w ww. sprawach środki naprawcze w postaci upomnienia wpływają negatywnie na ocenę rozpatrywanego naruszenia i w pełni uzasadniają wymierzenie w niniejszym postępowaniu sankcji finansowej",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "No harm to data subjects was established as a result of the violations.",
+   "origin": "sanction",
+   "quote": "Nie stwierdzono wyrządzenia osobom, których dane dotyczą, szkód spowodowanych naruszeniem przepisów rozporządzenia 2016/679 przez Spółkę",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority imposed a fine of PLN 6,251,471 for the violation related to the failure to conclude data processing agreements with line carriers.",
+   "origin": "sanction",
+   "quote": "nakłada na X. (…) sp. z o.o. administracyjną karę pieniężną w wysokości 6 251 471 zł",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority imposed a fine of PLN 5,209,559 for the violation related to the failure to properly grant data processing authorisations and implement organisational measures.",
+   "origin": "sanction",
+   "quote": "nakłada na X. (…) sp. z o.o. – za naruszenie przepisów art. 29, art. 32 ust. 1 i 4, art. 5 ust. 1 lit. f) oraz art. 5 ust. 2 rozporządzenia 2016/679 – administracyjną karę pieniężną w wysokości 5 209 559 zł",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The combined fines totalled the equivalent of EUR 2,728,232.21, which the authority noted was far below the maximum possible fine calculated as 4% of the company's annual turnover.",
+   "origin": "sanction",
+   "quote": "łączna kwota kar orzeczona wobec niego w tych indywidualnych okolicznościach sprawy stanowiąca równowartość 2 728 232,21 euro, daleka jest od limitu określonego dla Spółki na kwotę (…) euro",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority applied a 40% reduction to the initial fine amount for the data processing agreement violation based on the combined assessment of mitigating and aggravating factors, and then a further 50% reduction for proportionality.",
+   "origin": "sanction",
+   "quote": "za zasadne Prezes UODO, oceniając ich łączny wpływ na ocenę naruszenia, uznał za zasadne istotne, bo aż w 40 %, zmniejszenie kwoty kary ustalonej na podstawie oceny powagi naruszenia",
+   "reason": "origin: sanction"
+  }
+ ]
+}

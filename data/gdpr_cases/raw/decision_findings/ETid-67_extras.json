@@ -1,0 +1,14 @@
+{
+ "case_id": "GH1",
+ "asked": [
+  "GDPR Art. 6"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 6",
+   "status": "not_violated",
+   "quote": "The processing of personal data that is normally carried out in order to administer student attendance at the school should be deemed to be necessary due to the head's duties under Chapter 15 Section 16 of the Education Act, and therefore constitutes a task in the public interest under Article 6.1(e)",
+   "grounded": true
+  }
+ ]
+}

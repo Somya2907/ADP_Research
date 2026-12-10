@@ -1,0 +1,248 @@
+{
+ "case_id": "GM6",
+ "kept": [
+  {
+   "fact": "The CNPD launched a thematic audit campaign on the function of the Data Protection Officer (DPO), opening 25 audit procedures in 2018 covering both the private and public sectors.",
+   "origin": "background",
+   "quote": "la CNPD a décidé de lancer une campagne d'enquête thématique sur la fonction du DPD. Ainsi, 25 procédures d'audit ont été ouvertes en 2018"
+  },
+  {
+   "fact": "The CNPD decided on 14 September 2018 to open an audit investigation into Société A.",
+   "origin": "background",
+   "quote": "la Commission nationale a décidé par délibération n°[…] du 14 septembre 2018 d'ouvrir une enquête sous la forme d'audit"
+  },
+  {
+   "fact": "Société A was registered in the Luxembourg trade and companies register and located in Luxembourg.",
+   "origin": "background",
+   "quote": "la Société A située au […], […] et enregistrée au registre du commerce et des sociétés luxembourgeois"
+  },
+  {
+   "fact": "Société A's corporate purpose covered all activities of banks or credit institutions.",
+   "origin": "background",
+   "quote": "le contrôlé a pour objet toutes activités relevant des banques ou établissements de crédit"
+  },
+  {
+   "fact": "The lead investigator sent a preliminary questionnaire to Société A on 17 September 2018, and Société A responded on 28 September 2018.",
+   "origin": "authority_request",
+   "quote": "le chef d'enquête a envoyé un questionnaire préliminaire au contrôlé auquel ce dernier a répondu par courrier du 28 septembre 2018"
+  },
+  {
+   "fact": "An on-site visit took place on 29 January 2019.",
+   "origin": "conduct",
+   "quote": "Une visite sur place a eu lieu le 29 janvier 2019"
+  },
+  {
+   "fact": "The lead investigator communicated the identified shortcomings to Société A by letter dated 21 October 2019.",
+   "origin": "authority_request",
+   "quote": "le chef d'enquête a informé le contrôlé des manquements aux obligations prévues par le RGPD qu'il a relevés lors de son enquête"
+  },
+  {
+   "fact": "Société A submitted its position on the identified shortcomings by letter dated 15 November 2019.",
+   "origin": "controller_reply",
+   "quote": "le contrôlé a adressé au chef d'enquête sa prise de position quant aux manquements relevés dans la communication des griefs"
+  },
+  {
+   "fact": "Société A submitted observations on the supplementary letter by letter dated 8 September 2020.",
+   "origin": "controller_reply",
+   "quote": "le contrôlé a fait parvenir au chef d'enquête ses observations quant au courrier complémentaire à la communication des griefs"
+  },
+  {
+   "fact": "Société A's public website did not display the DPO's direct contact details; instead, it provided a form to be sent to a generic email address, a hotline postal address, or a secure messaging service.",
+   "origin": "conduct",
+   "quote": "le site web public de la Société A n'indique pas les coordonnées directes du DPD"
+  },
+  {
+   "fact": "External data subjects could not directly contact the DPO without going through another department of the organisation.",
+   "origin": "conduct",
+   "quote": "les personnes concernées externes à la Société A ne peuvent pas directement prendre contact avec le DPD sans devoir s'adresser à un autre service"
+  },
+  {
+   "fact": "Société A stated that following the identified shortcoming, a dedicated email address was created so that data subjects could contact the DPO directly.",
+   "origin": "controller_statement",
+   "quote": "une adresse e-mail dédiée a été créée « afin que les personnes concernées puissent contacter directement le Délégué à la protection des données"
+  },
+  {
+   "fact": "Société A stated that the DPO's contact details were published on its website and in its personal data processing policy.",
+   "origin": "controller_statement",
+   "quote": "les coordonnées du DPD ont été publiées, à savoir sur son site internet ainsi que dans sa politique en matière de traitement des données personnelles"
+  },
+  {
+   "fact": "By email of 4 June 2021, Société A informed the restricted formation that the DPO's contact details had been added to the rights section and the form.",
+   "origin": "controller_reply",
+   "quote": "le contrôlé a informé la formation restreinte de la mention des coordonnées du DPD dans cette section ainsi que dans ledit formulaire"
+  },
+  {
+   "fact": "The DPO participated in internal meetings and committees only on invitation or on an ad hoc basis, with no defined rule or frequency for the DPO's participation.",
+   "origin": "conduct",
+   "quote": "le DPD intervient sur invitation ou de manière ad hoc aux différentes réunions internes ou comités"
+  },
+  {
+   "fact": "The DPO had participated in two Internal Control Committee meetings (January 2019 and August 2018), one Management Board meeting in November 2017, was a permanent invitee to the Security Committee, and was involved if a data protection aspect concerned a new product.",
+   "origin": "conduct",
+   "quote": "le DPD ait participé à deux Comités de Contrôle Interne (janvier 2019 et août 2018), au Management Board de novembre 2017"
+  },
+  {
+   "fact": "Société A had a significant number of employees and clients, and processed a significant volume of personal data.",
+   "origin": "conduct",
+   "quote": "le contrôlé compte environ […] employés et […] clients"
+  },
+  {
+   "fact": "Société A stated that the DPO intervened on an ad hoc basis in September 2019 at the Internal Control Committee and the Executive Committee.",
+   "origin": "controller_statement",
+   "quote": "le DPD est intervenu de façon ad hoc en septembre 2019 au « Comité de Contrôle interne » et au « Comité Exécutif »"
+  },
+  {
+   "fact": "Société A stated it would implement and formalize a quarterly intervention at the Internal Control Committee in its personal data protection policy.",
+   "origin": "controller_statement",
+   "quote": "une « intervention trimestrielle au Comité de Contrôle Interne sera mise en place et formalisée »"
+  },
+  {
+   "fact": "In its letter of 8 September 2020, Société A provided a list of 6 committees (IT, risk management, and subcontracting) where the DPO was a permanent member, and described the DPO's participation in other committees and meetings.",
+   "origin": "controller_statement",
+   "quote": "Le contrôlé y a fourni une liste de 6 comités (concernant les domaines de l'IT, de la gestion du risque et de la sous-traitance) dont le DPD est membre permanent"
+  },
+  {
+   "fact": "There were several hierarchical intermediaries between the DPO and the management: the DPO reported to a person in one department, who reported to a person in another department, who reported to the Chief Compliance Officer.",
+   "origin": "conduct",
+   "quote": "le DPD est rattaché à une personne du département « […] » qui est elle-même rattachée à une personne du département « […] » qui est elle-même rattachée au Chief Compliance Officer"
+  },
+  {
+   "fact": "Although the DPO could intervene on an ad hoc basis at the Executive Committee and the Internal Control Committee at any time upon request, the hierarchical link to the management and access to it were not direct and permanent.",
+   "origin": "conduct",
+   "quote": "le rattachement hiérarchique à la Direction et donc l'accès à cette dernière ne sont pas directs et permanents"
+  },
+  {
+   "fact": "Société A stated that as of 15 January 2020, the DPO function was hierarchically attached to the Chief Compliance Officer of the Group, who was a permanent invitee of the Executive Committee since 1 October 2018 and reported directly to the CEO and the Chairman of the Board.",
+   "origin": "controller_statement",
+   "quote": "la fonction de DPD a été rattachée hiérarchiquement au Chief Compliance Officer (CCO) du Groupe A compter du 15 janvier 2020"
+  },
+  {
+   "fact": "Société A stated that a quarterly activity report on data protection was presented by the DPO to a body composed of part of the Executive Committee, and weekly meetings were held between the DPO and the CCO.",
+   "origin": "controller_statement",
+   "quote": "Un rapport d'activité trimestriel sur la protection des données est présenté par le DPD"
+  },
+  {
+   "fact": "At the start of the investigation, the DPO was not attached to the highest level of management, and it was not demonstrated that direct reporting to the highest management level was formalized.",
+   "origin": "conduct",
+   "quote": "le DPD n'était pas rattaché au plus haut niveau de la direction et qu'il n'a pas été démontré par le contrôlé que la reddition de compte directe"
+  },
+  {
+   "fact": "At the time of the investigation, Société A did not have a data protection control plan, and the DPO was not performing monitoring missions.",
+   "origin": "conduct",
+   "quote": "l'organisme ne dispose pas de plan de contrôle"
+  },
+  {
+   "fact": "Société A informed the CNPD that data protection controls were under construction and would be integrated into the Compliance Monitoring program, and that external assistance was being considered.",
+   "origin": "controller_statement",
+   "quote": "des contrôles relatifs à la protection des données sont en cours de construction, qu'ils seront intégrés dans le Compliance Monitoring program"
+  },
+  {
+   "fact": "Société A stated it engaged consultants to develop a control plan, which was finalized in December 2019 and applied in 2020.",
+   "origin": "controller_statement",
+   "quote": "demandé l'aide de consultants pour l'élaboration d'un plan de contrôle […] Ce [plan] a été finalisé en [d]écembre 2019 et est applicable en 2020"
+  },
+  {
+   "fact": "From the start of the investigation, the DPO had the task of coordinating the documentation of processing activities in the register.",
+   "origin": "conduct",
+   "quote": "le DPD avait pour tâche de « coordonner la documentation des traitements dans le registre »"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "On 3 August 2020, the lead investigator sent a supplementary letter proposing corrective measures and a fine.",
+   "origin": "authority_request",
+   "quote": "le chef d'enquête a adressé au contrôlé un courrier complémentaire à la communication des griefs",
+   "reason": "leak: mentions a fine"
+  },
+  {
+   "fact": "The case was heard at the restricted formation session on 31 May 2021, where both the lead investigator and Société A presented oral observations.",
+   "origin": "assessment",
+   "quote": "le chef d'enquête et le contrôlé ont présenté des observations orales sur l'affaire et ont répondu aux questions posées par la formation restreinte",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "At the 31 May 2021 hearing, the restricted formation noted that the DPO's contact details were not mentioned in the section of the website relating to data subject rights nor in the form under that section.",
+   "origin": "assessment",
+   "quote": "les coordonnées du DPD n'étaient pas mentionnées dans la section du site internet du contrôlé relative à l'exercice des droits des personnes concernées",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The measures to publish the DPO's contact details were taken only during the course of the investigation.",
+   "origin": "assessment",
+   "quote": "celles-ci ont été décidées seulement en cours d'enquête",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The measures to involve the DPO in all data protection matters were decided during the course of the investigation.",
+   "origin": "assessment",
+   "quote": "celles-ci ont été décidées en cours d'enquête",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Even by 4 June 2021, the elements communicated by Société A did not demonstrate that the DPO could report directly to the highest management level in a formalized manner.",
+   "origin": "assessment",
+   "quote": "ne permettent pas de démontrer que le DPD serait en mesure de rendre compte directement au plus haut niveau de la direction de manière formalisée",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Société A stated that in April 2019, its Internal Audit (third line of defence) conducted a mission on the implementation of the GDPR, resulting in recommendations.",
+   "origin": "controller_statement",
+   "quote": "en avril 2019 l'Audit Interne [du contrôlé] (3ème ligne de défense) a mené une mission sur l'implémentation du règlement",
+   "reason": "leak: names the GDPR"
+  },
+  {
+   "fact": "The control plan was established after the start of the investigation.",
+   "origin": "assessment",
+   "quote": "ce plan de contrôle a été établi après le début de l'enquête",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The failure to publish DPO contact details lasted at least from 25 May 2018 to November 2019.",
+   "origin": "assessment",
+   "quote": "le manquement à l'article 37.7 du RGPD a donc duré dans le temps, à tout le moins entre le 25 mai 2018 et novembre 2019",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The failure to involve the DPO in all data protection matters lasted at least from 25 May 2018 to September 2020.",
+   "origin": "assessment",
+   "quote": "Le manquement à l'article 38.1 du RGPD a donc duré dans le temps, à tout le moins entre le 25 mai 2018 et septembre 2020",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The failure to guarantee the DPO's autonomy lasted from 25 May 2018 and the restricted formation could not establish that it had ended.",
+   "origin": "assessment",
+   "quote": "Le manquement à l'article 38.3 du RGPD a donc duré dans le temps, à compter du 25 mai 2018",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The failure regarding the DPO's monitoring mission lasted at least from 25 May 2018 to December 2019.",
+   "origin": "assessment",
+   "quote": "Le manquement à l'article 39.1.b) du RGPD a donc duré dans le temps, à tout le moins entre le 25 mai 2018 et décembre 2019",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The remedial measures taken by Société A were all decided only after the launch of the investigation on 17 September 2018.",
+   "origin": "assessment",
+   "quote": "celles-ci n'ont été décidées qu'à la suite du lancement de l'enquête par les agents de la CNPD en date du 17 septembre 2018",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The CNPD imposed an administrative fine of EUR 18,700 on Société A.",
+   "origin": "sanction",
+   "quote": "une amende administrative d'un montant de dix-huit mille sept cent euros (18.700 euros)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The CNPD ordered Société A to comply with the requirement to guarantee the DPO's autonomy within four months of notification of the decision, by ensuring a formal mechanism guaranteeing the DPO's autonomy.",
+   "origin": "sanction",
+   "quote": "une injonction de se mettre en conformité avec l'article 38.3 du RGPD dans un délai de quatre mois",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The CNPD did not impose corrective measures regarding the publication of DPO contact details, the involvement of the DPO, or the DPO's monitoring mission, as Société A had already taken steps to address those issues.",
+   "origin": "sanction",
+   "quote": "La formation restreinte considère dès lors qu'il n'y a pas lieu de prononcer la mesure correctrice proposée par le chef d'enquête",
+   "reason": "origin: sanction"
+  }
+ ]
+}

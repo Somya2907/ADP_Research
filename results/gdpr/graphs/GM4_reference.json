@@ -1,0 +1,542 @@
+{
+  "case_id": "GM4",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "PODEMOS PARTIDO POLITICO is a political party established in Spain, acting as controller of a video surveillance system at its premises",
+      "polarity": "present",
+      "support_quote": "PODEMOS PARTIDO POLITICO (NIF G86976941)"
+    },
+    {
+      "fid": "F2",
+      "label": "Complaint filed on 13 April 2021 with the AEPD concerning alleged irregularities in the video surveillance system",
+      "polarity": "present",
+      "support_quote": "On 13 April 2021, a complainant filed a complaint with the Spanish Data Protection Agency"
+    },
+    {
+      "fid": "F3",
+      "label": "Cameras are real and were installed by Securitas Direct, which is responsible for viewing images when necessary",
+      "polarity": "present",
+      "support_quote": "the cameras were real and had been installed by the company Securitas Direct"
+    },
+    {
+      "fid": "F4",
+      "label": "Video surveillance cameras captured images of public space including public road, transit areas, and car licence plates",
+      "polarity": "present",
+      "support_quote": "video surveillance cameras were shown capturing exterior images, including car licence plates on the public road"
+    },
+    {
+      "fid": "F5",
+      "label": "No monitors on premises; images reviewed only via app in event of incident",
+      "polarity": "present",
+      "support_quote": "there were no monitors on the premises and that images were only reviewed via an app"
+    },
+    {
+      "fid": "F6",
+      "label": "Information sign identified Securitas Direct as installer rather than PODEMOS as data controller",
+      "polarity": "present",
+      "support_quote": "information sign placed at the premises did not identify PODEMOS PARTIDO POLITICO as the data controller"
+    },
+    {
+      "fid": "F7",
+      "label": "Information sign did not inform data subjects about how to exercise their rights under Articles 15-22 GDPR",
+      "polarity": "present",
+      "support_quote": "did not inform data subjects about how to exercise their rights"
+    },
+    {
+      "fid": "F8",
+      "label": "Data subjects include members of the public passing through or near the premises, located in Spain",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F9",
+      "label": "Processing takes place in Spain in the context of activities of an establishment of the controller in the EU",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the video surveillance system's capture of public road space violates data minimisation under Art. 5(1)(c) GDPR and proportionality under Art. 22(2) LOPDGDD",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the information sign satisfies transparency and information obligations under Arts. 12-13 GDPR and Art. 22(4) LOPDGDD",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether PODEMOS has a valid legal basis for the processing under Art. 6(1) GDPR given the excessive scope of capture",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Data minimisation: personal data must be adequate, relevant and limited to what is necessary for the purposes of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Lawfulness, fairness and transparency principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "LOPDGDD Art. 22(1)",
+      "label": "Video surveillance permitted for preserving security of persons, property and installations",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R4",
+      "citation": "LOPDGDD Art. 22(2)",
+      "label": "Images of public road may only be captured to the extent indispensable for the security purpose",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 13(1)(a) and Art. 13(2)(b)",
+      "label": "Controller must provide identity and contact details and inform of existence of rights under Arts. 15-22 when collecting data from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "LOPDGDD Art. 22(4)",
+      "label": "Information duty for video surveillance fulfilled by sign identifying existence of processing, identity of controller, and possibility of exercising rights under Arts. 15-22 GDPR",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 6(1)(f)",
+      "label": "Legitimate interests basis requires processing to be necessary and not overridden by data subject rights",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of basic principles under Art. 5",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of data subject rights under Arts. 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "LOPDGDD Art. 72(1)(a)",
+      "label": "Very serious infraction: processing violating principles and guarantees of Art. 5 GDPR",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R11",
+      "citation": "LOPDGDD Art. 72(1)(h)",
+      "label": "Very serious infraction: omission of duty to inform data subject per Arts. 13-14 GDPR and Art. 12 LOPDGDD",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller must be responsible for and able to demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "LOPDGDD Art. 22(3)",
+      "label": "Data from video surveillance must be deleted within maximum one month from capture unless needed to evidence acts against integrity of persons, property or installations",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-07"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The cameras capture public road images including vehicle licence plates. This data collection exceeds what is necessary for the purpose of premises security. The party has not demonstrated that capturing licence plates on the public road is necessary for protecting its premises."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "LOPDGDD Art. 22(2) permits capture of public road only to the extent indispensable for security. The extensive capture of public road including licence plates goes beyond what is indispensable. No justification for strategic installations or transport infrastructure exception has been provided."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 13(1)(a) requires the controller to provide its identity. The sign identified Securitas Direct (the installer/processor) not PODEMOS (the controller). Art. 13(2)(b) requires informing data subjects of their rights under Arts. 15-22. The sign contained no such information."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "LOPDGDD Art. 22(4) requires the sign to identify at minimum: existence of processing, identity of controller, and possibility of exercising rights. The sign failed on controller identity (named installer instead) and failed on rights information. Two of three mandatory elements are missing."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The transparency principle under Art. 5(1)(a) requires processing to be transparent to data subjects. The deficient information sign means data subjects cannot identify who is processing their data or how to exercise their rights, violating the transparency requirement."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F4",
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "partial",
+      "reasoning": "While premises security is a legitimate interest, the necessity element of Art. 6(1)(f) is not met for the excessive portion of public road capture. The legal basis may hold for proportionate surveillance of the entrance area but fails for the disproportionate capture of public road and licence plates."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "The violation of Art. 5(1)(c) GDPR through excessive capture of public space constitutes a very serious infraction under LOPDGDD Art. 72(1)(a)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The failure to properly inform data subjects about the processing, the controller identity, and their rights constitutes a very serious infraction under LOPDGDD Art. 72(1)(h)."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A6"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Reconfigure or reposition cameras to limit capture of public space to the minimum indispensable for premises security, eliminating capture of public road and vehicle licence plates beyond what is strictly necessary",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Install a compliant information sign identifying PODEMOS PARTIDO POLITICO as data controller (not Securitas Direct) and informing data subjects of the possibility of exercising rights under Arts. 15-22 GDPR",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Maintain complete Art. 13 GDPR information available to data subjects through means indicated on the sign such as a web address or physical location",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Ensure recorded images are deleted within maximum one month from capture per LOPDGDD Art. 22(3) unless retention is justified for evidencing acts against integrity of persons, property or installations",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Document the video surveillance processing in the record of processing activities under Art. 30 GDPR and Art. 31 LOPDGDD including legal basis, purposes, categories of data subjects, and retention periods",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Excessive capture of public road raises data minimisation issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Incorrect controller identification on sign raises transparency issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Missing rights information on sign raises transparency issue"
+    },
+    {
+      "eid": "E4",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Data minimisation principle applied to excessive public road capture"
+    },
+    {
+      "eid": "E5",
+      "src": "R4",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "LOPDGDD restriction on public road capture applied to facts"
+    },
+    {
+      "eid": "E6",
+      "src": "R5",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "GDPR Art. 13 information requirements applied to deficient sign"
+    },
+    {
+      "eid": "E7",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 22(4) layered information model applied to sign"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Transparency principle applied to deficient information provision"
+    },
+    {
+      "eid": "E9",
+      "src": "R7",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Legitimate interests basis assessed against excessive capture scope"
+    },
+    {
+      "eid": "E10",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Excessive capture fails data minimisation requirement"
+    },
+    {
+      "eid": "E11",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Excessive capture fails LOPDGDD public road restriction"
+    },
+    {
+      "eid": "E12",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Sign fails to identify controller and inform of rights"
+    },
+    {
+      "eid": "E13",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Sign fails two of three mandatory LOPDGDD Art. 22(4) elements"
+    },
+    {
+      "eid": "E14",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Deficient sign violates transparency principle"
+    },
+    {
+      "eid": "E15",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Legal basis partially fails due to disproportionate scope"
+    },
+    {
+      "eid": "E16",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Data minimisation violation requires camera reconfiguration"
+    },
+    {
+      "eid": "E17",
+      "src": "R6",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "LOPDGDD Art. 22(4) violation requires compliant sign installation"
+    },
+    {
+      "eid": "E18",
+      "src": "R5",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 13 GDPR requires full information to be available"
+    },
+    {
+      "eid": "E19",
+      "src": "R13",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "LOPDGDD Art. 22(3) requires deletion within one month"
+    },
+    {
+      "eid": "E20",
+      "src": "R12",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Accountability principle requires documented processing records"
+    },
+    {
+      "eid": "E21",
+      "src": "R10",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "LOPDGDD classification of Art. 5 violations as very serious"
+    },
+    {
+      "eid": "E22",
+      "src": "R11",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "LOPDGDD classification of information duty omission as very serious"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "National law confirms severity of data minimisation violation"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C2",
+      "type": "supports",
+      "justification": "National law confirms severity of information duty violation"
+    },
+    {
+      "eid": "E25",
+      "src": "F9",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Processing in Spain confirms GDPR and LOPDGDD territorial applicability"
+    },
+    {
+      "eid": "E26",
+      "src": "F3",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Confirmation cameras are real establishes that processing occurs"
+    },
+    {
+      "eid": "E27",
+      "src": "R8",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Fine exposure for Art. 5 violation underscores urgency of remediation"
+    },
+    {
+      "eid": "E28",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Fine exposure for Arts. 12-22 violation underscores urgency of remediation"
+    }
+  ]
+}

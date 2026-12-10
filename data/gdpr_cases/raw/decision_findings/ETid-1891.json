@@ -1,0 +1,63 @@
+{
+ "case_id": "GH6",
+ "etid": 1891,
+ "chars": 10882,
+ "document": "summary",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "Un manquement à l'obligation de minimiser les données personnelles collectées et utilisées (article 5.1.c du RGPD)"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "violated",
+   "quote": "Un manquement à l'obligation de disposer d'une base légale pour l'utilisation des données bancaires (article 6 du RGPD)"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "violated",
+   "quote": "Un manquement à l'obligation de recueillir le consentement préalable à la collecte de catégories particulières de données (article 9 du RGPD)"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "mentioned",
+   "quote": "Article 12 du RGPD - Transparence"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "mentioned",
+   "quote": "Article 13 du RGPD - Informations"
+  },
+  {
+   "law": "GDPR",
+   "article": "28",
+   "status": "mentioned",
+   "quote": "Article 28 du RGPD – Sous-traitant"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "violated",
+   "quote": "Un manquement à l'obligation d'assurer la sécurité des données (article 32 du RGPD)"
+  },
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "violated",
+   "quote": "Un manquement à l'obligation de notifier les violations de données à la CNIL (article 33 du RGPD)"
+  },
+  {
+   "law": "Loi 78-17",
+   "article": "82",
+   "status": "violated",
+   "quote": "Un manquement aux obligations liées à l'utilisation des cookies (article 82 de la loi Informatique et Libertés)"
+  }
+ ],
+ "dropped": []
+}

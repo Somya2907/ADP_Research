@@ -1,0 +1,153 @@
+{
+ "case_id": "GE10",
+ "etid": 3119,
+ "chars": 45126,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "28",
+   "status": "violated",
+   "quote": "la diffusione, da parte di Formez PA, responsabile del trattamento, in un'area accessibile a chiunque, dei dati personali … è stata effettuata in violazione dell'art. 28, par. 3, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "discussed",
+   "quote": "risulta essere stata effettuata dal XX al XX in assenza di un'idonea base giuridica e in modo non conforme ai principi di \"liceità, correttezza e trasparenza\", nonché di \"minimizzazione dei dati\", in violazione degli artt. 5, 6, 9 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "discussed",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "discussed",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "2-ter",
+   "status": "discussed",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "2-septies",
+   "status": "discussed",
+   "quote": "in violazione degli artt. 5, 6, 9 del Regolamento, nonché 2-ter e 2-septies, comma 8, del Codice (profili imputabili al titolare del trattamento)"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "mentioned",
+   "quote": "possono trattare i dati personali degli interessati (art. 4, n. 1, del Regolamento)"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "mentioned",
+   "quote": "di averlo fatto ai sensi degli artt. 5, par. 2, 24 e 25, par. 2, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "di averlo fatto ai sensi degli artt. 5, par. 2, 24 e 25, par. 2, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "88",
+   "status": "mentioned",
+   "quote": "artt. 6, par. 1, lett. c), 9, parr. 2, lett. b) e 4, e 88 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "dichiara, ai sensi dell'art. 57, par. 1, lett. f), del Regolamento, l'illiceità del trattamento effettuato da Formez PA"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "non ricorrono i presupposti per l'adozione di ulteriori misure correttive di cui all'art. 58, par. 2, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "82",
+   "status": "mentioned",
+   "quote": "il Regolamento ha disciplinato gli obblighi e le altre forme di cooperazione cui è tenuto il responsabile del trattamento e l'ambito delle relative responsabilità (v. artt. 28, 30, 32, 33, par. 2, 82 e 83"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "configurandosi in tal senso come un autonomo centro di imputazione di sanzioni amministrative ai sensi dell'art. 83 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "17",
+   "status": "mentioned",
+   "quote": "a fronte di una specifica richiesta di cancellazione ai sensi dell'art. 17 del Regolamento rivolta dal reclamante al MIMIT"
+  },
+  {
+   "law": "GDPR",
+   "article": "78",
+   "status": "mentioned",
+   "quote": "Ai sensi degli artt. 78 del Regolamento, 152 del Codice e 10 del d.lgs. n. 150/2011"
+  },
+  {
+   "law": "GDPR",
+   "article": "30",
+   "status": "mentioned",
+   "quote": "il Regolamento ha disciplinato gli obblighi e le altre forme di cooperazione cui è tenuto il responsabile del trattamento e l'ambito delle relative responsabilità (v. artt. 28, 30, 32, 33"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "mentioned",
+   "quote": "v. artt. 28, 30, 32, 33, par. 2, 82 e 83 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "mentioned",
+   "quote": "v. artt. 28, 30, 32, 33, par. 2, 82 e 83 del Regolamento"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "166",
+   "status": "mentioned",
+   "quote": "ha notificato, ai sensi dell'art. 166, comma 5, del Codice, a Formez PA, in qualità di responsabile del trattamento"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "157",
+   "status": "mentioned",
+   "quote": "a seguito dell'invio di una richiesta di informazioni ai sensi dell'art. 157 del Codice in merito ai fatti lamentati"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "168",
+   "status": "mentioned",
+   "quote": "della cui veridicità si può essere chiamati a rispondere ai sensi dell'art. 168 del Codice"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "152",
+   "status": "mentioned",
+   "quote": "Ai sensi degli artt. 78 del Regolamento, 152 del Codice e 10 del d.lgs. n. 150/2011"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "154-bis",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 154-bis, comma 3 del Codice e dell'art. 37 del Regolamento del Garante n. 1/2019"
+  }
+ ],
+ "dropped": []
+}

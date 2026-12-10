@@ -1,0 +1,805 @@
+{
+  "case_id": "GM8",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Kaufland Romania SCS is a retail chain established and operating stores in Romania (EU Member State)",
+      "polarity": "present",
+      "support_quote": "Kaufland Romania SCS is a commercial retail chain operating stores in Romania"
+    },
+    {
+      "fid": "F2",
+      "label": "Kaufland operates a CCTV video monitoring system in the parking lot of its stores, capturing images of persons and vehicles",
+      "polarity": "present",
+      "support_quote": "a video recording containing images of that person, captured in the parking lot of one of its stores"
+    },
+    {
+      "fid": "F3",
+      "label": "A data subject alerted Kaufland that video recording images had appeared on a local newspaper webpage",
+      "polarity": "present",
+      "support_quote": "A data subject alerted Kaufland Romania SCS that a video recording had appeared on the webpage of a local newspaper"
+    },
+    {
+      "fid": "F4",
+      "label": "Kaufland submitted a data breach notification after being alerted",
+      "polarity": "present",
+      "support_quote": "Kaufland Romania SCS subsequently submitted a data breach notification"
+    },
+    {
+      "fid": "F5",
+      "label": "Store manager allowed an employee to access the video monitoring room",
+      "polarity": "present",
+      "support_quote": "the store manager allowed an employee to access the video monitoring room at the store"
+    },
+    {
+      "fid": "F6",
+      "label": "Employee used a personal mobile phone to capture images of CCTV recordings from monitoring screens",
+      "polarity": "present",
+      "support_quote": "the employee used a personal mobile phone to capture images of the video recordings playing on the monitoring screens"
+    },
+    {
+      "fid": "F7",
+      "label": "Employee transmitted captured images to a third party via WhatsApp who then published them online",
+      "polarity": "present",
+      "support_quote": "The employee then transmitted the captured images to a third party via WhatsApp. That third party subsequently published the images"
+    },
+    {
+      "fid": "F8",
+      "label": "Published images revealed a person's image and a vehicle license plate number affecting two data subjects",
+      "polarity": "present",
+      "support_quote": "The published images revealed the image of a person and a vehicle license plate number. Two data subjects were affected"
+    },
+    {
+      "fid": "F9",
+      "label": "Kaufland had not taken measures to ensure persons under its authority processed data only on its instructions",
+      "polarity": "present",
+      "support_quote": "Kaufland Romania SCS had not taken measures to ensure that individuals acting under its authority who had access to personal data processed them only on its instructions"
+    },
+    {
+      "fid": "F10",
+      "label": "Kaufland had not implemented measures to continuously protect the personal data",
+      "polarity": "present",
+      "support_quote": "The company had also not implemented measures to continuously protect the data"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Kaufland violated the integrity and confidentiality principle under Article 5(1)(f) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Kaufland failed to implement appropriate security measures under Article 32(1) and 32(4) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether Kaufland failed to ensure processing under its authority occurred only on instructions under Article 29 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Kaufland met its controller responsibility obligations under Article 24(1) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Kaufland implemented data protection by design under Article 25(1) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether the incident constitutes a personal data breach and whether notification obligations were met under Articles 33-34 GDPR",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Kaufland can demonstrate compliance with Article 5(1) under the accountability principle of Article 5(2) GDPR",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle - personal data must be processed with appropriate security against unauthorised or unlawful processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability - controller must be responsible for and able to demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure and demonstrate GDPR compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 25(1)",
+      "label": "Data protection by design - controller must implement measures to integrate safeguards into processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 29",
+      "label": "Persons acting under controller authority shall not process personal data except on controller instructions",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 32(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure security appropriate to the risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 32(1)(b)",
+      "label": "Security measures must include ability to ensure ongoing confidentiality, integrity, availability and resilience",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 32(1)(d)",
+      "label": "Security measures must include process for regularly testing and evaluating effectiveness of measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 32(4)",
+      "label": "Controller must take steps to ensure persons under its authority do not process data except on instructions",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 4(12)",
+      "label": "Personal data breach means breach of security leading to unauthorised disclosure of or access to personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Controller must notify supervisory authority of breach without undue delay, not later than 72 hours after awareness",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 34(1)",
+      "label": "Controller must communicate breach to data subject without undue delay when likely to result in high risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of Arts. 8, 11, 25-39, 42-43",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Art. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 35(3)(c)",
+      "label": "DPIA required for systematic monitoring of a publicly accessible area on a large scale",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 4(1)",
+      "label": "Personal data means any information relating to an identified or identifiable natural person",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 3(1)",
+      "label": "GDPR applies to processing in context of activities of an establishment of a controller in the Union",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F1"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Kaufland Romania SCS is established in Romania, an EU Member State. The GDPR applies to its processing activities under Art. 3(1)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F2",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "CCTV images of identifiable persons and vehicle license plates constitute personal data under Art. 4(1) as they relate to identified or identifiable natural persons."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(f) requires appropriate security against unauthorised processing. Kaufland had no measures to prevent employees from photographing CCTV screens with personal devices or sharing data externally. The unauthorised disclosure of personal data to a third party and subsequent publication demonstrates the absence of appropriate security measures. The principle of integrity and confidentiality is violated."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to demonstrate compliance with Art. 5(1). Kaufland had no documented measures to ensure data security or to restrict processing by persons under its authority. It cannot demonstrate compliance with the integrity and confidentiality principle."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 24(1) requires appropriate technical and organisational measures considering the risks. Video surveillance of a public parking lot presents significant risks. Kaufland implemented no measures to continuously protect the data and no measures to control employee access or behaviour in the monitoring room. The obligation is violated."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F2",
+        "F5",
+        "F6",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 25(1) requires data protection by design. The CCTV system was deployed without integrating safeguards such as access controls to the monitoring room, device restrictions, or logging mechanisms. The integrity and confidentiality principle was not embedded into the processing design."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F9"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 29 requires that persons under the controller authority process data only on instructions. The employee accessed CCTV footage, photographed it, and shared it externally - all without controller instructions. Kaufland had taken no measures to enforce this obligation, constituting a violation."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 32(1) requires appropriate technical and organisational security measures. Kaufland had not implemented measures to continuously protect the data. No access controls, no device policies, no monitoring of the monitoring room. Security was not appropriate to the risk."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 32(1)(b) requires ensuring ongoing confidentiality. The store manager could grant ad hoc access to the monitoring room, and no controls prevented recording of screen content. Ongoing confidentiality was not ensured."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 32(1)(d) requires regular testing and evaluation of security measures. The complete absence of preventive controls indicates no such testing process existed."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 32(4) requires the controller to take steps ensuring persons under its authority do not process data except on instructions. Kaufland explicitly had not taken such measures. The employee processed data contrary to any legitimate instruction."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "satisfied",
+      "reasoning": "The incident meets the Art. 4(12) definition: a breach of security (employee accessing and copying CCTV footage) leading to unauthorised disclosure of personal data (images and license plate published online)."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F4"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "Kaufland submitted a data breach notification to the supervisory authority, satisfying the notification obligation in principle. However, the facts do not confirm whether notification was made within 72 hours of becoming aware. Partial compliance."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F3",
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "The breach involved publication of personal images online, likely resulting in high risk. Art. 34(1) requires communication to data subjects. One data subject alerted Kaufland, but formal communication of breach details per Art. 34(2) is not confirmed in the facts."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A4"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8",
+        "A9",
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A13",
+        "A14"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement physical and technical access controls for the video monitoring room restricting entry to authorised personnel only",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Implement and enforce a policy prohibiting personal recording devices in areas where personal data including CCTV footage is accessible",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Bind all employees with access to personal data by written confidentiality obligations and provide data protection training",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Conduct and document a Data Protection Impact Assessment for CCTV operations in publicly accessible areas",
+      "required_by": "R15",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Establish a documented process for regularly testing, assessing and evaluating effectiveness of security measures",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure future breach notifications to ANSPDCP are made within 72 hours of awareness per Art. 33(1)",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "Romania",
+      "deadline": "72 hours from awareness"
+    },
+    {
+      "oid": "O7",
+      "label": "Communicate breach details to affected data subjects without undue delay when breach likely results in high risk",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "without undue delay"
+    },
+    {
+      "oid": "O8",
+      "label": "Maintain records of processing activities and document all technical and organisational security measures",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Cooperate fully with ANSPDCP in any investigation arising from this incident",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "Romania",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Establishment in Romania triggers GDPR applicability and raises compliance questions"
+    },
+    {
+      "eid": "E2",
+      "src": "F9",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of security measures raises integrity and confidentiality issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F10",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Failure to implement continuous protection raises Art. 32 security issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F5",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Uncontrolled employee access to monitoring room raises Art. 29 issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Employee photographing screens without instructions raises processing under authority issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F7",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Publication of personal data online triggers breach notification analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "R1",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(f) integrity and confidentiality principle applied to the facts"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability principle applied to absence of demonstrable measures"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 24(1) controller responsibility applied to absence of measures"
+    },
+    {
+      "eid": "E10",
+      "src": "R4",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 25(1) data protection by design applied to CCTV system deployment"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 29 processing under authority applied to employee conduct"
+    },
+    {
+      "eid": "E12",
+      "src": "R6",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 32(1) security of processing applied to absence of measures"
+    },
+    {
+      "eid": "E13",
+      "src": "R7",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 32(1)(b) ongoing confidentiality applied to monitoring room access"
+    },
+    {
+      "eid": "E14",
+      "src": "R8",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 32(1)(d) regular testing applied to absence of evaluation process"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 32(4) applied to failure to control employee processing"
+    },
+    {
+      "eid": "E16",
+      "src": "R10",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Art. 4(12) breach definition applied to the incident"
+    },
+    {
+      "eid": "E17",
+      "src": "R11",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Art. 33(1) notification obligation applied to breach notification"
+    },
+    {
+      "eid": "E18",
+      "src": "R12",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Art. 34(1) data subject communication applied to high-risk breach"
+    },
+    {
+      "eid": "E19",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Violation of Art. 5(1)(f) establishes non-compliance with integrity and confidentiality"
+    },
+    {
+      "eid": "E20",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Violation of Art. 5(2) establishes non-compliance with accountability"
+    },
+    {
+      "eid": "E21",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Violation of Art. 24(1) establishes non-compliance with controller responsibility"
+    },
+    {
+      "eid": "E22",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Violation of Art. 25(1) establishes non-compliance with data protection by design"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Violation of Art. 29 establishes non-compliance with processing under authority rules"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Violation of Art. 32(1) establishes non-compliance with security obligations"
+    },
+    {
+      "eid": "E25",
+      "src": "A11",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Violation of Art. 32(4) reinforces non-compliance with security obligations"
+    },
+    {
+      "eid": "E26",
+      "src": "A13",
+      "dst": "C6",
+      "type": "satisfies-element",
+      "justification": "Breach notification was submitted but timeliness not confirmed"
+    },
+    {
+      "eid": "E27",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Violation of integrity and confidentiality requires implementing access controls"
+    },
+    {
+      "eid": "E28",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 32(4) violation requires device restriction policy"
+    },
+    {
+      "eid": "E29",
+      "src": "R5",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 29 violation requires confidentiality obligations and training"
+    },
+    {
+      "eid": "E30",
+      "src": "R15",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "CCTV in publicly accessible area requires DPIA under Art. 35(3)(c)"
+    },
+    {
+      "eid": "E31",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 32(1)(d) requires regular testing process"
+    },
+    {
+      "eid": "E32",
+      "src": "R11",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 33(1) requires timely breach notification"
+    },
+    {
+      "eid": "E33",
+      "src": "R12",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 34(1) requires communication to data subjects for high-risk breaches"
+    },
+    {
+      "eid": "E34",
+      "src": "R2",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Accountability requires documented records and measures"
+    },
+    {
+      "eid": "E35",
+      "src": "R14",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(a) fine tier applies to Art. 5 violations"
+    },
+    {
+      "eid": "E36",
+      "src": "R13",
+      "dst": "C5",
+      "type": "applies-to",
+      "justification": "Art. 83(4)(a) fine tier applies to Art. 25-39 violations"
+    },
+    {
+      "eid": "E37",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Absence of measures triggers controller responsibility issue under Art. 24"
+    },
+    {
+      "eid": "E38",
+      "src": "F10",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Absence of continuous protection triggers data protection by design issue"
+    }
+  ]
+}

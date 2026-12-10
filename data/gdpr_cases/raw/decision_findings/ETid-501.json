@@ -1,0 +1,129 @@
+{
+ "case_id": "GM1",
+ "etid": 501,
+ "chars": 34888,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "violated",
+   "quote": "polegającego na nie zgłoszeniu Prezesowi Urzędu Ochrony Danych Osobowych naruszenia ochrony danych osobowych bez zbędnej zwłoki"
+  },
+  {
+   "law": "GDPR",
+   "article": "34",
+   "status": "violated",
+   "quote": "polegającego na nie zawiadomieniu o naruszeniu ochrony danych osobowych, bez zbędnej zwłoki osób, których dane dotyczą"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "administracyjnej kary pieniężnej na mocy art. 83 rozporządzenia 2016/679, zależnie od okoliczności konkretnej sprawy"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "każdemu organowi nadzorczemu przysługuje uprawnienie do zastosowania, oprócz lub zamiast innych środków naprawczych przewidzianych w art. 58 ust. 2"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "art. 57 ust. 1 lit. a), art. 58 ust. 2 lit. i), art. 83 ust. 1–3 i art. 83 ust. 4 lit. a)"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "discussed",
+   "quote": "zgodnie z art. 4 pkt 12 rozporządzenia 2016/679, naruszenie ochrony danych osobowych jest to „naruszenie bezpieczeństwa prowadzące do"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "discussed",
+   "quote": "Stopień odpowiedzialności administratora z uwzględnieniem środków technicznych i organizacyjnych wdrożonych przez niego na mocy art. 25 i 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "discussed",
+   "quote": "Stopień odpowiedzialności administratora z uwzględnieniem środków technicznych i organizacyjnych wdrożonych przez niego na mocy art. 25 i 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "mentioned",
+   "quote": "nie należą do szczególnych kategorii danych osobowych, o których mowa w art. 9 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "40",
+   "status": "mentioned",
+   "quote": "stosowanie zatwierdzonych kodeksów postępowania na mocy art. 40 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "42",
+   "status": "mentioned",
+   "quote": "zatwierdzonych mechanizmów certyfikacji na mocy art. 42 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "55",
+   "status": "mentioned",
+   "quote": "zgłasza je organowi nadzorczemu właściwemu zgodnie z art. 55, chyba że jest mało prawdopodobne"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "7",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 oraz art. 60, art. 101 i art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "60",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 oraz art. 60, art. 101 i art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "101",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 oraz art. 60, art. 101 i art. 103 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "103",
+   "status": "mentioned",
+   "quote": "równowartość wyrażonych w euro kwot, o których mowa w art. 83 rozporządzenia 2016/679, oblicza się w złotych"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "105",
+   "status": "mentioned",
+   "quote": "zgodnie z art. 105 ust. 1 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych, administracyjną karę pieniężną należy uiścić"
+  },
+  {
+   "law": "Ustawa o ochronie danych osobowych",
+   "article": "74",
+   "status": "mentioned",
+   "quote": "wniesienie przez stronę skargi do sądu administracyjnego wstrzymuje wykonanie decyzji w zakresie administracyjnej kary pieniężnej"
+  },
+  {
+   "law": "Kodeks postępowania administracyjnego",
+   "article": "104",
+   "status": "mentioned",
+   "quote": "art. 104 § 1 ustawy z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego"
+  },
+  {
+   "law": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej",
+   "article": "35",
+   "status": "discussed",
+   "quote": "zgodnie z art. 35 ust. 1 ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej, z naruszeniem tajemnicy ubezpieczeniowej"
+  }
+ ],
+ "dropped": []
+}

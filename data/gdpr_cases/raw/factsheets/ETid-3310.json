@@ -1,0 +1,227 @@
+{
+ "case_id": "GM9",
+ "kept": [
+  {
+   "fact": "The controller was a court bailiff (H. K.) at a district court in B., operating a bailiff's office in B.",
+   "origin": "background",
+   "quote": "Komornika Sądowego przy Sądzie Rejonowym w B. H. K., prowadzącego (…) w B."
+  },
+  {
+   "fact": "The bailiff's status and activities were regulated by the Act of 22 March 2018 on court bailiffs.",
+   "origin": "background",
+   "quote": "status oraz charakter działalności reguluje ustawa z dnia 22 marca 2018 r. o komornikach sądowych"
+  },
+  {
+   "fact": "On 6 April 2023, the controller reported a personal data breach to the supervisory authority, consisting of mistakenly sending a copy of a letter about a bank account seizure addressed to one debtor to a different unauthorized person (also a debtor).",
+   "origin": "conduct",
+   "quote": "naruszenie ochrony danych osobowych polegające na omyłkowym przesłaniu odpisu pisma adresowanego do dłużnika i informującego o zajęciu rachunku bankowego do nieuprawnionej osoby"
+  },
+  {
+   "fact": "In the data breach notification form, in the section for the data protection officer, the controller listed H. K.'s details as the DPO.",
+   "origin": "conduct",
+   "quote": "Pan H. K. został wskazany jako osoba pełniąca funkcję „administratora danych osobowych"
+  },
+  {
+   "fact": "In a breach notification sent to the affected data subject, the controller included the information: 'Data Protection Officer H. K.' as the contact for additional information.",
+   "origin": "conduct",
+   "quote": "Dodatkowe informacje może uzyskać, kontaktując się z nami: Inspektor Ochrony Danych H. K."
+  },
+  {
+   "fact": "H. K. performed the role of DPO in the organization from 30 January 2020 (the date he was sworn in as court bailiff) until 29 September 2025.",
+   "origin": "conduct",
+   "quote": "obowiązki inspektora danych osobowych H. K. realizował od daty 30.01.2020 r. tj. od daty złożenia ślubowania"
+  },
+  {
+   "fact": "The controller stated that no formal appointment act (order or commission) was issued for the DPO; H. K. was simply entered as DPO in the software provided by an external company F. S.A.",
+   "origin": "controller_statement",
+   "quote": "W kancelarii formalnie (nie zostało wydane żadne zarządzenie, zlecenie, w ramach oprogramowania firmy zewnętrznej F. S.A. udostępniającej dokumentację polityki bezpieczeństwa w polu IOD został wpisany H. K.)"
+  },
+  {
+   "fact": "The controller stated that the DPO was not formally appointed but that the duties reserved for the DPO were performed, based on the assumption that there was no obligation to appoint a DPO.",
+   "origin": "controller_statement",
+   "quote": "nie został wyznaczony IOD jednak obowiązki dla niego zastrzeżone były wykonywane, taki stan rzeczy wynika z przyjęcia iż, administrator nie był zobowiązany do wyznaczenia IOD"
+  },
+  {
+   "fact": "In September 2023, the controller stated that H. K. as DPO held managerial functions in the controller's organization.",
+   "origin": "controller_statement",
+   "quote": "H. K. będący IOD pełni funkcje kierownicze w organizacji administratora"
+  },
+  {
+   "fact": "The controller did not implement a procedure for handling conflicts of interest in the context of the DPO function, stating that such conflicts naturally occur because H. K. is the only person who can make decisions about the DPO role.",
+   "origin": "controller_statement",
+   "quote": "tego rodzaju konflikty naturalnie mogą występować gdyż wyboru IOD, zawierania umowy z IOD, zlecenie powyższych czynności zawsze będzie dokonywać ta sama osoba tj. H. K."
+  },
+  {
+   "fact": "The controller stated it had no proof of having notified the supervisory authority about the DPO appointment because in its view no such obligation existed.",
+   "origin": "controller_statement",
+   "quote": "formalnie (…) IOD do 29.09.2025 r. nie został powołany, podstawę braku zgłoszenia było przyjęcie braku obowiązku wyznaczenia IOD"
+  },
+  {
+   "fact": "The controller's conflict of interest analysis document was approved (signed) by H. K. himself — the person who was both the controller and the subject of the analysis.",
+   "origin": "conduct",
+   "quote": "osobą zatwierdzającą przedmiotową analizę (podpis na str. 2) był Pan H. K. (komornik sądowy oraz IOD)"
+  },
+  {
+   "fact": "The controller assessed that the identified risk was lower than for a typical entity due to the nature of the bailiff profession, which is subject to numerous requirements for lawful conduct.",
+   "origin": "controller_statement",
+   "quote": "wskazane ryzyko z racji wykonywanego zawodu obarczonego szeregiem wymogów w zakresie zgodnego z prawem działania jest niższe niż dla typowego podmiotu"
+  },
+  {
+   "fact": "The controller argued that appointing an external DPO would not increase the DPO's independence because the contract with the DPO would always be concluded by the same person, H. K.",
+   "origin": "controller_statement",
+   "quote": "Zawarcie umowy z zewnętrznym IOD nie podniesie zakresu niezależności IOD. Umowę z IOD zawierać będzie administrator"
+  },
+  {
+   "fact": "The controller's office had only one employee besides the bailiff himself.",
+   "origin": "controller_statement",
+   "quote": "Z racji wielkości struktury w kancelarii (1 osoba zatrudniona) brak w strukturze innej osoby która może wykonywać funkcję IOD"
+  },
+  {
+   "fact": "The controller's website previously listed H. K. as the DPO.",
+   "origin": "conduct",
+   "quote": "uprzednio na stronie informacja wskazywała jako IOD H. K."
+  },
+  {
+   "fact": "On 26 September 2025, the controller informed the authority that it had decided to outsource the DPO function to an external provider following the authority's further correspondence.",
+   "origin": "controller_reply",
+   "quote": "wobec kolejnego pisma w sprawie obowiązków IOD w kancelarii podjąłem decyzję o zleceniu usługi w tym zakresie zewnętrznemu dostawcy"
+  },
+  {
+   "fact": "On 29 September 2025, the controller concluded a contract with an external DPO (T. W.) through F. Sp. z o.o.",
+   "origin": "conduct",
+   "quote": "29 września 2025 roku Administrator zawarł umowę z zewnętrznym IOD"
+  },
+  {
+   "fact": "On 3 October 2025, the controller notified the supervisory authority about the appointment of T. W. as the new DPO.",
+   "origin": "conduct",
+   "quote": "3 października 2025 r. do organu nadzorczego wpłynęło zawiadomienie (…) o wyznaczeniu nowego inspektora ochrony danych"
+  },
+  {
+   "fact": "Under Polish law, the public finance sector includes public authorities, including organs of public power.",
+   "origin": "background",
+   "quote": "sektor finansów publicznych tworzą między innymi organy władzy publicznej, w tym organy administracji rządowej"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The controller's analysis concluded that H. K.'s performance of the DPO function was permissible in organizational, substantive, and temporal terms and would not carry negative consequences.",
+   "origin": "controller_statement",
+   "quote": "wykonywanie funkcji IOD przez H. K. w zakresie organizacyjnym, merytorycznym i czasowym jest dopuszczalne i nie będzie niosło za sobą negatywnych konsekwencji",
+   "reason": "leak: mentions the sanction stage"
+  },
+  {
+   "fact": "In the conflict of interest analysis, the controller identified a risk of 'omitting circumstances that could carry negative consequences for the controller' and a 'risk of conflict of interest and deliberate omission of reporting'.",
+   "origin": "conduct",
+   "quote": "pomijanie okoliczności, które mogą nieść negatywne konsekwencje dla administratora",
+   "reason": "leak: mentions the sanction stage"
+  },
+  {
+   "fact": "On 15 December 2025, the supervisory authority initiated ex officio administrative proceedings against the controller.",
+   "origin": "assessment",
+   "quote": "Prezes UODO 15 grudnia 2025 r. wszczął z urzędu postępowanie administracyjne (DKN.5131.24.2025)",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "A court bailiff in Poland is classified as a public authority exercising public power in enforcement and security proceedings, and organizes an individual bailiff's office as part of their service.",
+   "origin": "background",
+   "quote": "komornika jako organ władzy publicznej w zakresie wykonywania czynności w postępowaniu egzekucyjnym i zabezpieczającym",
+   "reason": "leak: describes the authority's reasoning or procedure"
+  },
+  {
+   "fact": "The authority assessed that the controller's position that no DPO appointment obligation existed was incorrect, as court bailiffs are part of the public finance sector.",
+   "origin": "assessment",
+   "quote": "należy uznać za błędne stanowisko Administratora wyrażone w dokumencie z 9 marca 2020 r.",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the controller consistently presented himself as DPO to data subjects and to the supervisory authority, and only changed this position when the authority began verifying compliance.",
+   "origin": "assessment",
+   "quote": "Administrator sam konsekwentnie deklarował powyższe w relacji z podmiotami danych, jak i z organem nadzorczym",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that the controller's argument that no DPO had been formally appointed was contradicted by his own earlier statements and was manifestly illogical.",
+   "origin": "assessment",
+   "quote": "Argumentacja ta pozostaje w sprzeczności z wcześniejszymi oświadczeniami Administratora, jest rażąco nielogiczna",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the failure to notify the supervisory authority about the DPO appointment lasted from 30 January 2020 to 3 October 2025.",
+   "origin": "assessment",
+   "quote": "Naruszenie art. 37 ust. 7 rozporządzenia 2016/679 w postaci braku zawiadomienia organu o wyznaczeniu IOD trwało od 30 stycznia 2020 r. do 3 października 2025 r.",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority assessed the failure to notify as intentional, finding that the controller consciously tried to use the formal 'lack of appointment' to avoid obligations.",
+   "origin": "assessment",
+   "quote": "administrator świadomie próbował korzystać z formalnego „braku wyznaczenia",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the conflict of interest existed throughout the entire period H. K. served as DPO (30 January 2020 to 29 September 2025), as the person at the top of the organizational hierarchy simultaneously served as DPO.",
+   "origin": "assessment",
+   "quote": "to właśnie osoba uplasowana najwyżej w hierarchii organizacji (tj. komornik sądowy prowadzący w ramach pełnionej służby kancelarię komorniczą) sprawowała jednocześnie funkcję IOD",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority assessed the conflict of interest violation as intentional, finding that the controller foresaw the possibility of a violation and accepted it.",
+   "origin": "assessment",
+   "quote": "Administrator przewidywał możliwość naruszenia przepisów i godził się na to",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the controller achieved a measurable organizational and economic benefit by avoiding the cost of an independent DPO, which it treated as an aggravating factor.",
+   "origin": "assessment",
+   "quote": "Administrator, poprzez powierzenie funkcji IOD samemu sobie, osiągnął wymierną korzyść organizacyjną i ekonomiczną",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority treated the controller's eventual cooperation in resolving the violations (appointing an external DPO and notifying the authority) as a significant mitigating factor.",
+   "origin": "assessment",
+   "quote": "Usunięcie przez Administratora stanu naruszenia miało wpływ dla określenia wymiaru kary i zostało ocenione jako istotna okoliczność łagodząca",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found no previous data protection violations by the controller and treated this as a neutral factor.",
+   "origin": "assessment",
+   "quote": "Organ nadzorczy nie stwierdził po stronie Administratora wcześniejszych naruszeń przepisów o ochronie danych osobowych",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority treated the two violations (failure to notify about DPO appointment and conflict of interest) as resulting from two separate and independent acts, warranting individual fines.",
+   "origin": "assessment",
+   "quote": "do ich naruszenia doprowadziły dwa odrębne i niezależne od siebie zachowania Administratora",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority imposed a fine of PLN 3,500 for the failure to notify the supervisory authority about the DPO appointment.",
+   "origin": "sanction",
+   "quote": "nakłada na Komornika Sądowego przy Sądzie Rejonowym w B. H. K. administracyjną karę pieniężną w wysokości 3 500 zł",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority imposed a fine of PLN 12,000 for the conflict of interest resulting from the bailiff serving as his own DPO from 30 January 2020 to 29 September 2025.",
+   "origin": "sanction",
+   "quote": "nakłada na Komornika Sądowego przy Sądzie Rejonowym w B. H. K. administracyjną karę pieniężną w wysokości 12 000 zł",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "Under Polish law, the maximum fine for public finance sector entities is PLN 100,000, which the authority applied as the cap.",
+   "origin": "sanction",
+   "quote": "Prezes UODO może nałożyć, w drodze decyzji, administracyjne kary pieniężne w wysokości do 100 000 złotych, na jednostki sektora finansów publicznych",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "For the notification violation, the authority set the starting amount at PLN 7,000 (7% of the maximum) and reduced it by 50% to PLN 3,500 due to the mitigating circumstance of the controller eventually remedying the violation.",
+   "origin": "sanction",
+   "quote": "Prezes UODO uznał za zasadne zmniejszenie o 50% ustalonej wyżej kwoty kary - do kwoty 3 500 zł",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority assessed the notification violation as having a low level of seriousness and the conflict of interest violation as having a medium level of seriousness.",
+   "origin": "sanction",
+   "quote": "Prezes UODO ocenił stwierdzone w niniejszej sprawie naruszenie jako naruszenie o niskim poziomie powagi",
+   "reason": "origin: sanction"
+  }
+ ]
+}

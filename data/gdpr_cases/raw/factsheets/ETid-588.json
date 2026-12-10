@@ -1,0 +1,258 @@
+{
+ "case_id": "GM3",
+ "kept": [
+  {
+   "fact": "The complaint was filed on 24 May 2019 by the Directorate General for Teaching Staff and Human Resources Management of the Junta de Andalucía (Regional Government of Andalusia).",
+   "origin": "background",
+   "quote": "Con fecha 24/05/2019 se recibe escrito de la Junta de Andalucía, DIRECCIÓN GENERAL DEL PROFESORADO Y GESTIÓN DE RECURSOS HUMANOS"
+  },
+  {
+   "fact": "The complaint concerned the website operated at a specific URL by Filigrana Comunicación S.L.U.",
+   "origin": "background",
+   "quote": "en la web https: ***URL.1, cuyo responsable es la entidad FILIGRANA COMUNICACIÓN, S.L.U."
+  },
+  {
+   "fact": "Filigrana Comunicación S.L.U. had the registered corporate activity of 'journalism and other communication professionals'.",
+   "origin": "background",
+   "quote": "Actividad Social: Periodismo y otros profesionales de comunicación"
+  },
+  {
+   "fact": "The website provided information about a system for the provision of interim teaching positions managed by the Regional Ministry of Education and Sport of the Junta de Andalucía.",
+   "origin": "background",
+   "quote": "trata información relativa a procesos de provisión de interinidades de la Consejería de Educación y Deporte"
+  },
+  {
+   "fact": "The system for interim teaching positions was a telematic platform launched on 28 January 2019 by the Regional Ministry of Education to assign vacancies and substitutions during the school year.",
+   "origin": "background",
+   "quote": "plataforma puesta en marcha 28/01/2019 sustituye al tradicional sistema de llamamientos telefónicos"
+  },
+  {
+   "fact": "The controller's website displayed lists containing personal data including names, masked national ID numbers, assigned centres, provinces, localities, and positions of participants in the interim teaching position processes.",
+   "origin": "conduct",
+   "quote": "En resultados: Nombre y apellidos, DNI enmascarado, Centro, Provincia, Localidad, Puesto"
+  },
+  {
+   "fact": "The controller's website also displayed convocation lists containing names, masked national ID numbers, order in the pool, and positions.",
+   "origin": "conduct",
+   "quote": "En convocatorias: Nombre y apellidos, DNI enmascarado, Orden en bolsa, Puesto"
+  },
+  {
+   "fact": "The personal data displayed on the controller's website were not hyperlinks to the original government source but were data obtained from publicly available government lists, processed through an automated system and hosted on the controller's own website.",
+   "origin": "conduct",
+   "quote": "Los datos mostrados no son un hiperlink, son datos obtenidos de listados publicados en nuestro propio sistema mediante un sistema informatizado y alojados en esta web"
+  },
+  {
+   "fact": "The complainant stated that the data of participants in the interim position processes were obtained from lists that were public but were hosted on the controller's website without any prior consent from the data subjects.",
+   "origin": "complainant_statement",
+   "quote": "Los datos de los participantes en las convocatorias de provisión de interinidades si bien son obtenidos de listados que son públicos, alojados en esta web sin que nos conste ningún tipo de consentimiento previo"
+  },
+  {
+   "fact": "The controller's website included a notice stating it was not a government website and belonged to Filigrana Comunicación SLU, offering an information service about the interim positions system.",
+   "origin": "conduct",
+   "quote": "La página en la que te encuentras no es una web de la Administración. Pertenece a FILIGRANA COMUNICACIÓN SLU"
+  },
+  {
+   "fact": "The controller's website stated that all lists of positions and persons appearing on the site were in the public domain and had been previously published openly on the Regional Ministry of Education's web portal.",
+   "origin": "controller_statement",
+   "quote": "Todos los listados de puestos y personas que aparecen en esta web son de dominio público y han sido publicados y expuestos previamente de manera abierta"
+  },
+  {
+   "fact": "The controller offered a subscription service on its website where users could sign up to receive notifications about convocations and news, requiring them to provide their name, surname, email, and mobile phone number.",
+   "origin": "conduct",
+   "quote": "Como datos a introducir en las casillas figura nombre y apellidos email, teléfono móvil"
+  },
+  {
+   "fact": "The subscription service stated it would use an artificial intelligence system to automatically send emails when a subscriber was convoked, assigned a position, declared inactive, or received a proposal for expulsion.",
+   "origin": "conduct",
+   "quote": "nuestro sistema de inteligencia artificial te enviara un email automáticamente cuando te convoquen te adjudiquen una plaza"
+  },
+  {
+   "fact": "The subscription form asked users to accept the privacy policy by ticking a consent checkbox.",
+   "origin": "conduct",
+   "quote": "un apartado que pone consentimiento acepto la política de privacidad"
+  },
+  {
+   "fact": "The subscription area identified the data controller as a natural person (A.A.A.) rather than the company Filigrana Comunicación S.L.U.",
+   "origin": "conduct",
+   "quote": "Responsable; A.A.A."
+  },
+  {
+   "fact": "The privacy policy section identified the owner of the 'website users and subscribers' file as Filigrana Comunicación SLU, creating inconsistency about who was the data controller.",
+   "origin": "conduct",
+   "quote": "fichero de \"USUARIOS DE LA WEB y SUSCRIPTORES\" propiedad de FILIGRANA COMUNICACIÓN SLU"
+  },
+  {
+   "fact": "The privacy policy stated that merely using the website constituted consent to the processing of personal data.",
+   "origin": "conduct",
+   "quote": "Al utilizar este sitio web y/o nuestros servicios, usted consiente el Procesamiento de sus Datos Personales"
+  },
+  {
+   "fact": "The privacy policy stated 'We will not store your personal data for longer than necessary' without specifying any concrete retention period or criteria for determining it.",
+   "origin": "conduct",
+   "quote": "No almacenaremos sus datos personales por más tiempo del necesario"
+  },
+  {
+   "fact": "The privacy policy used vague language such as 'We may collect information about you that is publicly available' regarding data collection from public administration websites.",
+   "origin": "conduct",
+   "quote": "Podemos recopilar información sobre usted que esté disponible públicamente en las webs de las diferentes administraciones públicas"
+  },
+  {
+   "fact": "The privacy policy listed multiple purposes for using personal data including providing services, improving user experience, fulfilling legal or contractual obligations, sending personalised offers, and analysing user behaviour.",
+   "origin": "conduct",
+   "quote": "Utilizamos sus datos personales para: Proveer nuestro servicio... Mejorar su experiencia de usuario... Cumplir con una obligación legal o contractual"
+  },
+  {
+   "fact": "The privacy policy claimed legitimate interest as a basis for processing personal data to send personalised offers, analyse user base behaviour and purchase history, and conduct user satisfaction surveys.",
+   "origin": "conduct",
+   "quote": "Por motivos de interés legítimo, procesamos sus datos personales para los siguientes fines"
+  },
+  {
+   "fact": "The privacy policy stated that unless informed otherwise, the controller considered offering products and services similar to the user's behavioural history as its legitimate interest.",
+   "origin": "conduct",
+   "quote": "Siempre y cuando no nos haya informado de otra manera, consideramos que ofrecerle productos / servicios similares a su historial de comportamiento es nuestro interés legítimo"
+  },
+  {
+   "fact": "The privacy policy mentioned studying user preferences, demographic characteristics, and traffic patterns to understand the audience and show relevant advertising.",
+   "origin": "conduct",
+   "quote": "se estudian las preferencias de sus usuarios, sus características demográficas, sus patrones de tráfico"
+  },
+  {
+   "fact": "The controller did not provide information to the data subjects whose data were taken from the Ministry's website about their rights, the source of the data, or the identity of the controller processing their data.",
+   "origin": "conduct",
+   "quote": "la reclamada no ha informado sobre los derechos que corresponden a los titulares de los datos que trata en su web"
+  },
+  {
+   "fact": "Neither the subscription area nor the privacy policy section indicated the address or method for exercising data protection rights.",
+   "origin": "conduct",
+   "quote": "en ninguno de los dos casos se indica la sede o el modo de ejercitar los derechos derivados del RGPD"
+  },
+  {
+   "fact": "The AEPD transferred the complaint to the controller via electronic notification on 20 August 2019, which was automatically rejected after the availability period expired.",
+   "origin": "authority_request",
+   "quote": "figurando el 20/08/2019 como rechazo automático al transcurrir el tiempo de puesta a disposición"
+  },
+  {
+   "fact": "The AEPD also sent the complaint by ordinary certified mail, which was returned as 'unknown' on 22 August 2019.",
+   "origin": "authority_request",
+   "quote": "constando en la entrega desconocido con devolución a origen el 22/08/2019"
+  },
+  {
+   "fact": "The notification of the initiation of proceedings was automatically rejected by the controller on 29 June 2020 after ten days without access.",
+   "origin": "controller_reply",
+   "quote": "Figura puesta a disposición 18/06/2020 rechazo automático 29/06/2020"
+  },
+  {
+   "fact": "The notification of the proposed resolution was automatically rejected by the controller on 30 January 2021 after ten days without access.",
+   "origin": "controller_reply",
+   "quote": "Fecha de puesta a disposición: 19/01/2021 12:39:08 Fecha de rechazo automático: 30/01/2021 00:00:00"
+  },
+  {
+   "fact": "A second copy of the proposed resolution was sent by postal mail on 21 January 2021 to the address registered in the Commercial Registry, but was returned on 5 February 2021 as 'incorrect address'.",
+   "origin": "controller_reply",
+   "quote": "Devuelto a Origen por 02 Dirección incorrecta el 05/02/2021 a las 10:15"
+  },
+  {
+   "fact": "The controller did not submit any allegations at any stage of the proceedings.",
+   "origin": "controller_reply",
+   "quote": "en caso de no efectuar alegaciones en el plazo previsto sobre el contenido del acuerdo de iniciación éste podrá ser considerado propuesta de resolución"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The complainant stated that the information on the controller's website did not reflect official reliability and any error could have consequences for the data subjects.",
+   "origin": "complainant_statement",
+   "quote": "Esa información no refleja la fiabilidad oficial y cualquier error puede tener consecuencias para interesados",
+   "reason": "leak: mentions the sanction stage"
+  },
+  {
+   "fact": "The controller's website disclaimed responsibility for the accuracy of the data, stating they were collected directly from the publicly accessible area of the Ministry's website.",
+   "origin": "controller_statement",
+   "quote": "***URL.1 no se hace responsable de la exactitud de los datos los cuales han sido recopilados directamente de la zona públicamente accesible de la web de la Consejería",
+   "reason": "leak: uses the regulator's legal standard"
+  },
+  {
+   "fact": "The controller's privacy policy referenced the Spanish Organic Law 15/1999 on Personal Data Protection, which was no longer in force, without any reference to the GDPR.",
+   "origin": "conduct",
+   "quote": "De conformidad con lo dispuesto en la Ley Orgánica 15/1999 de Protección de Datos de Carácter Personal",
+   "reason": "leak: names the GDPR"
+  },
+  {
+   "fact": "The Director of the AEPD admitted the complaint on 26 December 2019.",
+   "origin": "assessment",
+   "quote": "Con fecha 26/12/2019, la directora de la AEPD admitió la reclamación",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Investigation activities began on 30 December 2019, and an inspector verified the website content on 15 April 2020.",
+   "origin": "assessment",
+   "quote": "Con fecha 30/12/2019, se inician actuaciones de investigación",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD initiated sanctioning proceedings on 17 June 2020 for three alleged infringements.",
+   "origin": "assessment",
+   "quote": "INICIAR PROCEDIMIENTO SANCIONADOR conforme señala el artículo 58.2.i) a FILIGRANA COMUNICACIÓN S.L.U.",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "A proposed resolution was issued on 19 January 2021.",
+   "origin": "assessment",
+   "quote": "Con fecha 19/01/2021 se emitió propuesta de resolución",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The controller collected and republished personal data from the Regional Ministry of Education's website on its own website, constituting a separate data processing operation.",
+   "origin": "assessment",
+   "quote": "La mera disposición de los mismos en los sistemas de la reclamada constituye un tratamiento de datos de carácter personal",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD concluded that the fact that data were publicly accessible did not automatically make their further processing by a private entity lawful.",
+   "origin": "assessment",
+   "quote": "el hecho de que los datos aparezcan en este tipo de fuentes legitime su más el tratamiento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD found that the controller processed personal data from publicly available government sources without a valid legal basis.",
+   "origin": "assessment",
+   "quote": "se puede estar llevando a cabo un tratamiento que no es lícito, por carecer de base legitima",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD found that the controller failed to provide the required information to data subjects whose data were obtained from the Ministry's website.",
+   "origin": "assessment",
+   "quote": "las personas cuyos datos personales proceden del ***URL.1 se han incluido en la web de la reclamada sin ser informados",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD found multiple deficiencies in the information provided to subscribers, including reference to repealed legislation, vague and indeterminate language, confusion between legal bases, and failure to specify data retention periods.",
+   "origin": "assessment",
+   "quote": "se contienen varios elementos inexactos e indeterminados que no aclaran en que consiste en tratamiento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The AEPD imposed a fine of 2,000 euros for the infringement related to processing personal data without a valid legal basis.",
+   "origin": "sanction",
+   "quote": "artículo 6.1 del RGPD, multa de 2.000 euros",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The AEPD imposed a fine of 2,000 euros for the infringement related to failure to inform data subjects whose data were not obtained directly from them.",
+   "origin": "sanction",
+   "quote": "artículo 14 del RGPD, multa de 2.000 euros",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The AEPD imposed a fine of 4,000 euros for the infringement related to failure to properly inform data subjects whose data were collected directly from them via the subscription service.",
+   "origin": "sanction",
+   "quote": "artículo 13 del RGPD, multa de con 4.000 euros",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The AEPD ordered the controller to correct all three declared infringements within a period of two months and to report the measures adopted.",
+   "origin": "sanction",
+   "quote": "se requiere a la reclamada para que corrija las tres infracciones declaradas\" otorgando un plazo para ello, de dos meses",
+   "reason": "origin: sanction"
+  }
+ ]
+}

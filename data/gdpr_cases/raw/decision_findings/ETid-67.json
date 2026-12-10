@@ -1,0 +1,81 @@
+{
+ "case_id": "GH1",
+ "etid": 67,
+ "chars": 46690,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "the Board was therefore in breach of Article 5 of the General Data Protection Regulation"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "discussed",
+   "quote": "consent cannot constitute a legal basis for the processing operations which this supervision regards"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "mentioned",
+   "quote": "'Consent' of the data subject is defined in Article 4.11 of the General Data Protection Regulation"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "violated",
+   "quote": "This processing of personal data therefore took place in breach of Article 9 of the General Data Protection Regulation"
+  },
+  {
+   "law": "GDPR",
+   "article": "35",
+   "status": "violated",
+   "quote": "the requirements of Article 35 cannot be deemed to be fulfilled"
+  },
+  {
+   "law": "GDPR",
+   "article": "36",
+   "status": "violated",
+   "quote": "The processing operations were therefore carried out in breach of Article 36"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "Article 58 of the General Data Protection Regulation sets out all the powers that the Swedish Data Protection Authority has at its disposal"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "the supervisory authority shall impose administrative fines pursuant to Article 83"
+  },
+  {
+   "law": "Swedish Data Protection Act",
+   "article": "3",
+   "status": "discussed",
+   "quote": "national supplementary provisions concerning the derogation in Article 9.2(g) which have been introduced in Chapter 3 Section 3 first paragraph of the Data Protection Act do not apply"
+  },
+  {
+   "law": "Swedish Data Protection Act",
+   "article": "2",
+   "status": "mentioned",
+   "quote": "Chapter 6 Section 2 of the Swedish Data Protection Act and Articles 58.2 and 83 of the General Data Protection Regulation"
+  },
+  {
+   "law": "Education Act",
+   "article": "16",
+   "status": "discussed",
+   "quote": "a student at a secondary school must participate in activities that are organised in order to provide the intended education"
+  },
+  {
+   "law": "Camera Surveillance Act",
+   "article": "7",
+   "status": "discussed",
+   "quote": "a permit is required in order for public authorities to use camera surveillance in areas to which the public has access"
+  }
+ ],
+ "dropped": []
+}

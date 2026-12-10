@@ -1,0 +1,39 @@
+{
+ "case_id": "GE8",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 15",
+  "GDPR Art. 18",
+  "GDPR Art. 24",
+  "GDPR Art. 25"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 15",
+   "status": "not_violated",
+   "quote": "Subjekt údajů podal svou žádost o přístup k osobním údajům odpovídající jeho právu podle čl. 15 odst. 1 nařízení 2016/679 dne 2. ledna 2022",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 18",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 24",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 25",
+   "status": "not_decided",
+   "quote": "míra odpovědnosti správce či zpracovatele s přihlédnutím k technickým a organizačním opatřením jimi zavedeným podle čl. 25 a 32",
+   "grounded": true
+  }
+ ]
+}

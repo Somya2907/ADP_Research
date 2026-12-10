@@ -1,0 +1,820 @@
+{
+  "case_id": "GE1",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Anwara Sp. z o.o. is a company registered in Warsaw, Poland, established under Polish law",
+      "polarity": "present",
+      "support_quote": "Anwara Sp. z o.o. is a company registered in Warsaw at Al. Jerozolimskich 81"
+    },
+    {
+      "fid": "F2",
+      "label": "Company operated educational institutions and conducted advertising and market research",
+      "polarity": "present",
+      "support_quote": "business activities included running post-secondary schools, general secondary schools, primary schools"
+    },
+    {
+      "fid": "F3",
+      "label": "Mr M. K., a natural person in Warsaw, filed complaint alleging processing without knowledge or consent",
+      "polarity": "present",
+      "support_quote": "processed Mr M. K.'s personal data including his first name, surname, home address, and PESEL number without his knowledge or consent"
+    },
+    {
+      "fid": "F4",
+      "label": "Personal data at issue includes name, surname, home address, and PESEL number",
+      "polarity": "present",
+      "support_quote": "first name, surname, home address, and PESEL number"
+    },
+    {
+      "fid": "F5",
+      "label": "UODO sent first letter in July 2020 requesting detailed explanations within seven days, properly delivered",
+      "polarity": "present",
+      "support_quote": "The letter was properly delivered to the company in July 2020"
+    },
+    {
+      "fid": "F6",
+      "label": "Company did not respond to July 2020 letter",
+      "polarity": "present",
+      "support_quote": "The company did not provide any response"
+    },
+    {
+      "fid": "F7",
+      "label": "UODO sent second letter in August 2020, properly delivered, company did not respond",
+      "polarity": "present",
+      "support_quote": "This letter was also properly delivered in August 2020. The company again did not respond"
+    },
+    {
+      "fid": "F8",
+      "label": "Further correspondence sent in October 2020, company did not respond and provided no financial data",
+      "polarity": "present",
+      "support_quote": "the company did not respond to that either, provided no explanations, and submitted no financial data"
+    },
+    {
+      "fid": "F9",
+      "label": "Company was informed of right to comment on evidence but took no action",
+      "polarity": "present",
+      "support_quote": "The company was informed of its right as a party to the proceedings to comment on the collected evidence"
+    },
+    {
+      "fid": "F10",
+      "label": "No authorised representative contacted UODO at any point during proceedings",
+      "polarity": "present",
+      "support_quote": "Persons authorised to represent the company did not contact the Data Protection Authority at any point"
+    },
+    {
+      "fid": "F11",
+      "label": "Company offered no justification for its failure to respond at any stage",
+      "polarity": "present",
+      "support_quote": "At no stage of the proceedings did the company attempt to justify or explain its failure to respond"
+    },
+    {
+      "fid": "F12",
+      "label": "Non-responsiveness continued from July 2020 through the date of the decision",
+      "polarity": "present",
+      "support_quote": "non-responsiveness began from the expiry of the deadline set in the first letter in July 2020 and continued until the date of the decision"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did Anwara violate its obligation to cooperate with the supervisory authority under Article 31 GDPR and Article 58(1) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did Anwara violate the lawfulness of processing requirement under Article 6(1) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did Anwara violate transparency obligations under Articles 13 and/or 14 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did Anwara violate the accountability principle under Article 5(2) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "What administrative fines and corrective measures may be imposed under Article 83 GDPR and Polish DPA?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Is Anwara potentially liable under Article 108 of the Polish DPA for obstructing proceedings?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 31",
+      "label": "Controller and processor shall cooperate on request with the supervisory authority in the performance of its tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 58(1)(a)",
+      "label": "Supervisory authority power to order controller to provide any information required for performance of its tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 58(1)(e)",
+      "label": "Supervisory authority power to obtain from controller access to all personal data and information necessary for its tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Personal data shall be processed lawfully, fairly and in a transparent manner",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Controller shall be responsible for and able to demonstrate compliance with Article 5(1) principles (accountability)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Processing lawful only if at least one of six legal bases applies",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 13",
+      "label": "Information to be provided where personal data collected from the data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 14",
+      "label": "Information to be provided where personal data not obtained from the data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for infringements of controller obligations under Articles 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of basic principles under Articles 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of data subject rights under Articles 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(5)(e)",
+      "label": "Fines up to EUR 20M or 4% turnover for failure to provide access in violation of Article 58(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(2)",
+      "label": "Criteria for deciding whether to impose fine and its amount including nature, gravity, cooperation, categories of data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 87",
+      "label": "National identification number shall be used only under appropriate safeguards",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "Polish DPA Art. 101",
+      "label": "President of UODO may impose administrative fines on non-public entities on basis of Article 83 GDPR",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "Polish DPA Art. 69(1)",
+      "label": "President of UODO may impose coercive fine of PLN 500 to 5000 for failure to comply with summons",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "Polish DPA Art. 108(1)",
+      "label": "Criminal liability for obstructing or impeding inspection of data protection compliance",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "Polish DPA Art. 105(1)",
+      "label": "Administrative fine to be paid within 14 days of expiry of deadline for filing complaint or finality of court judgment",
+      "authority": "binding",
+      "jurisdiction": "PL",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R19",
+      "citation": "GDPR Art. 17(1)(d)",
+      "label": "Right to erasure where personal data have been unlawfully processed",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R20",
+      "citation": "GDPR Art. 3(1)",
+      "label": "GDPR applies to processing in context of activities of establishment of controller in the Union",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 31 GDPR requires the controller to cooperate on request with the supervisory authority. UODO sent three properly delivered requests for information in July, August, and October 2020. The company failed to respond to any of them, no representative contacted UODO, and no justification was offered. This constitutes a clear and sustained violation of the cooperation obligation."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F10"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 58(1)(a) empowers the supervisory authority to order the controller to provide information. The company failed to comply with UODO's requests, which constituted exercises of this investigative power. Non-compliance with such orders violates the controller's duty to respond."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 58(1)(e) empowers the supervisory authority to obtain access to all personal data and information necessary for its tasks. The company's complete non-response prevented UODO from obtaining any information, violating this provision."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3",
+        "F6",
+        "F7",
+        "F8",
+        "F11"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Article 5(2) places the burden on the controller to demonstrate compliance with data protection principles. Despite three requests, the company provided no evidence of any legal basis, transparency measures, or other compliance. The total failure to demonstrate compliance is itself a violation of the accountability principle."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8",
+        "F11"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Article 6(1) requires at least one legal basis for processing. Mr M. K. alleged processing without knowledge or consent. The company was asked three times to identify its legal basis and failed to respond. Under the accountability principle, the controller must demonstrate its legal basis. No basis has been demonstrated, and the complaint alleges none exists. The processing is therefore treated as lacking a legal basis."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "If data were collected from Mr M. K. directly, Article 13 required the company to provide specified information at the time of collection. Mr M. K. alleges he had no knowledge of the processing, indicating no Article 13 information was provided. The company failed to demonstrate otherwise."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "If data were obtained from a source other than Mr M. K., Article 14 required the company to provide information within one month. Mr M. K. alleges no knowledge, indicating no Article 14 information was provided. The company failed to demonstrate otherwise."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F4",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The PESEL number is a national identification number under Article 87 GDPR. It shall be used only under appropriate safeguards. The company has not demonstrated any safeguards for processing Mr M. K.'s PESEL number."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Under Article 83(2) criteria: (a) the infringement is sustained over approximately 6 months; (b) at minimum negligent given repeated non-response; (c) no mitigation actions taken; (f) zero cooperation with supervisory authority; (g) data includes PESEL national ID number; (h) infringement became known through data subject complaint. Multiple aggravating factors are present with no mitigating factors."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Article 83(5)(e) provides for upper-tier fines for failure to provide access in violation of Article 58(1). The company's complete non-response to UODO's investigative requests triggers this provision."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R17",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F8",
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I6",
+      "result": "requires-fact",
+      "reasoning": "Article 108(1) of the Polish DPA criminalizes obstruction of data protection inspections. The company's systematic non-response could constitute obstruction, but criminal liability requires separate proceedings with a higher evidentiary standard. This is a collateral issue."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A8"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Immediately cooperate with UODO by providing all requested information regarding processing of Mr M. K.'s personal data",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Identify and document the legal basis under Article 6(1) GDPR for any processing of Mr M. K.'s personal data, or cease processing immediately",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Fulfil transparency obligations under Article 13 or 14 GDPR by providing Mr M. K. with all required information about the processing",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Demonstrate compliance with all Article 5(1) principles in accordance with the accountability principle of Article 5(2)",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "If no lawful basis exists, erase Mr M. K.'s personal data without undue delay under Article 17(1)(d) GDPR",
+      "required_by": "R19",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Implement appropriate safeguards for processing of PESEL national identification number under Article 87 GDPR",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Pay any administrative fine imposed by UODO within 14 days of expiry of complaint deadline or finality of court judgment",
+      "required_by": "R18",
+      "status": "mandatory",
+      "jurisdiction": "PL",
+      "deadline": "14 days from expiry of complaint deadline or court finality"
+    },
+    {
+      "oid": "O8",
+      "label": "Respond promptly and completely to any future requests from the supervisory authority",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Complaint triggers UODO investigation requiring company cooperation"
+    },
+    {
+      "eid": "E2",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Non-response to first letter raises cooperation issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Non-response to second letter compounds cooperation failure"
+    },
+    {
+      "eid": "E4",
+      "src": "F8",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Non-response to third letter confirms sustained non-cooperation"
+    },
+    {
+      "eid": "E5",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Allegation of processing without knowledge or consent raises lawfulness issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F3",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Allegation of no knowledge of processing raises transparency issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F11",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Failure to justify or explain raises accountability issue"
+    },
+    {
+      "eid": "E8",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Article 31 cooperation obligation applied to facts of non-response"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Article 58(1)(a) investigative power applied to non-compliance"
+    },
+    {
+      "eid": "E10",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Article 58(1)(e) access power applied to non-compliance"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Article 5(2) accountability applied to failure to demonstrate compliance"
+    },
+    {
+      "eid": "E12",
+      "src": "R6",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Article 6(1) lawfulness applied to undemonstrated legal basis"
+    },
+    {
+      "eid": "E13",
+      "src": "R7",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Article 13 transparency applied to alleged lack of information provision"
+    },
+    {
+      "eid": "E14",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Article 14 transparency applied to alleged lack of information provision"
+    },
+    {
+      "eid": "E15",
+      "src": "R14",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Article 87 safeguards applied to PESEL processing"
+    },
+    {
+      "eid": "E16",
+      "src": "R13",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Article 83(2) criteria applied to determine aggravating factors"
+    },
+    {
+      "eid": "E17",
+      "src": "R12",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Article 83(5)(e) fine provision applied to Article 58(1) non-compliance"
+    },
+    {
+      "eid": "E18",
+      "src": "R17",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Polish DPA Art. 108 criminal provision applied to obstruction"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Complete failure to cooperate violates Article 31"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Non-compliance with Article 58(1)(a) orders"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Non-compliance with Article 58(1)(e) access requirements"
+    },
+    {
+      "eid": "E22",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Failure to demonstrate compliance violates accountability"
+    },
+    {
+      "eid": "E23",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No legal basis demonstrated for processing"
+    },
+    {
+      "eid": "E24",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No Article 13 information demonstrated"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No Article 14 information demonstrated"
+    },
+    {
+      "eid": "E26",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Multiple aggravating factors support fine imposition"
+    },
+    {
+      "eid": "E27",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Upper-tier fine provision triggered by Article 58(1) non-compliance"
+    },
+    {
+      "eid": "E28",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "No safeguards demonstrated for PESEL processing"
+    },
+    {
+      "eid": "E29",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Cooperation obligation requires immediate response to UODO"
+    },
+    {
+      "eid": "E30",
+      "src": "R6",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Lawfulness requirement mandates identification of legal basis or cessation"
+    },
+    {
+      "eid": "E31",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Transparency obligation requires provision of information to data subject"
+    },
+    {
+      "eid": "E32",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Accountability requires demonstrable compliance"
+    },
+    {
+      "eid": "E33",
+      "src": "R19",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Unlawful processing triggers erasure obligation"
+    },
+    {
+      "eid": "E34",
+      "src": "R14",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "PESEL processing requires appropriate safeguards"
+    },
+    {
+      "eid": "E35",
+      "src": "R18",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Polish DPA sets payment deadline for administrative fines"
+    },
+    {
+      "eid": "E36",
+      "src": "R1",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Ongoing cooperation obligation for future requests"
+    },
+    {
+      "eid": "E37",
+      "src": "F1",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Establishment in Poland confirms GDPR applicability and UODO jurisdiction"
+    },
+    {
+      "eid": "E38",
+      "src": "R20",
+      "dst": "A1",
+      "type": "supports",
+      "justification": "Article 3(1) confirms territorial scope - company established in EU"
+    }
+  ]
+}

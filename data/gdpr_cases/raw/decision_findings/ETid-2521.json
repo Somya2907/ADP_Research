@@ -1,0 +1,165 @@
+{
+ "case_id": "GH9",
+ "etid": 2521,
+ "chars": 136101,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "35",
+   "status": "violated",
+   "quote": "de verweerder zijn verplichting om een GEB uit te voeren in de zin van artikel 35.3 van de AVG niet is nagekomen"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "violated",
+   "quote": "de verweerder op het moment van de gegevensinbreuk niet heeft voldaan aan zijn verplichting om een beleid en/of procedure voor het bijwerken van de beveiliging van IT-apparatuur"
+  },
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "in strijd heeft gehandeld met de artikelen 5.1.f), 32 en 24 van de AVG vanwege de ontoereikendheid van deze technische maatregelen"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "violated",
+   "quote": "in strijd heeft gehandeld met de artikelen 5.1.f), 32 en 24 van de AVG vanwege de ontoereikendheid van deze technische maatregelen en de actualisering daarvan"
+  },
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "discussed",
+   "quote": "de verwerkingsverantwoordelijke deze aan de bevoegde toezichthoudende autoriteit meldt zonder onderscheid te maken tussen de bevoegde afdeling"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "De AVG verplicht elke toezichthoudende autoriteit ervoor te zorgen dat de administratieve geldboeten doeltreffend, evenredig en afschrikkend zijn"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "Deze bevoegdheid vloeit specifiek voort uit de artikelen 58 en 83 van de AVG"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "Zie in dit verband de opdrachten die aan toezichthoudende autoriteiten zijn toegekend bij artikel 57.1 van de AVG"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "discussed",
+   "quote": "de inbreuk betrekking heeft op gevoelige gegevens die onder de beschermingsregeling van artikel 9 van de AVG vallen"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "discussed",
+   "quote": "de definitie van verwerking in de zin van de AVG ruim is en met name het bewaren, verzamelen, raadplegen omvat (artikel 4 van de AVG)"
+  },
+  {
+   "law": "WOG",
+   "article": "63",
+   "status": "mentioned",
+   "quote": "het Directiecomité de Inspectiedienst in krachtens artikel 63, 1°, van de WOG"
+  },
+  {
+   "law": "WOG",
+   "article": "91",
+   "status": "mentioned",
+   "quote": "maakt hij het dossier over aan de voorzitter van de Geschillenkamer overeenkomstig artikel 91, § 1 en § 2, van de WOG"
+  },
+  {
+   "law": "WOG",
+   "article": "95",
+   "status": "mentioned",
+   "quote": "beslist de Geschillenkamer op grond van artikel 95, § 1, 1°, en artikel 98 van de WOG dat het dossier gereed is"
+  },
+  {
+   "law": "WOG",
+   "article": "98",
+   "status": "mentioned",
+   "quote": "beslist de Geschillenkamer op grond van artikel 95, § 1, 1°, en artikel 98 van de WOG dat het dossier gereed is"
+  },
+  {
+   "law": "WOG",
+   "article": "99",
+   "status": "mentioned",
+   "quote": "wordt hij op grond van artikel 99 van de WOG op de hoogte gebracht van de termijn voor het indienen van zijn conclusie"
+  },
+  {
+   "law": "WOG",
+   "article": "100",
+   "status": "mentioned",
+   "quote": "op grond van artikel 58.2.d) van de AVG en artikel 100, § 9, van de WOG kan de Geschillenkamer de verwerkingsverantwoordelijke bevelen"
+  },
+  {
+   "law": "WOG",
+   "article": "19",
+   "status": "discussed",
+   "quote": "het Algemeen Secretariaat van de GBA niet bevoegd is om meldingen van gegevensinbreuken te behandelen op grond van de artikelen 19 en 20"
+  },
+  {
+   "law": "WOG",
+   "article": "20",
+   "status": "discussed",
+   "quote": "het Algemeen Secretariaat van de GBA niet bevoegd is om meldingen van gegevensinbreuken te behandelen op grond van de artikelen 19 en 20"
+  },
+  {
+   "law": "WOG",
+   "article": "16",
+   "status": "discussed",
+   "quote": "er twijfel bestaat over het feit dat er een proces-verbaal van de beslissing van het Directiecomité is opgemaakt en ondertekend door de voorzitter, wat een inbreuk vormt op artikel 16"
+  },
+  {
+   "law": "WOG",
+   "article": "12",
+   "status": "mentioned",
+   "quote": "Het Directiecomité bestaat uit de voorzitter van de Geschillenkamer (artikel 12 van de WOG)"
+  },
+  {
+   "law": "WOG",
+   "article": "13",
+   "status": "mentioned",
+   "quote": "Wanneer de voorzitter van de Geschillenkamer van een rol of functie wordt uitgesloten, wordt dit uitdrukkelijk in de wet bepaald (zie de artikelen 13 en 18"
+  },
+  {
+   "law": "WOG",
+   "article": "18",
+   "status": "mentioned",
+   "quote": "Wanneer de voorzitter van de Geschillenkamer van een rol of functie wordt uitgesloten, wordt dit uitdrukkelijk in de wet bepaald (zie de artikelen 13 en 18"
+  },
+  {
+   "law": "WOG",
+   "article": "43",
+   "status": "mentioned",
+   "quote": "bepaalt artikel 43, § 2, van de WOG uitdrukkelijk het volgende: Het is hen verboden aanwezig te zijn bij een beraadslaging"
+  },
+  {
+   "law": "WOG",
+   "article": "48",
+   "status": "mentioned",
+   "quote": "met inachtneming van het vertrouwelijkheidsbeginsel dat van toepassing is op de leden van het Directiecomité (artikel 48 van de WOG)"
+  },
+  {
+   "law": "Kaderwet",
+   "article": "5",
+   "status": "discussed",
+   "quote": "het ziekenhuis moet worden beschouwd als een overheid in de zin van artikel 5 van de wet van 30 juli 2018"
+  },
+  {
+   "law": "Kaderwet",
+   "article": "221",
+   "status": "discussed",
+   "quote": "Deze kwalificatie verhindert dat het ziekenhuis aanspraak kan maken op de uitzondering van artikel 221, § 2, van de kaderwet"
+  }
+ ],
+ "dropped": []
+}

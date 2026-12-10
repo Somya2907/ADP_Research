@@ -1,0 +1,201 @@
+{
+ "case_id": "GE1",
+ "kept": [
+  {
+   "fact": "Anwara Sp. z o.o. is a company registered in Warsaw at Al. Jerozolimskich 81.",
+   "origin": "background",
+   "quote": "Anwara Sp. z o.o. z siedzibą w Warszawie przy Al. Jerozolimskich 81"
+  },
+  {
+   "fact": "Anwara Sp. z o.o. operated a school in Warsaw.",
+   "origin": "background",
+   "quote": "prowadzącą szkołę […] w W."
+  },
+  {
+   "fact": "The company's business activities included running post-secondary schools, general secondary schools, primary schools, pre-school education facilities, education support activities, advertising, and market and public opinion research.",
+   "origin": "background",
+   "quote": "prowadzenia szkół policealnych, liceów ogólnokształcących, szkół podstawowych i placówek wychowania przedszkolnego, działalności wspomagającej edukację oraz w zakresie reklamy, badania rynku i opinii publicznej"
+  },
+  {
+   "fact": "An individual identified as Mr M. K., residing in Warsaw, filed a complaint with the Polish Data Protection Authority (UODO) against the company.",
+   "origin": "background",
+   "quote": "wpłynęła skarga Pana M. K., zamieszkałego w W."
+  },
+  {
+   "fact": "The complaint alleged that the company processed Mr M. K.'s personal data, including his first name, surname, home address, and PESEL number, without his knowledge or consent.",
+   "origin": "complainant_statement",
+   "quote": "przetwarzaniu danych osobowych Skarżącego w zakresie jego imienia, nazwiska, adresu zamieszkania oraz numeru PESEL bez jego wiedzy i zgody"
+  },
+  {
+   "fact": "The President of UODO initiated an administrative proceeding to examine the complaint.",
+   "origin": "background",
+   "quote": "w ramach wszczętego postępowania administracyjnego prowadzonego celem rozpatrzenia wniesionej skargi"
+  },
+  {
+   "fact": "In July 2020, the President of UODO sent a letter to the company requesting it to respond to the complaint within 7 days of receipt.",
+   "origin": "authority_request",
+   "quote": "zwrócił się do Spółki pismem z […] lipca 2020 r. o ustosunkowanie się – w terminie 7 dni od chwili doręczenia wezwania – do treści skargi"
+  },
+  {
+   "fact": "The July 2020 letter asked whether, on what basis, when, and from what source the company obtained Mr M. K.'s personal data, including his first name, surname, home address, and PESEL number.",
+   "origin": "authority_request",
+   "quote": "czy, a jeśli tak, to na jakiej podstawie, kiedy i z jakiego źródła Spółka pozyskała dane osobowe Skarżącego"
+  },
+  {
+   "fact": "The letter asked whether and on what basis, for what purpose, in what scope, and in what dataset the company was currently processing Mr M. K.'s personal data.",
+   "origin": "authority_request",
+   "quote": "czy, a jeśli tak, to na jakiej podstawie (proszę wskazać konkretny przepis prawa), w jakim celu, w jakim zakresie i w jakim zbiorze Spółka przetwarza aktualnie dane osobowe Skarżącego"
+  },
+  {
+   "fact": "The letter asked whether the company had disclosed Mr M. K.'s personal data to other entities, particularly the Education Office of the City of Warsaw, and if so, when, on what basis, for what purpose, in what scope, and to which entities.",
+   "origin": "authority_request",
+   "quote": "czy doszło do udostępnienia danych osobowych Skarżącego na rzecz innych podmiotów (w szczególności Biura Edukacji Urzędu Miasta […] W.)"
+  },
+  {
+   "fact": "The letter asked whether Mr M. K. had requested the company to fulfil its information obligations and whether he had requested deletion of his personal data.",
+   "origin": "authority_request",
+   "quote": "czy Skarżący zwracał się do Spółki z żądaniem spełnienia wobec niego obowiązku informacyjnego"
+  },
+  {
+   "fact": "The July 2020 letter was sent to the company's registered address as disclosed in the National Court Register, which was current at the date of mailing.",
+   "origin": "conduct",
+   "quote": "skierowane zostało na ujawniony w Krajowym Rejestrze Sądowym adres siedziby Spółki"
+  },
+  {
+   "fact": "The July 2020 letter was properly delivered to the company in July 2020.",
+   "origin": "conduct",
+   "quote": "Pomimo prawidłowego doręczenia pisma Spółce […] lipca 2020 r."
+  },
+  {
+   "fact": "The company did not provide any response to the July 2020 letter.",
+   "origin": "conduct",
+   "quote": "Spółka nie udzieliła na nie żadnej odpowiedzi"
+  },
+  {
+   "fact": "In August 2020, the President of UODO sent a second letter to the company, again requesting it to respond to the complaint and provide detailed explanations within 7 days.",
+   "origin": "authority_request",
+   "quote": "pismem z […] sierpnia 2020 r. Prezes UODO ponownie wezwał Spółkę do ustosunkowania się do treści skargi oraz do złożenia szczegółowych wyjaśnień w sprawie, zakreślając jej przy tym 7-dniowy termin"
+  },
+  {
+   "fact": "The August 2020 letter was properly delivered to the company in August 2020.",
+   "origin": "conduct",
+   "quote": "Pomimo doręczenia korespondencji Spółce […] sierpnia 2020 r."
+  },
+  {
+   "fact": "The company did not respond in any way to the August 2020 letter.",
+   "origin": "conduct",
+   "quote": "ta nie odniosła się w żaden sposób do żądania sformułowanego przez organ ochrony danych osobowych"
+  },
+  {
+   "fact": "The company did not respond to the October 2020 correspondence, did not provide any explanations, and did not submit any financial data.",
+   "origin": "conduct",
+   "quote": "Spółka nie ustosunkowała się w żaden sposób do ww. korespondencji, nie złożyła wyjaśnień w sprawie, ani też nie przedstawiła danych zezwalających na ustalenie jej sytuacji finansowej"
+  },
+  {
+   "fact": "The company was informed of its right as a party to the proceedings to comment on the collected evidence, materials, and claims, but took no action.",
+   "origin": "conduct",
+   "quote": "pouczona o przysługującym jej – jako stronie niniejszego postępowania – prawie do wypowiedzenia się co do zebranych dowodów i materiałów oraz zgłoszonych żądań, nie podjęła żadnych czynności"
+  },
+  {
+   "fact": "Persons authorised to represent the company did not contact the Data Protection Authority at any point.",
+   "origin": "conduct",
+   "quote": "Osoby uprawnione do reprezentacji Spółki nie kontaktowały się również z Urzędem Ochrony Danych Osobowych"
+  },
+  {
+   "fact": "The company at no stage of either proceeding attempted to justify or explain its failure to respond.",
+   "origin": "conduct",
+   "quote": "nie podjęła żadnych czynności zmierzających do wyjaśnienia zaistniałej po jej stronie bezczynności ani usprawiedliwienia braku współpracy"
+  },
+  {
+   "fact": "The company's non-responsiveness began from the expiry of the deadline set in the first letter in July 2020 and continued until the date of the decision.",
+   "origin": "conduct",
+   "quote": "naruszenie trwa od chwili upływu terminu wyznaczonego na złożenie wyjaśnień, zakreślonego w pierwszym piśmie Prezesa UODO, tj. od […] lipca 2020 r., do chwili obecnej"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The August 2020 letter included a warning that failure to provide explanations could result in an administrative fine.",
+   "origin": "authority_request",
+   "quote": "Spółka pouczona została również, że brak nadesłania wyjaśnień w wyżej wskazanym zakresie skutkować może nałożeniem administracyjnej kary pieniężnej",
+   "reason": "leak: mentions a fine"
+  },
+  {
+   "fact": "The President of UODO initiated ex officio proceedings against the company regarding the imposition of an administrative fine, under case reference DKE.561.16.2020.",
+   "origin": "assessment",
+   "quote": "Prezes UODO wszczął z urzędu wobec Spółki – postępowanie administracyjne w przedmiocie nałożenia na Spółkę administracyjnej kary pieniężnej",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The company was notified of the initiation of the fine proceedings by a letter sent in October 2020, which was properly delivered to the company in October 2020.",
+   "origin": "authority_request",
+   "quote": "O wszczęciu postępowania Spółka poinformowana została pismem z […] października 2020 r., prawidłowo doręczonym Spółce […] października 2020 r.",
+   "reason": "leak: mentions a fine"
+  },
+  {
+   "fact": "In the October 2020 letter, the company was also asked to submit its financial statement for 2019 or, in its absence, a declaration of its turnover and financial result for 2019.",
+   "origin": "authority_request",
+   "quote": "do przedstawienia sprawozdania finansowego Spółki za rok 2019 bądź – w przypadku jego braku – oświadczenia o wysokości obrotu i wyniku finansowego osiągniętego przez Spółkę w 2019 r.",
+   "reason": "leak: mentions the sanction stage"
+  },
+  {
+   "fact": "The authority assessed that the company's conduct constituted a failure to cooperate with the supervisory authority and a failure to provide all information needed for the authority to carry out its tasks.",
+   "origin": "assessment",
+   "quote": "polegające na braku współpracy z Prezesem Urzędu Ochrony Danych Osobowych w ramach wykonywania przez niego jego zadań oraz niedostarczeniu wszelkich informacji",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the violation to be of a continuous and long-lasting nature rather than a one-time incident.",
+   "origin": "assessment",
+   "quote": "działanie Spółki miało charakter ciągły i długotrwały",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority assessed the violation as intentional, reflecting a lack of willingness to cooperate with the supervisory authority.",
+   "origin": "assessment",
+   "quote": "Umyślny charakter naruszenia, przejawiający się w braku woli współpracy z organem nadzorczym",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority noted that as a professional participant in legal and economic transactions, the company should have been aware of its obligations, especially given that data processing was closely linked to its educational activities.",
+   "origin": "assessment",
+   "quote": "Spółka, będąc podmiotem profesjonalnie uczestniczącym w obrocie prawno-gospodarczym, powinna mieć świadomość ciążących na niej obowiązków",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the company's failure to provide information obstructed the thorough examination of the complaint and caused unjustified prolongation of the proceedings.",
+   "origin": "assessment",
+   "quote": "niedostarczenie informacji, których Prezes UODO żądał i żąda od Spółki, stoi na przeszkodzie wnikliwemu rozpatrzeniu sprawy",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found no mitigating circumstances in the case.",
+   "origin": "assessment",
+   "quote": "Pozostałe przesłanki wymiaru administracyjnej kary pieniężnej wskazane w art. 83. ust. 2 Rozporządzenia 2016/679 nie miały wpływu (obciążającego lub łagodzącego)",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Because the company did not provide financial data, the authority estimated the fine amount based on the estimated size of the company and the specifics, scope, and scale of its activities.",
+   "origin": "sanction",
+   "quote": "Prezes UODO wziął pod uwagę, w oparciu o art. 101a ust. 2 ustawy z dnia 10 maja 2018 r. o ochronie danych osobowych, szacunkową wielkość Spółki oraz specyfikę, zakres i skalę prowadzonej przez nią działalności",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority imposed an administrative fine of 21,397 PLN on the company, equivalent to 5,000 EUR at the average exchange rate of 4.2794 PLN per EUR published by the National Bank of Poland on 28 January 2020.",
+   "origin": "sanction",
+   "quote": "nałożył na Spółkę – stosując średni kurs euro z dnia 28 stycznia 2020 r. (1 EUR = 4.2794 PLN) – administracyjną karę pieniężną w kwocie 21.397 PLN (co stanowi równowartość 5.000 EUR)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The decision was dated 5 January 2021.",
+   "origin": "sanction",
+   "quote": "Warszawa, dnia 05 stycznia 2021 r.",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority stated that the fine was the only measure at its disposal to obtain the information needed for the pending proceeding, given the company's conduct.",
+   "origin": "sanction",
+   "quote": "jest jedynym środkiem znajdującym się w dyspozycji Prezesa UODO, który umożliwi uzyskanie dostępu do informacji niezbędnych w prowadzonym postępowaniu",
+   "reason": "origin: sanction"
+  }
+ ]
+}

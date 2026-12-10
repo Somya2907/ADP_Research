@@ -1,0 +1,26 @@
+{
+ "case_id": "GH3",
+ "asked": [
+  "GDPR Art. 6",
+  "GDPR Art. 13",
+  "GDPR Art. 25"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 6",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 13",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 25",
+   "status": "not_decided",
+   "quote": "rekisterinpitäjän vastuun aste, ottaen huomioon heidän 25 ja 32 artiklan nojalla toteuttamansa tekniset ja organisatoriset toimenpiteet",
+   "grounded": true
+  }
+ ]
+}

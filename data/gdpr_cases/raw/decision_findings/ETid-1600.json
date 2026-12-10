@@ -1,0 +1,15 @@
+{
+ "case_id": "GE7",
+ "etid": 1600,
+ "chars": 5942,
+ "document": "summary",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "33",
+   "status": "violated",
+   "quote": "nu a notificat Autoritatea Națională de Supraveghere, în termen de cel mult 72 de ore de la data la care a luat la cunoștință de încălcarea de securitate, încălcând astfel art. 33"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,720 @@
+{
+  "case_id": "GM10",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Bees S.r.l. is established in Milano, Italy, operating in the meal box market",
+      "polarity": "present",
+      "support_quote": "Bees S.r.l. is a company with its registered office in Milano, Piazza Eleonora Duse 2"
+    },
+    {
+      "fid": "F2",
+      "label": "Data subject sent opposition and erasure request on 2 December 2025 regarding direct marketing",
+      "polarity": "present",
+      "support_quote": "On 2 December 2025, a data subject sent Bees S.r.l. a request to oppose the processing and to erase that data"
+    },
+    {
+      "fid": "F3",
+      "label": "Bees S.r.l. confirmed acceptance of the request on 3 December 2025",
+      "polarity": "present",
+      "support_quote": "The following day, the data subject received confirmation that the request had been accepted"
+    },
+    {
+      "fid": "F4",
+      "label": "Data subject received 33 further commercial emails after the confirmed acceptance",
+      "polarity": "present",
+      "support_quote": "After receiving that confirmation, the data subject received 33 further commercial emails from Bees S.r.l."
+    },
+    {
+      "fid": "F5",
+      "label": "No evidence of prior consent or existing contractual relationship for commercial communications",
+      "polarity": "present",
+      "support_quote": "No evidence emerged of prior consent by the data subject to receive commercial communications or of any existing contractual relationship"
+    },
+    {
+      "fid": "F6",
+      "label": "Data subject filed complaint on 13 December 2025, received by Garante on 16 December 2025",
+      "polarity": "present",
+      "support_quote": "The data subject filed a complaint on 13 December 2025, which was received by the authority on 16 December 2025"
+    },
+    {
+      "fid": "F7",
+      "label": "Bees S.r.l. deleted data from backend but not from CRM, attributing this to human error",
+      "polarity": "present",
+      "support_quote": "it had deleted the complainants data from its own backend database but not from its CRM system"
+    },
+    {
+      "fid": "F8",
+      "label": "Full erasure from CRM confirmed only on 22-30 April 2026, approximately five months after request",
+      "polarity": "present",
+      "support_quote": "On 22 April 2026 and again on 30 April 2026, Bees S.r.l. confirmed it had subsequently deleted the complainants data from the CRM"
+    },
+    {
+      "fid": "F9",
+      "label": "Bees S.r.l. used entirely manual procedure requiring separate intervention on two systems",
+      "polarity": "present",
+      "support_quote": "Bees S.r.l. used an entirely manual procedure for handling opposition and erasure requests"
+    },
+    {
+      "fid": "F10",
+      "label": "Bees S.r.l. re-engineered process to automated synchronisation with training and policies",
+      "polarity": "present",
+      "support_quote": "Bees S.r.l. stated it had undertaken structural corrective action, re-engineering the entire erasure request management process"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Was the sending of commercial emails lawful under GDPR and Italian law absent consent or contract?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did Bees S.r.l. comply with the right to object to direct marketing under Art. 21(2)-(3) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did Bees S.r.l. comply with the right to erasure under Art. 17(1) GDPR within the required timeframe?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Were technical and organisational measures adequate under Arts. 24(1) and 25(1) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did Bees S.r.l. satisfy the accountability principle under Art. 5(2) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did Bees S.r.l. comply with Art. 130 of the Italian Codice Privacy on unsolicited commercial communications?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 6(1)(a)",
+      "label": "Consent as lawful basis for processing personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Principle of lawfulness, fairness and transparency in processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller must demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 21(2)",
+      "label": "Right to object at any time to processing for direct marketing purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 21(3)",
+      "label": "Upon objection to direct marketing, data shall no longer be processed for such purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 17(1)(c)",
+      "label": "Right to erasure without undue delay where data subject objects under Art. 21",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 12(3)",
+      "label": "Controller must act on data subject requests without undue delay and within one month",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures for compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 25(1)",
+      "label": "Data protection by design - measures to implement principles effectively",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 83(5)(a) and (b)",
+      "label": "Upper-tier fines for violations of basic principles and data subject rights",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "Italian Codice Privacy Art. 130(1) and (2)",
+      "label": "Consent required for commercial communications via email, SMS, MMS or automated systems",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2004-01-01"
+    },
+    {
+      "rid": "R12",
+      "citation": "Italian Codice Privacy Art. 130(4)",
+      "label": "Soft opt-in exception for email marketing of similar products in context of a sale",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2004-01-01"
+    },
+    {
+      "rid": "R13",
+      "citation": "Italian Codice Privacy Art. 166(2)",
+      "label": "Violations of Art. 130 subject to upper-tier fine under GDPR Art. 83(5)",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 32(1)",
+      "label": "Controller must implement appropriate technical and organisational security measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(2)(c) and (f)",
+      "label": "Mitigating factors: actions to mitigate damage and degree of cooperation with supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 6(1)(a) requires consent for processing. No consent existed for commercial communications. No contractual relationship existed. The 33 commercial emails sent after the objection lacked any lawful basis."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 130(1)-(2) Codice Privacy requires consent for commercial emails. No consent was obtained. The soft opt-in exception under Art. 130(4) does not apply as no prior sale context was established. Sending 33 commercial emails violates this provision."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "The data subject exercised the right to object to direct marketing on 2 Dec 2025. Bees confirmed acceptance on 3 Dec 2025. Despite this, 33 commercial emails were sent afterwards, violating the absolute right under Art. 21(2)."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 21(3) is unconditional: once the data subject objects to direct marketing, data shall no longer be processed for such purposes. The 33 emails sent after confirmed objection directly violate this absolute prohibition."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F2",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 17(1)(c) requires erasure without undue delay following objection under Art. 21. Data was only partially deleted (backend only, not CRM). Full erasure took approximately five months, far exceeding the without undue delay standard."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F2",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 12(3) requires action within one month. The erasure request was made 2 Dec 2025. Full erasure from CRM was confirmed only 22-30 April 2026, approximately five months later, far exceeding the one-month deadline."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 24(1) requires appropriate technical and organisational measures. The entirely manual dual-system procedure with no synchronisation was inadequate, as demonstrated by the failure to execute the erasure across both systems. The subsequent re-engineering implicitly acknowledges this inadequacy."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 25(1) requires data protection by design. A manual process requiring separate interventions on two unsynchronised systems fails to implement data protection principles effectively. No automated checks or verification mechanisms were in place."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F9",
+        "F7"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to demonstrate compliance. The manual procedure and resulting partial erasure failure show Bees could not ensure or demonstrate that data subject rights would be honoured across all systems."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(a) requires lawful processing. Sending 33 commercial emails without consent and after a confirmed objection violates the lawfulness principle."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "Bees S.r.l. undertook corrective measures including automation, training, and new policies. These are mitigating factors under Art. 83(2)(c) and (f) but do not eliminate the violations that occurred."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Ensure complete and verified erasure of all complainant data from all systems",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "Immediate (should already be completed as of April 2026)"
+    },
+    {
+      "oid": "O2",
+      "label": "Maintain automated synchronisation between backend and CRM for erasure and objection requests",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Document re-engineered processes and demonstrate adequacy to prevent recurrence under accountability principle",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Obtain valid consent under Art. 6(1)(a) GDPR and Art. 130(1)-(2) Codice Privacy before sending any commercial communications",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "IT",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Maintain records of processing activities including lawful basis for direct marketing under Art. 30 GDPR",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Payment of administrative fine if imposed by the Garante under Art. 83(5) GDPR and Art. 166(2) Codice Privacy",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "As specified in Garante decision"
+    },
+    {
+      "oid": "O7",
+      "label": "Conduct ongoing staff training on handling data subject requests, especially the absolute right to object to direct marketing",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Implement data protection by design ensuring all systems processing personal data are synchronised for rights management",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Establishment in Italy triggers GDPR and Italian Codice Privacy applicability"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "33 commercial emails sent after objection raises lawfulness question"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of consent or contract raises lawful basis question"
+    },
+    {
+      "eid": "E4",
+      "src": "F2",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Opposition request triggers right to object analysis"
+    },
+    {
+      "eid": "E5",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Continued emails after objection triggers compliance analysis"
+    },
+    {
+      "eid": "E6",
+      "src": "F2",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Erasure request triggers right to erasure analysis"
+    },
+    {
+      "eid": "E7",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Five-month delay in full erasure triggers timeliness analysis"
+    },
+    {
+      "eid": "E8",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Manual dual-system procedure triggers adequacy of measures analysis"
+    },
+    {
+      "eid": "E9",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Inadequate procedure triggers accountability analysis"
+    },
+    {
+      "eid": "E10",
+      "src": "F5",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Absence of consent triggers Italian Art. 130 analysis"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 6(1)(a) applied to assess lawfulness of commercial emails"
+    },
+    {
+      "eid": "E12",
+      "src": "R11",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 130 Codice Privacy applied to commercial email compliance"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 21(2) applied to right to object analysis"
+    },
+    {
+      "eid": "E14",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 21(3) applied to cessation obligation analysis"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 17(1)(c) applied to erasure timeliness analysis"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 12(3) applied to one-month deadline analysis"
+    },
+    {
+      "eid": "E17",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 24(1) applied to adequacy of measures analysis"
+    },
+    {
+      "eid": "E18",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 25(1) applied to data protection by design analysis"
+    },
+    {
+      "eid": "E19",
+      "src": "R3",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 5(2) applied to accountability analysis"
+    },
+    {
+      "eid": "E20",
+      "src": "R2",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) applied to lawfulness principle analysis"
+    },
+    {
+      "eid": "E21",
+      "src": "R15",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 83(2) mitigating factors applied to corrective measures"
+    },
+    {
+      "eid": "E22",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No lawful basis for commercial emails"
+    },
+    {
+      "eid": "E23",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Violation of Italian Art. 130 consent requirement"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to honour right to object"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Continued processing after objection violates absolute prohibition"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Erasure not completed without undue delay"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "One-month deadline exceeded by approximately four months"
+    },
+    {
+      "eid": "E28",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Manual procedure inadequate as technical and organisational measure"
+    },
+    {
+      "eid": "E29",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No data protection by design in unsynchronised dual-system process"
+    },
+    {
+      "eid": "E30",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Controller could not demonstrate compliance"
+    },
+    {
+      "eid": "E31",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Lawfulness principle violated by unconsented commercial emails"
+    },
+    {
+      "eid": "E32",
+      "src": "A11",
+      "dst": "C2",
+      "type": "supports",
+      "justification": "Corrective measures are mitigating but do not eliminate violations"
+    },
+    {
+      "eid": "E33",
+      "src": "R6",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 17(1)(c) requires complete erasure"
+    },
+    {
+      "eid": "E34",
+      "src": "R8",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 24(1) requires appropriate measures including system synchronisation"
+    },
+    {
+      "eid": "E35",
+      "src": "R3",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 5(2) requires documented demonstration of compliance"
+    },
+    {
+      "eid": "E36",
+      "src": "R11",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 130 requires consent before commercial communications"
+    },
+    {
+      "eid": "E37",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 24(1) and Art. 30 require records of processing activities"
+    },
+    {
+      "eid": "E38",
+      "src": "R10",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 83(5) provides for administrative fines for these violations"
+    },
+    {
+      "eid": "E39",
+      "src": "R9",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 25(1) requires measures including staff training for effective implementation"
+    },
+    {
+      "eid": "E40",
+      "src": "R9",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 25(1) requires data protection by design across all systems"
+    }
+  ]
+}

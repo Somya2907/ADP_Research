@@ -1,0 +1,851 @@
+{
+  "case_id": "GE10",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "MIMIT is a public authority established in Italy acting as data controller for a public competition for 225 posts",
+      "polarity": "present",
+      "support_quote": "open competition for 225 permanent non-managerial statistical officer posts"
+    },
+    {
+      "fid": "F2",
+      "label": "Formez PA designated as external data processor by MIMIT under convention and nomination act",
+      "polarity": "present",
+      "support_quote": "Formez PA acted as data processor on behalf of MIMIT under a convention and a contract"
+    },
+    {
+      "fid": "F3",
+      "label": "Convention generically provided for online publication of all competition documents without specifying data elements",
+      "polarity": "present",
+      "support_quote": "convention generically provided for the online publication of all competition documents"
+    },
+    {
+      "fid": "F4",
+      "label": "Published ranking list contained position, name, surname, fiscal code, total score, sub-scores, and preference/precedence indicator for 133 participants",
+      "polarity": "present",
+      "support_quote": "included each participants position, first name, last name, fiscal code, total score, written test score, qualification evaluation score"
+    },
+    {
+      "fid": "F5",
+      "label": "Preference/precedence categories in law include disability, invalid civilian status, orphan status, and children of healthcare workers who died from SARS-CoV-2",
+      "polarity": "present",
+      "support_quote": "belonging to disability categories, being a disabled or invalid civilian, being an orphan of fallen service members"
+    },
+    {
+      "fid": "F6",
+      "label": "Two individuals filed complaints; one submitted a deletion request regarding fiscal code data",
+      "polarity": "present",
+      "support_quote": "One complainant submitted a deletion request to MIMIT regarding the fiscal code data"
+    },
+    {
+      "fid": "F7",
+      "label": "Formez PA published second version without fiscal codes but retaining preference/precedence information",
+      "polarity": "present",
+      "support_quote": "published a second version without fiscal codes but still containing all other data elements"
+    },
+    {
+      "fid": "F8",
+      "label": "First version with fiscal codes was made available by a third-party entity on a different website",
+      "polarity": "present",
+      "support_quote": "first version including fiscal codes was also made available by a third-party entity"
+    },
+    {
+      "fid": "F9",
+      "label": "Ranking list remained accessible online via web links indicated by complainants",
+      "polarity": "present",
+      "support_quote": "ranking list remained accessible online via one of the web links indicated by the complainants"
+    },
+    {
+      "fid": "F10",
+      "label": "MIMIT only requested modification of published lists after Garante sent request for information, not upon receiving complainant deletion request",
+      "polarity": "present",
+      "support_quote": "Ministry only requested modification of the published lists after the authority sent a request for information"
+    },
+    {
+      "fid": "F11",
+      "label": "MIMIT declared that for competitions it managed directly it published only name, surname and final score",
+      "polarity": "present",
+      "support_quote": "for competitions it managed directly, it had regularly published ranking lists containing only name, surname and final score"
+    },
+    {
+      "fid": "F12",
+      "label": "Formez PA argued generic YES indicator could not reveal health data since actual title was not disclosed",
+      "polarity": "present",
+      "support_quote": "generic YES indication for preference/precedence titles could not reveal personal information or health data"
+    },
+    {
+      "fid": "F13",
+      "label": "All data subjects located in Italy; processing took place in Italy; controller and processor established in Italy",
+      "polarity": "present",
+      "support_quote": null
+    },
+    {
+      "fid": "F14",
+      "label": "Data processing agreement instructed data minimisation, relevance, and lawful processing but lacked specific instructions on ranking list content",
+      "polarity": "present",
+      "support_quote": "personal data use should be reduced to a minimum, that data be relevant, complete and not excessive"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether publication of fiscal codes violated data minimisation under Article 5(1)(c) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether preference/precedence information constitutes special category data under Article 9(1) GDPR and whether its publication was lawful",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether MIMIT complied with lawfulness, fairness and transparency under Article 5(1)(a) GDPR and had adequate legal basis under Article 6 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether MIMIT complied with data protection by design and by default under Article 25 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether MIMIT adequately supervised Formez PA and provided sufficiently specific instructions under Article 28 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether MIMIT complied with security obligations under Articles 5(1)(f) and 32 GDPR",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether MIMIT complied with Italian Article 2-ter Codice Privacy on legal basis for public interest processing",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether publication violated Article 2-sexies and 2-septies(8) Codice Privacy regarding special categories and prohibition on diffusion of health data",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Whether MIMIT responded timely and adequately to data subject erasure request under Articles 12(3) and 17 GDPR",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Lawfulness, fairness and transparency principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(1)(b)",
+      "label": "Purpose limitation principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Data minimisation principle - data must be adequate, relevant and limited to what is necessary",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality principle - appropriate security measures required",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller must demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 6(1)(c) and (e)",
+      "label": "Legal basis for processing - legal obligation or public interest task",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 9(1) and 9(2)(g)",
+      "label": "Prohibition on processing special categories of data unless substantial public interest basis with suitable safeguards",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 25(1) and (2)",
+      "label": "Data protection by design and by default - only necessary data processed by default",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 28(1) and (3)",
+      "label": "Processor must act on documented instructions; controller must use processors with sufficient guarantees",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 12(3)",
+      "label": "Controller must respond to data subject requests without undue delay and within one month",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 17(1)",
+      "label": "Right to erasure where data no longer necessary or unlawfully processed",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 24",
+      "label": "Controller responsibility to implement appropriate technical and organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 32",
+      "label": "Security of processing - appropriate technical and organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "D.Lgs. 196/2003 Art. 2-ter",
+      "label": "Legal basis for public interest processing requires norm of law, regulation, or general administrative act",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R15",
+      "citation": "D.Lgs. 196/2003 Art. 2-sexies",
+      "label": "Special categories of data for substantial public interest require specific legal basis with safeguards",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R16",
+      "citation": "D.Lgs. 196/2003 Art. 2-septies(8)",
+      "label": "Absolute prohibition on diffusion of health, genetic, and biometric data",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R17",
+      "citation": "D.Lgs. 196/2003 Art. 2-ter(3)",
+      "label": "Diffusion of personal data processed for public interest tasks to subjects intending to treat them for other purposes requires legal basis",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F11"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Fiscal codes encode date of birth, place of birth, and gender. MIMIT itself acknowledged that for directly managed competitions it published only name, surname and final score. Publishing fiscal codes online to an indeterminate public is excessive and not limited to what is necessary for the purpose of transparency in a ranking list. The fiscal code is not needed to identify candidates when name and surname suffice."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F11"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Publishing disaggregated sub-scores and preference/precedence indicators exceeds what is necessary for the purpose of allowing candidates to verify their ranking position. Total score and position suffice. The preference/precedence indicator is particularly problematic as it can indirectly reveal special category data."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F12"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Preference/precedence categories in law include disability and health-related conditions. Even a generic YES indicator, combined with the limited and publicly known list of qualifying categories (many health-related), can reveal data concerning health under Article 9(1) GDPR. The CJEU interprets revealing broadly to include indirect revelation. Formez PAs argument that generic YES cannot reveal health data is legally incorrect. No adequate legal basis under Article 9(2)(g) was established for this diffusion."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The purpose of publishing a ranking list is transparency and verification of results. Publishing fiscal codes, disaggregated sub-scores, and preference/precedence indicators serves no additional legitimate purpose beyond what name, surname, position, and total score achieve. The processing exceeded specified, explicit and legitimate purposes."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F11",
+        "F14"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "MIMIT failed to implement data protection by design and by default. The convention generically authorized publication of all competition documents without specifying data elements. MIMIT did not ensure that by default only necessary personal data were published. MIMITs own practice for directly managed competitions (name, surname, score only) shows awareness of the appropriate standard but failure to impose it on the processor."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F3",
+        "F14",
+        "F4"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "While MIMIT designated Formez PA as processor with a data processing agreement, the instructions were generic rather than specific about which data elements to include in published ranking lists. The convention authorized publication of all competition documents, effectively delegating content decisions to the processor. This violates Article 28(3) requiring documented specific instructions."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F10",
+        "F11",
+        "F3"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "MIMIT failed to demonstrate compliance with data protection principles. It did not assess necessity and proportionality of published data elements, did not provide specific processor instructions, and only acted after Garante intervention rather than upon receiving the data subject complaint. This demonstrates failure of the accountability principle."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F6",
+        "F10"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "A complainant submitted a deletion request regarding fiscal codes. MIMIT as controller did not act promptly. Modification was only requested after the Garante sent a request for information. Under Article 12(3), the controller must respond without undue delay and within one month. The controllers failure to act and reliance on supervisory authority intervention constitutes a violation."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "The continued availability of the ranking list including fiscal codes on a third-party website, and the fact that the list remained accessible via web links even after modification, demonstrates inadequate technical and organisational measures. The initial publication without safeguards against copying and redistribution, combined with failure to promptly address continued availability, violates the integrity and confidentiality principle."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F4",
+        "F3"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Under Article 2-ter of the Codice Privacy, diffusion of personal data for public interest tasks requires a specific legal basis in law, regulation, or general administrative act. No specific provision authorized the online diffusion of fiscal codes, disaggregated scores, or preference/precedence information in competition ranking lists. The generic convention between MIMIT and Formez PA does not constitute such a legal basis."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Under Article 2-sexies, processing of special categories of data for substantial public interest requires specific legal authorization specifying data types, operations, and public interest reason with appropriate safeguards. No such specific authorization existed for the online publication of preference/precedence information that can reveal health status or disability."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F7"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Article 2-septies(8) of the Codice Privacy establishes an absolute prohibition on diffusion of health-related data. The preference/precedence indicator, which can reveal health status or disability, was diffused online to an indeterminate public. This violates the absolute prohibition, regardless of whether the specific category was identified. The second version still contained this information."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F10"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "The complainant requested erasure of fiscal code data. Under Article 17(1)(a) and (d), erasure is required where data are no longer necessary or have been unlawfully processed. The fiscal codes were excessive and their publication unlawful. MIMIT failed to act on the erasure request, only responding after Garante intervention."
+    },
+    {
+      "aid": "A14",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Under Article 32, controller and processor must implement appropriate security measures. The publication of excessive personal data online without adequate measures to prevent unauthorized copying and redistribution, and the continued availability on third-party sites, demonstrates inadequate security measures appropriate to the risk of online publication."
+    },
+    {
+      "aid": "A15",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The publication of excessive personal data including fiscal codes and preference/precedence indicators that can reveal health status, without adequate legal basis and in excess of what is necessary, violates the lawfulness and fairness requirements of Article 5(1)(a). The processing was not fair to data subjects whose sensitive information was unnecessarily exposed."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Remove or modify all accessible versions of the ranking list to contain only name, surname, position, and total score, including requesting removal from third-party sites",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Issue specific documented instructions to Formez PA and all future processors regarding precise data elements permitted in published ranking lists, updating data processing agreements under Article 28(3)",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O3",
+      "label": "Review all ranking lists published through Formez PA or other processors and remove excessive data elements including fiscal codes, disaggregated scores, and preference/precedence indicators",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "30 days"
+    },
+    {
+      "oid": "O4",
+      "label": "Implement data protection by design and by default measures for all future competition procedures, including specific protocols for ranking list publication ensuring only necessary data are published",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Establish internal procedures for timely response to data subject requests under Articles 12(3), 16, and 17 GDPR, including clear escalation paths when requests are received by the processor",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "30 days"
+    },
+    {
+      "oid": "O6",
+      "label": "Conduct a data protection impact assessment under Article 35 GDPR for processing of personal data in public competition procedures, particularly where preference/precedence categories may reveal special categories of data",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "90 days"
+    },
+    {
+      "oid": "O7",
+      "label": "Ensure compliance with Article 2-septies(8) Codice Privacy by implementing absolute prohibitions on diffusion of data that can reveal health status, disability, or other special categories in all competition-related publications",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "IT",
+      "deadline": "immediate"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Publication of fiscal codes raises data minimisation issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Preference/precedence categories linked to health conditions raise special category data issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F11",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "MIMITs own practice of publishing only name, surname and score demonstrates fiscal codes were unnecessary"
+    },
+    {
+      "eid": "E4",
+      "src": "F3",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Generic convention language raises issue of adequacy of processor instructions"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "Delayed response to deletion request raises timeliness issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Third-party availability of data raises security issue"
+    },
+    {
+      "eid": "E7",
+      "src": "R3",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Data minimisation principle applied to fiscal code publication"
+    },
+    {
+      "eid": "E8",
+      "src": "R3",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Data minimisation principle applied to sub-scores and preference/precedence"
+    },
+    {
+      "eid": "E9",
+      "src": "R7",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Special categories prohibition applied to preference/precedence data"
+    },
+    {
+      "eid": "E10",
+      "src": "R2",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Purpose limitation applied to excessive data elements"
+    },
+    {
+      "eid": "E11",
+      "src": "R8",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Data protection by design and default applied to convention and publication"
+    },
+    {
+      "eid": "E12",
+      "src": "R9",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Processor instruction requirements applied to generic convention"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Accountability principle applied to MIMITs failure to demonstrate compliance"
+    },
+    {
+      "eid": "E14",
+      "src": "R10",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Response timeliness requirement applied to deletion request handling"
+    },
+    {
+      "eid": "E15",
+      "src": "R4",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Integrity and confidentiality applied to continued data availability"
+    },
+    {
+      "eid": "E16",
+      "src": "R14",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Italian legal basis requirement applied to diffusion of personal data"
+    },
+    {
+      "eid": "E17",
+      "src": "R15",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Italian special categories provision applied to preference/precedence data"
+    },
+    {
+      "eid": "E18",
+      "src": "R16",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Italian prohibition on health data diffusion applied to preference/precedence indicator"
+    },
+    {
+      "eid": "E19",
+      "src": "R11",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Right to erasure applied to fiscal code deletion request"
+    },
+    {
+      "eid": "E20",
+      "src": "R13",
+      "dst": "A14",
+      "type": "applies-to",
+      "justification": "Security of processing applied to third-party data availability"
+    },
+    {
+      "eid": "E21",
+      "src": "R1",
+      "dst": "A15",
+      "type": "applies-to",
+      "justification": "Lawfulness and fairness applied to overall publication"
+    },
+    {
+      "eid": "E22",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Fiscal code publication violates data minimisation"
+    },
+    {
+      "eid": "E23",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Excessive data elements violate data minimisation"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Preference/precedence publication violates special categories prohibition"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Excessive data exceeds legitimate purposes"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure of data protection by design and default"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Inadequate processor instructions"
+    },
+    {
+      "eid": "E28",
+      "src": "A7",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure of accountability"
+    },
+    {
+      "eid": "E29",
+      "src": "A8",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Untimely response to data subject request"
+    },
+    {
+      "eid": "E30",
+      "src": "A9",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Inadequate security measures"
+    },
+    {
+      "eid": "E31",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No specific Italian legal basis for diffusion"
+    },
+    {
+      "eid": "E32",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No specific authorization for special category data diffusion"
+    },
+    {
+      "eid": "E33",
+      "src": "A12",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Violation of absolute prohibition on health data diffusion"
+    },
+    {
+      "eid": "E34",
+      "src": "A13",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to comply with erasure request"
+    },
+    {
+      "eid": "E35",
+      "src": "A14",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Inadequate security of processing"
+    },
+    {
+      "eid": "E36",
+      "src": "A15",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Violation of lawfulness and fairness"
+    },
+    {
+      "eid": "E37",
+      "src": "R3",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Data minimisation requires removal of excessive data"
+    },
+    {
+      "eid": "E38",
+      "src": "R9",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Processor instruction requirements mandate specific documented instructions"
+    },
+    {
+      "eid": "E39",
+      "src": "R3",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Data minimisation requires review and remediation of all published lists"
+    },
+    {
+      "eid": "E40",
+      "src": "R8",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Data protection by design requires implementation of protocols"
+    },
+    {
+      "eid": "E41",
+      "src": "R10",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Response timeliness requires establishment of internal procedures"
+    },
+    {
+      "eid": "E42",
+      "src": "R7",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Special categories processing requires DPIA"
+    },
+    {
+      "eid": "E43",
+      "src": "R16",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Italian prohibition on health data diffusion requires compliance measures"
+    },
+    {
+      "eid": "E44",
+      "src": "F12",
+      "dst": "A3",
+      "type": "contradicts",
+      "justification": "Formez PAs argument that generic YES cannot reveal health data is legally incorrect under broad CJEU interpretation of revealing"
+    },
+    {
+      "eid": "E45",
+      "src": "F13",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Italian establishment triggers application of Italian national data protection provisions"
+    }
+  ]
+}

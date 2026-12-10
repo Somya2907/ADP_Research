@@ -1,0 +1,21 @@
+{
+ "case_id": "GM5",
+ "etid": 846,
+ "chars": 5661,
+ "document": "summary",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "violated",
+   "quote": "gegen die Transparenzanforderungen aus der Datenschutz-Grundverordnung (DSGVO) verstoßen"
+  },
+  {
+   "law": "GDPR",
+   "article": "7",
+   "status": "discussed",
+   "quote": "könnte dann wiederum mit dem Kopplungsverbot der DSGVO zusammenstoßen, wonach jede Zustimmung freiwillig erfolgen muss"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "GM7",
+ "asked": [
+  "GDPR Art. 24",
+  "GDPR Art. 25",
+  "GDPR Art. 28",
+  "GDPR Art. 32"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 24",
+   "status": "violated",
+   "quote": "di cui la Regione, titolare del trattamento, deve essere comunque ritenuta responsabile ai sensi degli artt. 5, par. 2 e 24 del Regolamento",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 25",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 28",
+   "status": "not_violated",
+   "quote": "la Regione, con il contratto di affidamento del servizio, abbia regolamentato, ai sensi dell'art. 28 del Regolamento, il rapporto con la Società",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 32",
+   "status": "not_decided",
+   "quote": "ai fini della predisposizione delle misure tecniche e organizzative che soddisfino i requisiti stabiliti dal Regolamento, anche sotto il profilo della sicurezza (artt. 24 e 32 del Regolamento)",
+   "grounded": true
+  }
+ ]
+}

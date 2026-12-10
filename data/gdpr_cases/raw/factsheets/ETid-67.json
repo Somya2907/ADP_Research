@@ -1,0 +1,237 @@
+{
+ "case_id": "GH1",
+ "kept": [
+  {
+   "fact": "The Secondary Education Board (Gymnasienämnden) in Skellefteå municipality was the controller for the processing of personal data in the facial recognition project.",
+   "origin": "background",
+   "quote": "the Board is the controller regarding the processing of personal data that has taken place within the framework of the project"
+  },
+  {
+   "fact": "The Board used facial recognition technology in a trial project at Anderstorp Secondary School in Skellefteå to register the attendance of students.",
+   "origin": "conduct",
+   "quote": "used facial recognition in a trial project at Anderstorp Secondary School in Skellefteå in order to register the attendance of students"
+  },
+  {
+   "fact": "The trial project ran over a period of three weeks.",
+   "origin": "conduct",
+   "quote": "over a period of three weeks, the Board processed personal data through facial recognition"
+  },
+  {
+   "fact": "The facial recognition system was used to monitor the attendance of 22 secondary school students.",
+   "origin": "conduct",
+   "quote": "in order to monitor the attendance of 22 secondary school students"
+  },
+  {
+   "fact": "Students were filmed by a camera when they entered a classroom, and the images were compared with pre-registered facial images of each participating student.",
+   "origin": "conduct",
+   "quote": "the students being filmed by a camera when they entered a classroom. Images from the camera surveillance were compared with pre-registered images of the face of each participating student"
+  },
+  {
+   "fact": "The data recorded consisted of biometric data in the form of facial images, first name and surname.",
+   "origin": "conduct",
+   "quote": "The data that was recorded consisted of biometric data in the form of facial images, first name and surname"
+  },
+  {
+   "fact": "The data was stored on a local computer without any internet connection, kept in a locked cupboard.",
+   "origin": "conduct",
+   "quote": "The data was stored on a local computer without any internet connection. The computer was kept in a locked cupboard"
+  },
+  {
+   "fact": "The Board obtained explicit consent from the guardians of the students and stated it was possible to opt out.",
+   "origin": "conduct",
+   "quote": "An explicit consent of the guardians was obtained and it was possible to opt out of the recording of personal data using biometric data"
+  },
+  {
+   "fact": "The Board stated that registering attendance in a traditional manner takes ten minutes per lesson.",
+   "origin": "controller_statement",
+   "quote": "registering attendance in a traditional manner takes ten minutes per lesson"
+  },
+  {
+   "fact": "The Board claimed that using facial recognition technology for monitoring attendance would save 17,280 hours per year at the school.",
+   "origin": "controller_statement",
+   "quote": "using facial recognition technology for monitoring attendance would, according to the Board, save 17 280 hours per year at the school concerned"
+  },
+  {
+   "fact": "The Board stated that the purpose of the project was to register attendance at lessons in an easier and more effective manner.",
+   "origin": "controller_statement",
+   "quote": "The aim was to register attendance at lessons at the secondary school in a easier and more effective manner"
+  },
+  {
+   "fact": "The Board stated that consent was given for the processing, that students did not have to take part, and that they could withdraw consent at any time.",
+   "origin": "controller_statement",
+   "quote": "Students do not have to take part if they do not wish to; in such cases, attendance will then be monitored using the previous procedures"
+  },
+  {
+   "fact": "The Board conducted a risk assessment prior to the project rather than a full impact assessment.",
+   "origin": "conduct",
+   "quote": "the Board referred in its response, which was received on 15 March 2019, to a risk assessment that had been carried out"
+  },
+  {
+   "fact": "The Board's risk assessment concluded that no specific risk assessment was required to process the special categories of personal data.",
+   "origin": "conduct",
+   "quote": "Overall, no specific risk assessment is required in order to process special categories of personal data"
+  },
+  {
+   "fact": "The Board's risk assessment did not include an assessment of risks to the rights and freedoms of data subjects or an account of the proportionality of the processing.",
+   "origin": "conduct",
+   "quote": "the risk assessment that was carried out by the Board lacks any assessment of the risks to the rights and freedoms of the data subjects, or an account of the proportionality"
+  },
+  {
+   "fact": "The Board did not submit a prior consultation to the Swedish Data Protection Authority before commencing the processing.",
+   "origin": "conduct",
+   "quote": "it is apparent that the Board did not submit a prior consultation to the Swedish Data Protection Authority"
+  },
+  {
+   "fact": "The Board indicated it was considering using facial recognition for attendance monitoring again in the future.",
+   "origin": "controller_statement",
+   "quote": "the Secondary Education Board is considering processing personal data through the use of facial recognition for the monitoring of attendance in the future"
+  },
+  {
+   "fact": "The Swedish Data Protection Authority became aware of the project through information in the media.",
+   "origin": "background",
+   "quote": "The Swedish Data Protection Authority became aware through information in the media"
+  },
+  {
+   "fact": "The supervisory case was initiated with a letter dated 19 February 2019, and the Board replied on 15 March 2019 with addenda on 2 April 2019, 16 August 2019 and 19 August 2019.",
+   "origin": "authority_request",
+   "quote": "The supervisory case was initiated with a letter of supervision dated 19 February 2019. A reply to this letter was received on 15 March 2019"
+  },
+  {
+   "fact": "The students who were subject to the facial recognition were children in a secondary school setting.",
+   "origin": "background",
+   "quote": "the Board processed personal data through facial recognition in order to monitor the attendance of 22 secondary school students"
+  },
+  {
+   "fact": "The camera surveillance took place in a classroom, which is not considered a place to which the public has access.",
+   "origin": "conduct",
+   "quote": "the students were registered using facial recognition on each occasion they entered a classroom. A classroom is not considered to be a place to which the public has access"
+  },
+  {
+   "fact": "The decision was taken by Director General Lena Lindgren Schelin on 20 August 2019.",
+   "origin": "background",
+   "quote": "This decision was taken by Director General Lena Lindgren Schelin following a presentation by lawyers Ranja Bunni and Jenny Bård"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The Board cited the Administrative Procedure Act's requirement for effective case administration, the Education Act's requirement for action on absence, and the obligation to report unauthorised absence to the Swedish Board of Student Finance (CSN) as legal bases.",
+   "origin": "controller_statement",
+   "quote": "the requirement stipulated in the Administrative Procedure Act for effective case administration, the requirement of the Education Act for action to be taken in the event of absence",
+   "reason": "leak: judges the conduct"
+  },
+  {
+   "fact": "The Board stated that of the various methods tested, facial recognition best met the requirements imposed by legislation and the purpose of the project.",
+   "origin": "controller_statement",
+   "quote": "Of the various methods that were tested, facial recognition is considered to be the method which best meets the requirements imposed by both the legislation and the purpose of the project",
+   "reason": "leak: uses the regulator's legal standard"
+  },
+  {
+   "fact": "The authority noted that the relationship between the Board and students involves a considerable imbalance, as students depend on the school for grades, student grants and loans, education, and future employment or further education prospects.",
+   "origin": "assessment",
+   "quote": "the students are in a position of dependence with respect to the school both as regards grades, student grants and loans and education",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that consent cannot constitute a valid legal basis for the processing because of the substantial imbalance between the Board and the students.",
+   "origin": "assessment",
+   "quote": "consent cannot constitute a legal basis for the processing operations which this supervision regards",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that while there is a legal basis for administering student attendance, there is no explicit legal basis for performing that task through the processing of biometric data.",
+   "origin": "assessment",
+   "quote": "there is no explicit legal basis for performing the task through the processing of special categories of personal data",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority determined that the attendance monitoring through facial recognition did not constitute case administration but an actual action, so the relevant national provision did not apply.",
+   "origin": "assessment",
+   "quote": "the attendance monitoring which takes place through facial recognition does not constitute a form of case administration, but an actual action",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that attendance monitoring is routinely carried out as part of day-to-day school operations, and the national provision permitting processing of special categories of data for substantial public interest is not intended for routine operations.",
+   "origin": "assessment",
+   "quote": "Attendance monitoring is an extensive and important task within the school sector and is routinely carried out as part of the day-to-day running of schools",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the processing resulted in undue infringement of the data subjects' integrity because it involved biometric data of children in a dependent position, processed through camera surveillance in their everyday environment.",
+   "origin": "assessment",
+   "quote": "the processing in question has resulted in undue infringement of the data subjects' integrity",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that none of the derogations from the prohibition on processing special categories of personal data applied to the Board's processing.",
+   "origin": "assessment",
+   "quote": "the Board lacked the prerequisites necessary to process biometric personal data in order to unambiguously identify students",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that attendance monitoring can be carried out in other ways that involve less infringement of students' integrity, making the use of facial recognition disproportionate.",
+   "origin": "assessment",
+   "quote": "Attendance monitoring can be carried out in other ways which involve less infringement of the students' integrity",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that the method of using facial recognition via a camera for attendance monitoring was disproportionate in relation to the purpose.",
+   "origin": "assessment",
+   "quote": "the method of using facial recognition via a camera for attendance monitoring was disproportionate and carried out in a manner that excessively infringed on personal integrity",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority noted that the General Data Protection Regulation does not contain any derogations for pilot or trial activities.",
+   "origin": "assessment",
+   "quote": "the General Data Protection Regulation does not contain any derogations for pilot or trial activities",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority determined that an impact assessment should have been carried out before the processing commenced, given the use of camera surveillance, special categories of personal data concerning children in a dependent position, and new technology.",
+   "origin": "assessment",
+   "quote": "The processing operations were carried out using camera surveillance, which is a systematic method of surveillance, and the operations covered special categories of personal data concerning children",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority concluded that the Board should have carried out a prior consultation with the authority before commencing the processing, as the processing posed a high risk that had not been demonstrated to be reduced.",
+   "origin": "assessment",
+   "quote": "the processing operations in question here should have led to a prior consultation with the Swedish Data Protection Authority pursuant to Article 36",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority imposed an administrative fine of SEK 200,000 on the Secondary Education Board of Skellefteå municipality.",
+   "origin": "sanction",
+   "quote": "the Secondary Education Board of Skellefteå municipality must pay an administrative fine of SEK 200,000",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The maximum fine for public authorities under Swedish law was SEK 10,000,000 for the most serious infringements.",
+   "origin": "sanction",
+   "quote": "fines that are imposed must not exceed SEK 5,000,000 in the case of infringements referred to in Article 83.4 of the General Data Protection Regulation, or SEK 10,000,000",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "As aggravating factors, the authority considered that the infringement involved multiple articles, concerned special categories of personal data of children in a dependent position, and that the processing was carried out intentionally to improve effectiveness.",
+   "origin": "sanction",
+   "quote": "the infringement involves special categories of personal data concerning children who were in a position of dependence in relation to the Board. The processing operations were intended to improve the effectiveness",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "As aggravating factors, the authority also considered that the processing became known through information in the media.",
+   "origin": "sanction",
+   "quote": "Consideration was also given to the fact that the processing became known to the Swedish Data Protection Authority via information in the media",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "As mitigating factors, the authority considered that the processing lasted only three weeks and concerned only 22 students.",
+   "origin": "sanction",
+   "quote": "the processing took place during a limited period of three weeks and only concerned 22 students",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority issued a warning to the Board that continuing to use facial recognition for attendance monitoring would likely breach the regulation.",
+   "origin": "sanction",
+   "quote": "a warning is now being issued pursuant to Article 58.2(a) of the General Data Protection Regulation",
+   "reason": "origin: sanction"
+  }
+ ]
+}

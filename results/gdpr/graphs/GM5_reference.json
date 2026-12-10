@@ -1,0 +1,826 @@
+{
+  "case_id": "GM5",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Vattenfall Europe Sales GmbH is an electricity and gas supplier established in Hamburg, Germany",
+      "polarity": "present",
+      "support_quote": "Vattenfall Europe Sales GmbH is an electricity and gas supplier based in Hamburg, Germany"
+    },
+    {
+      "fid": "F2",
+      "label": "Vattenfall serves approximately 2.8 million customers across Germany",
+      "polarity": "present",
+      "support_quote": "serving approximately 2.8 million customers across the country"
+    },
+    {
+      "fid": "F3",
+      "label": "Between August 2018 and December 2019, Vattenfall screened prospective customers for switching-conspicuous behaviour",
+      "polarity": "present",
+      "support_quote": "Between August 2018 and December 2019, Vattenfall routinely screened prospective new customers"
+    },
+    {
+      "fid": "F4",
+      "label": "Vattenfall compared prospective customer data against existing and former customer contract data",
+      "polarity": "present",
+      "support_quote": "Vattenfall compared the personal data of prospective customers against data from existing and former customers concluded contracts"
+    },
+    {
+      "fid": "F5",
+      "label": "Matching could result in rejection of application for special bonus contract",
+      "polarity": "present",
+      "support_quote": "Vattenfall could reject the application for the special contract"
+    },
+    {
+      "fid": "F6",
+      "label": "Purpose was to prevent bonus shopping which is not profitable for energy companies",
+      "polarity": "present",
+      "support_quote": "its purpose was to prevent bonus shopping, which is generally not profitable for energy companies"
+    },
+    {
+      "fid": "F7",
+      "label": "Approximately 500,000 people in Germany were potentially affected",
+      "polarity": "present",
+      "support_quote": "Approximately 500,000 people in Germany were potentially affected by the data matching practice"
+    },
+    {
+      "fid": "F8",
+      "label": "Data matching was conducted without informing affected data subjects (non-transparent)",
+      "polarity": "present",
+      "support_quote": "Vattenfall stopped the non-transparent data matching immediately after the supervisory authority first intervened"
+    },
+    {
+      "fid": "F9",
+      "label": "Practice was discovered through investigative journalism by NDR and Sueddeutsche Zeitung",
+      "polarity": "present",
+      "support_quote": "The investigation was initiated following research by the media outlets NDR and Sueddeutsche Zeitung"
+    },
+    {
+      "fid": "F10",
+      "label": "Vattenfall stopped the practice immediately after supervisory authority intervention",
+      "polarity": "present",
+      "support_quote": "Vattenfall stopped the non-transparent data matching immediately after the supervisory authority first intervened"
+    },
+    {
+      "fid": "F11",
+      "label": "Vattenfall stated the processing was in principle lawful and the authority confirmed this",
+      "polarity": "disputed",
+      "support_quote": "Vattenfall stated that the data processing and matching were in principle lawful and that the supervisory authority had ultimately confirmed this"
+    },
+    {
+      "fid": "F12",
+      "label": "Revised approach asks consumers for consent but refusing means no bonus",
+      "polarity": "present",
+      "support_quote": "consumers were to be asked in advance whether their data could be used for the matching, though refusing consent would mean no bonus"
+    },
+    {
+      "fid": "F13",
+      "label": "Decision date was 24 September 2021",
+      "polarity": "present",
+      "support_quote": "The decision in the matter was dated 24 September 2021"
+    },
+    {
+      "fid": "F14",
+      "label": "Controller is a private body established in Germany processing data in Germany",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did Vattenfall violate Article 13 GDPR by failing to inform prospective customers of the data matching purpose at collection?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did Vattenfall violate Article 14 or Article 13(3) GDPR by failing to inform former customers of further processing of their data?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did Vattenfall have a valid legal basis under Article 6(1)(f) GDPR for the data matching?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did the data matching violate the purpose limitation principle under Article 5(1)(b) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did the covert nature of the matching violate the fairness principle under Article 5(1)(a) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did Vattenfall fail to implement data protection by design under Article 25 GDPR?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Does the revised consent mechanism comply with Article 7(4) GDPR regarding freely given consent?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Lawfulness, fairness and transparency principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(1)(b)",
+      "label": "Purpose limitation principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 6(1)(f)",
+      "label": "Legitimate interests as lawful basis for processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 6(4)",
+      "label": "Compatibility test for further processing for another purpose",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 7(4)",
+      "label": "Freely given consent - conditioning on unnecessary processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 12(1)",
+      "label": "Transparent information and communication obligation",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 13(1)(c)-(d)",
+      "label": "Information at collection: purposes, legal basis, legitimate interests",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 13(3)",
+      "label": "Information obligation for further processing for another purpose",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 14(1)-(3)",
+      "label": "Information where data not obtained from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 25(1)-(2)",
+      "label": "Data protection by design and by default",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 21(1) and (4)",
+      "label": "Right to object and obligation to inform of that right",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Higher tier fines for violations of basic principles (Arts. 5, 6, 7)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Higher tier fines for violations of data subject rights (Arts. 12-22)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "BDSG Section 1(4)",
+      "label": "BDSG applies to private bodies processing data in Germany",
+      "authority": "binding",
+      "jurisdiction": "DE",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "BDSG Section 40(1)",
+      "label": "Land supervisory authorities monitor private bodies",
+      "authority": "binding",
+      "jurisdiction": "DE",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller responsibility to implement appropriate measures and demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 83(2)(a)-(k)",
+      "label": "Criteria for determining administrative fine amount",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Vattenfall collected data from prospective customers submitting bonus contract inquiries. Article 13(1)(c) requires disclosure of processing purposes and legal basis at collection. Article 13(1)(d) requires disclosure of legitimate interests if relying on Art. 6(1)(f). The data matching purpose was never disclosed to prospective customers. The practice was described as non-transparent and only discovered by journalists. Clear violation."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F4",
+        "F8"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Article 13(3) requires that where the controller intends to further process data for a purpose other than that for which they were collected, it must provide the data subject with information on that other purpose prior to further processing. Former customers data were reprocessed for matching without any prior notice. Violated."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F4",
+        "F8"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "For former customers whose data were retrieved for matching, Article 14(1)-(3) required Vattenfall to provide information including purposes, legal basis, categories of data, and recipients within one month. No such information was provided. Violated."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "satisfied",
+      "reasoning": "Preventing bonus shopping is a legitimate commercial interest. Matching applicant data against historical records is necessary for this purpose. The supervisory authority appears to have accepted the lawfulness in principle. The data involved are not special categories. The balancing test is satisfied provided transparency is ensured. Conditionally satisfied."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "partial",
+      "reasoning": "Original collection was for energy supply contracts. Matching for bonus-shopping detection is a different purpose. Under Art. 6(4), compatibility requires assessment of link between purposes, context, nature of data, consequences, and safeguards. While the substantive compatibility may be arguable, the complete absence of transparency safeguards under Art. 6(4)(e) means the purpose limitation requirements were not fully met."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F5"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "The fairness principle under Art. 5(1)(a) requires processing not to be unduly detrimental, unexpected, or misleading. Covertly screening 500,000 prospective customers with potential contract rejection consequences, without any disclosure, is inherently unfair. Data subjects had no opportunity to understand, anticipate, or challenge the processing. Violated."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 12(1) requires the controller to take appropriate measures to provide information in a concise, transparent, intelligible and easily accessible form. No measures whatsoever were taken to inform data subjects about the matching. Violated."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F3",
+        "F8"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Article 25(1) requires implementation of measures to implement data protection principles effectively at the time of determining processing means. Vattenfall designed the matching system without any transparency mechanism - no privacy notice, no information layer, no consent or objection mechanism. Article 25(2) requires default data minimisation. Processing 500,000 individuals data without purpose-specific safeguards shows insufficient default protections. Violated."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F12"
+      ],
+      "issue_ref": "I7",
+      "result": "requires-fact",
+      "reasoning": "Under Art. 7(4), consent is not freely given if provision of a service is conditional on consent to processing not necessary for the contract. The bonus is part of the contractual offer; matching is not necessary for energy supply. Making the bonus conditional on consent raises Art. 7(4) concerns. However, one could argue the bonus contract is a separate offer where matching is integral to eligibility. The supervisory authority appears to have accepted this approach. Further factual assessment needed."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Article 5(2) requires the controller to be responsible for and able to demonstrate compliance with Art. 5(1) principles. The non-transparent nature of the processing, discovered only through journalism rather than proactive disclosure, demonstrates Vattenfall could not demonstrate compliance with transparency and fairness. Violated."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 21(4) requires that the right to object under Art. 21(1) be explicitly brought to the data subjects attention at the latest at the time of first communication, presented clearly and separately. Since no information was provided at all, the right to object was never communicated. Violated."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F1",
+        "F14"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "BDSG Section 1(4) confirms the BDSG applies to private bodies processing personal data in Germany. Vattenfall is a private body established in Hamburg processing data in Germany. Jurisdictional applicability confirmed."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F7",
+        "F3",
+        "F10"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Under Art. 83(2), relevant factors include: nature, gravity and duration of infringement (16 months, 500,000 affected); negligent character; mitigation (immediate cessation upon intervention); manner infringement became known (media investigation, not self-reporting). These factors support imposition of a significant fine."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A6",
+        "A7",
+        "A10",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "conditional",
+      "confidence": "low",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Cease all non-transparent data matching immediately",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Implement Article 13 compliant privacy notices for prospective customers disclosing matching purpose, legal basis, legitimate interests, and consequences",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Provide Article 13(3) or Article 14 compliant notices to existing and former customers before further processing their data for matching",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Conduct and document Article 6(4) compatibility assessment for further processing of historical customer data",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Integrate transparency mechanisms into data matching system design per Article 25 data protection by design",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure records of processing activities under Article 30 accurately reflect the data matching processing",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "If using consent-based approach, ensure consent is freely given and not improperly conditioned on bonus per Article 7(4)",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Explicitly inform data subjects of right to object under Article 21(1) at latest at first communication, clearly and separately",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Pay administrative fine imposed by supervisory authority for transparency violations",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Cooperate with Hamburg data protection authority in implementing revised transparency measures per Article 31 GDPR",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "DE",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F8",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Non-transparent processing raises question of Article 13 compliance"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Reprocessing former customer data raises Article 14 and 13(3) obligations"
+    },
+    {
+      "eid": "E3",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Commercial purpose of preventing bonus shopping raises lawful basis question"
+    },
+    {
+      "eid": "E4",
+      "src": "F4",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Using contract data for matching raises purpose limitation question"
+    },
+    {
+      "eid": "E5",
+      "src": "F8",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Covert processing raises fairness principle question"
+    },
+    {
+      "eid": "E6",
+      "src": "F3",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "System design without transparency raises data protection by design question"
+    },
+    {
+      "eid": "E7",
+      "src": "F12",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Conditioning bonus on consent raises freely given consent question"
+    },
+    {
+      "eid": "E8",
+      "src": "R8",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Article 13(1)(c)-(d) applies to information at collection from data subject"
+    },
+    {
+      "eid": "E9",
+      "src": "R9",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Article 13(3) applies to further processing for another purpose"
+    },
+    {
+      "eid": "E10",
+      "src": "R10",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Article 14 applies to data not obtained from data subject for new purpose"
+    },
+    {
+      "eid": "E11",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Article 6(1)(f) applies to legitimate interests assessment"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Article 5(1)(b) applies to purpose limitation assessment"
+    },
+    {
+      "eid": "E13",
+      "src": "R1",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Article 5(1)(a) applies to fairness assessment"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Article 12(1) applies to transparent communication obligation"
+    },
+    {
+      "eid": "E15",
+      "src": "R11",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Article 25 applies to data protection by design assessment"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Article 7(4) applies to freely given consent assessment"
+    },
+    {
+      "eid": "E17",
+      "src": "R3",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Article 5(2) applies to accountability assessment"
+    },
+    {
+      "eid": "E18",
+      "src": "R12",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Article 21(4) applies to right to object notification"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to provide Article 13 information establishes non-compliance"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to provide Article 13(3) information establishes non-compliance"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to provide Article 14 information establishes non-compliance"
+    },
+    {
+      "eid": "E22",
+      "src": "A6",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Covert processing violates fairness principle"
+    },
+    {
+      "eid": "E23",
+      "src": "A4",
+      "dst": "C2",
+      "type": "satisfies-element",
+      "justification": "Legitimate interests basis conditionally accepted"
+    },
+    {
+      "eid": "E24",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Purpose limitation partially violated due to lack of safeguards"
+    },
+    {
+      "eid": "E25",
+      "src": "A8",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Data protection by design requirements not met"
+    },
+    {
+      "eid": "E26",
+      "src": "A9",
+      "dst": "C4",
+      "type": "satisfies-element",
+      "justification": "Revised consent mechanism conditionally acceptable but uncertain"
+    },
+    {
+      "eid": "E27",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Fairness and transparency require cessation of covert processing"
+    },
+    {
+      "eid": "E28",
+      "src": "R8",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Article 13 requires privacy notices at collection"
+    },
+    {
+      "eid": "E29",
+      "src": "R9",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Article 13(3) requires notice before further processing"
+    },
+    {
+      "eid": "E30",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Article 6(4) requires documented compatibility assessment"
+    },
+    {
+      "eid": "E31",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Article 25 requires design-level transparency integration"
+    },
+    {
+      "eid": "E32",
+      "src": "R6",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Article 7(4) requires freely given consent if consent-based"
+    },
+    {
+      "eid": "E33",
+      "src": "R12",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Article 21(4) requires explicit right to object notification"
+    },
+    {
+      "eid": "E34",
+      "src": "R13",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Article 83(5)(a) provides for fines for principle violations"
+    },
+    {
+      "eid": "E35",
+      "src": "F7",
+      "dst": "A13",
+      "type": "supports",
+      "justification": "Scale of 500,000 affected persons is relevant to fine assessment"
+    },
+    {
+      "eid": "E36",
+      "src": "R18",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Article 83(2) criteria apply to fine determination"
+    },
+    {
+      "eid": "E37",
+      "src": "A13",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Fine assessment supports obligation to pay administrative fine"
+    },
+    {
+      "eid": "E38",
+      "src": "R15",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "BDSG Section 1(4) confirms jurisdictional applicability"
+    },
+    {
+      "eid": "E39",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Accountability principle violated - could not demonstrate compliance"
+    },
+    {
+      "eid": "E40",
+      "src": "A11",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Right to object never communicated to data subjects"
+    }
+  ]
+}

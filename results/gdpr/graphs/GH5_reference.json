@@ -1,0 +1,815 @@
+{
+  "case_id": "GH5",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Municipality of Taranto is a local authority in Italy responsible for urban solid waste management",
+      "polarity": "present",
+      "support_quote": "management of urban solid waste is among the institutional activities assigned to local authorities in Italy"
+    },
+    {
+      "fid": "F2",
+      "label": "Municipality entrusted Amiu S.p.A. with urban waste collection service",
+      "polarity": "present",
+      "support_quote": "Municipality of Taranto had entrusted Amiu S.p.A. with the urban waste collection service"
+    },
+    {
+      "fid": "F3",
+      "label": "Mayoral Ordinance No. 22 of 28 March 2012 conferred enforcement functions on Amiu S.p.A. staff",
+      "polarity": "present",
+      "support_quote": "Municipality conferred on Amiu S.p.A. staff the functions of verifying and immediately contesting administrative offences"
+    },
+    {
+      "fid": "F4",
+      "label": "Municipality and Amiu S.p.A. shared the decision to install video surveillance systems and photo-traps",
+      "polarity": "present",
+      "support_quote": "Municipality and Amiu S.p.A. shared the decision to install video surveillance systems and photo-traps"
+    },
+    {
+      "fid": "F5",
+      "label": "Processing of personal data through video surveillance began March 2012 and was ongoing, potentially involving all citizens in the waste service area",
+      "polarity": "present",
+      "support_quote": "processing of personal data through these systems began in March 2012 and was still ongoing"
+    },
+    {
+      "fid": "F6",
+      "label": "Administrative offence reports drafted on co-headed stationery of Amiu S.p.A. and Municipal Police referencing video surveillance images",
+      "polarity": "present",
+      "support_quote": "offence reports were drafted on co-headed stationery of Amiu S.p.A. and the Municipal Police"
+    },
+    {
+      "fid": "F7",
+      "label": "No formal data processing agreement existed between Municipality and Amiu S.p.A. from March 2012 until 14 January 2022",
+      "polarity": "present",
+      "support_quote": "no formal agreement or act existed between it and Amiu S.p.A. for the processing of personal data"
+    },
+    {
+      "fid": "F8",
+      "label": "Data processing agreement between Municipality and Amiu S.p.A. signed on 14 January 2022",
+      "polarity": "present",
+      "support_quote": "data processing agreement between the Municipality and Amiu S.p.A. was eventually signed on 14 January 2022"
+    },
+    {
+      "fid": "F9",
+      "label": "Amiu S.p.A. published identifiable videos and images from video surveillance on its Facebook profile",
+      "polarity": "present",
+      "support_quote": "Amiu S.p.A. also published videos and images collected through the video surveillance systems on its official Facebook profile"
+    },
+    {
+      "fid": "F10",
+      "label": "Informational sign by Amiu S.p.A. did not specify how to receive a complete second-level privacy notice",
+      "polarity": "present",
+      "support_quote": "informational sign provided by Amiu S.p.A. did not specify how data subjects could receive a complete second-level privacy notice"
+    },
+    {
+      "fid": "F11",
+      "label": "Municipality did not prepare or make available a complete privacy notice to data subjects",
+      "polarity": "present",
+      "support_quote": "Municipality did not prepare a complete privacy notice or make one available to data subjects"
+    },
+    {
+      "fid": "F12",
+      "label": "Some surveilled areas had no privacy signage at all, as shown by images on Facebook",
+      "polarity": "present",
+      "support_quote": "in some areas under video surveillance there was no signage containing privacy information at all"
+    },
+    {
+      "fid": "F13",
+      "label": "No DPIA was carried out for the video surveillance system including intelligent photo-traps",
+      "polarity": "present",
+      "support_quote": "No data protection impact assessment was carried out for the video surveillance system"
+    },
+    {
+      "fid": "F14",
+      "label": "Municipality sent belated formal warning to Amiu S.p.A. not to disseminate images after dissemination had occurred",
+      "polarity": "present",
+      "support_quote": "Municipality sent a formal warning to Amiu S.p.A. not to disseminate video surveillance images on any channel"
+    },
+    {
+      "fid": "F15",
+      "label": "Data subjects are natural persons in Taranto, Italy; processing takes place in Italy within the EU",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Municipality failed to define roles and responsibilities with Amiu S.p.A. as joint controller or controller-processor under GDPR Arts. 26 or 28",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Municipality failed to comply with transparency obligations under GDPR Arts. 12 and 13",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether Municipality failed to carry out a DPIA under GDPR Art. 35",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether Municipality is responsible for unauthorized dissemination of identifiable images on social media violating GDPR Art. 5(1)(a)(b)(c)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Municipality failed to implement appropriate technical and organisational measures under GDPR Arts. 24 and 5(2)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether a lawful basis existed for the core video surveillance processing under GDPR Art. 6(1)(e) and D.Lgs. 196/2003 Art. 2-ter",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 4(7)",
+      "label": "Definition of controller: entity determining purposes and means of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 26(1) and (2)",
+      "label": "Joint controllers must determine respective responsibilities by transparent arrangement; essence made available to data subjects",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 28(1) and (3)",
+      "label": "Processor must be governed by contract setting out subject-matter, duration, nature, purpose, data types, and obligations",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Principle of lawfulness, fairness and transparency",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(1)(b)",
+      "label": "Principle of purpose limitation",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Principle of data minimisation",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle: controller must demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 6(1)(e)",
+      "label": "Lawful basis: processing necessary for task in public interest or exercise of official authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 12(1)",
+      "label": "Controller must provide information in concise, transparent, intelligible and easily accessible form",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 13(1) and (2)",
+      "label": "Information to be provided where personal data collected from data subject at time of collection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure and demonstrate GDPR compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 35(1) and (3)(c)",
+      "label": "DPIA required where processing likely results in high risk; particularly for systematic monitoring of publicly accessible area on large scale",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "D.Lgs. 196/2003, Art. 2-ter(1) and (3)",
+      "label": "Legal basis for public authority processing requires norm of law, regulation, or general administrative act; diffusion only if provided by law or necessary under Art. 2-ter(1-bis)",
+      "authority": "binding",
+      "jurisdiction": "Italy",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Integrity and confidentiality: appropriate security against unauthorised or unlawful processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of basic principles including Art. 5",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of data subject rights including Arts. 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of controller obligations including Arts. 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 30",
+      "label": "Controller must maintain records of processing activities",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Municipality and Amiu S.p.A. jointly determined purposes and means of video surveillance processing (shared decision to install, co-headed stationery, conferred enforcement powers). Under Art. 26(1), they are joint controllers required to establish a transparent arrangement. No such arrangement existed from 25 May 2018 until 14 January 2022 - nearly four years of non-compliance. The belated agreement does not cure the prior violation. The essence of the arrangement was never made available to data subjects as required by Art. 26(2)."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Under Art. 12(1), the controller must provide information in a concise, transparent, intelligible and easily accessible form. The Municipality prepared no complete privacy notice (F11), the existing signage was inadequate and did not reference a second-level notice (F10), and some areas had no signage at all (F12). The Municipality completely failed to meet its transparency obligations."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Under Art. 13(1) and (2), the controller must provide at the time of data collection: identity and contact details, purposes and legal basis, recipients, retention period, data subject rights, etc. The Municipality provided none of this information. No privacy notice was prepared or made available. This is a complete failure to comply with Art. 13."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F5",
+        "F13"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The video surveillance system involves systematic monitoring of publicly accessible areas on a large scale (waste disposal sites accessible to all citizens in the service area). Art. 35(3)(c) specifically requires a DPIA for such processing. The Municipality never carried out a DPIA (F13), despite the processing being ongoing since 2012 and the GDPR requiring it from 25 May 2018."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F9",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The dissemination of identifiable images on Facebook without any lawful basis, without transparency measures, and without data subject awareness violates the principle of lawfulness, fairness and transparency under Art. 5(1)(a). As joint controller, the Municipality bears responsibility for processing carried out within the joint controllership arrangement."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Video surveillance images were collected for environmental enforcement purposes. Publishing identifiable images on Facebook is further processing incompatible with the original specified purpose, violating the purpose limitation principle under Art. 5(1)(b)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Publishing identifiable surveillance images on social media goes beyond what is necessary for waste management enforcement. This violates the data minimisation principle under Art. 5(1)(c)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F9"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Under D.Lgs. 196/2003, Art. 2-ter(3), diffusion of personal data processed for public interest tasks is only permitted if provided for by law or regulation, or if necessary under Art. 2-ter(1-bis). No legal basis authorized the publication of surveillance images on Facebook."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F7",
+        "F11",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Under Art. 24(1), the controller must implement appropriate technical and organisational measures. The Municipality failed to: establish a joint controller arrangement for nearly four years, provide privacy notices, conduct a DPIA, prevent unauthorized dissemination, or ensure adequate signage. This represents a systemic failure of organisational measures."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F7",
+        "F11",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Under Art. 5(2), the controller must be able to demonstrate compliance with all data protection principles. The Municipality cannot demonstrate compliance with any of the principles given the absence of a joint controller arrangement, privacy notices, and DPIA. The accountability principle is fundamentally violated."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F1",
+        "F3"
+      ],
+      "issue_ref": "I6",
+      "result": "partial",
+      "reasoning": "A lawful basis under Art. 6(1)(e) likely exists for the core surveillance activity, as waste management is a public interest task assigned to local authorities and the Mayoral Ordinance provides a legal framework. However, the lawful basis does not excuse non-compliance with other GDPR requirements. The processing as actually conducted was non-compliant despite having a potential lawful basis."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6",
+        "A7",
+        "A8"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "conditional",
+      "confidence": "medium",
+      "support_refs": [
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Formalize and maintain a transparent joint controller arrangement with Amiu S.p.A. under GDPR Art. 26, defining respective responsibilities and making the essence available to data subjects",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Prepare and deploy a complete layered privacy notice: first-layer signage at all surveilled locations and second-layer detailed notice on institutional website, compliant with GDPR Arts. 12 and 13",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O3",
+      "label": "Carry out a DPIA for the video surveillance system including intelligent photo-traps under GDPR Art. 35; consult Garante under Art. 36 if high residual risk identified",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate, prior to continuation of processing"
+    },
+    {
+      "oid": "O4",
+      "label": "Ensure no identifiable images from video surveillance are disseminated on social media or public channels without specific lawful basis; implement technical and organisational measures to prevent unauthorized dissemination",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O5",
+      "label": "Implement comprehensive technical and organisational measures under GDPR Art. 24 including internal policies, staff training, regular audits, and documented procedures for video surveillance processing",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate and ongoing"
+    },
+    {
+      "oid": "O6",
+      "label": "Verify and document installation of adequate privacy signage at all surveilled locations",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O7",
+      "label": "Maintain records of processing activities for the video surveillance system under GDPR Art. 30",
+      "required_by": "R18",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate and ongoing"
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Joint decision to install surveillance triggers question of joint controllership"
+    },
+    {
+      "eid": "E2",
+      "src": "F7",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of formal agreement triggers question of compliance with Art. 26"
+    },
+    {
+      "eid": "E3",
+      "src": "F11",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Absence of privacy notice triggers transparency issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F12",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Missing signage in surveilled areas triggers transparency issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F13",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Absence of DPIA triggers Art. 35 compliance issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F9",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Publication of identifiable images on Facebook triggers purpose limitation and data minimisation issues"
+    },
+    {
+      "eid": "E7",
+      "src": "F7",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Systemic governance failures trigger accountability issue"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 26 joint controller requirements apply to Municipality-Amiu relationship"
+    },
+    {
+      "eid": "E9",
+      "src": "R9",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 12 transparency requirements apply to video surveillance processing"
+    },
+    {
+      "eid": "E10",
+      "src": "R10",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 13 information requirements apply to data collection via video surveillance"
+    },
+    {
+      "eid": "E11",
+      "src": "R12",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 35 DPIA requirement applies to systematic monitoring of publicly accessible area on large scale"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) lawfulness fairness transparency applies to Facebook dissemination"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(b) purpose limitation applies to Facebook dissemination"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(c) data minimisation applies to Facebook dissemination"
+    },
+    {
+      "eid": "E15",
+      "src": "R13",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "D.Lgs. 196/2003 Art. 2-ter(3) applies to diffusion of personal data by public authority"
+    },
+    {
+      "eid": "E16",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 24 controller responsibility applies to systemic failures"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applies to inability to demonstrate compliance"
+    },
+    {
+      "eid": "E18",
+      "src": "R8",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 6(1)(e) public interest basis applies to core surveillance activity"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No joint controller arrangement for nearly four years after GDPR application"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Complete failure to provide transparent information under Art. 12"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Complete failure to provide Art. 13 information at time of data collection"
+    },
+    {
+      "eid": "E22",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No DPIA conducted despite mandatory requirement under Art. 35(3)(c)"
+    },
+    {
+      "eid": "E23",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Unauthorized Facebook dissemination violates lawfulness fairness transparency"
+    },
+    {
+      "eid": "E24",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Facebook dissemination incompatible with original enforcement purpose"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Facebook dissemination exceeds what is necessary for enforcement"
+    },
+    {
+      "eid": "E26",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No legal basis under Italian law for diffusion of surveillance images on social media"
+    },
+    {
+      "eid": "E27",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Systemic failure of technical and organisational measures"
+    },
+    {
+      "eid": "E28",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Inability to demonstrate compliance with any data protection principle"
+    },
+    {
+      "eid": "E29",
+      "src": "A11",
+      "dst": "C6",
+      "type": "satisfies-element",
+      "justification": "Lawful basis likely exists for core activity but does not cure other violations"
+    },
+    {
+      "eid": "E30",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 26 violation requires formalization of joint controller arrangement"
+    },
+    {
+      "eid": "E31",
+      "src": "R10",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 13 violation requires preparation and deployment of privacy notices"
+    },
+    {
+      "eid": "E32",
+      "src": "R12",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 35 violation requires conducting DPIA"
+    },
+    {
+      "eid": "E33",
+      "src": "R5",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Purpose limitation violation requires preventing unauthorized dissemination"
+    },
+    {
+      "eid": "E34",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 24 violation requires implementing comprehensive organisational measures"
+    },
+    {
+      "eid": "E35",
+      "src": "R9",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 12 violation requires verified installation of adequate signage"
+    },
+    {
+      "eid": "E36",
+      "src": "R18",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 30 requires maintaining records of processing activities"
+    },
+    {
+      "eid": "E37",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Co-headed stationery evidences joint determination of purposes and means"
+    },
+    {
+      "eid": "E38",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Conferral of enforcement powers evidences joint controllership"
+    },
+    {
+      "eid": "E39",
+      "src": "F10",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Inadequate signage without second-level notice reference triggers transparency issue"
+    },
+    {
+      "eid": "E40",
+      "src": "F14",
+      "dst": "I4",
+      "type": "supports",
+      "justification": "Belated warning confirms Municipality awareness of dissemination but does not cure prior violation"
+    },
+    {
+      "eid": "E41",
+      "src": "F1",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Public authority status triggers question of lawful basis under Art. 6(1)(e)"
+    },
+    {
+      "eid": "E42",
+      "src": "F15",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Jurisdictional anchor confirms GDPR applicability under Art. 3(1)"
+    }
+  ]
+}

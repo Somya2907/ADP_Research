@@ -1,0 +1,268 @@
+{
+ "case_id": "GH3",
+ "kept": [
+  {
+   "fact": "XX Oy was a magazine publishing company that published a sports magazine.",
+   "origin": "background",
+   "quote": "Rekisterinpitäjä on kustannusosakeyhtiö, joka kustantaa urheilulehteä."
+  },
+  {
+   "fact": "XX Oy was declared bankrupt in June 2021.",
+   "origin": "background",
+   "quote": "Maksukyvyttömyysrekisteristä saadun tiedon mukaan rekisterinpitäjä (XX Oy) on asetettu konkurssiin kesäkuussa 2021."
+  },
+  {
+   "fact": "No other entity continued XX Oy's magazine publishing business after the bankruptcy.",
+   "origin": "background",
+   "quote": "mikään muu taho ei ole konkurssihakemuksen johdosta jatkamassa rekisterinpitäjän harjoittamaa aikakauslehtien kustannustoimintaa."
+  },
+  {
+   "fact": "Four complaints were filed with the Finnish DPA between 4 September 2018 and 3 June 2019 concerning unsolicited direct marketing calls made using automated calling systems for the magazine.",
+   "origin": "background",
+   "quote": "Tietosuojavaltuutetun toimistoon on aikavälillä 4.9.2018-3.6.2019 saatettu vireille neljä kantelua"
+  },
+  {
+   "fact": "XX Oy outsourced the magazine's direct marketing to a subcontractor company.",
+   "origin": "conduct",
+   "quote": "Rekisterinpitäjä on ulkoistanut lehden suoramarkkinoinnin alihankkijalleen."
+  },
+  {
+   "fact": "The subcontractor carried out direct marketing on behalf of XX Oy using automated calling systems (robots) that delivered pre-recorded sales pitches.",
+   "origin": "conduct",
+   "quote": "Alihankkija on harjoittanut suoramarkkinointia rekisterinpitäjän lukuun"
+  },
+  {
+   "fact": "Approximately one hundred complaints about the magazine's direct marketing were also filed with the Finnish Competition and Consumer Authority.",
+   "origin": "background",
+   "quote": "kilpailu- ja kuluttajavirastolle on tehty useita kanteluita lehden suoramarkkinoinnista. Näitä kanteluita on tullut kilpailu- ja kuluttajavirastolle yhteensä noin sata kappaletta."
+  },
+  {
+   "fact": "The complaints covered the period from July 2018 to September 2019.",
+   "origin": "background",
+   "quote": "kanteluista, jotka on saatettu vireille kilpailu- ja kuluttajavirastossa aikavälillä heinäkuu 2018-syyskuu 2019"
+  },
+  {
+   "fact": "Complainants reported that the calls began with a female voice monologue presenting a product, and the caller did not respond to their questions or interruptions.",
+   "origin": "complainant_statement",
+   "quote": "Puhelu alkoi naisäänen monologilla, jossa ääni esitteli tuotetta. Yritin keskeyttää äänen, mutta tuloksetta."
+  },
+  {
+   "fact": "Complainants stated they had not given consent to direct marketing via automated calling systems.",
+   "origin": "complainant_statement",
+   "quote": "Puheluiden vastaanottajat ovat kertoneet, etteivät he ole antaneet suostumusta automatisoiduilla soittojärjestelmillä tehtävään suoramarkkinointiin."
+  },
+  {
+   "fact": "Complainants tried during the calls to ask where their personal data had been obtained from, but the automated system did not respond to their questions and continued the sales pitch.",
+   "origin": "complainant_statement",
+   "quote": "kantelijat ovat kertoneet yrittäneensä suoramarkkinointipuhelun aikana käyttää yleisen tietosuoja-asetuksen 14 artiklan mukaista oikeutta saada tieto siitä, mistä kantelijan henkilötiedot on saatu"
+  },
+  {
+   "fact": "Complainants reported being unable to object to the marketing or stop the calls, as the automated system ignored their refusals and repeated the sales pitch.",
+   "origin": "complainant_statement",
+   "quote": "Soittaja ei kuunnellut kieltävää vastausta vaan useaan otteeseen alkoi puhumaan päälle ja myymään lehteä uudestaan ja uudestaan"
+  },
+  {
+   "fact": "A telecom operator confirmed on 14 September 2020 that all four phone numbers used for the marketing calls between July 2018 and September 2019 were registered in the subcontractor's name.",
+   "origin": "conduct",
+   "quote": "Teleoperaattorilta 14.9.2020 saadun tiedon mukaan kaikki kyseiset numerot ovat olleet edellä mainittuna aikana alihankkijayrityksen nimissä."
+  },
+  {
+   "fact": "YY, who owned 80% of XX Oy before a May 2019 corporate acquisition, was responsible for all sales, registry maintenance, and marketing of XX Oy.",
+   "origin": "background",
+   "quote": "rekisterinpitäjän kaikesta myynnistä ja rekisterinpidosta on vastannut YY, joka on omistanut rekisterinpitäjän yrityksestä 80%"
+  },
+  {
+   "fact": "YY also owned 100% of the subcontractor company.",
+   "origin": "background",
+   "quote": "YY on myös omistanut 100% alihankkijana toimineesta yrityksestä."
+  },
+  {
+   "fact": "A corporate acquisition took place on 16 May 2019, after which new owners (former minority shareholders) took over decisions about XX Oy's marketing.",
+   "origin": "background",
+   "quote": "Yrityskaupan jälkeen 16.5.2019 rekisterin ylläpito on siirtynyt pois YY:ltä, ja uudet omistajat ovat päättäneet rekisterinpitäjän markkinointiin liittyvistä asioista."
+  },
+  {
+   "fact": "XX Oy collected consent for direct marketing during online magazine subscriptions by requiring subscribers to tick a box accepting subscription and contract terms, which included consent to direct marketing.",
+   "origin": "conduct",
+   "quote": "Tilauksen yhteydessä kuluttaja laittaa rastin ruutuun \"olen lukenut ja hyväksynyt tilaus- ja sopimusehdot\"."
+  },
+  {
+   "fact": "The subscription and contract terms stated that by subscribing, the subscriber automatically consented to having their data added to XX Oy's customer register and used for direct marketing by XX Oy and its partners, including via electronic means in all possible forms.",
+   "origin": "conduct",
+   "quote": "Tilauksen tehdessään tilaaja antaa automaattisesti suostumuksen liittää tilaajan tiedot XX Oy:n asiakasrekisteriin."
+  },
+  {
+   "fact": "Subscribing to the magazine was not possible without ticking the box that included consent to direct marketing.",
+   "origin": "conduct",
+   "quote": "Tilauksen tekemisen edellytyksenä on siten ollut suostumusta ilmaisevan ruudun rastittaminen."
+  },
+  {
+   "fact": "The consent for direct marketing was not requested separately from the acceptance of subscription and contract terms.",
+   "origin": "conduct",
+   "quote": "suostumusta suoramarkkinointiin ei ole pyydetty erillään muista käsittelyn tarkoituksista"
+  },
+  {
+   "fact": "XX Oy stated it also collected consent through competitions, lotteries, customer surveys, trade fairs, and public events, but did not provide examples of how consent was collected through those channels despite being asked.",
+   "origin": "controller_reply",
+   "quote": "Rekisterinpitäjä ei ole 22.3.2021 antamassaan vastineessa toimittanut pyydettyjä lisäselvityksiä ja tarkennuksia"
+  },
+  {
+   "fact": "The only contract between XX Oy and the subcontractor was a sales agreement valid from 23 April 2019 to 31 August 2019.",
+   "origin": "conduct",
+   "quote": "Rekisterinpitäjän mukaan osapuolten välillä ei ole ollut muuta sopimusta kuin myyntisopimus."
+  },
+  {
+   "fact": "The sales agreement contained a brief clause stating the subcontractor acted as a data processor and committed to keeping personal data confidential and destroying data after processing ended, but did not contain the elements required for a data processing agreement.",
+   "origin": "conduct",
+   "quote": "Yritys toimii rekisterin käsittelijänä ja sitoutuu pitämään salassa henkilötiedot sekä muut rekisteriin kuuluvat tiedot ja tuhoamaan tiedot omalta osaltaan käsittelyn päätyttyä."
+  },
+  {
+   "fact": "The subcontractor's statements about the existence of a data processing agreement were inconsistent: in April 2020 it said it did not have a copy of any such agreement, but in May 2021 it produced the May 2018 document.",
+   "origin": "conduct",
+   "quote": "alihankkijayrityksen 22.4.2020 ja 27.5.2021 antamat vastaukset henkilötietojen käsittelysopimuksesta eivät ole yhdenmukaiset."
+  },
+  {
+   "fact": "The cooperation between XX Oy and the subcontractor ended on 25 June 2019 following the corporate acquisition.",
+   "origin": "conduct",
+   "quote": "Rekisterinpitäjän ja alihankkijan yhteistyö on päättynyt 25.6.2019"
+  },
+  {
+   "fact": "The DPA requested clarification from XX Oy on 4 April 2019 and additional clarification on 5 July 2019.",
+   "origin": "authority_request",
+   "quote": "Tietosuojavaltuutetun toimisto on pyytänyt rekisterinpitäjältä selvitystä 4.4.2019 päivätyllä selvityspyynnöllä ja 5.7.2019 päivätyllä lisäselvityspyynnöllä."
+  },
+  {
+   "fact": "XX Oy responded to the clarification request on 10 June 2019 and to the additional request on 12 August 2019.",
+   "origin": "controller_reply",
+   "quote": "Rekisterinpitäjä on antanut vastauksen selvitykseen 10.6.2019 ja lisäselvitykseen 12.8.2019."
+  },
+  {
+   "fact": "XX Oy was given the opportunity to be heard via a letter dated 26 January 2021.",
+   "origin": "authority_request",
+   "quote": "rekisterinpitäjälle on 26.1.2021 päivätyllä kuulemispyynnöllä varattu hallintolain (434/2003) 34 §:ssä tarkoitettu tilaisuus tulla kuulluksi"
+  },
+  {
+   "fact": "XX Oy responded to the hearing request on 22 March 2021, largely acknowledging the facts presented by the DPA.",
+   "origin": "controller_reply",
+   "quote": "Rekisterinpitäjä on antanut vastineen kuulemispyyntöön 22.3.2021. Vastineessa rekisterinpitäjä myöntää tietosuojavaltuutetun toimiston kuulemispyynnössä esitetyn tapahtumienkulun pääosin oikeaksi."
+  },
+  {
+   "fact": "XX Oy stated that automated speech recognition technology-based sales began in late 2017 and continued until 25 June 2019.",
+   "origin": "controller_statement",
+   "quote": "automattiseen puheentunnistusteknologiaan perustunut myynti alkoi loppuvuonna 2017 ja jatkui aina 25.6.2019 saakka"
+  },
+  {
+   "fact": "XX Oy argued that the use of automated speech recognition technology was very new in Finland at the time and that the regulatory framework was subject to interpretation.",
+   "origin": "controller_statement",
+   "quote": "automaattisen puheentunnistusteknologian käytön olleen Suomessa edellä mainittuna aikana varsin uutta"
+  },
+  {
+   "fact": "XX Oy stated that its founder had consulted various authorities and lawyers about the use of robot calls, and that authorities had indicated the technology could be used.",
+   "origin": "controller_statement",
+   "quote": "viranomaiset olivat lausuneet lainsäädännön olevan tulkittavissa siten, että kuvatun teknologian käyttö oli mahdollista"
+  },
+  {
+   "fact": "XX Oy stated it received a decision from the Finnish Competition and Consumer Authority in December 2019 requiring it to cease robot calls, and that robot calls had already stopped on 25 June 2019.",
+   "origin": "controller_statement",
+   "quote": "Rekisterinpitäjä kertoo saaneensa kilpailu- ja kuluttajavirastolta joulukuussa 2019 päätöksen, jossa kilpailu- ja kuluttajavirasto on vaatinut rekisterinpitäjää luopumaan robottipuheluista."
+  },
+  {
+   "fact": "After the May 2019 corporate acquisition, the new owners stopped the automated calling system-based marketing and switched to traditional human-operated telemarketing from June 2019.",
+   "origin": "conduct",
+   "quote": "Kaikki puhelinmyynti on tapahtunut perinteisellä tavalla ihmisten soittamina kesäkuusta 2019 lähtien."
+  },
+  {
+   "fact": "As of 10 May 2021, XX Oy's method of collecting consent during online magazine subscriptions and its direct marketing information practices had not been changed.",
+   "origin": "conduct",
+   "quote": "rekisterinpitäjän tapa kerätä suostumus verkkosivuilla tapahtuvan lehtitilauksen yhteydessä, ja suoramarkkinointia koskeva informointi ovat edelleen 10.5.2021 olleet yleisen tietosuoja-asetuksen vastaisia."
+  },
+  {
+   "fact": "The subscription terms described the electronic means used for marketing only as 'electronic means in all possible forms' without specifying what methods would be used.",
+   "origin": "conduct",
+   "quote": "Edellä mainituissa voidaan käyttää sähköisiä välineitä kaikissa mahdollisissa muodoissa"
+  },
+  {
+   "fact": "The automated calling system used for direct marketing did not allow data subjects to ask questions, object to marketing, or exercise any of their data protection rights during the call.",
+   "origin": "conduct",
+   "quote": "automatisoitu soittojärjestelmä ei ole vastannut kantelijoiden pyyntöihin ja tiedusteluihin"
+  },
+  {
+   "fact": "The automated calling system-based direct marketing was XX Oy's established practice for approximately one and a half years.",
+   "origin": "conduct",
+   "quote": "automatisoiduilla soittojärjestelmillä harjoitettu suoramarkkinointi on ollut rekisterinpitäjän vakiintunut tapa harjoittaa suoramarkkinointia noin puolentoista vuoden ajan"
+  },
+  {
+   "fact": "The same person served as chairman of the board of both XX Oy and the subcontractor company.",
+   "origin": "background",
+   "quote": "Mainitun sopimuksen on allekirjoittanut alihankkijayrityksen hallituksen puheenjohtaja, joka on toiminut myös rekisterinpitäjän hallituksen puheenjohtajana."
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The subcontractor later submitted a document dated 24 May 2018 titled 'agreement concerning the general data protection regulation' which also lacked the required elements of a data processing agreement.",
+   "origin": "conduct",
+   "quote": "alihankkijayrityksen toimittama \"yleistä tietosuoja-asetusta\" koskeva sopimus ei täytä yleisen tietosuoja-asetuksen 28 artiklan 3 kohdan mukaisen sopimuksen edellytyksiä",
+   "reason": "leak: names the GDPR"
+  },
+  {
+   "fact": "XX Oy argued that the Consumer Ombudsman's decision should be a sufficient measure and that additional sanctions would be unnecessary and disproportionate.",
+   "origin": "controller_statement",
+   "quote": "Rekisterinpitäjä pitää mahdollisia muita seuraamuksia yhtiön kannalta tarpeettomina ja kohtuuttomina.",
+   "reason": "leak: judges the conduct, mentions a sanction"
+  },
+  {
+   "fact": "XX Oy's turnover for the period 1 January 2019 to 30 April 2020 was EUR 429,782.14.",
+   "origin": "background",
+   "quote": "sen liikevaihto aikavälillä 1.1.2019-30.4.2020 on ollut 429 782,14 euroa.",
+   "reason": "leak: mentions an amount, mentions the sanction stage"
+  },
+  {
+   "fact": "The DPA assessed that the consent collected together with subscription and contract terms did not constitute voluntary consent because it was bundled with the acceptance of terms necessary for the subscription.",
+   "origin": "assessment",
+   "quote": "suostumuksen antaminen suoramarkkinointiin on liitetty osaksi tilaus- ja sopimusehtojen hyväksymistä",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The DPA concluded that no valid data processing agreement existed between XX Oy and the subcontractor during the period the subcontractor processed personal data on XX Oy's behalf.",
+   "origin": "assessment",
+   "quote": "ettei rekisterinpitäjän ja alihankkijayrityksen välillä ole ollut yleisen tietosuoja-asetuksen 28 artiklan 3 kohdan mukaista henkilötietojen käsittelysopimusta",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The DPA concluded that the direct marketing carried out on behalf of XX Oy constituted electronic direct marketing using automated calling systems requiring prior consent.",
+   "origin": "assessment",
+   "quote": "rekisterinpitäjän lukuun harjoitettu suoramarkkinointi on ollut sähköisen viestinnän palveluista annetun lain 200 §:n 1 momentin mukaista sähköistä suoramarkkinointia",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The DPA permanently prohibited XX Oy from processing personal data collected on the basis of the non-compliant consent for electronic direct marketing purposes.",
+   "origin": "sanction",
+   "quote": "tietosuojavaltuutettu kieltää yleisen tietosuoja-asetuksen 58 artiklan 2 kohdan f alakohdan nojalla pysyvästi käsittelemästä edellä mainitun suostumuksen perusteella kerättyjä henkilötietoja",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The DPA's sanctions board imposed an administrative fine of EUR 8,500 on XX Oy.",
+   "origin": "sanction",
+   "quote": "Seuraamuskollegio määrää... rekisterinpitäjän maksamaan valtiolle määrältään 8.500 (kahdeksantuhattaviisisataa) euron suuruisen hallinnollisen seuraamusmaksun.",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The sanctions board considered the intentional nature of the infringement as an aggravating factor.",
+   "origin": "sanction",
+   "quote": "Raskauttavana seikkana on otettu huomioon rekisterinpitäjän tietoinen toiminta ja piittaamattomuus",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The sanctions board considered XX Oy's voluntary change of its marketing practices after the corporate acquisition as a mitigating factor.",
+   "origin": "sanction",
+   "quote": "Lieventävä seikkana on otettu huomioon se, että rekisterinpitäjä on oma-aloitteisesti muuttanut sen suoramarkkinoinnin toteuttamista koskevaa toimintatapaa.",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The DPA noted that at least one hundred data subjects had received unsolicited direct marketing on behalf of XX Oy.",
+   "origin": "assessment",
+   "quote": "ainakin sata rekisteröityä on vastaanottanut rekisterinpitäjän lukuun harjoitettua ei-toivottua suoramarkkinointia",
+   "reason": "origin: assessment"
+  }
+ ]
+}

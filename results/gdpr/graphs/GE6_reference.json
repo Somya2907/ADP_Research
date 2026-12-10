@@ -1,0 +1,857 @@
+{
+  "case_id": "GE6",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "SIE is established in Spain, operating in the energy supply sector under the brand Mas Energia",
+      "polarity": "present",
+      "support_quote": "Suministrador Iberico de Energia, S.L. (SIE), NIF B67421867, operates in the energy supply sector in Spain"
+    },
+    {
+      "fid": "F2",
+      "label": "Complainant A.A.A. filed complaint with AEPD on 14 Feb 2022 alleging unauthorized supplier change",
+      "polarity": "present",
+      "support_quote": "individual A.A.A. filed a complaint with the Spanish Data Protection Agency"
+    },
+    {
+      "fid": "F3",
+      "label": "Complainant provided invoices, bank charges, and prior complaints as evidence",
+      "polarity": "present",
+      "support_quote": "The complainant provided invoices from the non-consented contract, bank charges, and prior complaints filed with SIE"
+    },
+    {
+      "fid": "F4",
+      "label": "SIE contract procedure required two steps: telephone call plus SMS signature",
+      "polarity": "present",
+      "support_quote": "contract formalization procedure had two steps: a telephone call informing the customer of service conditions and a second step sending the contract for signature via SMS"
+    },
+    {
+      "fid": "F5",
+      "label": "Complainant accepted conditions by phone but never signed via SMS",
+      "polarity": "present",
+      "support_quote": "the complainant accepted the service conditions by telephone but did not sign the contract via SMS"
+    },
+    {
+      "fid": "F6",
+      "label": "Contract appeared formalized in SIE systems due to synchronization error",
+      "polarity": "present",
+      "support_quote": "the contract appeared as formalized in SIE systems due to a synchronization error"
+    },
+    {
+      "fid": "F7",
+      "label": "SIE acknowledged the error led to unjustified contract and incorrect invoices",
+      "polarity": "present",
+      "support_quote": "SIE acknowledged this error led to an unjustified contract and the issuance of invoices that did not correspond"
+    },
+    {
+      "fid": "F8",
+      "label": "SIE used a telemarketing provider that obtained data independently then acted as processor",
+      "polarity": "present",
+      "support_quote": "SIE used a telemarketing service provider that obtained personal data independently and then transferred them to SIE, acting as a data processor"
+    },
+    {
+      "fid": "F9",
+      "label": "SIE could not determine where the telemarketing provider obtained complainant data",
+      "polarity": "present",
+      "support_quote": "SIE stated it could not determine where the provider obtained the complainant data"
+    },
+    {
+      "fid": "F10",
+      "label": "SMS not sent due to human error SIE claims is not attributable to it",
+      "polarity": "present",
+      "support_quote": "the SMS was not sent to the complainant due to a human error not attributable to SIE"
+    },
+    {
+      "fid": "F11",
+      "label": "Personal data were processed and invoices issued despite no formal contract signature",
+      "polarity": "present",
+      "support_quote": "The complainant personal data were processed and invoices issued despite the contract never being formally signed"
+    },
+    {
+      "fid": "F12",
+      "label": "SIE halted all contracting from 4 March 2022 after detecting systemic incidents",
+      "polarity": "present",
+      "support_quote": "SIE halted all contracting of its services from 4 March 2022 indefinitely after detecting incidents"
+    },
+    {
+      "fid": "F13",
+      "label": "SIE argued complainant expressed will to contract during phone call",
+      "polarity": "disputed",
+      "support_quote": "SIE argued that the complainant clearly expressed their will to contract during the telephone call"
+    },
+    {
+      "fid": "F14",
+      "label": "Data subject is located in Spain",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether SIE had a valid legal basis under Article 6(1) GDPR for processing complainant data",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether SIE complied with lawfulness, fairness, and transparency under Article 5(1)(a) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether SIE complied with accuracy principle under Article 5(1)(d) GDPR",
+      "status": "collateral"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether SIE fulfilled controller obligations regarding processor oversight under Article 28 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether SIE complied with information obligations under Articles 13-14 GDPR and Article 11 LOPDGDD",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether SIE implemented appropriate technical and organizational measures under Articles 24-25 GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether SIE can demonstrate compliance under accountability principle Article 5(2) GDPR",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Lawfulness of processing requires at least one legal basis",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 6(1)(b)",
+      "label": "Processing necessary for performance of a contract to which data subject is party",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Principle of lawfulness, fairness, and transparency",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(d)",
+      "label": "Principle of accuracy - data must be accurate and kept up to date",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability - controller must demonstrate compliance with Art. 5(1)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organizational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 25(1)-(2)",
+      "label": "Data protection by design and by default",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 28(1)",
+      "label": "Controller shall use only processors providing sufficient guarantees",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 28(3)",
+      "label": "Processing by processor governed by contract with specified content",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 13",
+      "label": "Information to be provided where data collected from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 14",
+      "label": "Information to be provided where data not obtained from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Arts. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of Arts. 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "LOPDGDD Art. 6",
+      "label": "Consent must be free, specific, informed, unambiguous by declaration or clear affirmative action",
+      "authority": "binding",
+      "jurisdiction": "ES",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R15",
+      "citation": "LOPDGDD Art. 11",
+      "label": "Transparency and information to data subject with layered approach",
+      "authority": "binding",
+      "jurisdiction": "ES",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R16",
+      "citation": "LOPDGDD Art. 28",
+      "label": "General obligations of controller and processor including risk assessment",
+      "authority": "binding",
+      "jurisdiction": "ES",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R17",
+      "citation": "LOPDGDD Art. 33(2)",
+      "label": "Processor acting in own name without acting on behalf of another is considered controller",
+      "authority": "binding",
+      "jurisdiction": "ES",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R18",
+      "citation": "LOPDGDD Art. 72(1)(b)",
+      "label": "Very grave infraction: processing without lawfulness conditions of Art. 6 GDPR",
+      "authority": "binding",
+      "jurisdiction": "ES",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R19",
+      "citation": "LOPDGDD Art. 72(1)(a)",
+      "label": "Very grave infraction: processing violating principles and guarantees of Art. 5 GDPR",
+      "authority": "binding",
+      "jurisdiction": "ES",
+      "effective_as_of": "2018-12-07"
+    },
+    {
+      "rid": "R20",
+      "citation": "LOPDGDD Art. 73(d)-(e)",
+      "label": "Grave infraction: failure to adopt measures for data protection by design and by default",
+      "authority": "binding",
+      "jurisdiction": "ES",
+      "effective_as_of": "2018-12-07"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F11"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "SIE processed personal data including issuing invoices and changing energy supplier without any valid legal basis. Article 6(1)(b) requires a contract to which the data subject is party. SIE own procedure required SMS signature as mandatory second step. SIE acknowledged the SMS was never sent and the contract was never formally signed. No contract existed, so Art. 6(1)(b) cannot apply. No other legal basis was invoked or is apparent."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F7",
+        "F13"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 6(1)(b) requires processing necessary for performance of a contract to which data subject is party. SIE own two-step procedure was not completed. A verbal expression of interest during a telemarketing call without completion of the mandatory formalization step does not constitute a concluded contract. SIE itself acknowledged the contract was unjustified."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F7",
+        "F11"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Processing was unlawful as no valid legal basis existed. Processing was unfair as complainant energy supplier was changed and invoices issued without completing the contractual process, causing bank charges and requiring the complainant to file complaints. No evidence of adequate transparency information provided."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "SIE systems recorded a contract as formalized when it was not. The contractual status attributed to the complainant was factually incorrect due to a synchronization error. SIE did not detect or correct this inaccuracy until after the complaint was filed, failing to take every reasonable step to ensure accuracy."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F7",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "SIE cannot demonstrate compliance with Art. 5(1). SIE admitted it cannot identify the origin of complainant data, acknowledged the contract was unjustified, and its systems inaccurately recorded a formalized contract. The burden of proof under Art. 5(2) falls on the controller and SIE has failed to discharge it."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F6",
+        "F10",
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "The synchronization error that allowed a contract to be formalized without SMS signature demonstrates failure to implement appropriate technical and organizational measures. The systemic nature of the problem is confirmed by SIE halting all contracting after detecting multiple incidents."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F4",
+        "F6",
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "SIE system should have been designed so that a contract could not be recorded as formalized without confirmation of the SMS signature step. The failure to build this safeguard into the system violates data protection by design under Art. 25(1). The system did not ensure by default that only necessary processing occurred, violating Art. 25(2)."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "SIE used a telemarketing provider that obtained data from unknown sources and failed to send the required SMS. SIE inability to trace data provenance and the human error in the provider operations indicate the provider did not provide sufficient guarantees. SIE failed in its duty to select a processor with adequate safeguards."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Where data were not obtained directly from the data subject, Art. 14 requires information including the source of data. SIE cannot even identify where the data originated. No evidence exists that the complainant received the information required under Art. 14 GDPR or Art. 11(3) LOPDGDD."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F5",
+        "F13"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Under LOPDGDD Art. 6, consent requires a free, specific, informed, and unambiguous indication by declaration or clear affirmative action. A telephone conversation during a telemarketing call where the mandatory contract formalization step was never completed does not meet this standard. SIE own procedure required SMS signature which was never obtained."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F6",
+        "F10",
+        "F12"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Under LOPDGDD Art. 28, controllers must determine appropriate technical and organizational measures considering risk factors. SIE failed to implement measures preventing synchronization errors and ensuring processor compliance, as evidenced by the systemic incidents that led to halting all contracting."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7",
+        "A11"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Cease all processing of complainant data lacking valid legal basis and cancel unjustified contract and reverse all invoices",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Rectify or erase all inaccurate records showing formalized contract with complainant",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Implement technical measures preventing contract formalization without completion of all required steps including SMS signature",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Review and strengthen processor agreements ensuring telemarketing providers demonstrate lawful data origin and comply with formalization requirements",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Ensure compliance with information obligations under Arts. 13-14 GDPR and Art. 11 LOPDGDD for all telemarketing data collection",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Maintain accurate records of processing activities reflecting legal basis for each operation under Art. 30 GDPR and Art. 31 LOPDGDD",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "ES",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Document and demonstrate compliance with all GDPR principles including data origin, legal basis, and accuracy measures",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Conduct DPIA regarding telemarketing and contracting procedures given systemic failures",
+      "required_by": "R6",
+      "status": "recommended",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of SMS signature means no contract was concluded, raising question of legal basis"
+    },
+    {
+      "eid": "E2",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Synchronization error creating false contract record raises lawfulness question"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "SIE own acknowledgment of unjustified contract confirms absence of legal basis"
+    },
+    {
+      "eid": "E4",
+      "src": "F11",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Processing and invoicing without formal contract raises fairness and transparency issues"
+    },
+    {
+      "eid": "E5",
+      "src": "F6",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "False contract status in systems raises accuracy issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F8",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Use of telemarketing provider with dual role raises processor oversight issues"
+    },
+    {
+      "eid": "E7",
+      "src": "F9",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Inability to trace data origin raises information obligation issues"
+    },
+    {
+      "eid": "E8",
+      "src": "F6",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Synchronization error demonstrates inadequate technical measures"
+    },
+    {
+      "eid": "E9",
+      "src": "F12",
+      "dst": "I6",
+      "type": "supports",
+      "justification": "Halting all contracting confirms systemic technical failures"
+    },
+    {
+      "eid": "E10",
+      "src": "F9",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Inability to demonstrate data origin undermines accountability"
+    },
+    {
+      "eid": "E11",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 6(1) requires valid legal basis for all processing"
+    },
+    {
+      "eid": "E12",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 6(1)(b) requires existing contract for contractual basis"
+    },
+    {
+      "eid": "E13",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) requires lawful, fair, transparent processing"
+    },
+    {
+      "eid": "E14",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(d) requires accurate data"
+    },
+    {
+      "eid": "E15",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 5(2) requires demonstrable compliance"
+    },
+    {
+      "eid": "E16",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 24(1) requires appropriate technical and organizational measures"
+    },
+    {
+      "eid": "E17",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 25 requires data protection by design and by default"
+    },
+    {
+      "eid": "E18",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 28(1) requires processors with sufficient guarantees"
+    },
+    {
+      "eid": "E19",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 14 requires information when data not obtained from data subject"
+    },
+    {
+      "eid": "E20",
+      "src": "R14",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 6 specifies consent requirements under Spanish law"
+    },
+    {
+      "eid": "E21",
+      "src": "R16",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 28 requires risk-based technical and organizational measures"
+    },
+    {
+      "eid": "E22",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No valid legal basis for processing established"
+    },
+    {
+      "eid": "E23",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Contractual basis fails as no contract was concluded"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Processing was unlawful and unfair"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Inaccurate contract status maintained in systems"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Controller cannot demonstrate compliance"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Inadequate technical measures demonstrated by synchronization error"
+    },
+    {
+      "eid": "E28",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "System design failed to prevent unauthorized contract formalization"
+    },
+    {
+      "eid": "E29",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Processor did not provide sufficient guarantees"
+    },
+    {
+      "eid": "E30",
+      "src": "A9",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "Information obligations not fulfilled"
+    },
+    {
+      "eid": "E31",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Violation of Art. 6(1) requires cessation of unlawful processing"
+    },
+    {
+      "eid": "E32",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Violation of accuracy principle requires rectification or erasure"
+    },
+    {
+      "eid": "E33",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Violation of Art. 25 requires implementation of design safeguards"
+    },
+    {
+      "eid": "E34",
+      "src": "R8",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Violation of Art. 28 requires strengthened processor oversight"
+    },
+    {
+      "eid": "E35",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Violation of Art. 14 requires compliance with information obligations"
+    },
+    {
+      "eid": "E36",
+      "src": "R5",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Accountability principle requires documented compliance"
+    },
+    {
+      "eid": "E37",
+      "src": "R12",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(a) provides fine framework for Art. 5 and 6 violations"
+    },
+    {
+      "eid": "E38",
+      "src": "R18",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 72(1)(b) classifies processing without legal basis as very grave infraction"
+    },
+    {
+      "eid": "E39",
+      "src": "R13",
+      "dst": "C5",
+      "type": "applies-to",
+      "justification": "Art. 83(4)(a) provides fine framework for Art. 25-39 violations"
+    },
+    {
+      "eid": "E40",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "LOPDGDD consent requirements not met"
+    },
+    {
+      "eid": "E41",
+      "src": "A11",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "LOPDGDD Art. 28 obligations not fulfilled"
+    },
+    {
+      "eid": "E42",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "SIE establishment in Spain confirms GDPR and LOPDGDD applicability"
+    },
+    {
+      "eid": "E43",
+      "src": "F14",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Data subject location in Spain confirms territorial scope"
+    }
+  ]
+}

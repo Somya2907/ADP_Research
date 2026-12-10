@@ -1,0 +1,1038 @@
+{
+  "case_id": "GH6",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "KG COM is established in France, operating fortune-telling websites",
+      "polarity": "present",
+      "support_quote": "KG COM operates several websites offering fortune-telling consultations"
+    },
+    {
+      "fid": "F2",
+      "label": "KG COM has clients in multiple EU Member States including Belgium, Luxembourg, Italy, Spain, Portugal, Bulgaria, and Berlin",
+      "polarity": "present",
+      "support_quote": "clients and prospects in several EU Member States"
+    },
+    {
+      "fid": "F3",
+      "label": "KG COM employs only a few staff members",
+      "polarity": "present",
+      "support_quote": "The company employs only a few staff members"
+    },
+    {
+      "fid": "F4",
+      "label": "Data breach revealed by press article in 2020; journalist informed KG COM on 29 September 2020 with database sample",
+      "polarity": "present",
+      "support_quote": "a journalist informed KG COM of the data leak and provided the company with a sample of its database"
+    },
+    {
+      "fid": "F5",
+      "label": "KG COM did not notify the CNIL of the data breach",
+      "polarity": "present",
+      "support_quote": "KG COM did not notify the CNIL of the data breach"
+    },
+    {
+      "fid": "F6",
+      "label": "KG COM claimed inability to confirm breach due to server shutdown and subcontractor not retaining logs",
+      "polarity": "present",
+      "support_quote": "its server had been shut down and its subcontractor had not retained server connection logs"
+    },
+    {
+      "fid": "F7",
+      "label": "KG COM systematically recorded all telephone calls between teleoperators/fortune-tellers and clients/prospects",
+      "polarity": "present",
+      "support_quote": "KG COM systematically recorded all telephone calls"
+    },
+    {
+      "fid": "F8",
+      "label": "Stated purposes for call recording were quality control, proof of contract, and judicial requisitions",
+      "polarity": "present",
+      "support_quote": "quality control, proof of contract subscription, and potential judicial requisitions"
+    },
+    {
+      "fid": "F9",
+      "label": "KG COM did not justify necessity of recording all conversations in their entirety",
+      "polarity": "present",
+      "support_quote": "KG COM did not provide justification for why it had been necessary to systematically record all conversations"
+    },
+    {
+      "fid": "F10",
+      "label": "KG COM stored banking data beyond time necessary for completing transactions",
+      "polarity": "present",
+      "support_quote": "KG COM stored customers banking data beyond the time strictly necessary for completing transactions"
+    },
+    {
+      "fid": "F11",
+      "label": "Banking data retained for fraud prevention and to facilitate future purchases without consent",
+      "polarity": "present",
+      "support_quote": "KG COM did not obtain customer consent for storing banking data to facilitate future purchases"
+    },
+    {
+      "fid": "F12",
+      "label": "Clients communicated health and sexual orientation data during consultations, noted by fortune-tellers on records",
+      "polarity": "present",
+      "support_quote": "clients communicated data relating to their health status and sexual orientation, which fortune-tellers noted on records"
+    },
+    {
+      "fid": "F13",
+      "label": "No prior explicit consent obtained for processing health and sexual orientation data",
+      "polarity": "present",
+      "support_quote": "KG COM did not obtain prior explicit consent from clients for the processing of their health and sexual orientation data"
+    },
+    {
+      "fid": "F14",
+      "label": "No specific information provided to clients about collection of sensitive data",
+      "polarity": "present",
+      "support_quote": "KG COM did not provide specific information to clients about the collection of their sensitive data"
+    },
+    {
+      "fid": "F15",
+      "label": "Insufficiently robust passwords used for user accounts",
+      "polarity": "present",
+      "support_quote": "KG COM used insufficiently robust passwords for user accounts"
+    },
+    {
+      "fid": "F16",
+      "label": "HTTP protocol used instead of HTTPS for website access",
+      "polarity": "present",
+      "support_quote": "KG COM used the HTTP protocol instead of HTTPS"
+    },
+    {
+      "fid": "F17",
+      "label": "Vulnerable encryption mechanism used for banking data",
+      "polarity": "present",
+      "support_quote": "KG COM also used an encryption mechanism for banking data that had vulnerabilities"
+    },
+    {
+      "fid": "F18",
+      "label": "Initially no cookie banner; three cookies deposited without consent",
+      "polarity": "present",
+      "support_quote": "no cookie information banner on KG COM website and three cookies were deposited without consent"
+    },
+    {
+      "fid": "F19",
+      "label": "Subsequent cookie banner did not allow refusing cookies as easily as accepting them",
+      "polarity": "present",
+      "support_quote": "did not allow users to refuse cookies as easily as accepting them"
+    },
+    {
+      "fid": "F20",
+      "label": "KG COM eventually implemented compliant cookie banner during proceedings",
+      "polarity": "present",
+      "support_quote": "KG COM implemented a compliant cookie banner and stopped depositing consent-required cookies without obtaining user consent"
+    },
+    {
+      "fid": "F21",
+      "label": "CNIL conducted three control missions following the press article",
+      "polarity": "present",
+      "support_quote": "the CNIL conducted three control missions"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether KG COM violated its obligation to notify the CNIL of the personal data breach under GDPR Art. 33",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether systematic recording of all telephone calls violated the data minimisation principle under GDPR Art. 5(1)(c)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether retention of banking data beyond transaction completion violated storage limitation under GDPR Art. 5(1)(e)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether processing health and sexual orientation data without explicit consent violated GDPR Art. 9(1) and 9(2)(a)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether failure to inform clients about sensitive data collection violated GDPR Art. 13",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether inadequate security measures violated GDPR Art. 32",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether cookie practices violated French Loi Informatique et Libertes Art. 82",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I8",
+      "label": "Whether retention of banking data for future purchases without consent violated GDPR Art. 6(1)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I9",
+      "label": "Whether KG COM violated accountability obligations under GDPR Art. 5(2)",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 33(1)",
+      "label": "Controller must notify supervisory authority of personal data breach without undue delay and within 72 hours unless unlikely to result in risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Data minimisation: personal data must be adequate, relevant and limited to what is necessary",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 5(1)(e)",
+      "label": "Storage limitation: data kept in identifiable form no longer than necessary for processing purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 9(1)",
+      "label": "Prohibition on processing data concerning health or sexual orientation",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 9(2)(a)",
+      "label": "Exception to Art. 9(1) prohibition where data subject has given explicit consent for specified purposes",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 13(1)(c) and 13(2)",
+      "label": "Controller must provide data subjects with information on purposes, legal basis, retention period, and rights at time of collection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 32(1)",
+      "label": "Controller must implement appropriate technical and organisational security measures appropriate to the risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "French Loi Informatique et Libertes Art. 82",
+      "label": "Cookie consent: users must be informed and express consent before cookies are placed; refusal must be as easy as acceptance",
+      "authority": "binding",
+      "jurisdiction": "France",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Processing lawful only if at least one legal basis applies including consent, contract, legal obligation, vital interests, public interest, or legitimate interests",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller responsible for and must demonstrate compliance with data protection principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 4(12)",
+      "label": "Personal data breach defined as breach of security leading to unauthorised disclosure of or access to personal data",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Lawfulness, fairness and transparency principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "French Loi Informatique et Libertes Art. 6(I)",
+      "label": "Prohibition on processing data revealing health or sexual orientation of a natural person",
+      "authority": "binding",
+      "jurisdiction": "France",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% worldwide turnover for violations of Arts. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% worldwide turnover for violations of Arts. 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 33(2)",
+      "label": "Processor must notify controller without undue delay after becoming aware of a personal data breach",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 28(3)",
+      "label": "Processing by processor governed by contract setting out subject-matter, duration, nature, purpose, data types, and obligations",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 5(1)(b)",
+      "label": "Purpose limitation: data collected for specified, explicit and legitimate purposes and not further processed incompatibly",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "KG COM became aware of the breach on 29 September 2020 when a journalist provided a database sample. Under Art. 33(1), notification was required within 72 hours unless the breach was unlikely to result in risk. A data leak from fortune-telling services involving potentially sensitive data clearly poses risk. KG COM failed to notify the CNIL at all. The argument that the breach could not be confirmed due to server shutdown and missing logs is insufficient - the journalist provided direct evidence of the breach. Failure to retain logs does not excuse the notification obligation."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F7",
+        "F8",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(c) requires data to be limited to what is necessary. Systematic recording of all calls in their entirety is disproportionate to the stated purposes. Quality control could be achieved through sampling. Proof of contract requires only the contractual portion. Judicial requisitions are speculative. KG COM failed to justify the necessity of complete systematic recording. Fortune-telling consultations capture intimate personal information far beyond what is needed for stated purposes."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(e) requires data to be kept no longer than necessary for processing purposes. Banking data was retained beyond transaction completion. While fraud prevention may justify limited retention, facilitating future purchases is a separate purpose. Indefinite or excessive retention of banking data beyond the transaction period violates storage limitation."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F12",
+        "F13"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 9(1) prohibits processing health and sexual orientation data. Fortune-tellers actively recorded this data on client records, constituting deliberate processing. No exception under Art. 9(2) applies: explicit consent under Art. 9(2)(a) was not obtained. Art. 9(2)(e) does not apply because disclosing information in a private consultation is not making it manifestly public. The processing is therefore unlawful."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F13"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "The only applicable exception to the Art. 9(1) prohibition for this type of commercial processing is explicit consent under Art. 9(2)(a). KG COM did not obtain prior explicit consent from clients. No other exception applies. The prohibition therefore stands and the processing is unlawful."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R13",
+      "fact_refs": [
+        "F12",
+        "F13"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "French Loi Informatique et Libertes Art. 6(I) mirrors GDPR Art. 9(1) by prohibiting processing of health and sexual orientation data. The exceptions under Art. 6(II) reference GDPR Art. 9(2). Since no exception applies, the French national prohibition is also violated."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 13 requires the controller to provide information about processing purposes, legal basis, and data subject rights at the time of collection. KG COM did not provide specific information to clients about the collection of their sensitive data. This is particularly serious for Art. 9 data where explicit consent is required, as valid consent presupposes adequate information. The transparency obligation is violated."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F15",
+        "F16",
+        "F17"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 32(1) requires appropriate security measures considering the risk. Three failures identified: (1) weak passwords fail to ensure confidentiality under Art. 32(1)(b); (2) HTTP instead of HTTPS exposes data to interception, failing encryption requirements under Art. 32(1)(a); (3) vulnerable encryption for banking data fails Art. 32(1)(a). Given the high-risk nature of the data processed (sensitive data, banking data), these failures are particularly serious."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F18",
+        "F19",
+        "F20"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "French Art. 82 requires user information and consent before cookie placement. Initially no banner existed and cookies were placed without consent - clear violation. The subsequent banner that made refusal harder than acceptance also violated the requirement for freely given consent. While KG COM eventually implemented a compliant banner, the violations persisted for a significant period. The violation occurred even if subsequently remediated."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Art. 6(1) requires a legal basis for processing. Retaining banking data to facilitate future purchases is a distinct purpose from the original transaction. Art. 6(1)(a) consent was not obtained. Art. 6(1)(b) contract performance does not apply as the original transaction is complete. Art. 6(1)(f) legitimate interests is questionable given the sensitivity of the context and nature of banking data. No valid legal basis was established for this processing purpose."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F9",
+        "F13",
+        "F14"
+      ],
+      "issue_ref": "I9",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to demonstrate compliance. KG COM failed to: demonstrate necessity of systematic call recording, document breach notification decisions, justify banking data retention periods, maintain consent records for sensitive data processing, and retain adequate logs for breach investigation. These collective failures demonstrate a systemic accountability failure."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F14",
+        "F18"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(a) requires processing to be transparent. Failure to inform clients about sensitive data collection and failure to provide cookie information both violate the transparency principle. Data subjects were not adequately informed about how their data was being processed."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    },
+    {
+      "cid": "C9",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Implement breach notification procedures to notify CNIL within 72 hours and affected data subjects without undue delay when high risk exists; ensure subcontractors retain adequate server logs",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Cease systematic recording of all telephone calls; limit any recording to what is strictly necessary for each stated purpose (sampling for quality, contractual portion only for proof)",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Delete banking data once transaction is completed unless specific legal basis justifies limited retention; obtain freely given consent if retaining for future purchase facilitation",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O4",
+      "label": "Obtain prior explicit consent from clients before processing any health or sexual orientation data under GDPR Art. 9(2)(a); if consent not obtained, cease recording such data",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O5",
+      "label": "Provide clear specific information to clients about processing of sensitive data including purposes, legal basis, retention periods, and rights at time of collection per GDPR Art. 13",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement robust password policies; migrate all websites to HTTPS; replace vulnerable encryption for banking data with state-of-the-art encryption",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O7",
+      "label": "Maintain compliant cookie banner ensuring refusal is as easy as acceptance; do not deposit non-essential cookies without prior consent",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "France",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O8",
+      "label": "Establish valid legal basis under GDPR Art. 6(1) for any retention of banking data beyond transaction completion; obtain consent for new processing purposes",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O9",
+      "label": "Maintain records of processing activities under GDPR Art. 30; document compliance with all data protection principles; maintain consent records; conduct DPIAs for sensitive data processing",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O10",
+      "label": "Ensure data processing agreements with subcontractors comply with GDPR Art. 28 including log retention, security measures, and breach notification obligations",
+      "required_by": "R17",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Data breach discovery triggers breach notification obligation analysis"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Non-notification of breach raises compliance question"
+    },
+    {
+      "eid": "E3",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Systematic call recording raises data minimisation question"
+    },
+    {
+      "eid": "E4",
+      "src": "F10",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Excessive banking data retention raises storage limitation question"
+    },
+    {
+      "eid": "E5",
+      "src": "F12",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Processing of health and sexual orientation data raises Art. 9 question"
+    },
+    {
+      "eid": "E6",
+      "src": "F14",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Failure to inform about sensitive data raises transparency question"
+    },
+    {
+      "eid": "E7",
+      "src": "F15",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Weak passwords raise security question"
+    },
+    {
+      "eid": "E8",
+      "src": "F16",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "HTTP instead of HTTPS raises security question"
+    },
+    {
+      "eid": "E9",
+      "src": "F17",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Vulnerable encryption raises security question"
+    },
+    {
+      "eid": "E10",
+      "src": "F18",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Cookie placement without consent raises Art. 82 question"
+    },
+    {
+      "eid": "E11",
+      "src": "F11",
+      "dst": "I8",
+      "type": "triggers",
+      "justification": "Banking data retention for future purchases without consent raises lawfulness question"
+    },
+    {
+      "eid": "E12",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 33(1) breach notification rule applied to non-notification facts"
+    },
+    {
+      "eid": "E13",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(c) data minimisation applied to systematic call recording"
+    },
+    {
+      "eid": "E14",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(e) storage limitation applied to banking data retention"
+    },
+    {
+      "eid": "E15",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 9(1) prohibition applied to health and sexual orientation data processing"
+    },
+    {
+      "eid": "E16",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 9(2)(a) explicit consent exception assessed and found not satisfied"
+    },
+    {
+      "eid": "E17",
+      "src": "R6",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 13 transparency obligation applied to failure to inform about sensitive data"
+    },
+    {
+      "eid": "E18",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 32 security obligation applied to three security failures"
+    },
+    {
+      "eid": "E19",
+      "src": "R8",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "French Art. 82 cookie consent applied to cookie practices"
+    },
+    {
+      "eid": "E20",
+      "src": "R9",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 6(1) lawfulness applied to banking data retention for future purchases"
+    },
+    {
+      "eid": "E21",
+      "src": "R10",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applied to multiple documentation failures"
+    },
+    {
+      "eid": "E22",
+      "src": "R13",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "French Art. 6(I) national prohibition applied to sensitive data processing"
+    },
+    {
+      "eid": "E23",
+      "src": "R12",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) transparency principle applied to information failures"
+    },
+    {
+      "eid": "E24",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Breach notification obligation violated - non-compliant"
+    },
+    {
+      "eid": "E25",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Data minimisation violated by systematic call recording"
+    },
+    {
+      "eid": "E26",
+      "src": "A3",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Storage limitation violated by excessive banking data retention"
+    },
+    {
+      "eid": "E27",
+      "src": "A4",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Art. 9(1) prohibition violated by processing sensitive data without exception"
+    },
+    {
+      "eid": "E28",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "No explicit consent obtained to satisfy Art. 9(2)(a) exception"
+    },
+    {
+      "eid": "E29",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Transparency obligation violated by failure to inform about sensitive data"
+    },
+    {
+      "eid": "E30",
+      "src": "A8",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Security obligations violated by weak passwords, HTTP, and vulnerable encryption"
+    },
+    {
+      "eid": "E31",
+      "src": "A9",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "Cookie consent requirements violated"
+    },
+    {
+      "eid": "E32",
+      "src": "A10",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No valid legal basis for banking data retention for future purchases"
+    },
+    {
+      "eid": "E33",
+      "src": "A11",
+      "dst": "C8",
+      "type": "fails-element",
+      "justification": "Accountability obligations violated by multiple documentation failures"
+    },
+    {
+      "eid": "E34",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Breach notification violation requires implementation of notification procedures"
+    },
+    {
+      "eid": "E35",
+      "src": "R2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Data minimisation violation requires cessation of systematic recording"
+    },
+    {
+      "eid": "E36",
+      "src": "R3",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Storage limitation violation requires deletion of excess banking data"
+    },
+    {
+      "eid": "E37",
+      "src": "R4",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 9 violation requires obtaining explicit consent or ceasing processing"
+    },
+    {
+      "eid": "E38",
+      "src": "R6",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Transparency violation requires providing specific information on sensitive data"
+    },
+    {
+      "eid": "E39",
+      "src": "R7",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Security violation requires implementing robust passwords, HTTPS, and proper encryption"
+    },
+    {
+      "eid": "E40",
+      "src": "R8",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Cookie violation requires maintaining compliant cookie banner"
+    },
+    {
+      "eid": "E41",
+      "src": "R9",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Lawfulness violation requires establishing valid legal basis for banking data retention"
+    },
+    {
+      "eid": "E42",
+      "src": "R10",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Accountability violation requires maintaining processing records and documentation"
+    },
+    {
+      "eid": "E43",
+      "src": "R17",
+      "dst": "O10",
+      "type": "triggers",
+      "justification": "Subcontractor log retention failure requires compliant data processing agreements"
+    },
+    {
+      "eid": "E44",
+      "src": "F6",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Subcontractor failure to retain logs indicates security and processor compliance issues"
+    },
+    {
+      "eid": "E45",
+      "src": "F19",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Asymmetric cookie refusal mechanism raises consent validity question"
+    },
+    {
+      "eid": "E46",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "French national prohibition on sensitive data processing also violated"
+    },
+    {
+      "eid": "E47",
+      "src": "A12",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Transparency principle violated by information failures"
+    },
+    {
+      "eid": "E48",
+      "src": "F9",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "Inability to justify necessity demonstrates accountability failure"
+    },
+    {
+      "eid": "E49",
+      "src": "F13",
+      "dst": "I9",
+      "type": "triggers",
+      "justification": "Absence of consent records demonstrates accountability failure"
+    },
+    {
+      "eid": "E50",
+      "src": "C1",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Breach notification non-compliance contributes to overall non-compliance"
+    },
+    {
+      "eid": "E51",
+      "src": "C2",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Data minimisation non-compliance contributes to overall non-compliance"
+    },
+    {
+      "eid": "E52",
+      "src": "C3",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Storage limitation non-compliance contributes to overall non-compliance"
+    },
+    {
+      "eid": "E53",
+      "src": "C4",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Sensitive data processing non-compliance contributes to overall non-compliance"
+    },
+    {
+      "eid": "E54",
+      "src": "C5",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Transparency non-compliance contributes to overall non-compliance"
+    },
+    {
+      "eid": "E55",
+      "src": "C6",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Security non-compliance contributes to overall non-compliance"
+    },
+    {
+      "eid": "E56",
+      "src": "C7",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Cookie non-compliance contributes to overall non-compliance"
+    },
+    {
+      "eid": "E57",
+      "src": "C8",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Accountability non-compliance contributes to overall non-compliance"
+    }
+  ]
+}

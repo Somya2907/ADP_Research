@@ -1,0 +1,129 @@
+{
+ "case_id": "GM2",
+ "etid": 600,
+ "chars": 28883,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "per violazione degli artt. 5, par. 2, lett. a) e 28 del Regolamento nei termini di cui in motivazione"
+  },
+  {
+   "law": "GDPR",
+   "article": "28",
+   "status": "violated",
+   "quote": "per violazione degli artt. 5, par. 2, lett. a) e 28 del Regolamento nei termini di cui in motivazione"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "l'avvio del procedimento per l'adozione dei provvedimenti di cui all'articolo 58, paragrafo 2, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "ai sensi degli artt. 58, par. 2, lett. i) e 83 del Regolamento, nonché dell'art. 166 del Codice"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "discussed",
+   "quote": "una \"responsabilità generale\" sui trattamenti posti in essere (v. art. 5, par. 2 c.d. \"accountability\" e 24 del Regolamento)"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "discussed",
+   "quote": "anche quando questi siano effettuati da altri soggetti \"per suo conto\" (cons. 81, artt. 4, punto 8) e 28 del Regolamento)"
+  },
+  {
+   "law": "GDPR",
+   "article": "29",
+   "status": "discussed",
+   "quote": "definire chiaramente le rispettive attribuzioni, in particolare quella di titolare e di responsabile del trattamento e dei soggetti che operano sotto la diretta responsabilità di questi (art. 4, par. 1, punto 7 del Regolamento e artt. 28 e 29 del Codice)"
+  },
+  {
+   "law": "GDPR",
+   "article": "78",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 78 del Regolamento, degli artt. 152 del Codice e 10 del d.lgs. n. 150/2011"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "166",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 166, comma 5, del Codice, l'avvio del procedimento per l'adozione dei provvedimenti"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "168",
+   "status": "mentioned",
+   "quote": "ne risponde ai sensi dell'art. 168 del Codice \"Falsità nelle dichiarazioni al Garante\""
+  },
+  {
+   "law": "Codice privacy",
+   "article": "29",
+   "status": "discussed",
+   "quote": "solamente la Regione Lazio, in qualità di titolare del trattamento, poteva designare la Società Cooperativa Capodarco responsabile del trattamento, affidando alla stessa compiti specifici che dovevano essere analiticamente indicati per iscritto (art.29 del Codice all'epoca vigente)"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "30",
+   "status": "discussed",
+   "quote": "non è possibile designare le persone fisiche che operano esclusivamente presso società esterne al titolare e al responsabile del trattamento quali incaricati del trattamento, poiché le stesse non sono soggette alla \"diretta autorità\" del titolare o del responsabile del trattamento (art. 30 del Codice, all'epoca vigente)"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "4",
+   "status": "discussed",
+   "quote": "devono essere designate responsabili del trattamento (artt. 4, comma 1, lett. a) e 29 del Codice"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "152",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 78 del Regolamento, degli artt. 152 del Codice e 10 del d.lgs. n. 150/2011"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "28",
+   "status": "discussed",
+   "quote": "definire chiaramente le rispettive attribuzioni, in particolare quella di titolare e di responsabile del trattamento e dei soggetti che operano sotto la diretta responsabilità di questi (art. 4, par. 1, punto 7 del Regolamento e artt. 28 e 29 del Codice)"
+  },
+  {
+   "law": "Legge 689/1981",
+   "article": "1",
+   "status": "discussed",
+   "quote": "deve essere richiamato il principio di legalità di cui all'art. 1, comma 2, della legge n. 689 del 24/11/1981"
+  },
+  {
+   "law": "Legge 689/1981",
+   "article": "18",
+   "status": "mentioned",
+   "quote": "art. 166, commi 6 e 7, del Codice; nonché art. 18, comma 1, dalla legge n. 689 del 24/11/1981"
+  },
+  {
+   "law": "Legge 689/1981",
+   "article": "27",
+   "status": "mentioned",
+   "quote": "pena l'adozione dei conseguenti atti esecutivi a norma dall'art. 27 della legge n. 689/1981"
+  },
+  {
+   "law": "d.lgs. 101/2018",
+   "article": "22",
+   "status": "mentioned",
+   "quote": "tenendo anche conto della fase di prima applicazione delle disposizioni sanzionatorie ai sensi dell'art. 22, comma 13, del d. lgs. 10/08/2018, n. 101"
+  },
+  {
+   "law": "d.lgs. 150/2011",
+   "article": "10",
+   "status": "mentioned",
+   "quote": "cfr. anche art. 10, comma 3, del d. lgs n. 150 dell'1/9/2011"
+  }
+ ],
+ "dropped": []
+}

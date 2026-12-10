@@ -1,0 +1,791 @@
+{
+  "case_id": "GH7",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Compara Facile S.r.l. is established in Italy",
+      "polarity": "present",
+      "support_quote": "Compara Facile S.r.l. is a company established in Italy"
+    },
+    {
+      "fid": "F2",
+      "label": "Data subjects are natural persons located in Italy",
+      "polarity": "present",
+      "support_quote": "complaint by a citizen in Italy"
+    },
+    {
+      "fid": "F3",
+      "label": "Compara Facile purchased contact lists from a foreign company",
+      "polarity": "present",
+      "support_quote": "purchased contact lists containing personal data records from a foreign company"
+    },
+    {
+      "fid": "F4",
+      "label": "Compara Facile made unsolicited promotional telephone calls to data subjects",
+      "polarity": "present",
+      "support_quote": "contacted individuals by telephone to ask whether they were interested in receiving commercial offers"
+    },
+    {
+      "fid": "F5",
+      "label": "SMS with link to landing page sent only after interest expressed during call",
+      "polarity": "present",
+      "support_quote": "sent them an SMS containing a link to a landing page where they could provide consent"
+    },
+    {
+      "fid": "F6",
+      "label": "No verification of prior consent before initial telephone contact",
+      "polarity": "present",
+      "support_quote": "initial telephone contact was made without verifying whether the data subjects had given any form of consent"
+    },
+    {
+      "fid": "F7",
+      "label": "No privacy information notice provided during initial telephone call",
+      "polarity": "present",
+      "support_quote": "No privacy information notice was provided to data subjects during the initial telephone call"
+    },
+    {
+      "fid": "F8",
+      "label": "Privacy notice only accessible via landing page linked in SMS after expressing interest",
+      "polarity": "present",
+      "support_quote": "privacy information notice could only be viewed by accessing the landing page linked in the SMS"
+    },
+    {
+      "fid": "F9",
+      "label": "Compara Facile selected the foreign data supplier",
+      "polarity": "present",
+      "support_quote": "it selected the foreign supplier from which the contact lists were purchased"
+    },
+    {
+      "fid": "F10",
+      "label": "Compara Facile defined the purpose as promoting its own services",
+      "polarity": "present",
+      "support_quote": "it defined the purpose of the processing, which was to promote its own services"
+    },
+    {
+      "fid": "F11",
+      "label": "Compara Facile chose the contact channel (telephone plus SMS)",
+      "polarity": "present",
+      "support_quote": "it chose the contact channel - telephone calls followed by SMS"
+    },
+    {
+      "fid": "F12",
+      "label": "Compara Facile claimed to be a data processor not a controller",
+      "polarity": "disputed",
+      "support_quote": "argued that it acted as a data processor rather than a data controller"
+    },
+    {
+      "fid": "F13",
+      "label": "Complainant was registered in the Italian RPO",
+      "polarity": "present",
+      "support_quote": "despite being registered in the Public Opposition Register"
+    },
+    {
+      "fid": "F14",
+      "label": "Complainant had requested deletion of personal data",
+      "polarity": "present",
+      "support_quote": "continued to receive promotional telephone calls even after requesting the deletion of their personal data"
+    },
+    {
+      "fid": "F15",
+      "label": "Complainant continued to receive promotional calls despite RPO registration and erasure request",
+      "polarity": "present",
+      "support_quote": "continued to receive promotional telephone calls even after requesting the deletion"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Is Compara Facile a data controller or data processor for the telemarketing activities?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did Compara Facile have a valid legal basis under Article 6(1) for the initial telephone contact?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did Compara Facile comply with transparency obligations under Article 14 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did Compara Facile respect the right to erasure under Article 17 and right to object under Article 21?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did Compara Facile comply with accountability under Article 5(2)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did Compara Facile comply with lawfulness, fairness, and transparency under Article 5(1)(a)?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Did Compara Facile comply with Italian RPO telemarketing provisions?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 4(7)",
+      "label": "Definition of controller: entity determining purposes and means of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Lawfulness of processing requires at least one legal basis",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 7(1)",
+      "label": "Controller must demonstrate that data subject consented where consent is the legal basis",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Personal data must be processed lawfully, fairly, and transparently",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller must demonstrate compliance with data protection principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 14(1)-(3)",
+      "label": "Information to be provided where data not obtained from data subject, at latest at time of first communication",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 17(1)",
+      "label": "Right to erasure without undue delay where data subject withdraws consent or objects",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 21(2)-(3)",
+      "label": "Absolute right to object to processing for direct marketing; data must no longer be processed",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Articles 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Articles 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 25(1)-(2)",
+      "label": "Data protection by design and by default requiring appropriate technical and organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "Italian RPO provisions (national telemarketing law)",
+      "label": "Controllers must consult RPO before telemarketing and refrain from contacting registered individuals",
+      "authority": "binding",
+      "jurisdiction": "Italy",
+      "effective_as_of": null
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 28(10)",
+      "label": "Processor determining purposes and means is considered a controller for that processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 4(11)",
+      "label": "Consent must be freely given, specific, informed, and unambiguous indication by statement or clear affirmative action",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for violations of Articles 25-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Under Art. 4(7), the controller determines purposes and means. Compara Facile selected the supplier (means), defined the purpose (promoting its own services), and chose the contact channel (means). All three hallmarks of controllership are present. Its claim to be a processor is rejected. Under Art. 28(10), even a designated processor that determines purposes and means is treated as a controller."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F6",
+        "F3"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 6(1) requires at least one legal basis. Consent under Art. 6(1)(a) is absent because calls were made without verifying any prior consent and the consent mechanism was only triggered after the call. Legitimate interests under Art. 6(1)(f) fails the balancing test given unsolicited calls to individuals with no prior relationship, some of whom had opted out. No other basis applies. The initial telephone contact lacked any valid legal basis."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F6",
+        "F5"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 7(1) requires the controller to demonstrate consent. Compara Facile cannot demonstrate consent for the initial call because it never verified whether consent existed before calling. The landing page consent mechanism was post-hoc and did not cover the initial processing activity (the call itself)."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F3",
+        "F7",
+        "F8",
+        "F4"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 14 applies because data was obtained from a third party (foreign supplier), not from data subjects. Art. 14(3)(b) requires information at the latest at the time of first communication. No privacy notice was given during the call. The notice was only on a landing page accessible via SMS sent only if interest was expressed. Data subjects who did not express interest never received any notice. Even those who did received it after the initial processing. This violates Art. 14(1), (2), and (3)(b)."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F14",
+        "F15"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 17(1) requires erasure without undue delay when the data subject requests it and grounds apply (e.g., withdrawal of consent or objection). The complainant requested deletion but continued to receive calls. Compara Facile failed to erase the data as required."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F13",
+        "F15",
+        "F4"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 21(2) grants an absolute right to object to direct marketing processing. Art. 21(3) requires cessation of processing upon objection. RPO registration constitutes an objection to direct marketing. The complainant was registered in the RPO yet continued to receive promotional calls. Compara Facile violated the absolute right to object."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F13",
+        "F15"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(a) requires lawful, fair, and transparent processing. The processing was unlawful (no legal basis), unfair (contacting individuals who opted out via RPO), and non-transparent (no privacy notice at time of contact). All three elements are violated."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F3",
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to demonstrate compliance. Compara Facile cannot demonstrate: a valid legal basis, provision of required information, verification of lawfulness of data source, or respect for opt-out mechanisms. Its mischaracterization of its role as processor further evidences failure of accountability."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F6",
+        "F7",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 25 requires implementation of technical and organisational measures to embed data protection principles. Compara Facile had no mechanism to verify consent before calls, no process to check the RPO, no procedure to provide privacy notices during calls, and no system to honour erasure requests. This is a systemic failure of data protection by design."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R12",
+      "fact_refs": [
+        "F13",
+        "F15",
+        "F4"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Italian RPO provisions require controllers to consult the register before telemarketing and refrain from contacting registered individuals. Compara Facile failed to check the RPO and contacted a registered individual. This violates Italian national telemarketing law."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5",
+        "A6"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A7",
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Cease all telemarketing activities lacking a valid legal basis under Article 6(1)",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Obtain and document valid, demonstrable consent before any future telemarketing contact",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Provide Article 14 privacy notice at or before the time of first communication with data subjects",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Implement systematic RPO consultation process before conducting any telemarketing calls",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Italy",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Implement procedures to promptly honour erasure requests under Article 17 and objections under Article 21",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Conduct due diligence on third-party data suppliers to verify lawfulness of data collection and valid consent",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Implement data protection by design measures including consent verification, RPO checks, and suppression lists",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Erase all personal data processed without a valid legal basis, including purchased contact lists",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "without undue delay"
+    },
+    {
+      "oid": "O9",
+      "label": "Pay administrative fine as determined by the Garante within Article 83(5) limits",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "Italy",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F9",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Selection of supplier is a decision on means of processing"
+    },
+    {
+      "eid": "E2",
+      "src": "F10",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Defining purpose is the core element of controllership"
+    },
+    {
+      "eid": "E3",
+      "src": "F11",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Choosing contact channel is a decision on means"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Absence of consent verification raises lawfulness question"
+    },
+    {
+      "eid": "E5",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "No privacy notice during call raises transparency question"
+    },
+    {
+      "eid": "E6",
+      "src": "F14",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Ignored erasure request raises right to erasure question"
+    },
+    {
+      "eid": "E7",
+      "src": "F13",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "RPO registration constitutes objection to direct marketing"
+    },
+    {
+      "eid": "E8",
+      "src": "F13",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "RPO registration raises Italian national law compliance question"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 4(7) definition applied to determine controller status"
+    },
+    {
+      "eid": "E10",
+      "src": "R13",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 28(10) reinforces controller determination"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 6(1) applied to assess lawfulness of initial call"
+    },
+    {
+      "eid": "E12",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 7(1) applied to assess demonstrability of consent"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 14 applied to assess transparency obligations for third-party data"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 17 applied to assess compliance with erasure request"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 21(2)-(3) applied to assess direct marketing objection"
+    },
+    {
+      "eid": "E16",
+      "src": "R4",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) applied to assess lawfulness, fairness, transparency"
+    },
+    {
+      "eid": "E17",
+      "src": "R5",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 5(2) applied to assess accountability"
+    },
+    {
+      "eid": "E18",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 25 applied to assess data protection by design"
+    },
+    {
+      "eid": "E19",
+      "src": "R12",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Italian RPO provisions applied to assess national compliance"
+    },
+    {
+      "eid": "E20",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Compara Facile is a controller, not a processor as claimed"
+    },
+    {
+      "eid": "E21",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No valid legal basis for initial telephone contact"
+    },
+    {
+      "eid": "E22",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Cannot demonstrate consent as required by Art. 7(1)"
+    },
+    {
+      "eid": "E23",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Privacy notice not provided at time of first communication"
+    },
+    {
+      "eid": "E24",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Erasure request not honoured"
+    },
+    {
+      "eid": "E25",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Direct marketing objection via RPO not respected"
+    },
+    {
+      "eid": "E26",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "All three elements of Art. 5(1)(a) violated"
+    },
+    {
+      "eid": "E27",
+      "src": "A8",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Cannot demonstrate compliance with any principle"
+    },
+    {
+      "eid": "E28",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No technical or organisational measures for data protection by design"
+    },
+    {
+      "eid": "E29",
+      "src": "A10",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Failed to consult RPO before telemarketing"
+    },
+    {
+      "eid": "E30",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Violation of Art. 6(1) requires cessation of unlawful processing"
+    },
+    {
+      "eid": "E31",
+      "src": "R3",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 7 requires demonstrable consent for future processing"
+    },
+    {
+      "eid": "E32",
+      "src": "R6",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 14 requires privacy notice at time of first communication"
+    },
+    {
+      "eid": "E33",
+      "src": "R12",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Italian law requires RPO consultation before telemarketing"
+    },
+    {
+      "eid": "E34",
+      "src": "R7",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 17 and 21 require procedures for erasure and objection"
+    },
+    {
+      "eid": "E35",
+      "src": "R5",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Accountability requires due diligence on data supply chain"
+    },
+    {
+      "eid": "E36",
+      "src": "R11",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 25 requires data protection by design measures"
+    },
+    {
+      "eid": "E37",
+      "src": "R7",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Unlawfully processed data must be erased"
+    },
+    {
+      "eid": "E38",
+      "src": "R9",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Art. 83(5) provides for administrative fines for violations found"
+    },
+    {
+      "eid": "E39",
+      "src": "F12",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Disputed processor claim raises controller status question"
+    },
+    {
+      "eid": "E40",
+      "src": "F15",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Continued calls despite erasure request and RPO registration"
+    }
+  ]
+}

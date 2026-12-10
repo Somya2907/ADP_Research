@@ -1,0 +1,42 @@
+{
+ "case_id": "GE2",
+ "asked": [
+  "GDPR Art. 6",
+  "GDPR Art. 13",
+  "LOPDGDD Art. 5",
+  "LOPDGDD Art. 22",
+  "LOPDGDD Art. 72"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 6",
+   "status": "not_addressed",
+   "quote": "",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 13",
+   "status": "not_addressed",
+   "quote": "",
+   "grounded": true
+  },
+  {
+   "provision": "LOPDGDD Art. 5",
+   "status": "not_addressed",
+   "quote": "",
+   "grounded": true
+  },
+  {
+   "provision": "LOPDGDD Art. 22",
+   "status": "not_addressed",
+   "quote": "",
+   "grounded": true
+  },
+  {
+   "provision": "LOPDGDD Art. 72",
+   "status": "not_addressed",
+   "quote": "",
+   "grounded": true
+  }
+ ]
+}

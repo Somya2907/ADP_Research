@@ -1,0 +1,558 @@
+{
+  "case_id": "GE5",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Company is a subsidiary of a Berlin-based e-commerce group, established in Germany (EU Member State)",
+      "polarity": "present",
+      "support_quote": "subsidiary of a Berlin-based e-commerce group"
+    },
+    {
+      "fid": "F2",
+      "label": "Company designated a data protection officer (DPO)",
+      "polarity": "present",
+      "support_quote": "had appointed a data protection officer"
+    },
+    {
+      "fid": "F3",
+      "label": "DPO simultaneously served as managing director of two service companies within the same corporate group",
+      "polarity": "present",
+      "support_quote": "simultaneously served as the managing director of two service companies within the same corporate group"
+    },
+    {
+      "fid": "F4",
+      "label": "The two service companies provided customer service and order fulfilment, processing personal data on behalf of the company (processors)",
+      "polarity": "present",
+      "support_quote": "provided customer service and order fulfilment, and they processed personal data on behalf of the company"
+    },
+    {
+      "fid": "F5",
+      "label": "DPO as managing director determined operational processing decisions at the processor companies he was supposed to monitor as DPO",
+      "polarity": "present",
+      "support_quote": "responsible for monitoring compliance at the very service companies that he himself managed"
+    },
+    {
+      "fid": "F6",
+      "label": "DPO was expected to independently oversee decisions he himself had made in his managing director function",
+      "polarity": "present",
+      "support_quote": "expected to independently oversee decisions that he himself had made in his other function"
+    },
+    {
+      "fid": "F7",
+      "label": "Company received a warning regarding this arrangement in 2021",
+      "polarity": "present",
+      "support_quote": "In 2021, the company received a warning regarding this arrangement"
+    },
+    {
+      "fid": "F8",
+      "label": "Inspection in 2022 showed company continued the dual-role DPO designation for approximately one year after the warning",
+      "polarity": "present",
+      "support_quote": "continued to designate the same individual as its data protection officer for almost one year after that warning"
+    },
+    {
+      "fid": "F9",
+      "label": "Data subjects include e-commerce customers whose data are processed for customer service and order fulfilment",
+      "polarity": "present",
+      "support_quote": null
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether the DPO's simultaneous role as managing director of two processor companies constitutes a conflict of interests under Art. 38(6) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether the dual-role arrangement compromises the DPO's independence under Art. 38(3) GDPR",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether continued non-compliance after a 2021 warning constitutes aggravating circumstances under Art. 83(2) GDPR",
+      "status": "collateral"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether the arrangement violates supplementary German BDSG provisions on DPO independence and conflict of interests",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 38(6)",
+      "label": "DPO may fulfil other tasks but controller must ensure no conflict of interests",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 38(3)",
+      "label": "DPO shall not receive instructions regarding exercise of tasks; shall not be dismissed or penalised; shall report to highest management",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 39(1)(b)",
+      "label": "DPO task to monitor compliance with GDPR and controller/processor policies",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 37(5)",
+      "label": "DPO designated on basis of professional qualities and ability to fulfil Art. 39 tasks",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Fines up to EUR 10M or 2% turnover for infringements of Arts. 37-39",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 83(2)(e)(f)(i)",
+      "label": "Aggravating factors: previous infringements, degree of cooperation, compliance with prior measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "BDSG s.38",
+      "label": "German law extends mandatory DPO designation to private controllers with 20+ persons in automated processing",
+      "authority": "binding",
+      "jurisdiction": "DE",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "BDSG s.6(4)",
+      "label": "German law reinforces prohibition on DPO holding positions creating conflict of interests",
+      "authority": "binding",
+      "jurisdiction": "DE",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "EDPB Guidelines on DPOs (WP 243 rev.01)",
+      "label": "Senior management roles determining purposes/means of processing are typically incompatible with DPO function",
+      "authority": "advisory",
+      "jurisdiction": "EU",
+      "effective_as_of": "2016-12-13"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 37(7)",
+      "label": "Controller shall publish DPO contact details and communicate them to supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 31",
+      "label": "Controller and processor shall cooperate with supervisory authority on request",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability principle - controller must demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 38(6) requires the controller to ensure no conflict of interests when the DPO fulfils other tasks. The DPO served as managing director of two processor companies, making operational decisions about personal data processing that he was simultaneously required to monitor as DPO. This is a structural conflict: the monitor and the monitored are the same person. The controller failed its affirmative obligation to prevent this conflict."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 38(3) requires structural independence of the DPO. While no explicit instructions may have been given, the DPO's economic and professional interests as managing director of the processor companies inherently compromise his ability to exercise independent monitoring. His personal stake in the processors' operations makes genuinely independent oversight structurally impossible."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 39(1)(b) requires the DPO to monitor compliance. When the DPO is the managing director of the processors being monitored, the monitoring function becomes illusory — he would be monitoring his own decisions. The controller failed to ensure the DPO could effectively perform this core task."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 37(5) requires the DPO to have the ability to fulfil Art. 39 tasks. The structural conflict of interest deprives the DPO of the ability to fulfil the monitoring task independently, regardless of his professional qualifications in data protection law."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F7",
+        "F8"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Under Art. 83(2)(e), (f), and (i), the company received a warning in 2021 but continued the non-compliant arrangement for approximately one year. This demonstrates prior corrective measures were disregarded, low cooperation with the supervisory authority, and non-compliance with previously indicated measures — all aggravating factors for fine calculation."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "BDSG s.6(4) reinforces the GDPR conflict-of-interest prohibition at national level. The managing director role at processor companies is precisely the type of position German law identifies as incompatible with DPO duties, as it involves determining how personal data are processed."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F3",
+        "F5"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "EDPB Guidelines WP 243 rev.01 specifically identify senior management positions that determine purposes and means of processing as typically creating conflicts of interest with DPO functions. A managing director of a processor company falls squarely within this guidance. While advisory, this interpretation is widely followed by supervisory authorities."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A3",
+        "A4",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Immediately terminate the conflicted DPO designation by either replacing the DPO or ensuring the individual resigns from managing director positions at the processor companies",
+      "required_by": "R1",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Designate a new DPO who satisfies Art. 37(5) requirements including structural ability to fulfil Art. 39 tasks without conflict of interests",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Conduct and document a conflict-of-interest assessment for any proposed DPO candidate as part of accountability obligations",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Publish new DPO contact details and communicate them to the competent supervisory authority",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Cooperate fully with the competent supervisory authority including providing evidence of remediation",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Review Art. 28 processor agreements with the two service companies to ensure independent data protection oversight separate from operational management",
+      "required_by": "R1",
+      "status": "recommended",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Pay any administrative fine imposed by the supervisory authority under Art. 83(4)(a), with aggravating factors under Art. 83(2) likely increasing the amount",
+      "required_by": "R5",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "DPO dual role as managing director raises conflict of interest question"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Service companies being processors creates the specific conflict dynamic"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "DPO making decisions he must monitor is the core conflict"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Self-oversight requirement raises independence concern"
+    },
+    {
+      "eid": "E5",
+      "src": "F7",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Prior warning establishes basis for aggravating factor analysis"
+    },
+    {
+      "eid": "E6",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Continued non-compliance after warning is the aggravating conduct"
+    },
+    {
+      "eid": "E7",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 38(6) is the primary rule governing DPO conflict of interests"
+    },
+    {
+      "eid": "E8",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 38(3) governs DPO independence"
+    },
+    {
+      "eid": "E9",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 39(1)(b) defines the monitoring task rendered illusory by the conflict"
+    },
+    {
+      "eid": "E10",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 37(5) requires ability to fulfil tasks which is structurally impaired"
+    },
+    {
+      "eid": "E11",
+      "src": "R6",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 83(2) factors apply to assess aggravating circumstances"
+    },
+    {
+      "eid": "E12",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "BDSG s.6(4) applies as national supplement on DPO conflicts"
+    },
+    {
+      "eid": "E13",
+      "src": "R9",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "EDPB guidelines provide interpretive support for conflict analysis"
+    },
+    {
+      "eid": "E14",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Controller failed to prevent conflict of interests under Art. 38(6)"
+    },
+    {
+      "eid": "E15",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "DPO independence structurally compromised under Art. 38(3)"
+    },
+    {
+      "eid": "E16",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Monitoring function rendered illusory"
+    },
+    {
+      "eid": "E17",
+      "src": "A4",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "DPO lacks structural ability to fulfil tasks"
+    },
+    {
+      "eid": "E18",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Aggravating factors established by continued non-compliance after warning"
+    },
+    {
+      "eid": "E19",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "National law conflict-of-interest prohibition violated"
+    },
+    {
+      "eid": "E20",
+      "src": "A7",
+      "dst": "C1",
+      "type": "supports",
+      "justification": "EDPB guidance confirms managing director role is incompatible with DPO"
+    },
+    {
+      "eid": "E21",
+      "src": "R1",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Conflict of interest violation requires immediate remediation"
+    },
+    {
+      "eid": "E22",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "New DPO must meet qualification and ability requirements"
+    },
+    {
+      "eid": "E23",
+      "src": "R12",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Accountability requires documented conflict-of-interest assessment"
+    },
+    {
+      "eid": "E24",
+      "src": "R10",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "New DPO details must be published and communicated to SA"
+    },
+    {
+      "eid": "E25",
+      "src": "R11",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Cooperation obligation with supervisory authority"
+    },
+    {
+      "eid": "E26",
+      "src": "R5",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Fine exposure under Art. 83(4)(a) for Arts. 37-39 violations"
+    },
+    {
+      "eid": "E27",
+      "src": "F1",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "German establishment triggers application of BDSG supplementary provisions"
+    },
+    {
+      "eid": "E28",
+      "src": "C3",
+      "dst": "O7",
+      "type": "supports",
+      "justification": "Aggravating factors increase likely fine amount"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+ "case_id": "GM9",
+ "etid": 3310,
+ "chars": 108907,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "37",
+   "status": "violated",
+   "quote": "stwierdzając naruszenie przez Komornika Sądowego przy Sądzie Rejonowym w B. H. K. przepisu art. 37 ust. 7 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "38",
+   "status": "violated",
+   "quote": "stwierdzając naruszenie przez Komornika Sądowego przy Sądzie Rejonowym w B. H. K. przepisu art. 38 ust. 6 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "39",
+   "status": "discussed",
+   "quote": "zadania i obowiązki spoczywające na IOD unormowane zostały w art. 39 ust. 1 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "art. 57 ust. 1 lit. a) i lit. h) rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "uprawnień naprawczych określonych w art. 58 ust. 2 rozporządzenia 2016/679"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "art. 83 ust. 1 - 3, art. 83 ust. 4 lit. a) w związku z art. 37 ust. 7 oraz art. 38 ust. 6"
+  },
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "mentioned",
+   "quote": "Zgodnie z art. 4 pkt 7 rozporządzenia 2016/679, administratorem jest osoba fizyczna lub prawna"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "discussed",
+   "quote": "komornik sądowy wykonując swoje zadania i prowadząc postępowanie egzekucyjne działa na podstawie art. 6 ust. 1 lit. c RODO"
+  },
+  {
+   "law": "GDPR",
+   "article": "1",
+   "status": "mentioned",
+   "quote": "ochrona podstawowych praw i wolności osób fizycznych, w szczególności ich prawa do ochrony danych osobowych (art. 1 ust. 2 rozporządzenia 2016/679)"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "stopień odpowiedzialności administratora lub podmiotu przetwarzającego z uwzględnieniem środków technicznych i organizacyjnych wdrożonych przez nich na mocy art. 25 i 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "mentioned",
+   "quote": "stopień odpowiedzialności administratora lub podmiotu przetwarzającego z uwzględnieniem środków technicznych i organizacyjnych wdrożonych przez nich na mocy art. 25 i 32"
+  },
+  {
+   "law": "GDPR",
+   "article": "35",
+   "status": "mentioned",
+   "quote": "udzielanie na żądanie zaleceń co do oceny skutków dla ochrony danych oraz monitorowanie jej wykonania zgodnie z art. 35"
+  },
+  {
+   "law": "GDPR",
+   "article": "36",
+   "status": "mentioned",
+   "quote": "z uprzednimi konsultacjami, o których mowa w art. 36, oraz w stosownych przypadkach prowadzenie konsultacji"
+  },
+  {
+   "law": "GDPR",
+   "article": "40",
+   "status": "mentioned",
+   "quote": "stosowanie zatwierdzonych kodeksów postępowania na mocy art. 40 lub zatwierdzonych mechanizmów certyfikacji na mocy art. 42"
+  },
+  {
+   "law": "GDPR",
+   "article": "42",
+   "status": "mentioned",
+   "quote": "stosowanie zatwierdzonych kodeksów postępowania na mocy art. 40 lub zatwierdzonych mechanizmów certyfikacji na mocy art. 42"
+  },
+  {
+   "law": "ustawa o ochronie danych osobowych",
+   "article": "7",
+   "status": "mentioned",
+   "quote": "art. 7 ust. 1 i 2, art. 10, art. 60, art. 102 ust. 1 pkt 1 i ust. 3 ustawy z dnia 10 maja 2018 r."
+  },
+  {
+   "law": "ustawa o ochronie danych osobowych",
+   "article": "9",
+   "status": "discussed",
+   "quote": "pomocniczo stosuje się art. 9 ustawy z 10 maja 2018 r. który definiuje organy i podmioty publiczne"
+  },
+  {
+   "law": "ustawa o ochronie danych osobowych",
+   "article": "10",
+   "status": "violated",
+   "quote": "naruszenie przez Komornika Sądowego przy Sądzie Rejonowym w B. H. K. przepisu art. 37 ust. 7 rozporządzenia 2016/679 w związku z art. 10 ustawy z 10 maja 2018 r."
+  },
+  {
+   "law": "ustawa o ochronie danych osobowych",
+   "article": "34",
+   "status": "mentioned",
+   "quote": "W myśl art. 34 ustawy z 10 maja 2018 r., Prezes UODO jest organem właściwym w sprawie ochrony danych"
+  },
+  {
+   "law": "ustawa o ochronie danych osobowych",
+   "article": "60",
+   "status": "mentioned",
+   "quote": "Prezes UODO prowadzi postępowania w sprawie naruszenia przepisów o ochronie danych osobowych (art. 60 ustawy z 10 maja 2018 r.)"
+  },
+  {
+   "law": "ustawa o ochronie danych osobowych",
+   "article": "102",
+   "status": "mentioned",
+   "quote": "Prezes UODO może nałożyć, w drodze decyzji, administracyjne kary pieniężne w wysokości do 100 000 złotych, na jednostki sektora finansów publicznych"
+  },
+  {
+   "law": "Kodeks postępowania administracyjnego",
+   "article": "104",
+   "status": "mentioned",
+   "quote": "Na podstawie art. 104 § 1 ustawy z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego"
+  },
+  {
+   "law": "ustawa o komornikach sądowych",
+   "article": "2",
+   "status": "mentioned",
+   "quote": "komornik jest funkcjonariuszem publicznym działającym przy sądzie rejonowym, który podlega nadzorowi sądu"
+  },
+  {
+   "law": "ustawa o komornikach sądowych",
+   "article": "3",
+   "status": "mentioned",
+   "quote": "ustawodawca w art. 3 w zw. z art. 7 ustawy o komornikach sądowych określił komornika jako organ władzy publicznej"
+  },
+  {
+   "law": "ustawa o komornikach sądowych",
+   "article": "7",
+   "status": "mentioned",
+   "quote": "w ramach pełnionej służby, organizuje indywidualną kancelarię komorniczą"
+  },
+  {
+   "law": "ustawa o finansach publicznych",
+   "article": "9",
+   "status": "mentioned",
+   "quote": "Zgodnie z art. 9 pkt 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych sektor finansów publicznych tworzą między innymi organy władzy publicznej"
+  },
+  {
+   "law": "Kodeks karny",
+   "article": "115",
+   "status": "mentioned",
+   "quote": "Zaszeregowanie komornika, jako funkcjonariusza publicznego ugruntowane zostało także na kanwie ustawy z dnia 6 czerwca 1997 r. Kodeks karny tj. w art. 115 § 13 pkt 3"
+  }
+ ],
+ "dropped": []
+}

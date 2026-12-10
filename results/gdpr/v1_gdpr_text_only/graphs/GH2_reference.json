@@ -1,0 +1,926 @@
+{
+  "case_id": "GH2",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Belgian resident filed dereferencing complaint on 12 Aug 2019 for 12 URLs appearing when searching his name",
+      "polarity": "present",
+      "support_quote": "a Belgian resident filed a signed complaint against Google Belgium SA requesting the dereferencing of twelve URLs"
+    },
+    {
+      "fid": "F2",
+      "label": "Google Belgium SA is a Belgian-law subsidiary of Google LLC (US), registered at Chaussee d'Etterbeek 180, 1040 Brussels",
+      "polarity": "present",
+      "support_quote": "Google Belgium SA, a Belgian-law subsidiary of Google LLC (United States) with its registered office at Chaussee d'Etterbeek 180, 1040 Brussels"
+    },
+    {
+      "fid": "F3",
+      "label": "Google Belgium SA claims sole data controller for search engine is Google LLC, not itself",
+      "polarity": "present",
+      "support_quote": "argued that the sole data controller for the search engine was Google LLC, not itself"
+    },
+    {
+      "fid": "F4",
+      "label": "Google Ireland Ltd acknowledged as main EU establishment and controller for user data processing but not for search engine core operations",
+      "polarity": "present",
+      "support_quote": "Google Ireland Ltd was Google's main establishment in the EU and the data controller for user data processing such as search history adaptation"
+    },
+    {
+      "fid": "F5",
+      "label": "Google Belgium SA states it only offers consultancy services for commercialising Google services on Belgian market",
+      "polarity": "present",
+      "support_quote": "it only offered consultancy services related to commercialising other Google entities' services on the Belgian market"
+    },
+    {
+      "fid": "F6",
+      "label": "Dereferencing requests processed exclusively by Google LLC through online forms without Google Belgium SA involvement",
+      "polarity": "present",
+      "support_quote": "Dereferencing requests were processed directly and exclusively by Google LLC through online forms without any involvement of Google Belgium SA"
+    },
+    {
+      "fid": "F7",
+      "label": "Google Belgium SA systematically redirects data subjects to Google LLC dereferencing forms",
+      "polarity": "present",
+      "support_quote": "which systematically redirected data subjects to those forms"
+    },
+    {
+      "fid": "F8",
+      "label": "French-language dereferencing form refers to 'Google' not 'Google LLC'; checkbox says 'I understand that Google will not be able to process my request'",
+      "polarity": "present",
+      "support_quote": "The French-language dereferencing form's introduction referred simply to 'Google' rather than Google LLC"
+    },
+    {
+      "fid": "F9",
+      "label": "Google responses to dereferencing requests refer to 'Google' and 'The Google Team' without identifying data controller",
+      "polarity": "present",
+      "support_quote": "Google's French-language responses to dereferencing requests likewise referred to 'Google' and 'The Google Team' without explicitly identifying a data controller"
+    },
+    {
+      "fid": "F10",
+      "label": "Dereferencing form and responses do not explicitly identify a data controller",
+      "polarity": "present",
+      "support_quote": "The form and responses did not explicitly identify a data controller"
+    },
+    {
+      "fid": "F11",
+      "label": "Google guidance on contesting dereferencing says only to submit to DPA in your country without further specification",
+      "polarity": "present",
+      "support_quote": "Google's guidance on contesting a dereferencing decision stated only that the data subject could submit the issue to the data protection authority in their country, without further specification"
+    },
+    {
+      "fid": "F12",
+      "label": "Complainant held public functions for approximately 20 years including political cabinet member, government commissioner, and senior public organisation roles",
+      "polarity": "present",
+      "support_quote": "Over approximately twenty years he held various public functions, including member of a political cabinet of a minister from party Y, government commissioner in multiple entities"
+    },
+    {
+      "fid": "F13",
+      "label": "Items 1-8 present complainant as politically affiliated with party Y; complainant denies membership and argues this is special category data",
+      "polarity": "present",
+      "support_quote": "presented the complainant as a person labelled as belonging to party Y. He argued this political labelling was inaccurate and constituted processing of special categories of personal data"
+    },
+    {
+      "fid": "F14",
+      "label": "Items 9-12 refer to harassment complaint declared unfounded in 2010 by ARISTA",
+      "polarity": "present",
+      "support_quote": "referred to a harassment complaint against him that had been declared unfounded in 2010 by ARISTA"
+    },
+    {
+      "fid": "F15",
+      "label": "Google declined dereferencing for items 1,3,4,5,8 citing professional relevance; items 9-12 citing public life role; items 6 and 7 no longer indexed",
+      "polarity": "present",
+      "support_quote": "for items 1, 3, 4, 5 and 8, it declined to block them after balancing interests and rights, citing relevance to the complainant's professional life"
+    },
+    {
+      "fid": "F16",
+      "label": "Google LLC sent letter to Irish DPA on 23 June 2020 stating it would no longer oppose local SA jurisdiction",
+      "polarity": "present",
+      "support_quote": "Google LLC sent a letter to the Irish supervisory authority stating it would no longer oppose a local supervisory authority exercising local jurisdiction"
+    },
+    {
+      "fid": "F17",
+      "label": "Google LLC invited to hearing but did not respond; Google Belgium SA cited pandemic preventing manual signing in California",
+      "polarity": "present",
+      "support_quote": "Google LLC was invited but did not respond; Google Belgium SA explained the invitation had reached Google LLC but nothing was being signed manually in California"
+    },
+    {
+      "fid": "F18",
+      "label": "Google Belgium SA explained using 'Google' instead of 'Google LLC' was intended to be less pompous toward users",
+      "polarity": "present",
+      "support_quote": "Google Belgium SA explained at the hearing that using 'Google' was intended to be less 'pompous' toward users"
+    },
+    {
+      "fid": "F19",
+      "label": "Complainant acknowledged significant media exposure and professional support from party Y but denied party membership",
+      "polarity": "present",
+      "support_quote": "He stated he had never been a member of party Y, though he did not contest having been professionally supported by party Y throughout his public career"
+    },
+    {
+      "fid": "F20",
+      "label": "Escalation process for complex dereferencing cases involves Belgian national based in US working for Google LLC",
+      "polarity": "present",
+      "support_quote": "an escalation process was followed, consulting a Belgian national based in the United States who worked for Google LLC"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Whether Google Belgium SA is an establishment triggering GDPR applicability under Art. 3(1) for Google LLC's search engine processing",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Whether Google Belgium SA qualifies as controller or joint controller under Art. 4(7) and Art. 26",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Whether Google has complied with transparency obligations under Arts. 12, 14, and 5(1)(a) in dereferencing communications",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Whether indexation of content attributing political opinions constitutes processing of special category data under Art. 9(1)",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Whether Google properly balanced right to erasure under Art. 17 against freedom of expression for items 9-12",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Whether Google LLC complied with cooperation obligation under Art. 31 by failing to respond to hearing invitation",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Whether Google complied with accountability principle under Art. 5(2) given opacity of controller identification",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 3(1)",
+      "label": "Territorial scope - processing in context of activities of EU establishment",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 4(7)",
+      "label": "Definition of controller - entity determining purposes and means of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 26",
+      "label": "Joint controllers - transparent determination of respective responsibilities",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 14(1)(a)",
+      "label": "Controller must provide identity and contact details where data not obtained from data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 12(1)",
+      "label": "Transparent information in concise, intelligible, easily accessible form using clear and plain language",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 12(4)",
+      "label": "If controller does not act on request, must inform data subject of reasons, right to complain to SA, and right to judicial remedy",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 17(1) and 17(3)(a)",
+      "label": "Right to erasure and exception for freedom of expression and information",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 9(1)",
+      "label": "Prohibition on processing data revealing political opinions unless Art. 9(2) exception applies",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Lawfulness, fairness and transparency principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability - controller must demonstrate compliance with Art. 5(1) principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 31",
+      "label": "Controller and processor shall cooperate on request with supervisory authority",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Arts. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of Arts. 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 5(1)(d)",
+      "label": "Accuracy principle - data must be accurate and kept up to date",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 5(1)(e)",
+      "label": "Storage limitation - data kept in identifiable form no longer than necessary",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "CJEU C-131/12 Google Spain",
+      "label": "Search engine subsidiary promoting advertising in Member State constitutes establishment under data protection law",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2014-05-13"
+    },
+    {
+      "rid": "R17",
+      "citation": "GDPR Art. 9(2)(e)",
+      "label": "Exception for special category data manifestly made public by data subject",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R18",
+      "citation": "GDPR Art. 14(2)(c)",
+      "label": "Controller must inform data subject of right to request access, rectification, erasure, restriction, objection, and portability",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F5",
+        "F3"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "Google Belgium SA is established in Belgium and offers consultancy services for commercialising Google services on the Belgian market. Under CJEU Google Spain (C-131/12), a subsidiary promoting and selling advertising for a search engine constitutes an establishment whose activities provide the context for GDPR applicability. Google Belgium SA's commercial activities are inextricably linked to the search engine's economic viability. Therefore GDPR applies to Google LLC's search engine processing in the context of Google Belgium SA's activities, regardless of where the technical processing occurs."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R16",
+      "fact_refs": [
+        "F2",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "satisfied",
+      "reasoning": "The Google Spain precedent directly applies: Google Belgium SA promotes Google services commercially in Belgium, making it the local establishment in whose context the search engine processing occurs. Google Belgium SA's argument that it merely provides consultancy does not defeat this, as the CJEU held the advertising subsidiary's activities were sufficient even though it did not itself operate the search engine."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F6",
+        "F7"
+      ],
+      "issue_ref": "I2",
+      "result": "partial",
+      "reasoning": "Google LLC determines the purposes and means of search engine processing and is the primary controller under Art. 4(7). Google Belgium SA does not independently determine purposes and means of the core search engine processing. However, Google Belgium SA's systematic redirection of data subjects and its role as the local commercial presence create functional involvement in the processing ecosystem. The question of whether Google Belgium SA is a joint controller under Art. 26 is not definitively resolved, but at minimum it bears obligations as the establishment triggering GDPR applicability."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F10"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 14(1)(a) requires the controller to provide the data subject with the identity and contact details of the controller. The search engine processes personal data not obtained from the data subject (it indexes third-party web content). The dereferencing form and responses refer only to 'Google' and 'The Google Team' without identifying which legal entity is the controller. Google Belgium SA's explanation that 'Google LLC' would be too 'pompous' is not a valid justification. The controller's identity is a mandatory disclosure element, not a matter of stylistic preference."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F10",
+        "F18"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 12(1) requires information to be provided in a concise, transparent, intelligible and easily accessible form using clear and plain language. The use of 'Google' interchangeably for Google LLC, Google Ireland Ltd, and Google Belgium SA is neither transparent nor clear. Data subjects cannot determine which entity is the controller, which entity processes their dereferencing request, or which entity to hold accountable. The ambiguity is compounded by Google Belgium SA's own assertion that it is not the controller while being the only Google entity established in Belgium."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F11",
+        "F15"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 12(4) requires that when the controller does not take action on a request, it must inform the data subject of the reasons for not taking action and of the possibility of lodging a complaint with a supervisory authority and seeking a judicial remedy. Google's guidance on contesting a dereferencing decision states only that the data subject can submit the issue to 'the data protection authority in their country' without mentioning the right to judicial remedy under Art. 79 and without identifying the controller. This is an incomplete disclosure that fails to meet Art. 12(4) requirements."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F13",
+        "F19"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 9(1) prohibits processing of data revealing political opinions. Items 1-8 present the complainant as affiliated with party Y, which constitutes data revealing political opinions. The search engine's indexation and display of these results is processing within Art. 4(2). Google has not demonstrated any exception under Art. 9(2). Art. 9(2)(e) (data manifestly made public) does not apply because the complainant explicitly denies party membership and contests the accuracy of the political labelling. While the complainant acknowledges professional support from party Y, this does not constitute manifestly making public one's political opinions."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F14",
+        "F15",
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "For items 9-12, the harassment complaint was declared unfounded in 2010, nine years before the dereferencing request. Under Art. 17(1)(a), data no longer necessary for the purposes of processing should be erased. The continued indexation of unfounded allegations serves no legitimate informational purpose that overrides the data subject's rights. Google's blanket citation of the complainant's 'role in public life' without granular analysis of necessity and proportionality for these specific items fails the balancing test. The passage of time and the unfounded nature of the complaint weigh heavily in favor of dereferencing. Art. 17(3)(a) freedom of expression exception requires a genuine public interest that is not established for decade-old unfounded workplace complaints."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "The transparency element of Art. 5(1)(a) requires processing to be transparent to the data subject. The systematic failure to identify the controller in dereferencing communications, the ambiguous use of 'Google' across entities, and the incomplete information about rights and remedies collectively violate the transparency principle. Data subjects interacting with the dereferencing process cannot ascertain basic information about who controls their data."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F7",
+        "F10"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to be responsible for and able to demonstrate compliance with Art. 5(1). Google Belgium SA disclaims controller status while being the establishment triggering GDPR applicability. Google LLC does not identify itself as controller in communications. No entity within the Google corporate structure has demonstrated accountability for GDPR compliance in Belgium regarding the search engine. The fragmented corporate structure creates an accountability vacuum where no entity accepts responsibility for demonstrating compliance."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F17"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 31 requires the controller to cooperate on request with the supervisory authority. Google LLC was invited to the hearing but did not respond at all. While the pandemic provides some context, Art. 31 does not contain an exception for operational difficulties. Google LLC could have responded in writing, requested postponement, or participated remotely. Complete non-response fails the cooperation obligation. Google Belgium SA's participation partially mitigates but does not cure Google LLC's non-cooperation, especially given Google Belgium SA's position that Google LLC is the sole controller."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R15",
+      "fact_refs": [
+        "F14"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(e) requires data to be kept in identifiable form no longer than necessary. The harassment complaint was declared unfounded in 2010. Continued indexation of this content nine years later, when the underlying matter has been definitively resolved in the complainant's favor, exceeds what is necessary for any legitimate purpose of the search engine's processing."
+    },
+    {
+      "aid": "A13",
+      "rule_ref": "R18",
+      "fact_refs": [
+        "F11"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 14(2)(c) requires the controller to inform data subjects of the existence of the right to request access, rectification, erasure, restriction, objection, and portability. Google's guidance on contesting dereferencing decisions provides only a vague reference to contacting the DPA without comprehensively informing data subjects of their full range of rights under the GDPR."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5",
+        "A6",
+        "A9",
+        "A13"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A7"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A8",
+        "A12"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Clearly identify the data controller by full legal name, registered address, and contact details in all dereferencing forms and responses directed at Belgian data subjects",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "When declining a dereferencing request, provide data subject with specific reasons for non-action, right to lodge complaint with competent supervisory authority (identified), and right to judicial remedy under Art. 79",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Dereference items 9-12 relating to the unfounded harassment complaint from 2010",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Reassess items 1-8 under heightened standard for special category data under Art. 9, demonstrating a valid Art. 9(2) exception or proceeding to dereference",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Establish clear internal procedures ensuring the entity bearing GDPR obligations in Belgium can effectively respond to supervisory authority requests and data subject rights exercises",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Google LLC must cooperate with the Belgian supervisory authority in the performance of its tasks, including responding to hearing invitations",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Transparently communicate the relationship between Google LLC, Google Ireland Ltd, and Google Belgium SA to data subjects so they can effectively exercise their rights",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Provide comprehensive information about data subject rights including access, rectification, erasure, restriction, objection, and portability in dereferencing communications",
+      "required_by": "R18",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Google Belgium SA's establishment in Belgium raises the question of GDPR territorial applicability"
+    },
+    {
+      "eid": "E2",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Commercial activities in Belgium relevant to establishment analysis"
+    },
+    {
+      "eid": "E3",
+      "src": "F3",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Google Belgium SA's disclaimer of controller status raises controller identification issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F8",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Ambiguous use of 'Google' in forms raises transparency concerns"
+    },
+    {
+      "eid": "E5",
+      "src": "F10",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Failure to identify controller in communications triggers transparency analysis"
+    },
+    {
+      "eid": "E6",
+      "src": "F13",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Political labelling in search results raises special category data issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F14",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Unfounded harassment complaint from 2010 raises erasure balancing question"
+    },
+    {
+      "eid": "E8",
+      "src": "F17",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Google LLC non-response to hearing raises cooperation obligation issue"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 3(1) applied to determine GDPR territorial scope via Google Belgium SA"
+    },
+    {
+      "eid": "E10",
+      "src": "R16",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Google Spain precedent applied to Google Belgium SA's commercial activities"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 4(7) controller definition applied to Google Belgium SA's role"
+    },
+    {
+      "eid": "E12",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 14(1)(a) controller identification obligation applied to dereferencing forms"
+    },
+    {
+      "eid": "E13",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 12(1) transparency requirement applied to dereferencing communications"
+    },
+    {
+      "eid": "E14",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 12(4) non-action information obligation applied to dereferencing refusals"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 9(1) special category prohibition applied to political opinion data in search results"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 17 erasure right and balancing applied to items 9-12"
+    },
+    {
+      "eid": "E17",
+      "src": "R9",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) transparency principle applied to dereferencing process"
+    },
+    {
+      "eid": "E18",
+      "src": "R10",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Art. 5(2) accountability applied to controller identification gap"
+    },
+    {
+      "eid": "E19",
+      "src": "R11",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Art. 31 cooperation obligation applied to Google LLC hearing non-response"
+    },
+    {
+      "eid": "E20",
+      "src": "R15",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(e) storage limitation applied to decade-old unfounded complaint"
+    },
+    {
+      "eid": "E21",
+      "src": "A1",
+      "dst": "C1",
+      "type": "satisfies-element",
+      "justification": "GDPR applicability established through Google Belgium SA as establishment"
+    },
+    {
+      "eid": "E22",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Failure to identify controller violates Art. 14(1)(a)"
+    },
+    {
+      "eid": "E23",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Ambiguous entity references violate Art. 12(1) transparency"
+    },
+    {
+      "eid": "E24",
+      "src": "A6",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Incomplete non-action information violates Art. 12(4)"
+    },
+    {
+      "eid": "E25",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Processing political opinion data without Art. 9(2) exception violates Art. 9(1)"
+    },
+    {
+      "eid": "E26",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Inadequate balancing for items 9-12 violates Art. 17(1)"
+    },
+    {
+      "eid": "E27",
+      "src": "A10",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Accountability vacuum violates Art. 5(2)"
+    },
+    {
+      "eid": "E28",
+      "src": "A11",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Google LLC non-cooperation violates Art. 31"
+    },
+    {
+      "eid": "E29",
+      "src": "R4",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 14(1)(a) violation requires remediation of controller identification"
+    },
+    {
+      "eid": "E30",
+      "src": "R6",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 12(4) violation requires complete non-action information"
+    },
+    {
+      "eid": "E31",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 17 violation requires dereferencing of items 9-12"
+    },
+    {
+      "eid": "E32",
+      "src": "R8",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 9 violation requires reassessment of items 1-8 under special category standard"
+    },
+    {
+      "eid": "E33",
+      "src": "R10",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 5(2) violation requires establishment of accountability procedures"
+    },
+    {
+      "eid": "E34",
+      "src": "R11",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 31 violation requires Google LLC cooperation with Belgian SA"
+    },
+    {
+      "eid": "E35",
+      "src": "R9",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 5(1)(a) violation requires transparent entity relationship disclosure"
+    },
+    {
+      "eid": "E36",
+      "src": "A9",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Art. 5(1)(a) transparency violation supports non-compliance finding"
+    },
+    {
+      "eid": "E37",
+      "src": "A12",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Storage limitation violation supports erasure obligation for items 9-12"
+    },
+    {
+      "eid": "E38",
+      "src": "A13",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Art. 14(2)(c) violation supports transparency non-compliance finding"
+    },
+    {
+      "eid": "E39",
+      "src": "R18",
+      "dst": "A13",
+      "type": "applies-to",
+      "justification": "Art. 14(2)(c) rights information obligation applied to dereferencing guidance"
+    },
+    {
+      "eid": "E40",
+      "src": "R18",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 14(2)(c) violation requires comprehensive rights information in communications"
+    },
+    {
+      "eid": "E41",
+      "src": "F7",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Systematic redirection of data subjects raises question of Google Belgium SA's functional role"
+    },
+    {
+      "eid": "E42",
+      "src": "F12",
+      "dst": "I5",
+      "type": "supports",
+      "justification": "Complainant's public role is relevant to the erasure balancing exercise"
+    },
+    {
+      "eid": "E43",
+      "src": "F19",
+      "dst": "I4",
+      "type": "supports",
+      "justification": "Complainant's denial of party membership relevant to accuracy and Art. 9(2)(e) analysis"
+    },
+    {
+      "eid": "E44",
+      "src": "F16",
+      "dst": "I1",
+      "type": "supports",
+      "justification": "Google LLC's June 2020 letter acknowledging local SA jurisdiction supports GDPR applicability"
+    },
+    {
+      "eid": "E45",
+      "src": "R12",
+      "dst": "C3",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(a) fine tier applicable to Art. 9 violation"
+    },
+    {
+      "eid": "E46",
+      "src": "R13",
+      "dst": "C2",
+      "type": "applies-to",
+      "justification": "Art. 83(5)(b) fine tier applicable to Arts. 12-22 violations"
+    },
+    {
+      "eid": "E47",
+      "src": "F11",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Incomplete guidance on contesting decisions raises transparency and rights information issues"
+    },
+    {
+      "eid": "E48",
+      "src": "R17",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 9(2)(e) exception assessed and found inapplicable given complainant's denial of political membership"
+    }
+  ]
+}

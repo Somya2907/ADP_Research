@@ -1,0 +1,43 @@
+{
+  "_about": "Hand-written Facts for cases whose automatic rewrite still overstated or added to the tracker summary, or kept legal wording, after the audit. Keyed by tracker ETid. Each is written only from that case's summary; 'note' records any inference. The build script uses these instead of the rewrite and still runs the leak check and the audit on them.",
+  "67": {
+    "facts": "A high school in Skellefteå, Sweden, ran a trial in which facial recognition technology was used to monitor students' attendance. Cameras in the students' everyday school environment captured the students' faces, and the system used these images to record which students were present.\n\nThe students were children enrolled at the school and under the authority of the school board. The school board relied on the consent of the students and their guardians for the trial.\n\nThe school board did not consult the Swedish supervisory authority before starting the trial.",
+    "note": "That the school relied on consent is inferred from the summary's statement that consent could not be applied; the summary gives no other basis."
+  },
+  "1668": {
+    "facts": "Tarento municipality, in Italy, permitted Amiu S.p.A., the company that ran the local waste collection service on the municipality's behalf, to install several video surveillance cameras to monitor illegal waste disposal.\n\nAmiu S.p.A. posted some images from the cameras on Facebook. People shown in the images could be identified.\n\nThe municipality had not regulated the processing of the camera images in its arrangements with Amiu S.p.A. It gave the public little information about the cameras, and it did not carry out a data protection impact assessment before the cameras were installed.",
+    "note": "'Little information' renders the summary's 'not sufficient information'."
+  },
+  "344": {
+    "facts": "A person in Belgium who held political office asked Google Belgium SA, a subsidiary of Google, to dereference certain online articles. The person considered the articles outdated and damaging to their reputation. The articles concerned harassment complaints involving the person that had proved unfounded.\n\nGoogle Belgium SA rejected the request. Such requests were made through Google's dereferencing application form, and Google's rejection gave little explanation of why the request had been refused.",
+    "note": "'Little explanation' renders the summary's 'not sufficiently justified'; the summary gives no further detail of the form."
+  },
+  "3119": {
+    "facts": "The Ministero delle Imprese e del Made in Italy, an Italian ministry, ran an open competition based on qualifications and examinations to fill 225 full-time, permanent non-managerial posts.\n\nThe Ministry engaged a data processor to publish the ranking list of candidates. The agreement between the Ministry and the processor contained few terms about how the processor was to handle the candidates' personal data, and the Ministry did little to supervise how the processor carried out the publication.",
+    "note": "The summary does not say what the processor did wrong when publishing, so the facts do not either. 'Did little to supervise' renders 'failed to adequately control'."
+  },
+  "846": {
+    "facts": "Vattenfall Europe Sales GmbH is an energy company in Germany. Between August 2018 and December 2019 it offered special contracts to attract new customers, with bonus payments for the customers.\n\nWhen a prospective customer asked for a special contract, the company compared that person's personal data with the contracts of existing customers. If the comparison showed that the applicant had signed a contract with the company before, switched to another supplier and now wanted to sign again, the company could reject the application. The aim was to prevent so-called 'bonus shopping'.\n\nThe information the company gave its customers did not explain that such comparisons would be made. Around 500,000 people were affected.",
+    "note": "Renders the summary's 'had not properly informed the customers'."
+  },
+  "815": {
+    "facts": "A person applied for a job at a company in Spain and sent his CV to the company owner via WhatsApp.\n\nThe company owner did not tell the applicant how his personal data would be used, and did not tell him about his rights over that data.",
+    "note": "Drops an added sentence about a complaint, which the summary does not mention."
+  },
+  "783": {
+    "facts": "PODEMOS PARTIDO POLÍTICO, a political party in Spain, installed video surveillance cameras.\n\nAmong other areas, the cameras also covered the public space around the premises.\n\nThe party gave the people recorded by the cameras little information about how the footage of them was processed.",
+    "note": "'Little information' renders the summary's 'had not properly informed'; drops an added sentence about a complaint."
+  },
+  "272": {
+    "facts": "Proximus SA, a telecoms company in Belgium, had a data protection officer who also held other positions within the company: head of compliance and head of the audit department.\n\nThe data protection officer had little involvement in the company's handling of personal data breaches, and the company had no system in place to prevent a conflict of interest arising from the officer's other roles.",
+    "note": "'Little involvement' renders the summary's 'not sufficiently involved'."
+  },
+  "1891": {
+    "facts": "KG COM, a company in France, operates several websites offering fortune-telling consultations to customers by chat or telephone.\n\nKG COM recorded all conversations with customers and with potential customers, without setting out why recording on that scale was necessary.\n\nKG COM stored its customers' bank details for three purposes: carrying out transactions, combating fraud, and making it easier for customers to buy further consultations.\n\nDuring consultations, customers shared information about their health and their sexual orientation. KG COM used this information without asking customers to agree specifically to that use; it treated the customers' use of the consultations as their agreement.\n\nKG COM did not require strong passwords for user accounts, which left the stored data exposed to computer attacks.\n\nKG COM suffered a data breach and did not report it to the French data protection authority.",
+    "note": "Renders 'without properly justifying' and 'without their explicit consent' in plain terms."
+  },
+  "2521": {
+    "facts": "A hospital in Belgium suffered a ransomware attack through a vulnerability in its server. The attack paralysed parts of the hospital's computer systems and affected about 300,000 people.\n\nThe hospital had not carried out a data protection impact assessment. It did not train its employees on security, and it had no process for applying security updates to its IT equipment.",
+    "note": "Leaves out the summary's 'no adequate information security policy', which is an assessment rather than a fact."
+  }
+}

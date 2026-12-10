@@ -1,0 +1,87 @@
+{
+ "case_id": "GH10",
+ "etid": 3267,
+ "chars": 27703,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "si conferma la violazione degli artt. 5, par. 1, lett. a), 12 e 21 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "violated",
+   "quote": "richiamano l'obbligo del titolare del trattamento di fornire riscontro all'interessato (art. 12 del Regolamento), riscontro che risulta non essere stato inviato dalla Società"
+  },
+  {
+   "law": "GDPR",
+   "article": "21",
+   "status": "violated",
+   "quote": "la Società risulta non aver dato seguito, né riscontro, all'opposizione del reclamante in modo corretto"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "violated",
+   "quote": "si conferma la violazione degli artt. 5, par. 1, lett. a) e 24 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "ai sensi degli artt. 57 e 83 del Regolamento, si dichiara l'illiceità del trattamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "l'avvio del procedimento per l'adozione dei provvedimenti di cui all'art. 58, par. 2, del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "78",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 78 del Regolamento, nonché degli artt. 152 del Codice e 10 del d.lgs."
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "l'importo totale della sanzione amministrativa pecuniaria non supera l'importo specificato per la violazione più grave"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "157",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 157 del Codice, di comunicare all'Autorità, nel termine di 30 giorni dalla notifica"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "166",
+   "status": "mentioned",
+   "quote": "con nota del 23 giugno 2026 (prot. n. 97228), notificata ai sensi dell'art. 166, comma 5, del Codice"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "168",
+   "status": "mentioned",
+   "quote": "di cui la Società risponde ai sensi dell'art. 168 Codice, si ritiene di confermare le violazioni"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "154-bis",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 154-bis, comma 3, del Codice e dell'art. 37 del regolamento del Garante"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "152",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 78 del Regolamento, nonché degli artt. 152 del Codice e 10 del d.lgs."
+  }
+ ],
+ "dropped": []
+}

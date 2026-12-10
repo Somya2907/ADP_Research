@@ -1,0 +1,81 @@
+{
+ "case_id": "GM6",
+ "etid": 1747,
+ "chars": 48965,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "37",
+   "status": "violated",
+   "quote": "la formation restreinte conclut que l'article 37.7 du RGPD n'a pas été respecté par le contrôlé"
+  },
+  {
+   "law": "GDPR",
+   "article": "38",
+   "status": "violated",
+   "quote": "la formation restreinte conclut que l'article 38.3 du RGPD n'a pas été respecté par le contrôlé"
+  },
+  {
+   "law": "GDPR",
+   "article": "39",
+   "status": "violated",
+   "quote": "la formation restreinte conclut que l'article 39.1. b) du RGPD n'a pas été respecté par le contrôlé"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "discussed",
+   "quote": "l'article 12.1 du RGPD dispose que le responsable du traitement doit prendre des mesures appropriées pour fournir toute information"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "discussed",
+   "quote": "les informations qui doivent être transmises à la personne concernée figure l'information relative aux coordonnées du DPD, conformément aux articles 13.1.b) et 14.1.b)"
+  },
+  {
+   "law": "GDPR",
+   "article": "14",
+   "status": "discussed",
+   "quote": "les informations qui doivent être transmises à la personne concernée figure l'information relative aux coordonnées du DPD, conformément aux articles 13.1.b) et 14.1.b)"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "la Commission nationale dispose des pouvoirs prévus à l'article 58.2 du RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "imposer une amende administrative en application de l'article 83, en complément ou à la place des mesures visées"
+  },
+  {
+   "law": "Loi du 1er août 2018",
+   "article": "41",
+   "status": "mentioned",
+   "quote": "la loi du 1er août 2018 portant organisation de la Commission nationale pour la protection des données et du régime général sur la protection des données, notamment son article 41"
+  },
+  {
+   "law": "Loi du 1er août 2018",
+   "article": "12",
+   "status": "mentioned",
+   "quote": "Conformément à l'article 12 de la loi du 1er août 2018 portant organisation de la Commission nationale pour la protection des données"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "conformément à l'article 25 du règlement, les principes de « protection des données dès la conception et protection des données par défaut »"
+  },
+  {
+   "law": "GDPR",
+   "article": "30",
+   "status": "mentioned",
+   "quote": "la tenue du registre des activités de traitement visé à l'article 30 du RGPD peut être confiée au DPD"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,183 @@
+{
+ "case_id": "GH3",
+ "etid": 744,
+ "chars": 94789,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "4",
+   "status": "mentioned",
+   "quote": "Yleisen tietosuoja-asetuksen 4 artiklan 7 kohdan mukaan 'rekisterinpitäjällä' tarkoitetaan luonnollista henkilöä tai oikeushenkilöä"
+  },
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "rekisterinpitäjän informointi henkilötietojen käsittelystä suoramarkkinointitarkoituksissa ei ole ollut yleisen tietosuoja-asetuksen 5 artiklan 1 kohdan a alakohdan mukaisesti läpinäkyvää"
+  },
+  {
+   "law": "GDPR",
+   "article": "7",
+   "status": "violated",
+   "quote": "Rekisterinpitäjän keräämä suostumus suoramarkkinointiin ei ole täyttänyt yleisen tietosuoja-asetuksen 4 artiklan 11 kohdan ja 7 artiklan 2 ja 4 kohdan mukaisen suostumuksen edellytyksiä"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "violated",
+   "quote": "rekisterinpitäjä siten ole pyrkinyt helpottamaan rekisteröidyn oikeuksien toteutumista 12 artiklan 2 kohdan edellyttämällä tavalla"
+  },
+  {
+   "law": "GDPR",
+   "article": "14",
+   "status": "violated",
+   "quote": "Rekisterinpitäjä ei ole toiminnassaan mahdollistanut sitä, että rekisteröity pystyy käyttämään yleisen tietosuoja-asetuksen 14 ja 21 artiklan mukaisia rekisteröidyn oikeuksia"
+  },
+  {
+   "law": "GDPR",
+   "article": "21",
+   "status": "violated",
+   "quote": "rekisteröidyt eivät myöskään ole pystyneet käyttämään yleisen tietosuoja-asetuksen 21 artiklan 2 kohdan mukaista oikeutta milloin tahansa vastustaa henkilötietojen käsittelyä suoramarkkinointiin"
+  },
+  {
+   "law": "GDPR",
+   "article": "24",
+   "status": "violated",
+   "quote": "Rekisterinpitäjä on sen lukuun harjoitetussa henkilötietojen käsittelyssä laiminlyönyt 24 artiklan 1 kohdan ja 28 artiklan 1 kohdan mukaiset rekisterinpitäjän velvollisuudet"
+  },
+  {
+   "law": "GDPR",
+   "article": "28",
+   "status": "violated",
+   "quote": "Rekisterinpitäjän ja sen lukuun henkilötietoja käsitelleen alihankkijayrityksen välillä ei ole ollut yleisen tietosuoja-asetuksen 28 artiklan 3 kohdan mukaista henkilötietojen käsittelysopimusta"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "tietosuojavaltuutettu kieltää yleisen tietosuoja-asetuksen 58 artiklan 2 kohdan f alakohdan nojalla pysyvästi käsittelemästä edellä mainitun suostumuksen perusteella kerättyjä henkilötietoja"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "Seuraamuskollegio määrää yleisen tietosuoja-asetuksen 58 artiklan 2 kohdan i alakohdan, 83 artiklan 4 kohdan a alakohdan ja 5 kohdan a ja b alakohtien nojalla"
+  },
+  {
+   "law": "GDPR",
+   "article": "25",
+   "status": "discussed",
+   "quote": "Yleisen tietosuoja-asetuksen 25 artiklassa edellytetään, että rekisterinpitäjä ottaa toiminnassaan huomioon uusimman tekniikan ja toteuttamiskustannukset"
+  },
+  {
+   "law": "GDPR",
+   "article": "31",
+   "status": "mentioned",
+   "quote": "Yleisen tietosuoja-asetuksen 31 artiklan mukaan rekisterinpitäjän ja henkilötietojen käsittelijän sekä tarvittaessa rekisterinpitäjän tai henkilötietojen käsittelijän edustajan on pyynnöstä tehtävä yhteistyötä"
+  },
+  {
+   "law": "GDPR",
+   "article": "32",
+   "status": "mentioned",
+   "quote": "ottaen huomioon rekisterinpitäjän 25 ja 32 artiklan nojalla toteuttamat tekniset ja organisatoriset toimenpiteet"
+  },
+  {
+   "law": "GDPR",
+   "article": "94",
+   "status": "mentioned",
+   "quote": "Henkilötietodirektiivi on kumottu yleisellä tietosuoja-asetuksella, minkä vuoksi asetuksen 94 artiklan mukaan sitä sovelletaan henkilötietodirektiivin sijaan"
+  },
+  {
+   "law": "GDPR",
+   "article": "9",
+   "status": "mentioned",
+   "quote": "Käsittelyn kohteena ei ole ollut 9 artiklan mukaisiin erityisiin henkilötietoryhmiin kuuluvia henkilötietoja"
+  },
+  {
+   "law": "GDPR",
+   "article": "40",
+   "status": "mentioned",
+   "quote": "40 artiklan mukaisten hyväksyttyjen käytännesääntöjen tai 42 artiklan mukaisten hyväksyttyjen sertifiointimekanismien noudattaminen"
+  },
+  {
+   "law": "GDPR",
+   "article": "42",
+   "status": "mentioned",
+   "quote": "40 artiklan mukaisten hyväksyttyjen käytännesääntöjen tai 42 artiklan mukaisten hyväksyttyjen sertifiointimekanismien noudattaminen"
+  },
+  {
+   "law": "Tietosuojalaki",
+   "article": "8",
+   "status": "mentioned",
+   "quote": "Tietosuojalain (1050/2018) 8 §:n mukaan tietosuojavaltuutettu toimii yleisessä tietosuoja-asetuksessa tarkoitettuna kansallisena valvontaviranomaisena"
+  },
+  {
+   "law": "Tietosuojalaki",
+   "article": "24",
+   "status": "mentioned",
+   "quote": "Tietosuojalain 24 §:n mukaan yleisen tietosuoja-asetuksen 83 artiklassa säädetyn hallinnollisen sakon hallinnollinen seuraamusmaksu määrää tietosuojavaltuutetun ja apulaistietosuojavaltuutettujen yhdessä muodostama seuraamuskollegio"
+  },
+  {
+   "law": "Tietosuojalaki",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "Tietosuojalain (1050/2018) 25 §:n mukaan tähän päätökseen voi hakea muutosta valittamalla hallinto-oikeuteen"
+  },
+  {
+   "law": "Laki sähköisen viestinnän palveluista",
+   "article": "200",
+   "status": "violated",
+   "quote": "Rekisterinpitäjän lukuun harjoitettu suoramarkkinointi on ollut sähköisen viestinnän palveluista annetun lain 200 §:n 1 momentin mukaista suoramarkkinointia, johon vaaditaan ennalta annettu suostumus"
+  },
+  {
+   "law": "Laki sähköisen viestinnän palveluista",
+   "article": "305",
+   "status": "mentioned",
+   "quote": "Sähköisen viestinnän palveluista annetun lain 305 §:n 1 momentin 4 kohdan mukaan tietosuojavaltuutettu valvoo suoramarkkinointia koskevien 200 ja 202-204 §:n säännösten noudattamista"
+  },
+  {
+   "law": "Hallintolaki",
+   "article": "25",
+   "status": "mentioned",
+   "quote": "hallintolain (434/2003) 25 §:n nojalla yhdessä"
+  },
+  {
+   "law": "Hallintolaki",
+   "article": "34",
+   "status": "mentioned",
+   "quote": "varattu hallintolain (434/2003) 34 §:ssä tarkoitettu tilaisuus tulla kuulluksi"
+  },
+  {
+   "law": "Hallintolaki",
+   "article": "60",
+   "status": "mentioned",
+   "quote": "Päätös annetaan tiedoksi hallintolain (434/2003) 60 §:n mukaisesti postitse saantitodistusta vastaan"
+  },
+  {
+   "law": "Osakeyhtiölaki",
+   "article": "5",
+   "status": "mentioned",
+   "quote": "osakkeenomistajat tekevät osakeyhtiötä koskevia päätöksiä osakeyhtiölain (624/2006) 5 luvun 1 §:n 2 momentin mukaisesti käyttäen päätösvaltaa yhtiökokouksessa"
+  },
+  {
+   "law": "Konkurssilaki",
+   "article": "3",
+   "status": "mentioned",
+   "quote": "Konkurssilain 3 luvun 1 §:n mukaan konkurssin alettua velallinen menettää oikeuden määrätä konkurssipesään kuuluvasta omaisuudestaan"
+  },
+  {
+   "law": "Konkurssilaki",
+   "article": "14",
+   "status": "mentioned",
+   "quote": "Konkurssilain 14 luvun 8 §:n 1 momentin mukaan pesänhoitaja käsittelee ja päättää asiat, jotka koskevat pesäluettelon tai velallisselvityksen laatimista"
+  },
+  {
+   "law": "Directive 2002/58/EC",
+   "article": "2",
+   "status": "discussed",
+   "quote": "Suostumuksella tarkoitetaan sähköisen viestinnän tietosuojadirektiivissä samaa kuin rekisteröidyn suostumuksella yksilöiden suojelusta henkilötietojen käsittelyssä"
+  }
+ ],
+ "dropped": []
+}

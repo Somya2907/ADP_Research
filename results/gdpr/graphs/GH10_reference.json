@@ -1,0 +1,785 @@
+{
+  "case_id": "GH10",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "BBVA Italian branch established at Corso Vittorio Emanuele 9, Milano, Italy",
+      "polarity": "present",
+      "support_quote": "Banco Bilbao Vizcaya Argentaria S.A., Italian branch, is located at Corso Vittorio Emanuele 9, 20122 Milano, Italy"
+    },
+    {
+      "fid": "F2",
+      "label": "Processing involved contact data for marketing purposes (commercial communications)",
+      "polarity": "present",
+      "support_quote": "The personal data involved were contact data, and the purpose of the processing was marketing"
+    },
+    {
+      "fid": "F3",
+      "label": "Complainant objected to marketing processing on 2 October 2025 and 9 December 2025 via customer service",
+      "polarity": "present",
+      "support_quote": "On 2 October 2025 and again on 9 December 2025, a complainant communicated opposition to the processing of personal data for commercial communications"
+    },
+    {
+      "fid": "F4",
+      "label": "Complainant also deactivated commercial notifications through BBVA app settings (standard procedure)",
+      "polarity": "present",
+      "support_quote": "The complainant had also deactivated commercial notifications through the settings of the BBVA app, which was the standard procedure"
+    },
+    {
+      "fid": "F5",
+      "label": "Customer service stated pop-up notifications could not be removed and advised complainant to ignore them",
+      "polarity": "present",
+      "support_quote": "pop-up notifications could not be removed, advising the complainant to ignore them if not interested"
+    },
+    {
+      "fid": "F6",
+      "label": "At least ten unwanted commercial notifications sent between October 2025 and May 2026",
+      "polarity": "present",
+      "support_quote": "Between October 2025 and May 2026, the complainant received at least ten unwanted commercial notification messages"
+    },
+    {
+      "fid": "F7",
+      "label": "Complaint filed with Garante on 11 March 2026",
+      "polarity": "present",
+      "support_quote": "On 11 March 2026, the Italian Data Protection Authority received a complaint"
+    },
+    {
+      "fid": "F8",
+      "label": "Internal synchronisation failure between opt-out system and CRM acknowledged by controller",
+      "polarity": "present",
+      "support_quote": "the deactivation of commercial notifications had been recorded in its internal systems but had not been synchronised with the CRM unit"
+    },
+    {
+      "fid": "F9",
+      "label": "Processing ceased only on 13 May 2026 after Garante intervention",
+      "polarity": "present",
+      "support_quote": "from 13 May 2026 the user no longer received commercial notifications"
+    },
+    {
+      "fid": "F10",
+      "label": "Technical intervention proved blocking in-app notifications was possible, contradicting customer service",
+      "polarity": "present",
+      "support_quote": "demonstrated that it was in fact possible to block in-app commercial notifications, contradicting what customer service had told the complainant"
+    },
+    {
+      "fid": "F11",
+      "label": "Customer service failed to escalate complainant request to competent internal departments",
+      "polarity": "present",
+      "support_quote": "the customer service failed to communicate the complainant's request to the competent internal departments"
+    },
+    {
+      "fid": "F12",
+      "label": "Controller did not provide complainant with information about actions taken on the objection request",
+      "polarity": "present",
+      "support_quote": "The controller did not provide the complainant with information about actions taken in response to the opposition request"
+    },
+    {
+      "fid": "F13",
+      "label": "Controller argued complainant should have used dedicated data protection email addresses",
+      "polarity": "present",
+      "support_quote": "the complainant should have used the dedicated email addresses for exercising data protection rights"
+    },
+    {
+      "fid": "F14",
+      "label": "Controller adopted remedial measures after the incident including system strengthening and training",
+      "polarity": "present",
+      "support_quote": "it had strengthened the alignment systems between opt-out requests and commercial communications after the incident"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did the controller violate Art. 21(2) and (3) GDPR by continuing direct marketing processing after objection?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did the controller violate Art. 12(2) GDPR by failing to facilitate the exercise of the right to object?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did the controller violate Art. 12(3) GDPR by failing to provide information on action taken within one month?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did the controller violate Art. 12(4) GDPR by failing to inform of reasons for not taking action and available remedies?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did the controller violate Art. 5(1)(a) and 5(2) GDPR (fairness, transparency, accountability)?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I6",
+      "label": "Did the controller violate Art. 24(1) GDPR by failing to implement appropriate technical and organisational measures?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I7",
+      "label": "Did the controller violate Art. 130(1) and (2) of D.Lgs. 196/2003 regarding unsolicited commercial communications?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 21(2)",
+      "label": "Absolute right to object to processing for direct marketing at any time",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 21(3)",
+      "label": "Obligation to cease processing for direct marketing upon objection",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 12(2)",
+      "label": "Controller shall facilitate the exercise of data subject rights under Articles 15 to 22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 12(3)",
+      "label": "Controller shall provide information on action taken within one month of receipt of request",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 12(4)",
+      "label": "If controller does not take action, must inform data subject of reasons and available remedies within one month",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Personal data must be processed lawfully, fairly and in a transparent manner",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability - controller must be responsible for and demonstrate compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller shall implement appropriate technical and organisational measures to ensure compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for violations of data subject rights under Articles 12 to 22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "D.Lgs. 196/2003 Art. 130(1)-(2)",
+      "label": "Automated commercial communications require consent; applies to electronic messages including other types",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2004-01-01"
+    },
+    {
+      "rid": "R11",
+      "citation": "D.Lgs. 196/2003 Art. 166(2)",
+      "label": "Violations of Art. 130(1)-(5) subject to Art. 83(5) GDPR fine tier",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 25(1)",
+      "label": "Data protection by design and by default - implement measures at time of determination of means and at time of processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Processing was for direct marketing (F2). Data subject objected on 2 Oct and 9 Dec 2025 via customer service and app settings (F3, F4). Art. 21(2) grants an absolute right to object at any time to direct marketing processing. The objection was valid regardless of channel used. At least ten commercial notifications continued after objection (F6), violating the right."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6",
+        "F9"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Art. 21(3) requires that once the data subject objects to direct marketing, personal data shall no longer be processed for such purposes. The obligation is unconditional. Processing continued for over seven months (Oct 2025 to May 2026) with at least ten notifications sent. The controller's internal synchronisation failure (F8) does not excuse the breach; the obligation is absolute."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F10",
+        "F11",
+        "F13"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Art. 12(2) requires facilitation of data subject rights. Customer service provided false information that notifications could not be removed (F5), later contradicted by technical intervention (F10). Customer service failed to escalate the request (F11). The controller argued the complainant should have used specific email addresses (F13), imposing formalistic barriers. These actions collectively obstructed rather than facilitated the right to object."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F12"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Art. 12(3) requires the controller to provide information on action taken on a request under Articles 15-22 without undue delay and within one month. The objection requests were made on 2 Oct and 9 Dec 2025 (F3). The controller never provided substantive information about actions taken on the objection (F12). Responses were limited to indicating standard app procedures. The one-month deadline was exceeded without any compliant response."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F5",
+        "F12"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Art. 12(4) requires that if the controller does not take action, it must inform the data subject within one month of: reasons for not acting, right to complain to supervisory authority, and right to judicial remedy. The controller effectively did not take action on the objection. The response of 10 Dec 2025 (F5) did not explain reasons, did not mention the Garante, and did not mention judicial remedies. No compliant communication was ever provided (F12)."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F10",
+        "F12"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(1)(a) requires fair and transparent processing. Providing false information about technical capabilities (F5, contradicted by F10), continuing unwanted marketing (F6), and failing to communicate actions taken (F12) collectively violate the fairness and transparency principle."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F8",
+        "F11"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Art. 5(2) requires the controller to be responsible for and demonstrate compliance. The internal synchronisation failure (F8) and failure to escalate requests (F11) demonstrate the controller could not ensure or demonstrate compliance with Art. 21(3). The controller bears the risk of its own organisational deficiencies."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F8",
+        "F11",
+        "F5"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Art. 24(1) requires appropriate technical and organisational measures. The lack of synchronisation between opt-out recording and CRM systems (F8), failure of customer service escalation procedures (F11), and provision of incorrect information by untrained staff (F5) demonstrate inadequate measures. The controller failed to ensure its processing systems could implement data subject rights effectively."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "Art. 130(1)-(2) of D.Lgs. 196/2003 requires consent for automated commercial communications including electronic messages of any type. In-app commercial notifications are electronic commercial communications. After the complainant objected/withdrew consent (F3, F4), the controller lacked lawful basis. At least ten notifications were sent without consent (F6), violating Art. 130."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A8"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A9"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Ensure complete cessation of commercial communications to the complainant (already implemented from 13 May 2026)",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Provide complainant with complete Art. 12(3) response confirming actions taken on the objection",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "without undue delay"
+    },
+    {
+      "oid": "O3",
+      "label": "Implement real-time synchronisation between opt-out/objection recording systems and all CRM/marketing systems",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Establish documented escalation procedures for all customer-facing channels to process data protection requests",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Train customer service staff on data protection rights, especially Art. 21 right to object, and proper escalation procedures",
+      "required_by": "R8",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Ensure customer service provides accurate information about technical feasibility of exercising data protection rights",
+      "required_by": "R6",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Implement procedures to ensure all data subject requests receive substantive response within one month per Art. 12(3)-(4)",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O8",
+      "label": "Potential administrative fine under Art. 83(5) GDPR and Art. 166(2) D.Lgs. 196/2003 up to EUR 20M or 4% worldwide turnover",
+      "required_by": "R9",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O9",
+      "label": "Document all remedial measures taken and maintain evidence of compliance under accountability principle",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F3",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Data subject objection to direct marketing raises question of Art. 21 compliance"
+    },
+    {
+      "eid": "E2",
+      "src": "F6",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Continued marketing after objection raises Art. 21(3) violation question"
+    },
+    {
+      "eid": "E3",
+      "src": "F5",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "False information about technical impossibility raises Art. 12(2) facilitation question"
+    },
+    {
+      "eid": "E4",
+      "src": "F12",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Failure to inform of actions taken raises Art. 12(3) question"
+    },
+    {
+      "eid": "E5",
+      "src": "F12",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Failure to inform of reasons and remedies raises Art. 12(4) question"
+    },
+    {
+      "eid": "E6",
+      "src": "F8",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Internal synchronisation failure raises Art. 24(1) organisational measures question"
+    },
+    {
+      "eid": "E7",
+      "src": "F6",
+      "dst": "I7",
+      "type": "triggers",
+      "justification": "Continued commercial notifications after objection raises Art. 130 D.Lgs. 196/2003 question"
+    },
+    {
+      "eid": "E8",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Art. 21(2) applied to assess whether objection right was respected"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Art. 21(3) applied to assess obligation to cease processing"
+    },
+    {
+      "eid": "E10",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Art. 12(2) applied to assess facilitation of rights"
+    },
+    {
+      "eid": "E11",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Art. 12(3) applied to assess response obligation"
+    },
+    {
+      "eid": "E12",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Art. 12(4) applied to assess obligation to inform of reasons and remedies"
+    },
+    {
+      "eid": "E13",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Art. 5(1)(a) applied to assess fairness and transparency"
+    },
+    {
+      "eid": "E14",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 5(2) applied to assess accountability"
+    },
+    {
+      "eid": "E15",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 24(1) applied to assess technical and organisational measures"
+    },
+    {
+      "eid": "E16",
+      "src": "R10",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 130 D.Lgs. 196/2003 applied to assess lawfulness of commercial communications"
+    },
+    {
+      "eid": "E17",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Continued processing after objection violates absolute right under Art. 21(2)"
+    },
+    {
+      "eid": "E18",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Failure to cease processing violates unconditional obligation under Art. 21(3)"
+    },
+    {
+      "eid": "E19",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "False information and failure to escalate violate facilitation obligation"
+    },
+    {
+      "eid": "E20",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No substantive response within one month violates Art. 12(3)"
+    },
+    {
+      "eid": "E21",
+      "src": "A5",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "No information about reasons or remedies violates Art. 12(4)"
+    },
+    {
+      "eid": "E22",
+      "src": "A6",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "False information and continued processing violate fairness and transparency"
+    },
+    {
+      "eid": "E23",
+      "src": "A7",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Inability to demonstrate compliance violates accountability"
+    },
+    {
+      "eid": "E24",
+      "src": "A8",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "System and organisational failures violate Art. 24(1)"
+    },
+    {
+      "eid": "E25",
+      "src": "A9",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Commercial communications without consent violate Art. 130"
+    },
+    {
+      "eid": "E26",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Art. 21(3) requires cessation of direct marketing processing"
+    },
+    {
+      "eid": "E27",
+      "src": "R4",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Art. 12(3) requires response to data subject"
+    },
+    {
+      "eid": "E28",
+      "src": "R8",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 24(1) requires appropriate technical measures including system synchronisation"
+    },
+    {
+      "eid": "E29",
+      "src": "R3",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Art. 12(2) requires facilitation procedures across all channels"
+    },
+    {
+      "eid": "E30",
+      "src": "R8",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Art. 24(1) requires organisational measures including staff training"
+    },
+    {
+      "eid": "E31",
+      "src": "R6",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 5(1)(a) requires accurate and transparent communication"
+    },
+    {
+      "eid": "E32",
+      "src": "R4",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 12(3)-(4) requires systematic response procedures"
+    },
+    {
+      "eid": "E33",
+      "src": "R9",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 83(5) provides for administrative fines for violations of Arts. 12-22"
+    },
+    {
+      "eid": "E34",
+      "src": "R7",
+      "dst": "O9",
+      "type": "triggers",
+      "justification": "Art. 5(2) accountability requires documentation of compliance measures"
+    },
+    {
+      "eid": "E35",
+      "src": "F13",
+      "dst": "A3",
+      "type": "supports",
+      "justification": "Controller argument about dedicated channels demonstrates failure to facilitate rather than excusing it"
+    },
+    {
+      "eid": "E36",
+      "src": "F14",
+      "dst": "C7",
+      "type": "distinguishes",
+      "justification": "Remedial measures are mitigating factors for fine quantum but do not negate the violations"
+    },
+    {
+      "eid": "E37",
+      "src": "R11",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 166(2) D.Lgs. 196/2003 confirms Art. 83(5) fine tier applies to Art. 130 violations"
+    },
+    {
+      "eid": "E38",
+      "src": "C1",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "Art. 21 violations support overall non-compliance determination"
+    },
+    {
+      "eid": "E39",
+      "src": "C2",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "Art. 12(2) violation supports overall non-compliance determination"
+    },
+    {
+      "eid": "E40",
+      "src": "C3",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "Art. 12(3)-(4) violations support overall non-compliance determination"
+    },
+    {
+      "eid": "E41",
+      "src": "C4",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "Art. 5 violations support overall non-compliance determination"
+    },
+    {
+      "eid": "E42",
+      "src": "C5",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "Art. 24 violation supports overall non-compliance determination"
+    },
+    {
+      "eid": "E43",
+      "src": "C6",
+      "dst": "C7",
+      "type": "supports",
+      "justification": "Art. 130 violation supports overall non-compliance determination"
+    }
+  ]
+}

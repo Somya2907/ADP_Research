@@ -1,0 +1,111 @@
+{
+ "case_id": "GE5",
+ "kept": [
+  {
+   "fact": "The controller was a subsidiary of a Berlin-based e-commerce group.",
+   "origin": "background",
+   "quote": "Tochtergesellschaft eines Berliner Handelskonzerns"
+  },
+  {
+   "fact": "The company had appointed a data protection officer.",
+   "origin": "conduct",
+   "quote": "Das Unternehmen hatte einen Datenschutzbeauftragten benannt"
+  },
+  {
+   "fact": "The appointed data protection officer was simultaneously the managing director of two service companies.",
+   "origin": "conduct",
+   "quote": "Die Person war gleichzeitig Geschäftsführer von zwei Dienstleistungsgesellschaften"
+  },
+  {
+   "fact": "The two service companies processed personal data on behalf of the very company for which the person served as data protection officer.",
+   "origin": "conduct",
+   "quote": "die im Auftrag genau jenes Unternehmens personenbezogene Daten verarbeiteten, für das er als Datenschutzbeauftragter tätig war"
+  },
+  {
+   "fact": "The two service companies were also part of the same corporate group as the controller.",
+   "origin": "background",
+   "quote": "Diese Dienstleistungsgesellschaften sind ebenfalls Teil des Konzerns"
+  },
+  {
+   "fact": "The two service companies provided customer service and fulfilled orders.",
+   "origin": "background",
+   "quote": "stellen den Kund:innenservice und führen Bestellungen aus"
+  },
+  {
+   "fact": "The data protection officer was required to monitor compliance with data protection law by the service companies that he himself managed as their managing director.",
+   "origin": "conduct",
+   "quote": "die Einhaltung des Datenschutzrechts durch die im Rahmen der Auftragsverarbeitung tätigen Dienstleistungsgesellschaften überwachen, die von ihm selbst als Geschäftsführer geleitet wurden"
+  },
+  {
+   "fact": "The data protection officer was supposed to independently monitor decisions that he himself had made in another function.",
+   "origin": "conduct",
+   "quote": "der Entscheidungen unabhängig kontrollieren sollte, die er selbst in einer anderen Funktion getroffen hatte"
+  },
+  {
+   "fact": "A renewed inspection in 2022 revealed that the same data protection officer was still appointed despite the 2021 warning.",
+   "origin": "conduct",
+   "quote": "Nachdem eine erneute Überprüfung in diesem Jahr ergab, dass der Verstoß trotz der Verwarnung weiterbestand"
+  },
+  {
+   "fact": "The company continued to designate the same data protection officer for almost one year after the warning.",
+   "origin": "conduct",
+   "quote": "die vorsätzliche Weiterbenennung des Datenschutzbeauftragten über fast ein Jahr trotz der bereits erteilten Verwarnung"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The Berlin Commissioner for Data Protection and Freedom of Information (BlnBDI) issued a warning to the company in 2021.",
+   "origin": "assessment",
+   "quote": "Die Aufsichtsbehörde erteilte daher im Jahr 2021 zunächst eine Verwarnung gegen das Unternehmen",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The BlnBDI considered the continued appointment to be intentional.",
+   "origin": "assessment",
+   "quote": "die vorsätzliche Weiterbenennung des Datenschutzbeauftragten über fast ein Jahr",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The BlnBDI found that the dual role constituted a conflict of interest in violation of data protection rules.",
+   "origin": "assessment",
+   "quote": "Die BlnBDI sah in diesem Fall einen Interessenkonflikt und damit einen Verstoß gegen die Datenschutz-Grundverordnung",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The BlnBDI imposed a fine of 525,000 euros on the company on 20 September 2022.",
+   "origin": "sanction",
+   "quote": "ein Bußgeld in Höhe von 525.000 Euro wegen eines Interessenkonflikts des betrieblichen Datenschutzbeauftragten verhängt",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The fine was not yet legally binding at the time of the announcement.",
+   "origin": "sanction",
+   "quote": "Das Bußgeld ist noch nicht rechtskräftig",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The e-commerce group had a turnover in the three-digit millions in the preceding financial year, which was taken into account in calculating the fine.",
+   "origin": "sanction",
+   "quote": "den dreistelligen Millionenumsatz des E-Commerce-Konzerns im vorangegangen Geschäftsjahr",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The significant role of the data protection officer as a contact person for a large number of employees and customers was considered in the fine calculation.",
+   "origin": "sanction",
+   "quote": "die bedeutende Rolle des Datenschutzbeauftragten als Ansprechpartner für die hohe Zahl an Beschäftigten und Kund:innen",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The company cooperated extensively with the BlnBDI, which was considered a mitigating factor.",
+   "origin": "sanction",
+   "quote": "dass das Unternehmen umfangreich mit der BlnBDI zusammengearbeitet",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The company remedied the violation during the ongoing fine proceedings, which was considered a mitigating factor.",
+   "origin": "sanction",
+   "quote": "den Verstoß während des laufenden Bußgeldverfahrens abgestellt hat",
+   "reason": "origin: sanction"
+  }
+ ]
+}

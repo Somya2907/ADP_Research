@@ -1,0 +1,264 @@
+[
+ {
+  "case_id": "GE1",
+  "etid": 583,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE2",
+  "etid": 547,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE3",
+  "etid": 752,
+  "facts_by": "rewrite",
+  "review": true,
+  "unsupported": [],
+  "outcome_hints": [
+   "Mermaids did not restrict access to the email group.",
+   "The charity did not use pseudonymisation or encryption to provide additional protection for the personal data held within the group."
+  ]
+ },
+ {
+  "case_id": "GE4",
+  "etid": 815,
+  "facts_by": "hand-written",
+  "review": true,
+  "unsupported": [],
+  "outcome_hints": [
+   "The company owner did not tell the applicant how his personal data would be used, and did not tell him about his rights over that data."
+  ]
+ },
+ {
+  "case_id": "GE5",
+  "etid": 1398,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE6",
+  "etid": 1561,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE7",
+  "etid": 1600,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE8",
+  "etid": 2833,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE9",
+  "etid": 3063,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GE10",
+  "etid": 3119,
+  "facts_by": "hand-written",
+  "review": true,
+  "unsupported": [
+   "The agreement between the Ministry and the processor contained few terms about how the processor was to handle the candidates' personal data"
+  ],
+  "outcome_hints": [
+   "The Ministry did little to supervise how the processor carried out the publication."
+  ]
+ },
+ {
+  "case_id": "GM1",
+  "etid": 272,
+  "facts_by": "hand-written",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM2",
+  "etid": 501,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM3",
+  "etid": 600,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM4",
+  "etid": 783,
+  "facts_by": "hand-written",
+  "review": true,
+  "unsupported": [
+   "The party gave the people recorded by the cameras little information about how the footage of them was processed."
+  ],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM5",
+  "etid": 846,
+  "facts_by": "hand-written",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM6",
+  "etid": 1100,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM7",
+  "etid": 1706,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GM8",
+  "etid": 1540,
+  "facts_by": "rewrite",
+  "review": true,
+  "unsupported": [],
+  "outcome_hints": [
+   "The DPA found that the controller had failed to implement adequate technical and organizational measures to protect personal data."
+  ]
+ },
+ {
+  "case_id": "GM9",
+  "etid": 3310,
+  "facts_by": "rewrite",
+  "review": true,
+  "unsupported": [
+   "Throughout this period, no separate individual had been designated to serve as data protection officer."
+  ],
+  "outcome_hints": [
+   "The court bailiff's office falls within the public-finance sector."
+  ]
+ },
+ {
+  "case_id": "GM10",
+  "etid": 3397,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH1",
+  "etid": 67,
+  "facts_by": "hand-written",
+  "review": true,
+  "unsupported": [
+   "The school board did not consult the Swedish supervisory authority before starting the trial."
+  ],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH2",
+  "etid": 344,
+  "facts_by": "hand-written",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH3",
+  "etid": 744,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH4",
+  "etid": 821,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH5",
+  "etid": 1668,
+  "facts_by": "hand-written",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH6",
+  "etid": 1891,
+  "facts_by": "hand-written",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH7",
+  "etid": 2113,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH8",
+  "etid": 2148,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ },
+ {
+  "case_id": "GH9",
+  "etid": 2521,
+  "facts_by": "hand-written",
+  "review": true,
+  "unsupported": [],
+  "outcome_hints": [
+   "The hospital had not carried out a data protection impact assessment.",
+   "It did not train its employees on security, and it had no process for applying security updates to its IT equipment."
+  ]
+ },
+ {
+  "case_id": "GH10",
+  "etid": 3267,
+  "facts_by": "rewrite",
+  "review": false,
+  "unsupported": [],
+  "outcome_hints": []
+ }
+]

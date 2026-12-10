@@ -1,0 +1,92 @@
+{
+ "case_id": "GM8",
+ "kept": [
+  {
+   "fact": "Kaufland România SCS is a commercial retail chain operating stores in Romania.",
+   "origin": "background",
+   "quote": "unuia dintre magazinele deținute de acest lanț comercial"
+  },
+  {
+   "fact": "The investigation was initiated following a data breach notification submitted by Kaufland România SCS.",
+   "origin": "background",
+   "quote": "Investigația a fost demarată ca urmare a unei notificări de încălcare a securității datelor care a fost transmisă de operator"
+  },
+  {
+   "fact": "A data subject alerted Kaufland România SCS that a video recording containing images of that person from the parking lot of one of its stores had appeared on the webpage of a local newspaper.",
+   "origin": "complainant_statement",
+   "quote": "a fost sesizat de o persoană vizată asupra faptului că o înregistrare video ce conținea imagini cu persoana sa din parcarea unuia dintre magazinele deținute"
+  },
+  {
+   "fact": "The store manager allowed an employee to access the video monitoring room.",
+   "origin": "conduct",
+   "quote": "managerul de magazin a permis accesul unui angajat în camera de monitorizare"
+  },
+  {
+   "fact": "The employee captured images of the video recordings playing on the monitoring screens using a personal mobile phone.",
+   "origin": "conduct",
+   "quote": "a captat, cu telefonul personal mobil, imagini ale înregistrărilor video ce rulau"
+  },
+  {
+   "fact": "The employee transmitted the captured images to a third party via WhatsApp.",
+   "origin": "conduct",
+   "quote": "le-a transmis prin WhatsApp unui terț"
+  },
+  {
+   "fact": "The third party subsequently published the images through an online publication.",
+   "origin": "conduct",
+   "quote": "Ulterior, imaginile au fost transmise prin postarea acestora de o publicație online"
+  },
+  {
+   "fact": "The published images revealed the image of a person and a vehicle license plate number.",
+   "origin": "conduct",
+   "quote": "au fost dezvăluite imaginea și numărul de înmatriculare al mașinii"
+  },
+  {
+   "fact": "Two data subjects were affected by the incident.",
+   "origin": "conduct",
+   "quote": "fiind afectate de acest incident două persoane vizate"
+  },
+  {
+   "fact": "Kaufland România SCS did not take measures to ensure that individuals acting under its authority who had access to personal data processed them only on its instructions.",
+   "origin": "conduct",
+   "quote": "nu a luat măsuri pentru a se asigura că orice persoană fizică care acționează sub autoritatea sa și care are acces la date cu caracter personal nu le prelucrează decât la cererea sa"
+  },
+  {
+   "fact": "Kaufland România SCS did not implement measures to continuously protect the data.",
+   "origin": "conduct",
+   "quote": "nu a luat măsuri adecvate pentru a proteja în mod continuu datele"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The Romanian National Supervisory Authority completed an investigation of Kaufland România SCS in November 2022.",
+   "origin": "assessment",
+   "quote": "Autoritatea Națională de Supraveghere a finalizat în luna noiembrie 2022 o investigație la Kaufland România SCS",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Kaufland România SCS had not implemented measures to ensure a level of confidentiality and security appropriate to the risk of processing, particularly regarding unauthorized disclosure or unauthorized access to personal data.",
+   "origin": "conduct",
+   "quote": "nu a implementat măsuri tehnice și organizatorice adecvate în vederea asigurării unui nivel de confidențialitate și de securitate corespunzător riscului prelucrării",
+   "reason": "leak: judges the conduct, judges the conduct"
+  },
+  {
+   "fact": "The authority found violations of Article 29 and Article 32(1)(b), (2) and (4) of the GDPR.",
+   "origin": "assessment",
+   "quote": "a constatat încălcarea dispozițiilor art. 29 și art. 32 alin. (1) lit. b) și alin. (2) și alin. (4)",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Kaufland România SCS was fined 14,779.80 lei, equivalent to 3,000 euros.",
+   "origin": "sanction",
+   "quote": "a fost sancționat contravențional cu amendă în cuantum de 14.779,80 de lei (echivalentul a 3000 EURO)",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered Kaufland România SCS to implement instructions prohibiting employees from using personal equipment such as mobile phones and tablets to film, photograph, download, or distribute video recordings via WhatsApp or social networks.",
+   "origin": "sanction",
+   "quote": "măsura corectivă de a implementa instrucțiuni privind interzicerea utilizării echipamentului personal al angajaților (cum sunt: telefonul mobil, tabletele) pentru a filma/realiza fotografii/descărca/distribui înregistrări video",
+   "reason": "origin: sanction"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "case_id": "GE1",
+ "asked": [
+  "GDPR Art. 5",
+  "GDPR Art. 6",
+  "GDPR Art. 13",
+  "GDPR Art. 14"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 5",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 6",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 13",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 14",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

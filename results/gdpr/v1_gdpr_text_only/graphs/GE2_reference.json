@@ -1,0 +1,862 @@
+{
+  "case_id": "GE2",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Both parties located in Spain; complaint filed with AEPD; GDPR applies via Art. 3(1)",
+      "polarity": "present",
+      "support_quote": "A.A.A. filed a complaint with the Spanish Data Protection Agency against B.B.B."
+    },
+    {
+      "fid": "F2",
+      "label": "B.B.B. owns apartment and rented two rooms to A.A.A.; no rental contract with data protection clause",
+      "polarity": "present",
+      "support_quote": "No rental contract with a specific clause on data protection informing about the purpose of data processing was in place"
+    },
+    {
+      "fid": "F3",
+      "label": "B.B.B. installed desktop webcam on hallway furniture; told A.A.A. it only focused on entrance door with sound deactivated",
+      "polarity": "present",
+      "support_quote": "B.B.B. told A.A.A. that the camera only focused on the entrance door for security purposes and that the sound was deactivated"
+    },
+    {
+      "fid": "F4",
+      "label": "Camera actually captured part of the living room (rented space) and recorded sound including private telephone conversations",
+      "polarity": "present",
+      "support_quote": "the camera did not only focus on the entrance door but also captured part of the living room and recorded sound"
+    },
+    {
+      "fid": "F5",
+      "label": "B.B.B. used footage to confront A.A.A. about broken television and to monitor expert visit",
+      "polarity": "present",
+      "support_quote": "B.B.B. used the recorded images to confront A.A.A. about the broken television"
+    },
+    {
+      "fid": "F6",
+      "label": "Camera audio enabled B.B.B. to listen to private telephone conversations held by A.A.A. in the living room",
+      "polarity": "present",
+      "support_quote": "The camera audio capability enabled B.B.B. to listen to private telephone conversations held by A.A.A."
+    },
+    {
+      "fid": "F7",
+      "label": "Data stored on memory card inside camera; B.B.B. sole person with access",
+      "polarity": "present",
+      "support_quote": "the data was stored on a memory card inside the camera and that he was the only person with access"
+    },
+    {
+      "fid": "F8",
+      "label": "No informational sign displayed at entrance indicating video surveillance",
+      "polarity": "present",
+      "support_quote": "No informational sign was displayed at the entrance to the rented premises indicating that the area was under video surveillance"
+    },
+    {
+      "fid": "F9",
+      "label": "B.B.B. acknowledged in police declaration installing camera and viewing images of the incident",
+      "polarity": "present",
+      "support_quote": "B.B.B. acknowledged being responsible for installing the camera in the interior of the room rented to A.A.A."
+    },
+    {
+      "fid": "F10",
+      "label": "B.B.B. claims camera was for burglary deterrence and A.A.A. knew about it from the beginning",
+      "polarity": "disputed",
+      "support_quote": "B.B.B. declared that A.A.A. knew about the camera from the beginning and that it functioned as a deterrent against burglars"
+    },
+    {
+      "fid": "F11",
+      "label": "As of 30 November 2020, no response to proposed resolution and no payment made by B.B.B.",
+      "polarity": "present",
+      "support_quote": "no allegations had been received from B.B.B. in response to the proposed resolution, nor had any payment been made"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Does the household exemption under Art. 2(2)(c) GDPR exclude this processing from the GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did B.B.B. have a valid legal basis under Art. 6(1) GDPR for the video and audio surveillance?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did B.B.B. violate the purpose limitation principle under Art. 5(1)(b) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Did B.B.B. violate the data minimisation principle under Art. 5(1)(c) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did B.B.B. comply with transparency and information obligations under Arts. 5(1)(a), 12, and 13 GDPR and LOPDGDD Art. 22?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did B.B.B. comply with accountability obligations under Art. 5(2) GDPR?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I7",
+      "label": "Did B.B.B. comply with data protection by design and by default under Art. 25 GDPR?",
+      "status": "collateral"
+    },
+    {
+      "iid": "I8",
+      "label": "Did B.B.B. implement appropriate security measures under Art. 32 GDPR?",
+      "status": "collateral"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 2(2)(c)",
+      "label": "Household exemption: GDPR does not apply to processing by a natural person in the course of a purely personal or household activity",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 6(1)",
+      "label": "Lawfulness of processing requires at least one legal basis: consent (a), contract (b), legal obligation (c), vital interests (d), public interest (e), or legitimate interests (f)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 4(11) and Art. 7",
+      "label": "Consent must be freely given, specific, informed, and unambiguous; controller must demonstrate consent was given",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 5(1)(b)",
+      "label": "Purpose limitation: data collected for specified, explicit and legitimate purposes; not further processed incompatibly",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 5(1)(c)",
+      "label": "Data minimisation: data must be adequate, relevant and limited to what is necessary",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 5(1)(a)",
+      "label": "Lawfulness, fairness and transparency principle",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 13(1) and (2)",
+      "label": "Information to be provided where personal data are collected from the data subject: identity, purposes, legal basis, recipients, storage period, rights",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 12(1)",
+      "label": "Transparent information must be provided in concise, transparent, intelligible and easily accessible form",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Accountability: controller must be responsible for and able to demonstrate compliance with Art. 5(1) principles",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "GDPR Art. 25(1) and (2)",
+      "label": "Data protection by design and by default: implement measures to ensure only necessary data processed by default",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R11",
+      "citation": "GDPR Art. 32",
+      "label": "Security of processing: implement appropriate technical and organisational measures for security appropriate to risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R12",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of basic principles including Arts. 5, 6, 7, 9",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 83(5)(b)",
+      "label": "Fines up to EUR 20M or 4% turnover for infringements of data subject rights under Arts. 12-22",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "LOPDGDD Art. 22 (Spain)",
+      "label": "Video surveillance for security requires informational sign at entrance indicating existence of processing, controller identity, and data subject rights",
+      "authority": "binding",
+      "jurisdiction": "Spain",
+      "effective_as_of": "2018-12-06"
+    },
+    {
+      "rid": "R15",
+      "citation": "CJEU C-212/13 Rynes",
+      "label": "Video surveillance extending beyond the private sphere of the person operating the system is not a purely personal or household activity",
+      "authority": "persuasive",
+      "jurisdiction": "EU",
+      "effective_as_of": "2014-12-11"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F2",
+        "F3",
+        "F4",
+        "F6",
+        "F9"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "B.B.B. claims the camera is in his private home. However, the rented rooms are A.A.A.'s private living space. The camera surveils the tenant's living area and records audio of private conversations. Per CJEU Rynes, surveillance extending beyond the controller's own private sphere is not a purely personal or household activity. B.B.B. acts as landlord surveilling a tenant's space. The household exemption does not apply; the GDPR applies in full."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "No valid legal basis exists. Consent fails because A.A.A. was misled about scope (told entrance-only, no sound) so consent was not informed or specific per Art. 4(11). Contract basis fails as no rental contract existed with data protection terms and surveillance is not necessary for a rental. Legitimate interests fails the balancing test: continuous video and audio surveillance of a tenant's private living space, capturing private conversations, is grossly disproportionate to any security interest and overridden by A.A.A.'s fundamental rights to privacy and data protection."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F10"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Even if A.A.A. was aware of the camera, she was told it only covered the entrance door with sound deactivated. This is materially false. Consent under Art. 4(11) requires it to be informed and specific. A.A.A. was not informed of the true scope. B.B.B. cannot demonstrate valid consent per Art. 7(1). No written consent exists."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F3",
+        "F5",
+        "F6"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "B.B.B. stated the purpose was security/burglary deterrence. However, footage was used to confront A.A.A. about a broken television, to monitor an expert visit, and to listen to private conversations. These uses are incompatible with the stated security purpose. The purpose limitation principle is violated."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Even accepting the stated security purpose, the camera captured the living room (rented space) and recorded audio including private telephone conversations. A camera focused solely on the entrance door without audio would suffice for entrance security. The data collected was excessive and not limited to what was necessary. Data minimisation is violated."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "B.B.B. affirmatively misled A.A.A. about the camera's scope and audio capability. Rather than being transparent, B.B.B. actively deceived the data subject. This is the antithesis of the transparency principle under Art. 5(1)(a)."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F2",
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "No Art. 13 information was provided at any point. No privacy notice was given. No rental contract contained data protection information. A.A.A. was never informed of: the controller's identity in a data protection context, the purposes and legal basis, storage periods, data subject rights, or any other Art. 13 required information."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F3",
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "No transparent information was provided in any form. The only information given was affirmatively misleading (entrance-only, no sound). Art. 12(1) requires concise, transparent, intelligible and easily accessible information. This was entirely absent."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R14",
+      "fact_refs": [
+        "F8"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "LOPDGDD Art. 22 requires an informational sign at the entrance indicating video surveillance, controller identity, and data subject rights. No such sign was displayed. Spanish national law supplementing the GDPR is violated."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F2",
+        "F7",
+        "F8",
+        "F11"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "B.B.B. has demonstrated no ability to show compliance with any data protection principle. No documentation, no privacy notices, no records, no legal basis analysis. B.B.B. failed to respond to the proposed resolution. The accountability principle under Art. 5(2) is violated."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F3",
+        "F4",
+        "F6"
+      ],
+      "issue_ref": "I7",
+      "result": "violated",
+      "reasoning": "B.B.B. took no measures to implement data protection by design or by default. The camera was configured to capture the living room and record audio without any consideration of data minimisation. Art. 25(2) requires that by default only necessary personal data are processed. This was not ensured."
+    },
+    {
+      "aid": "A12",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F7"
+      ],
+      "issue_ref": "I8",
+      "result": "violated",
+      "reasoning": "Data stored on a memory card with no documented security measures. No evidence of encryption, access controls, retention policies, or any technical or organisational measures. For recordings of a person's private living space including audio of conversations, this is inadequate under Art. 32."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A2",
+        "A3"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A5"
+      ]
+    },
+    {
+      "cid": "C5",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7",
+        "A8",
+        "A9"
+      ]
+    },
+    {
+      "cid": "C6",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A10"
+      ]
+    },
+    {
+      "cid": "C7",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A11"
+      ]
+    },
+    {
+      "cid": "C8",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A12"
+      ]
+    },
+    {
+      "cid": "C9",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Immediately cease all video and audio surveillance of A.A.A.'s rented living space; reconfigure any remaining camera to capture only the entrance door with audio disabled",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O2",
+      "label": "Erase all recorded footage and audio captured from the rented living space including copies on memory cards, unless retention required for defence of legal claims under Art. 17(3)(e)",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "immediate"
+    },
+    {
+      "oid": "O3",
+      "label": "If any surveillance continues, provide A.A.A. with a complete privacy notice complying with Art. 13 GDPR including controller identity, purposes, legal basis, storage period, and data subject rights",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "before any continued processing"
+    },
+    {
+      "oid": "O4",
+      "label": "Install informational sign at entrance to rented premises indicating video surveillance, controller identity, and data subject rights per LOPDGDD Art. 22",
+      "required_by": "R14",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": "before any continued processing"
+    },
+    {
+      "oid": "O5",
+      "label": "Identify and document a valid legal basis under Art. 6(1) before any continued processing; if relying on legitimate interests, conduct and document a balancing test",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "before any continued processing"
+    },
+    {
+      "oid": "O6",
+      "label": "Implement data protection by design and by default: configure surveillance to collect only minimum necessary data, limit camera angle, disable audio, set retention periods, implement access controls",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "before any continued processing"
+    },
+    {
+      "oid": "O7",
+      "label": "Implement appropriate technical and organisational security measures under Art. 32 including encryption, access controls, defined retention periods with automatic deletion",
+      "required_by": "R11",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": "before any continued processing"
+    },
+    {
+      "oid": "O8",
+      "label": "Comply with any administrative fine imposed by the AEPD pursuant to Art. 83(5)(a) and (b) GDPR",
+      "required_by": "R12",
+      "status": "mandatory",
+      "jurisdiction": "Spain",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F2",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Landlord-tenant relationship raises question whether household exemption applies"
+    },
+    {
+      "eid": "E2",
+      "src": "F4",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Surveillance of tenant's living space extends beyond controller's private sphere"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Scope of surveillance raises question of legal basis"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Audio recording of private conversations raises lawfulness question"
+    },
+    {
+      "eid": "E5",
+      "src": "F5",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Use of footage for non-security purposes raises purpose limitation issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F4",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Excessive scope of surveillance raises data minimisation issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F3",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Misleading information about camera scope raises transparency issue"
+    },
+    {
+      "eid": "E8",
+      "src": "F8",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Absence of signage raises transparency issue under LOPDGDD"
+    },
+    {
+      "eid": "E9",
+      "src": "R1",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Household exemption rule applied to landlord surveillance facts"
+    },
+    {
+      "eid": "E10",
+      "src": "R15",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "CJEU Rynes precedent applied to determine household exemption inapplicable"
+    },
+    {
+      "eid": "E11",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Lawfulness requirement applied to assess all potential legal bases"
+    },
+    {
+      "eid": "E12",
+      "src": "R3",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Consent conditions applied to assess whether valid consent existed"
+    },
+    {
+      "eid": "E13",
+      "src": "R4",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Purpose limitation principle applied to secondary uses of footage"
+    },
+    {
+      "eid": "E14",
+      "src": "R5",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Data minimisation principle applied to scope of surveillance"
+    },
+    {
+      "eid": "E15",
+      "src": "R6",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Transparency principle applied to misleading information given"
+    },
+    {
+      "eid": "E16",
+      "src": "R7",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 13 information obligations applied to absence of privacy notice"
+    },
+    {
+      "eid": "E17",
+      "src": "R8",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Art. 12 transparent communication applied to absence of information"
+    },
+    {
+      "eid": "E18",
+      "src": "R14",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "LOPDGDD Art. 22 signage requirement applied to absence of sign"
+    },
+    {
+      "eid": "E19",
+      "src": "R9",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Accountability principle applied to B.B.B.'s inability to demonstrate compliance"
+    },
+    {
+      "eid": "E20",
+      "src": "R10",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Data protection by design applied to camera configuration"
+    },
+    {
+      "eid": "E21",
+      "src": "R11",
+      "dst": "A12",
+      "type": "applies-to",
+      "justification": "Security of processing applied to memory card storage without safeguards"
+    },
+    {
+      "eid": "E22",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Household exemption does not apply; GDPR applies in full"
+    },
+    {
+      "eid": "E23",
+      "src": "A2",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "No valid legal basis established under any ground of Art. 6(1)"
+    },
+    {
+      "eid": "E24",
+      "src": "A3",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Consent was not informed or specific; cannot be demonstrated"
+    },
+    {
+      "eid": "E25",
+      "src": "A4",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Footage used for purposes incompatible with stated security purpose"
+    },
+    {
+      "eid": "E26",
+      "src": "A5",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Surveillance scope excessive relative to stated purpose"
+    },
+    {
+      "eid": "E27",
+      "src": "A6",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Active deception violates transparency principle"
+    },
+    {
+      "eid": "E28",
+      "src": "A7",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "Complete absence of Art. 13 information"
+    },
+    {
+      "eid": "E29",
+      "src": "A8",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No transparent communication provided"
+    },
+    {
+      "eid": "E30",
+      "src": "A9",
+      "dst": "C5",
+      "type": "fails-element",
+      "justification": "No informational signage per Spanish law"
+    },
+    {
+      "eid": "E31",
+      "src": "A10",
+      "dst": "C6",
+      "type": "fails-element",
+      "justification": "Cannot demonstrate compliance with any principle"
+    },
+    {
+      "eid": "E32",
+      "src": "A11",
+      "dst": "C7",
+      "type": "fails-element",
+      "justification": "No data protection by design or default measures taken"
+    },
+    {
+      "eid": "E33",
+      "src": "A12",
+      "dst": "C8",
+      "type": "fails-element",
+      "justification": "Inadequate security measures for sensitive recordings"
+    },
+    {
+      "eid": "E34",
+      "src": "R2",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Unlawful processing must cease immediately"
+    },
+    {
+      "eid": "E35",
+      "src": "R2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Unlawfully obtained data must be erased"
+    },
+    {
+      "eid": "E36",
+      "src": "R7",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Art. 13 information must be provided for any continued processing"
+    },
+    {
+      "eid": "E37",
+      "src": "R14",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "LOPDGDD Art. 22 requires informational signage"
+    },
+    {
+      "eid": "E38",
+      "src": "R2",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Valid legal basis must be established before any continued processing"
+    },
+    {
+      "eid": "E39",
+      "src": "R10",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Art. 25 requires data protection by design and by default"
+    },
+    {
+      "eid": "E40",
+      "src": "R11",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Art. 32 requires appropriate security measures"
+    },
+    {
+      "eid": "E41",
+      "src": "R12",
+      "dst": "O8",
+      "type": "triggers",
+      "justification": "Art. 83(5) fines applicable for violations of Arts. 5, 6, 7, 12-22"
+    },
+    {
+      "eid": "E42",
+      "src": "C2",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Unlawful processing supports overall non-compliance determination"
+    },
+    {
+      "eid": "E43",
+      "src": "C3",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Purpose limitation violation supports overall non-compliance"
+    },
+    {
+      "eid": "E44",
+      "src": "C4",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Data minimisation violation supports overall non-compliance"
+    },
+    {
+      "eid": "E45",
+      "src": "C5",
+      "dst": "C9",
+      "type": "supports",
+      "justification": "Transparency violations support overall non-compliance"
+    },
+    {
+      "eid": "E46",
+      "src": "F10",
+      "dst": "A3",
+      "type": "contradicts",
+      "justification": "B.B.B. claims A.A.A. knew about camera but this does not establish informed specific consent given misleading information about scope"
+    }
+  ]
+}

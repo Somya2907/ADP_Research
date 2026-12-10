@@ -1,0 +1,57 @@
+{
+ "case_id": "GM11",
+ "asked": [
+  "GDPR Art. 9",
+  "GDPR Art. 25",
+  "GDPR Art. 28",
+  "GDPR Art. 30",
+  "GDPR Art. 44",
+  "GDPR Art. 45",
+  "GDPR Art. 46",
+  "DPA 2018 Art. 10"
+ ],
+ "answers": [
+  {
+   "provision": "GDPR Art. 9",
+   "status": "not_violated",
+   "quote": "Article 9 GDPR prohibits the processing of 'special categories of personal data' unless certain conditions are met.",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 25",
+   "status": "not_decided",
+   "quote": "the degree of responsibility of the controller or processor taking into account technical and organisational measures implemented by them pursuant to Articles 25 and 32",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 28",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 30",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 44",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 45",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "GDPR Art. 46",
+   "status": "not_addressed",
+   "grounded": true
+  },
+  {
+   "provision": "DPA 2018 Art. 10",
+   "status": "not_addressed",
+   "grounded": true
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "case_id": "GM1",
+ "kept": [
+  {
+   "fact": "TUiR WARTA S.A. is an insurance and reinsurance company with its registered office in Warsaw.",
+   "origin": "background",
+   "quote": "TUiR WARTA S.A. z siedzibą w W."
+  },
+  {
+   "fact": "An insurance agent (P. U. J. K. based in O.) acted as a data processor for TUiR WARTA S.A.",
+   "origin": "background",
+   "quote": "agenta ubezpieczeniowego (P. U. J. K. z siedzibą w O.), będącego podmiotem przetwarzającym dla TUiR WARTA S.A."
+  },
+  {
+   "fact": "The insurance agent sent an insurance policy by email to an unauthorized recipient.",
+   "origin": "conduct",
+   "quote": "wysłaniu pocztą elektroniczną przez agenta ubezpieczeniowego polisy ubezpieczeniowej zawierającej dane osobowe do nieuprawnionego adresata"
+  },
+  {
+   "fact": "The breach resulted in the disclosure of personal data of two persons, including first names, surnames, residential or correspondence addresses, PESEL numbers, telephone numbers, email addresses, and information about the insurance subject (a passenger car), insurance scope, payments, assignment, and additional contractual provisions.",
+   "origin": "conduct",
+   "quote": "doszło do naruszenia poufności danych dwóch osób w zakresie imion, nazwisk, adresów zamieszkania lub korespondencyjnych, numerów PESEL, numerów telefonów, adresów poczty elektronicznej"
+  },
+  {
+   "fact": "The breach occurred because the customer provided an incorrect email address to the insurance agent.",
+   "origin": "conduct",
+   "quote": "klient sam podał błędny adres poczty elektronicznej, na który został wysłany dokument polisy ubezpieczeniowej"
+  },
+  {
+   "fact": "The unauthorized recipient who received the policy informed the supervisory authority about the breach in May 2020.",
+   "origin": "complainant_statement",
+   "quote": "O naruszeniu ochrony danych osobowych organ nadzorczy został poinformowany przez nieuprawnionego adresata"
+  },
+  {
+   "fact": "The unauthorized recipient also contacted the company about the incident.",
+   "origin": "complainant_statement",
+   "quote": "nieuprawniony odbiorca zwrócił się do Spółki, a więc można wnioskować, iż jest on świadomy przepisów"
+  },
+  {
+   "fact": "The company learned about the breach in May 2020 from the unauthorized recipient.",
+   "origin": "conduct",
+   "quote": "informacja o zdarzeniu została jej przesłana […] maja 2020 r. przez nieuprawnionego odbiorcę"
+  },
+  {
+   "fact": "In June 2020, the President of UODO wrote to the company asking whether a risk analysis regarding the rights and freedoms of natural persons had been carried out in connection with the sending of electronic correspondence to an unauthorized recipient.",
+   "origin": "authority_request",
+   "quote": "zwrócił się do Spółki o wyjaśnienie, czy w związku z wysyłką korespondencji elektronicznej do nieuprawnionego odbiorcy została dokonana analiza pod kątem ryzyka"
+  },
+  {
+   "fact": "In the letter, the President of UODO indicated to the company how it could report the breach and requested explanations within 7 days of receiving the letter.",
+   "origin": "authority_request",
+   "quote": "Prezes UODO wskazał Spółce, w jaki sposób może dokonać zgłoszenia naruszenia oraz wezwał do złożenia wyjaśnień w terminie 7 dni"
+  },
+  {
+   "fact": "In its July 2020 reply, the company confirmed that the personal data breach involving disclosure to an unauthorized recipient had occurred.",
+   "origin": "controller_reply",
+   "quote": "Spółka pismem z dnia […] lipca 2020 r. potwierdziła, że naruszenie ochrony danych osobowych polegające na udostępnieniu danych osobowych nieuprawnionemu odbiorcy miało miejsce"
+  },
+  {
+   "fact": "The company argued that the customer had provided the wrong email address, so the breach was caused by the customer's error.",
+   "origin": "controller_statement",
+   "quote": "klient sam podał błędny adres poczty elektronicznej, na który został wysłany dokument polisy ubezpieczeniowej"
+  },
+  {
+   "fact": "The company argued that the unauthorized recipient's act of contacting the company showed awareness of the regulations and the importance of the information received, suggesting low probability of misuse.",
+   "origin": "controller_statement",
+   "quote": "nieuprawniony odbiorca zwrócił się do Spółki, a więc można wnioskować, iż jest on świadomy przepisów i wagi informacji, jakie otrzymał"
+  },
+  {
+   "fact": "The company sent a request to the unauthorized recipient asking for permanent deletion of the message and confirmation of its deletion.",
+   "origin": "conduct",
+   "quote": "skierowania do nieuprawnionego odbiorcy prośby o trwałe usunięcie wiadomości wraz z prośbą o informację zwrotną potwierdzającą jej usunięcie"
+  },
+  {
+   "fact": "In August 2020, the President of UODO sent a second letter to the company explaining that a breach of data security includes both intentional and unintentional events, and that the customer's error did not change the qualification of the event as a data breach.",
+   "origin": "authority_request",
+   "quote": "fakt, iż do naruszenia doszło w wyniku błędu klienta, który przekazał agentowi nieprawidłowy adres mailowy, nie może mieć wpływu na ocenę tego zdarzenia"
+  },
+  {
+   "fact": "In the August 2020 letter, the President of UODO pointed out that the breach involved PESEL numbers together with names, addresses, phone numbers, and email addresses, and again requested the company to carry out a risk analysis and provide explanations within 7 days.",
+   "origin": "authority_request",
+   "quote": "ponownie wezwał Spółkę do wykonania analizy pod kątem ryzyka naruszenia praw i wolności osób fizycznych"
+  },
+  {
+   "fact": "The company submitted a completed risk assessment form and correspondence with the unauthorized recipient as evidence.",
+   "origin": "controller_reply",
+   "quote": "Spółka przedstawiła wypełniony formularz do oceny ryzyka oraz korespondencję z nieuprawnionym odbiorcą"
+  },
+  {
+   "fact": "Despite the two letters from the President of UODO, the company did not report the data breach to the supervisory authority and did not notify the affected data subjects.",
+   "origin": "conduct",
+   "quote": "Wobec braku zgłoszenia naruszenia ochrony danych osobowych Prezesowi Urzędu Ochrony Danych Osobowych oraz braku zawiadomienia o naruszeniu ochrony danych osobowych osób"
+  },
+  {
+   "fact": "Only after the initiation of administrative proceedings, in October 2020, the company reported the personal data breach to the President of UODO.",
+   "origin": "conduct",
+   "quote": "w dniu […] października 2020 r. Spółka zgłosiła Prezesowi UODO naruszenie ochrony danych osobowych"
+  },
+  {
+   "fact": "In October 2020, the company notified two individuals affected by the breach about the personal data breach.",
+   "origin": "conduct",
+   "quote": "[…] października 2020 r. Spółka zawiadomiła dwie osoby, których dane dotyczą, o naruszeniu ochrony danych osobowych"
+  },
+  {
+   "fact": "Approximately five months elapsed between the company learning of the breach in May 2020 and its reporting the breach and notifying the data subjects in October 2020.",
+   "origin": "conduct",
+   "quote": "Od powzięcia przez Spółkę informacji o naruszeniu ochrony danych osobowych ([…] maja 2020 r.) do wywiązania się przez nią z obowiązków upłynęło pięć miesięcy"
+  },
+  {
+   "fact": "The company had not implemented email address verification or encryption of files containing personal data sent by email at the time of the breach.",
+   "origin": "conduct",
+   "quote": "brakiem wdrożenia lub nieprawidłowym wdrożeniem przez Spółkę środków organizacyjnych i technicznych zapewniających bezpieczeństwo danych, tj. weryfikacji adresów mailowych wskazywanych przez klientów czy szyfrowania plików"
+  },
+  {
+   "fact": "In the breach notification form submitted after the proceedings were initiated, the company indicated it would conduct a conversation with the agent and train agency staff on the necessity of encrypting electronic correspondence and verifying customer contact data.",
+   "origin": "conduct",
+   "quote": "zdecydował się na przeprowadzenie z agentem rozmowy oraz przeszkolenie pracowników placówki agencyjnej, które uwzględnią konieczność szyfrowania korespondencji elektronicznej"
+  },
+  {
+   "fact": "In the past, the company had reported similar or comparable breaches to the President of UODO.",
+   "origin": "conduct",
+   "quote": "w przypadku naruszeń zbliżonych lub podobnych do omawianego – Spółka zgłaszała je Prezesowi UODO"
+  },
+  {
+   "fact": "The company processes personal data of a very large number of clients on a mass scale.",
+   "origin": "background",
+   "quote": "Spółka, profesjonalnie i na skalę masową przetwarzająca dane osobowe"
+  },
+  {
+   "fact": "The company submitted its financial statement for the period from January 2019 to December 2019 to UODO in October 2020.",
+   "origin": "controller_reply",
+   "quote": "sprawozdanie finansowe Spółki za okres od […] stycznia 2019 roku do […] grudnia 2019 roku, przesłane do UODO w dniu […] października 2020 r."
+  },
+  {
+   "fact": "The decision was dated 9 December 2020.",
+   "origin": "background",
+   "quote": "Warszawa, dnia 09 grudnia 2020 r."
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The company stated it had conducted a risk assessment and concluded that notification to the supervisory authority was not required.",
+   "origin": "controller_statement",
+   "quote": "została dokonana ocena pod kątem ryzyka naruszenia praw i wolności osób fizycznych. Na jej podstawie Spółka uznała, iż nie doszło do naruszenia skutkującego koniecznością zawiadomienia Prezesa UODO",
+   "reason": "leak: reports the authority's finding"
+  },
+  {
+   "fact": "In its September 2020 reply, the company again stated that in its assessment there was no high risk to the rights and freedoms of the data subjects.",
+   "origin": "controller_reply",
+   "quote": "Spółka ponownie wskazała, że w jej ocenie w przedmiotowym przypadku nie wystąpiło wysokie ryzyko naruszenia praw i wolności osób",
+   "reason": "leak: uses the regulator's legal standard"
+  },
+  {
+   "fact": "In October 2020, the President of UODO initiated administrative proceedings against the company.",
+   "origin": "assessment",
+   "quote": "w dniu […] października 2020 r. Prezes UODO wszczął wobec Spółki postępowanie administracyjne",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The breach also involved a violation of insurance secrecy under the Act on Insurance and Reinsurance Activity.",
+   "origin": "assessment",
+   "quote": "naruszenie wiąże się również, zgodnie z art. 35 ust. 1 ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej, z naruszeniem tajemnicy ubezpieczeniowej",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority assessed that the company's decision not to notify was intentional, as it consciously decided not to report despite receiving information from the unauthorized recipient and letters from the authority.",
+   "origin": "assessment",
+   "quote": "Spółka podjęła świadomą decyzję, by początkowo nie zawiadamiać o naruszeniu Prezesa UODO, jak i osób, których dane dotyczą",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the company's cooperation with the supervisory authority to be unsatisfactory.",
+   "origin": "assessment",
+   "quote": "Prezes UODO uznał za niezadowalającą współpracę z nim ze strony Spółki",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found that the disclosed data, while not special category data, had a wide scope that posed a high risk to the rights and freedoms of the data subjects.",
+   "origin": "assessment",
+   "quote": "ich szeroki zakres wiąże się z wysokim ryzykiem naruszenia praw i wolności osób fizycznych",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority noted that requesting the unauthorized recipient to delete the correspondence did not guarantee actual deletion or prevent future misuse.",
+   "origin": "assessment",
+   "quote": "Nie ma bowiem pewności, że przed tymi czynnościami osoba ta nie wykonała np. kserokopii lub też nie utrwaliła zawartych w treści dokumentu danych osobowych w inny sposób",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the unauthorized recipient could not be treated as a 'trusted recipient' in this case.",
+   "origin": "assessment",
+   "quote": "W przedmiotowej sprawie nie ma jednak podstaw, by nieuprawnionego odbiorcę uznać i traktować jako „odbiorcę zaufanego",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered as a mitigating factor that only two persons were affected by the breach, which was a small number given the company's large-scale processing activities.",
+   "origin": "sanction",
+   "quote": "naruszenie dotyczyło danych osobowych tylko dwóch osób. Taką liczba osób dotkniętych naruszeniem należy uznać za niewielką",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered as a mitigating factor that the company had asked the unauthorized recipient to permanently delete the correspondence before reporting the breach.",
+   "origin": "sanction",
+   "quote": "Spółka, zanim jeszcze dokonała zgłoszenia naruszenia, zwróciła się do niewłaściwego odbiorcy z prośbą o trwałe usunięcie otrzymanej korespondencji",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered the long duration of the breach (five months) as an aggravating factor.",
+   "origin": "sanction",
+   "quote": "Za okoliczność obciążającą Prezes UODO uznaje długi czas trwania naruszenia",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered the intentional character of the violation as an aggravating factor.",
+   "origin": "sanction",
+   "quote": "Spółka podjęła świadomą decyzję, by początkowo nie zawiadamiać o naruszeniu",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered the company's past practice of reporting similar breaches as evidence that it was aware of its obligation to report.",
+   "origin": "sanction",
+   "quote": "miała świadomość, że również i tym razem powinna zrealizować ten obowiązek",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority considered the manner in which it learned of the breach — from the unauthorized recipient rather than from the controller — as an aggravating factor.",
+   "origin": "sanction",
+   "quote": "Prezes UODO nie został poinformowany zgodnie z przewidzianą dla takich właśnie sytuacji procedurą",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority imposed an administrative fine of 85,588 PLN (equivalent to 20,000 EUR) on TUiR WARTA S.A.",
+   "origin": "sanction",
+   "quote": "nakłada na TUiR WARTA S.A. z siedzibą w W. karę pieniężną w wysokości 85 588 złotych",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority determined the fine was proportionate to the company's financial situation and would not cause significant negative consequences such as major staff reductions or substantial revenue decline.",
+   "origin": "sanction",
+   "quote": "jest ona proporcjonalna do sytuacji finansowej Spółki i nie będzie stanowiła dla niej obciążenia",
+   "reason": "origin: sanction"
+  }
+ ]
+}

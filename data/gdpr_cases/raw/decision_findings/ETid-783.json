@@ -1,0 +1,105 @@
+{
+ "case_id": "GM4",
+ "etid": 783,
+ "chars": 17747,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "por la presunta infracción del art. 5.1 c) RGPD, infracción tipificad en al art. 83.5 a) RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "13",
+   "status": "violated",
+   "quote": "por la presunta infracción del art. 13 RGPD, infracción tipificada en el art.83.5 b) RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "Las infracciones de las disposiciones siguientes se sancionarán, de acuerdo con el apartado 2, con multas administrativas de 20 000 000 EUR como máximo"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "En virtud de los poderes que el artículo 58.2 del RGPD reconoce a cada autoridad de control"
+  },
+  {
+   "law": "GDPR",
+   "article": "12",
+   "status": "mentioned",
+   "quote": "El deber de información previsto en el artículo 12 del Reglamento (UE) 2016/679 se entenderá cumplido"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "47",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47 y 48 de la LOPDGDD, la Directora de la Agencia"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "48",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47 y 48 de la LOPDGDD, la Directora de la Agencia"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "22",
+   "status": "discussed",
+   "quote": "El art. 22.4 LOPDGDD dispone lo siguiente: \"El deber de información previsto en el artículo 12"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "50",
+   "status": "mentioned",
+   "quote": "De conformidad con lo establecido en el artículo 50 de la LOPDGDD, la presente Resolución se hará pública"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "64",
+   "status": "mentioned",
+   "quote": "Transcurrido ese plazo se producirá su caducidad y, en consecuencia, el archivo de actuaciones; de conformidad con lo establecido en el artículo 64 de la LOPDGDD"
+  },
+  {
+   "law": "LPACAP",
+   "article": "85",
+   "status": "mentioned",
+   "quote": "DECLARAR la terminación del procedimiento PS/00277/2021, de conformidad con lo establecido en el artículo 85 de la LPACAP"
+  },
+  {
+   "law": "LPACAP",
+   "article": "64",
+   "status": "mentioned",
+   "quote": "a los efectos previstos en el art. 64.2 b) de la ley 39/2015, de 1 de octubre"
+  },
+  {
+   "law": "LPACAP",
+   "article": "112",
+   "status": "mentioned",
+   "quote": "conforme a lo establecido en el artículo 112.1 de la LPACAP, contra el presente acto no cabe recurso administrativo alguno"
+  },
+  {
+   "law": "LPACAP",
+   "article": "114",
+   "status": "mentioned",
+   "quote": "que pone fin a la vía administrativa según lo preceptuado por el art. 114.1.c) de la Ley 39/2015"
+  },
+  {
+   "law": "LRJSP",
+   "article": "23",
+   "status": "mentioned",
+   "quote": "podrá ser recusado, en su caso, conforme a lo establecido en los artículos 23 y 24 de la Ley 40/2015"
+  },
+  {
+   "law": "LRJSP",
+   "article": "24",
+   "status": "mentioned",
+   "quote": "podrá ser recusado, en su caso, conforme a lo establecido en los artículos 23 y 24 de la Ley 40/2015"
+  }
+ ],
+ "dropped": []
+}

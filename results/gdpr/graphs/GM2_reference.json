@@ -1,0 +1,767 @@
+{
+  "case_id": "GM2",
+  "source": "reference",
+  "model_name": "claude-opus-4-6",
+  "agent_id": null,
+  "facts": [
+    {
+      "fid": "F1",
+      "label": "Regione Lazio is a public authority in Italy acting as data controller for the ReCUP healthcare-booking call center, processing health data of data subjects in Lazio",
+      "polarity": "present",
+      "support_quote": "Regione Lazio ReCUP call center service for booking regional healthcare"
+    },
+    {
+      "fid": "F2",
+      "label": "Since 1999, Cooperativa Capodarco operated the ReCUP call center, processing personal data including health data of numerous data subjects",
+      "polarity": "present",
+      "support_quote": "Since 1999, Regione Lazio ReCUP call center service had been operated by Cooperativa Capodarco"
+    },
+    {
+      "fid": "F3",
+      "label": "In 2003, Regione Lazio entered convention with Laziomatica (now Laziocrea) for managing regional information system; in 2005 entrusted it with ReCUP management",
+      "polarity": "present",
+      "support_quote": "In 2003, Regione Lazio entered into a convention with Laziomatica"
+    },
+    {
+      "fid": "F4",
+      "label": "In 2006, Laziomatica was designated as data processor by Regione Lazio; in 2008, Lait S.p.A. (processor) designated Cooperativa Capodarco as processor",
+      "polarity": "present",
+      "support_quote": "In 2006, Laziomatica was designated as a data processor by Regione Lazio for ReCUP activities"
+    },
+    {
+      "fid": "F5",
+      "label": "From 1999 to January 2019 (approx. 20 years), Regione Lazio never designated Cooperativa Capodarco as processor nor provided written instructions",
+      "polarity": "present",
+      "support_quote": "From 1999 until that January 2019 designation, Regione Lazio did not itself designate Cooperativa Capodarco"
+    },
+    {
+      "fid": "F6",
+      "label": "In April 2018, Laziocrea designated Cooperativa Capodarco employees as authorised persons, though they were employees of an external company",
+      "polarity": "present",
+      "support_quote": "Laziocrea designated the call center operators employed by Cooperativa Capodarco as persons authorised to process data"
+    },
+    {
+      "fid": "F7",
+      "label": "Sub-processor contract between Laziocrea and Cooperativa Capodarco was executed on 7 January 2019 and revised in May 2019",
+      "polarity": "present",
+      "support_quote": "A sub-processor contract between Laziocrea and Cooperativa Capodarco was executed on 7 January 2019"
+    },
+    {
+      "fid": "F8",
+      "label": "Cooperativa Capodarco had its own DPO and maintained records of processing activities covering health data, indicating autonomous data protection governance",
+      "polarity": "present",
+      "support_quote": "Cooperativa Capodarco itself had appointed a data protection officer and maintained a record of processing activities"
+    },
+    {
+      "fid": "F9",
+      "label": "Regione Lazio updated Laziocrea tasks through regional decrees in Nov/Dec 2017 but did not address Cooperativa Capodarco relationship",
+      "polarity": "present",
+      "support_quote": "Regione Lazio updated Laziocrea tasks through regional decrees in November and December 2017"
+    },
+    {
+      "fid": "F10",
+      "label": "Garante received complaint and sent information requests on 23 July 2018 and 1 October 2018; Regione Lazio responded Sept 2018 to May 2019",
+      "polarity": "present",
+      "support_quote": "authority sent requests for information on 23 July 2018 and 1 October 2018"
+    },
+    {
+      "fid": "F11",
+      "label": "Regione Lazio argued that despite absence of formal designation, Cooperativa Capodarco respected privacy in practice",
+      "polarity": "present",
+      "support_quote": "despite the absence of a formal designation, Cooperativa Capodarco had carried out its activities respecting the privacy"
+    },
+    {
+      "fid": "F12",
+      "label": "ReCUP service involves processing health data (special category data) of numerous data subjects booking regional healthcare",
+      "polarity": "present",
+      "support_quote": "the ReCUP service involved processing health data of numerous data subjects booking regional healthcare"
+    },
+    {
+      "fid": "F13",
+      "label": "No written instructions from Regione Lazio to Cooperativa Capodarco specifying subject matter, duration, nature, purposes, data types, data subject categories, or controller rights",
+      "polarity": "present",
+      "support_quote": "Regione Lazio did not provide Cooperativa Capodarco with written instructions specifying the subject matter, duration, nature and purposes"
+    }
+  ],
+  "issues": [
+    {
+      "iid": "I1",
+      "label": "Did Regione Lazio fail to comply with Article 28 GDPR obligations regarding the processor/sub-processor relationship with Cooperativa Capodarco?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I2",
+      "label": "Did Regione Lazio fail to ensure proper prior written authorisation for sub-processing under Article 28(2) GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I3",
+      "label": "Did Regione Lazio fail to implement appropriate organisational measures to demonstrate compliance under Article 24 GDPR?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I4",
+      "label": "Was the designation of Cooperativa Capodarco employees as authorised persons legally valid under Article 29 GDPR and Article 2-quaterdecies D.Lgs. 196/2003?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I5",
+      "label": "Did Regione Lazio fail to ensure adequate safeguards for health data processing under Article 9 GDPR and Articles 2-sexies/2-septies D.Lgs. 196/2003?",
+      "status": "dispositive"
+    },
+    {
+      "iid": "I6",
+      "label": "Did Regione Lazio violate the accountability principle under Article 5(2) GDPR?",
+      "status": "dispositive"
+    }
+  ],
+  "rules": [
+    {
+      "rid": "R1",
+      "citation": "GDPR Art. 28(1)",
+      "label": "Controller must use only processors providing sufficient guarantees for appropriate technical and organisational measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R2",
+      "citation": "GDPR Art. 28(2)",
+      "label": "Processor shall not engage sub-processor without prior specific or general written authorisation of controller",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R3",
+      "citation": "GDPR Art. 28(3)",
+      "label": "Processing by processor must be governed by contract setting out subject-matter, duration, nature, purpose, data types, data subject categories, and controller obligations/rights",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R4",
+      "citation": "GDPR Art. 28(4)",
+      "label": "Sub-processor must be bound by same data protection obligations as in controller-processor contract",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R5",
+      "citation": "GDPR Art. 24(1)",
+      "label": "Controller must implement appropriate technical and organisational measures to ensure and demonstrate GDPR compliance",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R6",
+      "citation": "GDPR Art. 5(1)(f)",
+      "label": "Personal data must be processed ensuring appropriate security including protection against unauthorised or unlawful processing",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R7",
+      "citation": "GDPR Art. 5(2)",
+      "label": "Controller shall be responsible for and able to demonstrate compliance with data protection principles (accountability)",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R8",
+      "citation": "GDPR Art. 29",
+      "label": "Persons under authority of controller/processor shall not process data except on instructions from controller",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R9",
+      "citation": "GDPR Art. 9(1) and 9(2)(g)(h)",
+      "label": "Health data processing prohibited unless exception applies; public interest/healthcare exceptions require basis in law with suitable safeguards",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R10",
+      "citation": "D.Lgs. 196/2003 Art. 2-quaterdecies",
+      "label": "Controller/processor may designate natural persons operating under their authority for data processing tasks",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R11",
+      "citation": "D.Lgs. 196/2003 Art. 2-septies",
+      "label": "Health data processing requires conformity with Garante measures of guarantee including security measures",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R12",
+      "citation": "D.Lgs. 196/2003 Art. 2-sexies",
+      "label": "Special category data processing for substantial public interest requires legal basis specifying data types, operations, and safeguards",
+      "authority": "binding",
+      "jurisdiction": "IT",
+      "effective_as_of": "2018-09-19"
+    },
+    {
+      "rid": "R13",
+      "citation": "GDPR Art. 32",
+      "label": "Controller and processor must implement appropriate technical and organisational security measures appropriate to risk",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R14",
+      "citation": "GDPR Art. 83(4)(a)",
+      "label": "Violations of controller/processor obligations under Articles 25-39 subject to fines up to EUR 10M or 2% turnover",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R15",
+      "citation": "GDPR Art. 83(5)(a)",
+      "label": "Violations of basic processing principles including Articles 5 and 9 subject to fines up to EUR 20M or 4% turnover",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    },
+    {
+      "rid": "R16",
+      "citation": "GDPR Art. 30",
+      "label": "Controller must maintain records of processing activities including categories of recipients and description of security measures",
+      "authority": "binding",
+      "jurisdiction": "EU",
+      "effective_as_of": "2018-05-25"
+    }
+  ],
+  "applications": [
+    {
+      "aid": "A1",
+      "rule_ref": "R3",
+      "fact_refs": [
+        "F5",
+        "F7",
+        "F13"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 28(3) requires processing by a processor to be governed by a contract specifying subject-matter, duration, nature, purpose, data types, data subject categories, and controller rights. From 25 May 2018 until 7 January 2019, no such contract existed between Laziocrea and Cooperativa Capodarco. Regione Lazio itself never entered into such a contract with Cooperativa Capodarco. The seven-and-a-half-month gap after GDPR applicability constitutes a clear violation."
+    },
+    {
+      "aid": "A2",
+      "rule_ref": "R2",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F9"
+      ],
+      "issue_ref": "I2",
+      "result": "violated",
+      "reasoning": "Article 28(2) requires prior specific or general written authorisation from the controller before a processor engages a sub-processor. The 2008 designation of Cooperativa Capodarco was made by Lait S.p.A. (processor) itself, not by Regione Lazio (controller). No evidence of formal written authorisation from Regione Lazio specifically authorising the sub-processing under the GDPR framework exists."
+    },
+    {
+      "aid": "A3",
+      "rule_ref": "R4",
+      "fact_refs": [
+        "F5",
+        "F7",
+        "F13"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 28(4) requires that when a processor engages a sub-processor, the same data protection obligations from the controller-processor contract must be imposed on the sub-processor by contract. No such contract existed between Laziocrea and Cooperativa Capodarco from 25 May 2018 until 7 January 2019."
+    },
+    {
+      "aid": "A4",
+      "rule_ref": "R5",
+      "fact_refs": [
+        "F5",
+        "F6",
+        "F9",
+        "F13"
+      ],
+      "issue_ref": "I3",
+      "result": "violated",
+      "reasoning": "Article 24(1) requires the controller to implement appropriate organisational measures to ensure and demonstrate GDPR compliance. The absence of a data processing agreement for approximately 20 years (and specifically 7.5 months post-GDPR), the lack of written instructions, and the failure to properly authorise sub-processing demonstrate a systemic failure to implement appropriate organisational measures."
+    },
+    {
+      "aid": "A5",
+      "rule_ref": "R7",
+      "fact_refs": [
+        "F5",
+        "F11",
+        "F13"
+      ],
+      "issue_ref": "I6",
+      "result": "violated",
+      "reasoning": "Article 5(2) requires the controller to demonstrate compliance with data protection principles. Regione Lazio could not demonstrate compliance given the absence of contractual frameworks or written instructions. Its defence that Cooperativa Capodarco respected privacy in practice is insufficient under the accountability principle, which requires demonstrable compliance, not mere assertions."
+    },
+    {
+      "aid": "A6",
+      "rule_ref": "R8",
+      "fact_refs": [
+        "F6"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Article 29 requires persons under the authority of the controller or processor to process data only on instructions from the controller. Cooperativa Capodarco employees were designated as authorised persons by Laziocrea, but they were employees of an external company not under the direct authority of Laziocrea. This mischaracterised the legal relationship."
+    },
+    {
+      "aid": "A7",
+      "rule_ref": "R10",
+      "fact_refs": [
+        "F6",
+        "F8"
+      ],
+      "issue_ref": "I4",
+      "result": "violated",
+      "reasoning": "Article 2-quaterdecies of D.Lgs. 196/2003 allows designation of natural persons who operate under the authority of the controller or processor. Cooperativa Capodarco employees operate under the authority of Cooperativa Capodarco, not Laziocrea. The designation was structurally improper; Cooperativa Capodarco should have been recognised as sub-processor and should have designated its own employees."
+    },
+    {
+      "aid": "A8",
+      "rule_ref": "R9",
+      "fact_refs": [
+        "F12",
+        "F5",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Article 9(2)(g) and (h) require suitable and specific measures to safeguard fundamental rights when processing health data. The absence of a proper contractual framework governing Cooperativa Capodarcos processing of health data means the required safeguards were not adequately implemented, even if a legal basis for the processing existed."
+    },
+    {
+      "aid": "A9",
+      "rule_ref": "R11",
+      "fact_refs": [
+        "F12",
+        "F5"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Article 2-septies of D.Lgs. 196/2003 requires health data processing to conform with Garante measures of guarantee including security measures. The absence of contractual safeguards and written instructions for Cooperativa Capodarcos processing undermines conformity with these requirements."
+    },
+    {
+      "aid": "A10",
+      "rule_ref": "R1",
+      "fact_refs": [
+        "F4",
+        "F5",
+        "F8"
+      ],
+      "issue_ref": "I1",
+      "result": "violated",
+      "reasoning": "Article 28(1) requires the controller to use only processors providing sufficient guarantees. While Cooperativa Capodarco may have had some internal data protection measures (DPO, ROPA), Regione Lazio failed to verify or ensure sufficient guarantees through the required contractual framework, undermining its obligation to use only compliant processors."
+    },
+    {
+      "aid": "A11",
+      "rule_ref": "R6",
+      "fact_refs": [
+        "F5",
+        "F12",
+        "F13"
+      ],
+      "issue_ref": "I5",
+      "result": "violated",
+      "reasoning": "Article 5(1)(f) requires processing to ensure appropriate security against unauthorised or unlawful processing. The absence of contractual safeguards, written instructions, and proper designation of the sub-processor for health data processing over an extended period compromises the integrity and confidentiality principle."
+    }
+  ],
+  "conclusions": [
+    {
+      "cid": "C1",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A1",
+        "A2",
+        "A3",
+        "A10"
+      ]
+    },
+    {
+      "cid": "C2",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A4",
+        "A5"
+      ]
+    },
+    {
+      "cid": "C3",
+      "determination": "non-compliant",
+      "confidence": "high",
+      "support_refs": [
+        "A6",
+        "A7"
+      ]
+    },
+    {
+      "cid": "C4",
+      "determination": "non-compliant",
+      "confidence": "medium",
+      "support_refs": [
+        "A8",
+        "A9",
+        "A11"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "oid": "O1",
+      "label": "Ensure fully compliant data processing agreement under Article 28(3) GDPR is in place with Laziocrea, containing all required elements (a)-(h)",
+      "required_by": "R3",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O2",
+      "label": "Provide or confirm prior written authorisation (specific or general) for any sub-processing by Laziocrea under Article 28(2) GDPR",
+      "required_by": "R2",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O3",
+      "label": "Ensure sub-processing agreement between Laziocrea and Cooperativa Capodarco imposes same data protection obligations as controller-processor agreement per Article 28(4)",
+      "required_by": "R4",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O4",
+      "label": "Rectify designation of Cooperativa Capodarco employees: sub-processor should designate its own employees as authorised persons under Art. 2-quaterdecies D.Lgs. 196/2003",
+      "required_by": "R10",
+      "status": "mandatory",
+      "jurisdiction": "IT",
+      "deadline": null
+    },
+    {
+      "oid": "O5",
+      "label": "Implement and document appropriate technical and organisational measures under Articles 24 and 32 GDPR for health data processing through ReCUP, including Art. 2-septies measures",
+      "required_by": "R13",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O6",
+      "label": "Maintain records of processing activities under Article 30 GDPR accurately reflecting controller-processor-sub-processor chain and health data processing",
+      "required_by": "R16",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    },
+    {
+      "oid": "O7",
+      "label": "Demonstrate compliance with all data protection principles under Article 5(2) GDPR by maintaining documentation of contractual arrangements, written instructions, and organisational measures",
+      "required_by": "R7",
+      "status": "mandatory",
+      "jurisdiction": "EU",
+      "deadline": null
+    }
+  ],
+  "edges": [
+    {
+      "eid": "E1",
+      "src": "F5",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Absence of processor designation and contract for 20 years raises Article 28 compliance issue"
+    },
+    {
+      "eid": "E2",
+      "src": "F13",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Lack of written instructions raises Article 28(3) compliance issue"
+    },
+    {
+      "eid": "E3",
+      "src": "F4",
+      "dst": "I2",
+      "type": "triggers",
+      "justification": "Processor designating sub-processor without controller authorisation raises Article 28(2) issue"
+    },
+    {
+      "eid": "E4",
+      "src": "F6",
+      "dst": "I4",
+      "type": "triggers",
+      "justification": "Designation of external employees as authorised persons raises Article 29 and Art. 2-quaterdecies issue"
+    },
+    {
+      "eid": "E5",
+      "src": "F12",
+      "dst": "I5",
+      "type": "triggers",
+      "justification": "Health data processing without adequate contractual safeguards raises Article 9 issue"
+    },
+    {
+      "eid": "E6",
+      "src": "F11",
+      "dst": "I6",
+      "type": "triggers",
+      "justification": "Defence based on informal compliance rather than demonstrable measures raises accountability issue"
+    },
+    {
+      "eid": "E7",
+      "src": "F5",
+      "dst": "I3",
+      "type": "triggers",
+      "justification": "Systemic absence of organisational measures raises Article 24 issue"
+    },
+    {
+      "eid": "E8",
+      "src": "R3",
+      "dst": "A1",
+      "type": "applies-to",
+      "justification": "Article 28(3) contract requirements applied to absence of processor agreement"
+    },
+    {
+      "eid": "E9",
+      "src": "R2",
+      "dst": "A2",
+      "type": "applies-to",
+      "justification": "Article 28(2) sub-processor authorisation requirement applied to facts"
+    },
+    {
+      "eid": "E10",
+      "src": "R4",
+      "dst": "A3",
+      "type": "applies-to",
+      "justification": "Article 28(4) sub-processor obligation mirroring requirement applied to facts"
+    },
+    {
+      "eid": "E11",
+      "src": "R5",
+      "dst": "A4",
+      "type": "applies-to",
+      "justification": "Article 24(1) controller responsibility applied to systemic organisational failures"
+    },
+    {
+      "eid": "E12",
+      "src": "R7",
+      "dst": "A5",
+      "type": "applies-to",
+      "justification": "Article 5(2) accountability principle applied to inability to demonstrate compliance"
+    },
+    {
+      "eid": "E13",
+      "src": "R8",
+      "dst": "A6",
+      "type": "applies-to",
+      "justification": "Article 29 authority requirement applied to external employee designation"
+    },
+    {
+      "eid": "E14",
+      "src": "R10",
+      "dst": "A7",
+      "type": "applies-to",
+      "justification": "Art. 2-quaterdecies authority requirement applied to external employee designation"
+    },
+    {
+      "eid": "E15",
+      "src": "R9",
+      "dst": "A8",
+      "type": "applies-to",
+      "justification": "Article 9 safeguard requirements applied to health data processing without contractual framework"
+    },
+    {
+      "eid": "E16",
+      "src": "R11",
+      "dst": "A9",
+      "type": "applies-to",
+      "justification": "Art. 2-septies guarantee measures applied to health data processing"
+    },
+    {
+      "eid": "E17",
+      "src": "R1",
+      "dst": "A10",
+      "type": "applies-to",
+      "justification": "Article 28(1) sufficient guarantees requirement applied to processor selection"
+    },
+    {
+      "eid": "E18",
+      "src": "R6",
+      "dst": "A11",
+      "type": "applies-to",
+      "justification": "Article 5(1)(f) integrity and confidentiality applied to absence of safeguards"
+    },
+    {
+      "eid": "E19",
+      "src": "A1",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No compliant contract existed for 7.5 months post-GDPR"
+    },
+    {
+      "eid": "E20",
+      "src": "A2",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No written authorisation from controller for sub-processing"
+    },
+    {
+      "eid": "E21",
+      "src": "A3",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "No sub-processor contract mirroring controller-processor obligations"
+    },
+    {
+      "eid": "E22",
+      "src": "A10",
+      "dst": "C1",
+      "type": "fails-element",
+      "justification": "Controller failed to verify sufficient guarantees through contractual framework"
+    },
+    {
+      "eid": "E23",
+      "src": "A4",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Systemic failure to implement appropriate organisational measures"
+    },
+    {
+      "eid": "E24",
+      "src": "A5",
+      "dst": "C2",
+      "type": "fails-element",
+      "justification": "Cannot demonstrate compliance; informal assertions insufficient"
+    },
+    {
+      "eid": "E25",
+      "src": "A6",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "External employees not under authority of designating entity"
+    },
+    {
+      "eid": "E26",
+      "src": "A7",
+      "dst": "C3",
+      "type": "fails-element",
+      "justification": "Designation structurally improper under Italian national law"
+    },
+    {
+      "eid": "E27",
+      "src": "A8",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Health data safeguards not adequately implemented through contractual framework"
+    },
+    {
+      "eid": "E28",
+      "src": "A9",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Non-conformity with Garante guarantee measures for health data"
+    },
+    {
+      "eid": "E29",
+      "src": "A11",
+      "dst": "C4",
+      "type": "fails-element",
+      "justification": "Integrity and confidentiality compromised by absence of safeguards"
+    },
+    {
+      "eid": "E30",
+      "src": "R3",
+      "dst": "O1",
+      "type": "triggers",
+      "justification": "Violation of Article 28(3) requires establishment of compliant contract"
+    },
+    {
+      "eid": "E31",
+      "src": "R2",
+      "dst": "O2",
+      "type": "triggers",
+      "justification": "Violation of Article 28(2) requires written authorisation for sub-processing"
+    },
+    {
+      "eid": "E32",
+      "src": "R4",
+      "dst": "O3",
+      "type": "triggers",
+      "justification": "Violation of Article 28(4) requires compliant sub-processor agreement"
+    },
+    {
+      "eid": "E33",
+      "src": "R10",
+      "dst": "O4",
+      "type": "triggers",
+      "justification": "Improper designation requires rectification under Art. 2-quaterdecies"
+    },
+    {
+      "eid": "E34",
+      "src": "R13",
+      "dst": "O5",
+      "type": "triggers",
+      "justification": "Security measure deficiencies require implementation of Art. 32 measures"
+    },
+    {
+      "eid": "E35",
+      "src": "R16",
+      "dst": "O6",
+      "type": "triggers",
+      "justification": "Processing records must accurately reflect processor chain"
+    },
+    {
+      "eid": "E36",
+      "src": "R7",
+      "dst": "O7",
+      "type": "triggers",
+      "justification": "Accountability principle requires demonstrable documentation of compliance"
+    },
+    {
+      "eid": "E37",
+      "src": "F1",
+      "dst": "I1",
+      "type": "triggers",
+      "justification": "Controller status of Regione Lazio establishes Article 28 obligations"
+    },
+    {
+      "eid": "E38",
+      "src": "F7",
+      "dst": "A1",
+      "type": "supports",
+      "justification": "January 2019 contract confirms prior absence of compliant agreement"
+    },
+    {
+      "eid": "E39",
+      "src": "F8",
+      "dst": "A7",
+      "type": "supports",
+      "justification": "Cooperativa Capodarco own DPO and ROPA confirm it functioned as autonomous entity, not under Laziocrea authority"
+    },
+    {
+      "eid": "E40",
+      "src": "R14",
+      "dst": "C1",
+      "type": "applies-to",
+      "justification": "Article 83(4)(a) sanctions applicable to Article 28 violations"
+    },
+    {
+      "eid": "E41",
+      "src": "R15",
+      "dst": "C2",
+      "type": "applies-to",
+      "justification": "Article 83(5)(a) sanctions applicable to Article 5 violations"
+    }
+  ]
+}

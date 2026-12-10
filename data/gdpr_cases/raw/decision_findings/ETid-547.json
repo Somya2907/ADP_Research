@@ -1,0 +1,81 @@
+{
+ "case_id": "GE2",
+ "etid": 547,
+ "chars": 18568,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "IMPONER a Don B.B.B., con NIF ***NIF.1, por una infracción del Artículo 5.1.c) del RGPD"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "tipificada en el Artículo 83.5 del RGPD, una multa de 5.000 € (Cinco Mil Euros)"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "En virtud de los poderes que el artículo 58.2 del RGPD reconoce a cada autoridad de control"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "47",
+   "status": "mentioned",
+   "quote": "según lo establecido en los artículos 47 y 48 de la LOPDGDD, la Directora de la Agencia"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "48",
+   "status": "mentioned",
+   "quote": "que pone fin a la vía administrativa conforme al art. 48.6 de la LOPDGDD"
+  },
+  {
+   "law": "LOPDGDD",
+   "article": "50",
+   "status": "mentioned",
+   "quote": "De conformidad con lo establecido en el artículo 50 de la LOPDGDD, la presente Resolución se hará pública"
+  },
+  {
+   "law": "LPACAP",
+   "article": "63",
+   "status": "mentioned",
+   "quote": "con arreglo a lo dispuesto en los artículos 63 y 64 de la Ley 39/2015"
+  },
+  {
+   "law": "LPACAP",
+   "article": "64",
+   "status": "mentioned",
+   "quote": "con arreglo a lo dispuesto en los artículos 63 y 64 de la Ley 39/2015"
+  },
+  {
+   "law": "LPACAP",
+   "article": "98",
+   "status": "mentioned",
+   "quote": "de conformidad con lo dispuesto en el art. 98.1.b) de la ley 39/2015"
+  },
+  {
+   "law": "LPACAP",
+   "article": "123",
+   "status": "mentioned",
+   "quote": "de acuerdo con lo establecido en el artículo 123 de la LPACAP, los interesados podrán interponer"
+  },
+  {
+   "law": "LPACAP",
+   "article": "90",
+   "status": "mentioned",
+   "quote": "conforme a lo previsto en el art. 90.3 a) de la LPACAP, se podrá suspender cautelarmente"
+  },
+  {
+   "law": "Ley 40/2015",
+   "article": "28",
+   "status": "discussed",
+   "quote": "el artículo 28 de la Ley 40/2015 (1 octubre) dispone que «Sólo podrán ser sancionadas por hechos constitutivos de infracción administrativa"
+  }
+ ],
+ "dropped": []
+}

@@ -1,0 +1,109 @@
+{
+ "case_id": "GH7",
+ "kept": [
+  {
+   "fact": "The proceeding originated from a complaint by a citizen who, despite being registered in the Public Opposition Register (Registro pubblico delle opposizioni - RPO), continued to receive promotional calls even after requesting the deletion of their data.",
+   "origin": "complainant_statement",
+   "quote": "nonostante fosse iscritto al Registro pubblico delle opposizioni (Rpo), continuava a ricevere chiamate promozionali anche dopo la richiesta di cancellazione dei dati"
+  },
+  {
+   "fact": "Compara Facile purchased contact lists (personal data records) from a foreign company.",
+   "origin": "conduct",
+   "quote": "dopo aver acquistato le anagrafiche da un'azienda estera"
+  },
+  {
+   "fact": "Compara Facile contacted individuals by telephone to ask whether they were interested in receiving commercial offers.",
+   "origin": "conduct",
+   "quote": "contattava le persone per chiedere se fossero interessate a ricevere offerte commerciali"
+  },
+  {
+   "fact": "If individuals expressed interest, Compara Facile sent them an SMS containing a link to a landing page where they could provide consent.",
+   "origin": "conduct",
+   "quote": "in caso affermativo, inviava loro un sms con un link a una landing page in cui avrebbero potuto fornire il consenso"
+  },
+  {
+   "fact": "The initial telephone contact was made without verifying whether the data subjects had given consent, including any consent potentially acquired by the data supplier.",
+   "origin": "conduct",
+   "quote": "Il primo contatto telefonico avveniva quindi senza aver verificato il consenso degli interessati (eventualmente acquisito dalla società fornitrice dei dati)"
+  },
+  {
+   "fact": "No privacy information notice was provided to data subjects during the initial telephone contact.",
+   "origin": "conduct",
+   "quote": "senza aver fornito loro alcuna informativa"
+  },
+  {
+   "fact": "The privacy information notice could only be viewed by accessing the landing page, which required the individual to first express interest in the services.",
+   "origin": "conduct",
+   "quote": "la cui visione era subordinata all'accesso alla landing page, quindi alla manifestazione di interesse verso i servizi"
+  },
+  {
+   "fact": "Compara Facile argued that it acted as a data processor rather than a data controller.",
+   "origin": "controller_statement",
+   "quote": "la società che affermava di agire in qualità di responsabile del trattamento e non di titolare"
+  },
+  {
+   "fact": "Compara Facile selected the supplier from which to purchase the contact lists.",
+   "origin": "conduct",
+   "quote": "dalla selezione del fornitore da cui acquistare le liste"
+  },
+  {
+   "fact": "Compara Facile defined the purpose of the processing, which was to promote its own services.",
+   "origin": "conduct",
+   "quote": "alla definizione della finalità (promuovere i propri servizi)"
+  },
+  {
+   "fact": "Compara Facile chose the contact channel used to reach data subjects.",
+   "origin": "conduct",
+   "quote": "fino alla scelta del canale di contatto"
+  },
+  {
+   "fact": "The decision regarding Compara Facile was issued on 18 July 2023.",
+   "origin": "background",
+   "quote": "Provvedimento del 18 luglio 2023 [9921112]"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "Compara Facile S.r.l. is a company that operates in the commercial comparison services sector in Italy.",
+   "origin": "background",
+   "quote": "Comparafacile",
+   "reason": "quote not found in the decision"
+  },
+  {
+   "fact": "The Garante did not accept Compara Facile's claim that it was acting as a data processor.",
+   "origin": "assessment",
+   "quote": "L'Autorità non ha peraltro accolto le giustificazioni della società che affermava di agire in qualità di responsabile del trattamento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante determined that the mechanism requiring users to declare interest in services before receiving the privacy notice was not legitimate.",
+   "origin": "assessment",
+   "quote": "l'uso di un meccanismo che costringa l'utente a dichiararsi interessato ai servizi di un'azienda per acquisire l'informativa non è legittimo",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante concluded that consent obtained without prior provision of the privacy notice could not be considered valid for Compara Facile's marketing activities.",
+   "origin": "assessment",
+   "quote": "il consenso non informato non può essere considerato un valido presupposto per l'attività di marketing di Comparafacile",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante determined that Compara Facile was the data controller based on the activities it performed.",
+   "origin": "assessment",
+   "quote": "le rendono invece titolare del trattamento",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The Garante imposed a fine of 40,000 euros on Compara Facile.",
+   "origin": "sanction",
+   "quote": "Comparafacile e Tiscali, rispettivamente per 40.000 e 100.000 euro",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "Compara Facile was ordered to delete all personal data that had been unlawfully acquired.",
+   "origin": "sanction",
+   "quote": "Comparafacile dovrà inoltre cancellare tutti i dati personali acquisiti illecitamente",
+   "reason": "origin: sanction"
+  }
+ ]
+}

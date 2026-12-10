@@ -1,0 +1,194 @@
+{
+ "case_id": "GE8",
+ "kept": [
+  {
+   "fact": "The accused is a legal person that operated as a data controller.",
+   "origin": "background",
+   "quote": "jako správce osobních údajů"
+  },
+  {
+   "fact": "The accused operated a CCTV camera system at its premises and recorded footage of persons present.",
+   "origin": "background",
+   "quote": "Obviněná zpracovávala prostřednictvím kamerové systému osobní údaje"
+  },
+  {
+   "fact": "The accused retained CCTV recordings for only 72 hours before automatically deleting them.",
+   "origin": "conduct",
+   "quote": "kamerové záznamy uchovává pouze 72 hodin a následně je maže"
+  },
+  {
+   "fact": "On 2 January 2022, the data subject sent the accused a request via the email address listed in the accused's privacy policy, asking for provision and preservation of CCTV recordings from his visit to the accused's brick-and-mortar premises.",
+   "origin": "complainant_statement",
+   "quote": "dne 2. ledna 2022 zaslal obviněné na e-mailovou adresu, uvedenou v Zásadách ochrany osobních údajů, žádost na poskytnutí a uchování kamerových záznamů"
+  },
+  {
+   "fact": "The data subject visited the accused's premises to deliver documents related to the termination of his employment with the accused's company.",
+   "origin": "complainant_statement",
+   "quote": "kvůli doručení písemnosti týkající se skončení pracovního poměru"
+  },
+  {
+   "fact": "The data subject intended to use the CCTV footage exclusively in court proceedings if his employer filed a lawsuit challenging the validity of the employment termination.",
+   "origin": "complainant_statement",
+   "quote": "pro potřeby použití výhradně jen u soudu, pokud by byla na skončení pracovního poměru zaměstnavatelem podána žaloba o její neplatnost"
+  },
+  {
+   "fact": "The data subject stated that the accused had not responded to his request by the date he filed his complaint.",
+   "origin": "complainant_statement",
+   "quote": "na jeho žádost nebylo do dne podání stížnosti nijak reagováno"
+  },
+  {
+   "fact": "On 11 April 2022, the data subject filed a complaint with the Czech Data Protection Authority (ÚOOU).",
+   "origin": "background",
+   "quote": "Dne 11. dubna 2022 byla Úřadu doručena stížnost"
+  },
+  {
+   "fact": "The authority sent the accused a warning about a possible breach of data processing obligations on 30 June 2022.",
+   "origin": "authority_request",
+   "quote": "Úřad zaslal obviněné dne 30. června 2022 Upozornění správci osobních údajů na možné porušení povinnosti"
+  },
+  {
+   "fact": "The authority sent a second warning to the accused on 12 September 2022.",
+   "origin": "authority_request",
+   "quote": "opakovaně ještě dne 12. září 2022 Upozornění správci osobních údajů"
+  },
+  {
+   "fact": "The accused responded only on 21 September 2022, stating that the CCTV recordings were retained for only 72 hours and had already been deleted, so the request could no longer be fulfilled.",
+   "origin": "controller_reply",
+   "quote": "Obviněná reagovala až dne 21. září 2022, kdy sdělila, že kamerové záznamy uchovává pouze 72 hodin a následně je maže"
+  },
+  {
+   "fact": "The accused informed the data subject about the deletion of the recordings on 21 September 2022, the same day it responded to the authority.",
+   "origin": "conduct",
+   "quote": "Téhož dne byl o výše uvedeném ze strany obviněné informován i stěžovatel"
+  },
+  {
+   "fact": "The data subject's request was submitted on a non-working day (Sunday, 2 January 2022), and the recordings were automatically deleted on Monday, 3 January 2022, before the accused could process the request.",
+   "origin": "controller_statement",
+   "quote": "kamerový záznam byl žádán ze dne v nepracovní den, konkrétně v neděli 2. ledna 2022. Kamerové záznamy byly automaticky smazány po 72 hodinách"
+  },
+  {
+   "fact": "On 1 March 2023, the accused submitted a supplementary statement to the authority and attached its internal directive on handling personal data and operating the CCTV system.",
+   "origin": "controller_reply",
+   "quote": "Dne 1. března 2023 zaslala obviněná Úřadu své doplňující vyjádření, kde popsala"
+  },
+  {
+   "fact": "The authority requested the accused to provide internal documents describing the exact procedure employees must follow when data subjects exercise rights related to CCTV recordings.",
+   "origin": "authority_request",
+   "quote": "Úřad od obviněné ještě vyžádal interní dokumenty, které upravují přesný postup zaměstnanců v případě uplatnění práv subjektů údajů"
+  },
+  {
+   "fact": "On 23 March 2023, the accused provided additional documents including an employee authorisation, a declaration of familiarisation with CCTV operating rules, CCTV operating rules for the group of companies, and a record of CCTV processing activities.",
+   "origin": "controller_reply",
+   "quote": "Obviněná dodala dne 23. března 2023 další dokumenty"
+  },
+  {
+   "fact": "None of the documents provided by the accused contained a procedure for handling data subject requests related to CCTV recordings.",
+   "origin": "conduct",
+   "quote": "ani jeden z nich neobsahoval Úřadem požadovaný popsaný postup v případě vyřízení žádosti"
+  },
+  {
+   "fact": "On 19 May 2023, the accused confirmed that it did not possess any other documents beyond those already submitted.",
+   "origin": "controller_reply",
+   "quote": "obviněná potvrdila, že jinými dokumenty, než těmi, které již zaslala, nedisponuje"
+  },
+  {
+   "fact": "The accused had no internal processes set up to enable timely responses to data subject access requests concerning CCTV recordings.",
+   "origin": "conduct",
+   "quote": "nemá nijak nastaveny vnitřní procesy, aby včas mohla na podobné žádosti reagovat"
+  },
+  {
+   "fact": "The accused did not take any timely steps to prevent the deletion of the CCTV recording after receiving the data subject's request.",
+   "origin": "conduct",
+   "quote": "nepodnikla včas žádné kroky k tomu, aby zamezila vymazání osobních údajů (kamerový záznam)"
+  },
+  {
+   "fact": "The accused did not inform the data subject about any extension of the response deadline.",
+   "origin": "conduct",
+   "quote": "obviněná nedodržela lhůtu k požadovanému sdělení subjektu údajů, ani jej neinformovala o jejím prodloužení"
+  },
+  {
+   "fact": "The accused responded to the data subject more than 8 months after the request was submitted, and only after two reminders from the authority.",
+   "origin": "conduct",
+   "quote": "obviněná žadateli odpověděla až po více než 8 měsících, a to ještě na základě dvou urgencí ze strany Úřadu"
+  },
+  {
+   "fact": "The decision was issued on 20 June 2023 by Mgr. Eva Cupáková, head of the private sector control department.",
+   "origin": "background",
+   "quote": "Praha 20. června 2023 Mgr. Eva Cupáková vedoucí oddělení kontroly soukromého sektoru"
+  }
+ ],
+ "dropped": [
+  {
+   "fact": "The CCTV system processed the data subject's likeness, which constituted personal data of an identified person.",
+   "origin": "assessment",
+   "quote": "konkrétně jeho podobu, jednalo se tedy o osobní údaje ve smyslu čl. 4 bod 1 nařízení (EU) 2016/679",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority assessed the infringement as less serious but not negligible.",
+   "origin": "assessment",
+   "quote": "vyhodnotil jej sice jako méně závažný, ale na druhou stranu porušení povinnosti, které odpovídá spáchání tomuto přestupku, není zanedbatelné",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority found no mitigating circumstances.",
+   "origin": "assessment",
+   "quote": "Úřad v souvislosti s rozhodováním o výši pokuty neshledal žádnou polehčující okolnost",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority considered the delay of more than 8 months and the need for two reminders as an aggravating circumstance.",
+   "origin": "assessment",
+   "quote": "obviněná žadateli odpověděla až po více než 8 měsících, a to ještě na základě dvou urgencí ze strany Úřadu, hodnotí Úřad jako přitěžující okolnost",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The accused had not yet published its annual report for 2022, so the authority used the last publicly available financial statements to determine turnover.",
+   "origin": "assessment",
+   "quote": "obviněná doposud nezveřejnila výroční zprávu za rok 2022, proto byl Úřad nucen vycházet ze zjištění z poslední veřejně dostupné účetní závěrky",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "Based on its turnover, the accused was classified as a category four company under the EDPB fine calculation guidelines, allowing a reduction of the fine calculation base to between 2% and 10%.",
+   "origin": "assessment",
+   "quote": "jedná se dle Pokynů o společnost čtvrté kategorie, u které je možné snížení základu pro výpočet pokuty od 10 % až na 2 %",
+   "reason": "origin: assessment"
+  },
+  {
+   "fact": "The authority set the fine calculation base at the lowest possible level of 2% due to the lower severity of the infringement, resulting in a base of 38,056 CZK.",
+   "origin": "sanction",
+   "quote": "přistoupil i Úřad ke snížení základu pro výpočet pokuty na nejnižší možnou úroveň, a to na 2 % a určil základ pro výpočet pokuty ve výši 38.056 Kč",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The aggravating circumstance led to a 5% increase of the fine base from 38,056 CZK to 39,959 CZK.",
+   "origin": "sanction",
+   "quote": "částku 38.056 Kč navýšil o 5 %, tedy na 39.959 Kč",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The final fine was rounded down to 39,000 CZK.",
+   "origin": "sanction",
+   "quote": "uložil Úřad obviněné pokutu ve výši částka 39.959 Kč, zaokrouhleno na celé tisíce dolů 39.000 Kč",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The fine was to be paid within 30 days of the decision becoming legally effective.",
+   "origin": "sanction",
+   "quote": "splatná do 30 dnů ode dne nabytí právní moci tohoto příkazu",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered the accused to adopt systemic measures to ensure timely responses to data subject access requests, within 30 days of the decision becoming legally effective.",
+   "origin": "sanction",
+   "quote": "Přijme taková systémová opatření, aby včas dokázala reagovat na jí doručené žádosti o přístup k osobních údajů",
+   "reason": "origin: sanction"
+  },
+  {
+   "fact": "The authority ordered the accused to report on the fulfilment of the imposed measure within 14 days of its completion.",
+   "origin": "sanction",
+   "quote": "Úřadu pro ochranu osobních údajů podá zprávu o splnění uloženého opatření, a to ve lhůtě 14 dnů od splnění",
+   "reason": "origin: sanction"
+  }
+ ]
+}

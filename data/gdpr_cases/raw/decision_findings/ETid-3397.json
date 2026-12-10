@@ -1,0 +1,93 @@
+{
+ "case_id": "GM10",
+ "etid": 3397,
+ "chars": 22449,
+ "document": "decision",
+ "provisions": [
+  {
+   "law": "GDPR",
+   "article": "5",
+   "status": "violated",
+   "quote": "Si ritiene quindi accertata la violazione da parte del titolare del trattamento del principio di accountability di cui all'art. 5, par. 2 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "17",
+   "status": "violated",
+   "quote": "Si ritiene quindi accertata la violazione da parte del titolare del trattamento dei diritti di cancellazione e opposizione di cui agli artt. 17 e 21 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "21",
+   "status": "violated",
+   "quote": "Si ritiene quindi accertata la violazione da parte del titolare del trattamento dei diritti di cancellazione e opposizione di cui agli artt. 17 e 21 del Regolamento"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "130",
+   "status": "violated",
+   "quote": "in violazione dell'art. 6, par. 1, lett. a) del Regolamento, nonché dell'art. 130 del Codice"
+  },
+  {
+   "law": "GDPR",
+   "article": "6",
+   "status": "violated",
+   "quote": "in assenza di un'idonea condizione di liceità, in violazione dell'art. 6, par. 1, lett. a) del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "58",
+   "status": "mentioned",
+   "quote": "l'Ufficio ha avviato il procedimento per l'adozione dei provvedimenti di cui all'art. 58, par. 2 del Regolamento"
+  },
+  {
+   "law": "GDPR",
+   "article": "83",
+   "status": "mentioned",
+   "quote": "trova applicazione l'art. 83, par. 3, del Regolamento, ai sensi del quale l'importo totale della sanzione amministrativa pecuniaria"
+  },
+  {
+   "law": "GDPR",
+   "article": "57",
+   "status": "mentioned",
+   "quote": "ai sensi degli artt. 57 e 83 del Regolamento, si dichiara l'illiceità della condotta"
+  },
+  {
+   "law": "GDPR",
+   "article": "78",
+   "status": "mentioned",
+   "quote": "Ai sensi dell'art. 78 del Regolamento, nonché degli artt. 152 del Codice e 10 del d.lgs."
+  },
+  {
+   "law": "Codice privacy",
+   "article": "157",
+   "status": "mentioned",
+   "quote": "l'Ufficio ha avviato un'istruttoria preliminare chiedendo, ai sensi dell'art. 157 del Codice, informazioni alla predetta Società"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "166",
+   "status": "mentioned",
+   "quote": "notificata ai sensi dell'art. 166, comma 5 del Codice, l'Ufficio ha avviato il procedimento"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "168",
+   "status": "mentioned",
+   "quote": "dichiarazioni della cui veridicità risponde penalmente ai sensi dell'art. 168 del Codice"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "154-bis",
+   "status": "mentioned",
+   "quote": "ai sensi dell'art. 154-bis, comma 3, del Codice e dell'art. 37 del regolamento del Garante"
+  },
+  {
+   "law": "Codice privacy",
+   "article": "152",
+   "status": "mentioned",
+   "quote": "nonché degli artt. 152 del Codice e 10 del d.lgs. 1° settembre 2011, n. 150"
+  }
+ ],
+ "dropped": []
+}
